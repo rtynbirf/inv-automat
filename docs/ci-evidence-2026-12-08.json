@@ -1,0 +1,151 @@
+{
+  "schema": "inv-automat.ci-evidence.v1",
+  "generated_at": "2026-12-08T20:31:00Z",
+  "source_inventory": {
+    "run_id": "R20261208T201641Z",
+    "sha": "5475bed17f2317d619260c1e10b05dfc379f4d1b",
+    "claims": 220,
+    "unverifiable": 205
+  },
+  "evidence": [
+    {
+      "repo": "lex-naturae",
+      "run_id": 47949019504,
+      "sha": "bbb4c81aaf585fc111e1dbe449cfc28ecaf08d68",
+      "job": "70/70 + офлайн-цикл (клетка D)",
+      "result": "success",
+      "log_fact": "pytest test_lex_naturae.py: 71 passed in 0.70s",
+      "claim_ids": [
+        27
+      ],
+      "assessment": "Observed current CI count is 71; README statement references 68 author tests. The CI count is newer evidence but test-suite identity should be confirmed before treating the exact claim as matched."
+    },
+    {
+      "repo": "relomat",
+      "run_id": 48154305137,
+      "sha": "1977808fde5433b59f2514f755d8144ffbf49f4d",
+      "job": "test",
+      "result": "success",
+      "log_fact": "emergent relations 11/11",
+      "claim_ids": [
+        46
+      ],
+      "assessment": "Direct run of relation automaton; exact full suite count not extracted in this pass."
+    },
+    {
+      "repo": "runtime-protocol",
+      "run_id": 47948901534,
+      "sha": "6ef74ae99540af3ad94da9d63a479a8a59eb1cd7",
+      "job": "protocol / verify",
+      "result": "success",
+      "log_fact": "steps for 12 cases, two formulas (v6 vs v7), and enforced protocol FSM all success",
+      "claim_ids": [
+        31
+      ],
+      "assessment": "CI protocol verification passed; does not yet prove README's 17 acceptance total."
+    },
+    {
+      "repo": "svobodny-dom",
+      "run_id": 47949829180,
+      "sha": "c7c6ccfc8d19f36e21464a89a392c806f4fff552",
+      "job": "guard",
+      "result": "success",
+      "log_fact": "JS syntax, domains↔rules bijection, unit logic witness, manifest guard all success",
+      "claim_ids": [
+        183,
+        184,
+        185,
+        186,
+        187
+      ],
+      "assessment": "CI gates passed; exact 46/46, 4/4 and 7/7+2/2 totals not independently extracted from log in this pass."
+    },
+    {
+      "repo": "lex-domus",
+      "run_id": 48116052239,
+      "sha": "0b37cbec5e2b21af1e814ee83862002521afc55b",
+      "job": "smoke",
+      "result": "success",
+      "log_fact": "python3 tests/test_smoke.py success",
+      "claim_ids": [
+        15
+      ],
+      "assessment": "Smoke script passed; it is not evidence that the separate 71-test claim was fully executed."
+    },
+    {
+      "repo": "revo",
+      "run_id": 48112872198,
+      "sha": "163861c566b7a9a3ac81b0575b800429aad32c16",
+      "job": "revomat",
+      "result": "success",
+      "log_fact": "canonical gate reconciliation step success",
+      "claim_ids": [
+        17,
+        18
+      ],
+      "assessment": "Workflow passed, but does not directly validate README selftest 24/24 or 21 count."
+    },
+    {
+      "repo": "factum",
+      "run_id": 48115111583,
+      "sha": "cb34fed624769ba8553562f51045ee63e959b1a1",
+      "job": "witness",
+      "result": "success",
+      "log_fact": "witness measurement, JSON contract export, integrity checks, and ledger push all success",
+      "claim_ids": [
+        21
+      ],
+      "assessment": "Witness pipeline passed; does not directly run run_tests.py count 15."
+    },
+    {
+      "repo": "nemoy-svidetel",
+      "run_id": 48117989871,
+      "sha": "70e764ef65e3bbfce183dc4af6d23ae497b6a740",
+      "job": "witness",
+      "result": "success",
+      "log_fact": "finding measurement, SHA256 ledger chain, factum-cell integrity, and ledger push all success",
+      "claim_ids": [
+        33,
+        34,
+        35
+      ],
+      "assessment": "Witness pipeline passed; no direct pytest count was captured."
+    },
+    {
+      "repo": "global-practice-atlas",
+      "run_id": 48154177709,
+      "sha": "a271d5448bdfca5973c3b386b6544be39c0636ba",
+      "job": "qa",
+      "result": "success",
+      "log_fact": "checked out relomat, executed relation automaton, and independent atlas QA all success",
+      "claim_ids": [
+        37
+      ],
+      "assessment": "Independent atlas QA workflow passed; exact 11/11 assertion is not isolated in this log summary."
+    },
+    {
+      "repo": "invariant-manifest",
+      "run_id": 48154341510,
+      "sha": "5df958305f1e90af4896390d17e4a594103b17e0",
+      "job": "takt",
+      "result": "success",
+      "log_fact": "core takt, FSM, artifact-anchor verification all success",
+      "claim_ids": [
+        88
+      ],
+      "assessment": "Takt workflow passed; does not establish external judge 8/8 verdict."
+    }
+  ],
+  "pages_deployment": {
+    "run_id": 48154171793,
+    "sha": "af1c54a06ecce783b198a92232b61b8b002e425d",
+    "result": "success",
+    "jobs": [
+      "build",
+      "report-build-status",
+      "deploy"
+    ],
+    "assessment": "GitHub Pages build and deploy workflow succeeded on main; external HTTP fetch of site content was not confirmed."
+  },
+  "caution": "These CI observations are evidence records, not blanket verdict upgrades. No UNVERIFIABLE verdict is changed in this file."
+}
