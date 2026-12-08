@@ -38,6 +38,9 @@ class InventoryWorkflowContract(unittest.TestCase):
         self.assertIn('git push origin "HEAD:${GITHUB_REF_NAME}"', self.text)
         self.assertNotIn("git push --force", self.text)
 
+    def test_inventory_runs_are_serialized_per_ref(self):
+        self.assertIn("concurrency:\\n  group: inv-automat-${{ github.ref }}\\n  cancel-in-progress: false", self.text)
+
     def test_smoke_push_trigger_is_scoped_to_work_branch(self):
         smoke = (ROOT / ".github" / "workflows" / "smoke.yml").read_text(encoding="utf-8")
         trigger_block = smoke.split("\npermissions:", 1)[0]
