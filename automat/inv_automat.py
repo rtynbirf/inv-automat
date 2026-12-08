@@ -248,10 +248,8 @@ class Automat:
             if len(hits) == 1:
                 deep_map[("*", qty)] = hits[0]
         canonical_names = [r.get("name") for r in repos if r.get("name")]
-        commits_sum = sum((gitdata.get(n) or {}).get("commits") or 0
-                          for n in canonical_names)
-        commits_sum_union = sum((g.get("commits") or 0)
-                                for g in gitdata.values())
+        commits_sum = M.sum_commits(gitdata, canonical_names)
+        commits_sum_union = M.sum_commits(gitdata)
         facts = {
             "public_repos": (self.c["user_core"] or {}).get("public_repos"),
             "search_repos_total": self.c["stotal"],
