@@ -1,7 +1,7 @@
 {
  "meta": {
   "mechanism": "inv-automat FSM",
-  "run_started": "R20261208T220010Z",
+  "run_started": "R20261208T220500Z",
   "user": "rtynbirf",
   "errors": [],
   "calls": {
@@ -12,7 +12,7 @@
   },
   "git_clones": 91,
   "profile_source": "core /users (живой)",
-  "run_finished": "2026-12-08T22:00:44Z"
+  "run_finished": "2026-12-08T22:05:21Z"
  },
  "profile": {
   "login": "rtynbirf",
@@ -62,8 +62,8 @@
   },
   "repos_tab_count": null,
   "commits_author_search": 10644,
-  "commits_sum_clones": 21525,
-  "commits_sum_clones_union": 21525,
+  "commits_sum_clones": 21526,
+  "commits_sum_clones_union": 21526,
   "per_repo": {
    ".github": 817,
    "agryp": 301,
@@ -95,7 +95,7 @@
    "H-PE11-PHOENIX": 535,
    "hologram": 284,
    "index": 639,
-   "inv-automat": 273,
+   "inv-automat": 274,
    "invariant-manifest": 239,
    "karaoke-dream": 232,
    "karta": 342,
@@ -175,7 +175,7 @@
    "size_kb": 4147,
    "created_at": "2026-11-20T18:22:48Z",
    "updated_at": "2026-12-02T11:56:21Z",
-   "pushed_at": "2026-12-08T22:00:01Z",
+   "pushed_at": "2026-12-08T22:04:48Z",
    "days_since_push": 0,
    "archived": false,
    "fork": false,
@@ -189,8 +189,8 @@
    ],
    "homepage": "https://rtynbirf.github.io/inv-automat/",
    "has_issues": true,
-   "git_commits": 273,
-   "git_last_commit_at": "2026-12-08T21:56:46Z",
+   "git_commits": 274,
+   "git_last_commit_at": "2026-12-08T22:01:47Z",
    "git_file_count": 73,
    "git_error": null
   },
@@ -3346,8 +3346,8 @@
    "file_count": 82
   },
   "inv-automat": {
-   "commits": 273,
-   "last_commit_at": "2026-12-08T21:56:46Z",
+   "commits": 274,
+   "last_commit_at": "2026-12-08T22:01:47Z",
    "file_count": 73
   },
   "invariant-manifest": {
@@ -3798,13 +3798,13 @@
   ],
   "newest_push": [
    "inv-automat",
-   "2026-12-08T22:00:01Z"
+   "2026-12-08T22:04:48Z"
   ],
   "oldest_created": [
    "cell65-host",
    "2026-09-30T06:34:33Z"
   ],
-  "commits_sum_clones": 21525,
+  "commits_sum_clones": 21526,
   "clone_ok": 91,
   "clone_fail": 0
  },
@@ -4223,10 +4223,10 @@
    "source_type": "raw:README",
    "source_ref": "README профиля @ rtynbirf",
    "quote": "| Коммитов всего | **21240** |",
-   "fact": 21525,
+   "fact": 21526,
    "verdict": "PASS",
-   "delta": 285,
-   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10644, не используется для total; вырос на +285 с даты утверждения",
+   "delta": 286,
+   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10644, не используется для total; вырос на +286 с даты утверждения",
    "method": "api"
   },
   {
@@ -4351,7 +4351,7 @@
    "source_type": "raw:витрина",
    "source_ref": "rtynbirf.github.io",
    "quote": "91 public repositories, 17000+ commits since 2022.",
-   "fact": 21525,
+   "fact": 21526,
    "verdict": "PASS",
    "delta": null,
    "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10644, не используется для total; требовалось ≥17000",
@@ -6287,10 +6287,10 @@
    "source_type": "raw:README",
    "source_ref": "README karta",
    "quote": "| коммитов всего | **21251** |",
-   "fact": 21525,
+   "fact": 21526,
    "verdict": "PASS",
-   "delta": 274,
-   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10644, не используется для total; вырос на +274 с даты утверждения",
+   "delta": 275,
+   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10644, не используется для total; вырос на +275 с даты утверждения",
    "method": "api"
   },
   {
@@ -6319,10 +6319,10 @@
    "source_type": "raw:README",
    "source_ref": "README karta",
    "quote": "| коммитов в живых репо | 21172 |",
-   "fact": 21525,
+   "fact": 21526,
    "verdict": "PASS",
-   "delta": 353,
-   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10644, не используется для total; вырос на +353 с даты утверждения",
+   "delta": 354,
+   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10644, не используется для total; вырос на +354 с даты утверждения",
    "method": "api"
   },
   {
@@ -6479,10 +6479,10 @@
    "source_type": "raw:README",
    "source_ref": "README karta",
    "quote": "| коммитов всего | 16040 | 21251 | **RASSINHRON** | расхождение +5211; перепись организма 2026-12-01, живой счёт через API /commits per_page=100&page=N |",
-   "fact": 21525,
+   "fact": 21526,
    "verdict": "PASS",
-   "delta": 5485,
-   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10644, не используется для total; вырос на +5485 с даты утверждения",
+   "delta": 5486,
+   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10644, не используется для total; вырос на +5486 с даты утверждения",
    "method": "api"
   },
   {
@@ -8579,12 +8579,12 @@
   }
  ],
  "fsm": {
-  "run_id": "R20261208T220010Z",
+  "run_id": "R20261208T220500Z",
   "summary": {
-   "run_id": "R20261208T220010Z",
-   "ts": "2026-12-08T22:00:44Z",
+   "run_id": "R20261208T220500Z",
+   "ts": "2026-12-08T22:05:21Z",
    "repos": 91,
-   "commits_sum_clones": 21525,
+   "commits_sum_clones": 21526,
    "commits_author_search": 10644,
    "claims": 217,
    "claims_pass": 15,
@@ -8593,7 +8593,7 @@
    "degraded_from": null,
    "delta_vs_prev": {
     "repos": 0,
-    "commits_sum_clones": 0,
+    "commits_sum_clones": 1,
     "claims": 0,
     "claims_fail": 0,
     "contradictions": 0
