@@ -1,7 +1,7 @@
 {
  "meta": {
   "mechanism": "inv-automat FSM",
-  "run_started": "R20261208T220609Z",
+  "run_started": "R20261208T222339Z",
   "user": "rtynbirf",
   "errors": [],
   "calls": {
@@ -12,7 +12,7 @@
   },
   "git_clones": 91,
   "profile_source": "core /users (живой)",
-  "run_finished": "2026-12-08T22:06:34Z"
+  "run_finished": "2026-12-08T22:24:18Z"
  },
  "profile": {
   "login": "rtynbirf",
@@ -61,15 +61,15 @@
    "search_only": []
   },
   "repos_tab_count": null,
-  "commits_author_search": 10644,
-  "commits_sum_clones": 21526,
-  "commits_sum_clones_union": 21526,
+  "commits_author_search": 10647,
+  "commits_sum_clones": 21536,
+  "commits_sum_clones_union": 21536,
   "per_repo": {
    ".github": 817,
    "agryp": 301,
    "assembly-protocol": 196,
    "cell-rs": 249,
-   "cell-swarm": 685,
+   "cell-swarm": 692,
    "cell65-host": 340,
    "code": 211,
    "combain-v2": 280,
@@ -95,7 +95,7 @@
    "H-PE11-PHOENIX": 535,
    "hologram": 284,
    "index": 639,
-   "inv-automat": 274,
+   "inv-automat": 277,
    "invariant-manifest": 239,
    "karaoke-dream": 232,
    "karta": 342,
@@ -175,7 +175,7 @@
    "size_kb": 4147,
    "created_at": "2026-11-20T18:22:48Z",
    "updated_at": "2026-12-02T11:56:21Z",
-   "pushed_at": "2026-12-08T22:06:01Z",
+   "pushed_at": "2026-12-08T22:23:35Z",
    "days_since_push": 0,
    "archived": false,
    "fork": false,
@@ -189,9 +189,75 @@
    ],
    "homepage": "https://rtynbirf.github.io/inv-automat/",
    "has_issues": true,
-   "git_commits": 274,
-   "git_last_commit_at": "2026-12-08T22:01:47Z",
+   "git_commits": 277,
+   "git_last_commit_at": "2026-12-08T22:07:42Z",
    "git_file_count": 73,
+   "git_error": null
+  },
+  {
+   "name": "cell-swarm",
+   "full_name": "rtynbirf/cell-swarm",
+   "html_url": "https://github.com/rtynbirf/cell-swarm",
+   "description": "РОЙ (Cell Swarm) — сингулярная эмерджентная архитектура: клетка, окно, указатели, храповик, семя",
+   "language": "Python",
+   "license": "Apache-2.0",
+   "stars": 0,
+   "forks": 0,
+   "open_issues": 5,
+   "size_kb": 6631,
+   "created_at": "2026-11-04T20:49:05Z",
+   "updated_at": "2026-11-19T15:07:00Z",
+   "pushed_at": "2026-12-08T22:22:45Z",
+   "days_since_push": 0,
+   "archived": false,
+   "fork": false,
+   "default_branch": "main",
+   "topics": [
+    "emergent-architecture",
+    "fault-tolerance",
+    "multi-agent-systems",
+    "pid1",
+    "python",
+    "self-healing",
+    "swarm"
+   ],
+   "homepage": "https://rtynbirf.github.io",
+   "has_issues": true,
+   "git_commits": 692,
+   "git_last_commit_at": "2026-12-08T22:22:42Z",
+   "git_file_count": 166,
+   "git_error": null
+  },
+  {
+   "name": "singulyar",
+   "full_name": "rtynbirf/singulyar",
+   "html_url": "https://github.com/rtynbirf/singulyar",
+   "description": "СИНГУЛЯР — пространство человеческих возможностей: общение, связь, творчество и автономные инструменты · редизайн пространственной архитектуры и мобильной адаптации связи · караоке-вселенная RUVSON · хаб + 52 двери · PWA (офлайн, без слежки)",
+   "language": "HTML",
+   "license": "MIT",
+   "stars": 0,
+   "forks": 0,
+   "open_issues": 8,
+   "size_kb": 823163,
+   "created_at": "2026-10-01T16:50:34Z",
+   "updated_at": "2026-12-08T20:46:37Z",
+   "pushed_at": "2026-12-08T22:21:12Z",
+   "days_since_push": 0,
+   "archived": false,
+   "fork": false,
+   "default_branch": "main",
+   "topics": [
+    "karaoke",
+    "offline",
+    "pid1",
+    "player",
+    "ruvson"
+   ],
+   "homepage": "https://rtynbirf.github.io",
+   "has_issues": true,
+   "git_commits": 397,
+   "git_last_commit_at": "2026-12-08T20:48:24Z",
+   "git_file_count": 2881,
    "git_error": null
   },
   {
@@ -292,38 +358,6 @@
    "git_commits": 109,
    "git_last_commit_at": "2026-12-08T17:25:03Z",
    "git_file_count": 47,
-   "git_error": null
-  },
-  {
-   "name": "singulyar",
-   "full_name": "rtynbirf/singulyar",
-   "html_url": "https://github.com/rtynbirf/singulyar",
-   "description": "СИНГУЛЯР — пространство человеческих возможностей: общение, связь, творчество и автономные инструменты · редизайн пространственной архитектуры и мобильной адаптации связи · караоке-вселенная RUVSON · хаб + 52 двери · PWA (офлайн, без слежки)",
-   "language": "HTML",
-   "license": "MIT",
-   "stars": 0,
-   "forks": 0,
-   "open_issues": 9,
-   "size_kb": 823163,
-   "created_at": "2026-10-01T16:50:34Z",
-   "updated_at": "2026-12-08T20:46:37Z",
-   "pushed_at": "2026-12-08T20:59:39Z",
-   "days_since_push": 0,
-   "archived": false,
-   "fork": false,
-   "default_branch": "main",
-   "topics": [
-    "karaoke",
-    "offline",
-    "pid1",
-    "player",
-    "ruvson"
-   ],
-   "homepage": "https://rtynbirf.github.io",
-   "has_issues": true,
-   "git_commits": 397,
-   "git_last_commit_at": "2026-12-08T20:48:24Z",
-   "git_file_count": 2881,
    "git_error": null
   },
   {
@@ -1146,6 +1180,41 @@
    "git_error": null
   },
   {
+   "name": "phoenix-engine",
+   "full_name": "rtynbirf/phoenix-engine",
+   "html_url": "https://github.com/rtynbirf/phoenix-engine",
+   "description": "PHOENIX ENGINE · живой атлас Полимат-Универсума: обнаружение, связи, время, свидетельства. GitHub Pages + Atlas Action (снапшоты с provenance, append-only история). REVE=РЕВО",
+   "language": "HTML",
+   "license": "MIT",
+   "stars": 0,
+   "forks": 0,
+   "open_issues": 1,
+   "size_kb": 1675,
+   "created_at": "2026-12-02T16:08:38Z",
+   "updated_at": "2026-12-03T08:06:51Z",
+   "pushed_at": "2026-12-08T20:30:34Z",
+   "days_since_push": 0,
+   "archived": false,
+   "fork": false,
+   "default_branch": "main",
+   "topics": [
+    "atlas",
+    "github-pages",
+    "interactive",
+    "knowledge-graph",
+    "pid1",
+    "polimat",
+    "provenance",
+    "vanilla-js"
+   ],
+   "homepage": "https://rtynbirf.github.io/phoenix-engine/",
+   "has_issues": true,
+   "git_commits": 31,
+   "git_last_commit_at": "2026-12-08T20:30:33Z",
+   "git_file_count": 23,
+   "git_error": null
+  },
+  {
    "name": "polymat-hive",
    "full_name": "rtynbirf/polymat-hive",
    "html_url": "https://github.com/rtynbirf/polymat-hive",
@@ -1181,41 +1250,6 @@
    "git_commits": 383,
    "git_last_commit_at": "2026-12-08T20:30:32Z",
    "git_file_count": 63,
-   "git_error": null
-  },
-  {
-   "name": "phoenix-engine",
-   "full_name": "rtynbirf/phoenix-engine",
-   "html_url": "https://github.com/rtynbirf/phoenix-engine",
-   "description": "PHOENIX ENGINE · живой атлас Полимат-Универсума: обнаружение, связи, время, свидетельства. GitHub Pages + Atlas Action (снапшоты с provenance, append-only история). REVE=РЕВО",
-   "language": "HTML",
-   "license": "MIT",
-   "stars": 0,
-   "forks": 0,
-   "open_issues": 1,
-   "size_kb": 1675,
-   "created_at": "2026-12-02T16:08:38Z",
-   "updated_at": "2026-12-03T08:06:51Z",
-   "pushed_at": "2026-12-08T20:30:34Z",
-   "days_since_push": 0,
-   "archived": false,
-   "fork": false,
-   "default_branch": "main",
-   "topics": [
-    "atlas",
-    "github-pages",
-    "interactive",
-    "knowledge-graph",
-    "pid1",
-    "polimat",
-    "provenance",
-    "vanilla-js"
-   ],
-   "homepage": "https://rtynbirf.github.io/phoenix-engine/",
-   "has_issues": true,
-   "git_commits": 31,
-   "git_last_commit_at": "2026-12-08T20:30:33Z",
-   "git_file_count": 23,
    "git_error": null
   },
   {
@@ -1279,40 +1313,6 @@
    "git_commits": 211,
    "git_last_commit_at": "2026-12-08T20:30:24Z",
    "git_file_count": 46,
-   "git_error": null
-  },
-  {
-   "name": "cell-swarm",
-   "full_name": "rtynbirf/cell-swarm",
-   "html_url": "https://github.com/rtynbirf/cell-swarm",
-   "description": "РОЙ (Cell Swarm) — сингулярная эмерджентная архитектура: клетка, окно, указатели, храповик, семя",
-   "language": "Python",
-   "license": "Apache-2.0",
-   "stars": 0,
-   "forks": 0,
-   "open_issues": 7,
-   "size_kb": 6631,
-   "created_at": "2026-11-04T20:49:05Z",
-   "updated_at": "2026-11-19T15:07:00Z",
-   "pushed_at": "2026-12-08T20:30:25Z",
-   "days_since_push": 0,
-   "archived": false,
-   "fork": false,
-   "default_branch": "main",
-   "topics": [
-    "emergent-architecture",
-    "fault-tolerance",
-    "multi-agent-systems",
-    "pid1",
-    "python",
-    "self-healing",
-    "swarm"
-   ],
-   "homepage": "https://rtynbirf.github.io",
-   "has_issues": true,
-   "git_commits": 685,
-   "git_last_commit_at": "2026-12-08T20:30:24Z",
-   "git_file_count": 162,
    "git_error": null
   },
   {
@@ -3216,9 +3216,9 @@
    "file_count": 68
   },
   "cell-swarm": {
-   "commits": 685,
-   "last_commit_at": "2026-12-08T20:30:24Z",
-   "file_count": 162
+   "commits": 692,
+   "last_commit_at": "2026-12-08T22:22:42Z",
+   "file_count": 166
   },
   "cell65-host": {
    "commits": 340,
@@ -3346,8 +3346,8 @@
    "file_count": 82
   },
   "inv-automat": {
-   "commits": 274,
-   "last_commit_at": "2026-12-08T22:01:47Z",
+   "commits": 277,
+   "last_commit_at": "2026-12-08T22:07:42Z",
    "file_count": 73
   },
   "invariant-manifest": {
@@ -3657,7 +3657,7 @@
   "forks_total": 1,
   "size_kb_total": 1727925,
   "size_gb_total": 1.65,
-  "open_issues_total": 328,
+  "open_issues_total": 325,
   "languages": {
    "Python": 68,
    "HTML": 9,
@@ -3706,10 +3706,11 @@
   "stale_30d": [],
   "fresh_7d": [
    "inv-automat",
+   "cell-swarm",
+   "singulyar",
    "factum",
    "runtime-protocol",
    "nemoy-svidetel",
-   "singulyar",
    ".github",
    "index",
    "rtynbirf.github.io",
@@ -3735,11 +3736,10 @@
    "domovoy-ritual",
    "polymath-gen",
    "github-runbook",
-   "polymat-hive",
    "phoenix-engine",
+   "polymat-hive",
    "polymath-atlas-v107",
    "code",
-   "cell-swarm",
    "cell-rs",
    "relomat",
    "rtynbirf",
@@ -3798,13 +3798,13 @@
   ],
   "newest_push": [
    "inv-automat",
-   "2026-12-08T22:06:01Z"
+   "2026-12-08T22:23:35Z"
   ],
   "oldest_created": [
    "cell65-host",
    "2026-09-30T06:34:33Z"
   ],
-  "commits_sum_clones": 21526,
+  "commits_sum_clones": 21536,
   "clone_ok": 91,
   "clone_fail": 0
  },
@@ -4183,16 +4183,16 @@
   "events": {
    "count": 300,
    "types": {
-    "PushEvent": 188,
-    "CreateEvent": 18,
-    "DeleteEvent": 49,
+    "PushEvent": 190,
+    "CreateEvent": 17,
+    "DeleteEvent": 48,
     "PullRequestEvent": 6,
     "IssueCommentEvent": 39
    },
    "push_commits": 0,
    "window": [
-    "2026-12-08T00:27:55Z",
-    "2026-12-07T13:39:25Z"
+    "2026-12-07T22:43:50Z",
+    "2026-12-07T16:35:54Z"
    ]
   }
  },
@@ -4223,10 +4223,10 @@
    "source_type": "raw:README",
    "source_ref": "README профиля @ rtynbirf",
    "quote": "| Коммитов всего | **21240** |",
-   "fact": 21526,
+   "fact": 21536,
    "verdict": "PASS",
-   "delta": 286,
-   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10644, не используется для total; вырос на +286 с даты утверждения",
+   "delta": 296,
+   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10647, не используется для total; вырос на +296 с даты утверждения",
    "method": "api"
   },
   {
@@ -4271,10 +4271,10 @@
    "source_type": "raw:README",
    "source_ref": "README профиля @ rtynbirf",
    "quote": "- **cell-swarm** — 680 коммитов · Python",
-   "fact": 685,
+   "fact": 692,
    "verdict": "PASS",
-   "delta": 5,
-   "note": "git rev-list --count (blob-less клон, default branch); вырос на +5 с даты утверждения",
+   "delta": 12,
+   "note": "git rev-list --count (blob-less клон, default branch); вырос на +12 с даты утверждения",
    "method": "git"
   },
   {
@@ -4351,10 +4351,10 @@
    "source_type": "raw:витрина",
    "source_ref": "rtynbirf.github.io",
    "quote": "91 public repositories, 17000+ commits since 2022.",
-   "fact": 21526,
+   "fact": 21536,
    "verdict": "PASS",
    "delta": null,
-   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10644, не используется для total; требовалось ≥17000",
+   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10647, не используется для total; требовалось ≥17000",
    "method": "api"
   },
   {
@@ -4407,134 +4407,6 @@
   },
   {
    "id": 14,
-   "qty": "worlds",
-   "value": 12,
-   "plus": false,
-   "ratio": null,
-   "scope": "factum",
-   "source_type": "raw:README",
-   "source_ref": "README factum",
-   "quote": "за 336 сеянцев в двух мирах (SKI 12 поколений, CHEM 30 поколений).",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
-   "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
-  },
-  {
-   "id": 15,
-   "qty": "repositories",
-   "value": 10,
-   "plus": false,
-   "ratio": null,
-   "scope": "factum",
-   "source_type": "raw:README",
-   "source_ref": "README factum",
-   "quote": "(GitHub API: всего репозиториев + ЖИР-репозитории size > 10 MiB).",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
-   "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
-  },
-  {
-   "id": 16,
-   "qty": "tests",
-   "value": 15,
-   "plus": false,
-   "ratio": null,
-   "scope": "factum",
-   "source_type": "raw:README",
-   "source_ref": "README factum",
-   "quote": "python3 run_tests.py                  # 15 тестов модели",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
-   "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
-  },
-  {
-   "id": 17,
-   "qty": "tests",
-   "value": 7,
-   "plus": false,
-   "ratio": null,
-   "scope": "runtime-protocol",
-   "source_type": "raw:README",
-   "source_ref": "README runtime-protocol",
-   "quote": "make verify    # 17 живых приёмок (unittest: 7 ядра + 10 контура)",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
-   "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
-  },
-  {
-   "id": 18,
-   "qty": "dependencies",
-   "value": 310,
-   "plus": false,
-   "ratio": null,
-   "scope": "runtime-protocol",
-   "source_type": "raw:README",
-   "source_ref": "README runtime-protocol",
-   "quote": "Зависимости: Python 3.10+ (stdlib only). Ничего скачивать не нужно.",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
-   "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
-  },
-  {
-   "id": 19,
-   "qty": "tests",
-   "value": 29,
-   "plus": false,
-   "ratio": null,
-   "scope": "nemoy-svidetel",
-   "source_type": "raw:README",
-   "source_ref": "README nemoy-svidetel",
-   "quote": "python3 -m pytest -q tests/             # 29 тестов (19 colleague + 10 merge)",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
-   "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
-  },
-  {
-   "id": 20,
-   "qty": "tests",
-   "value": 83,
-   "plus": false,
-   "ratio": null,
-   "scope": "nemoy-svidetel",
-   "source_type": "raw:README",
-   "source_ref": "README nemoy-svidetel",
-   "quote": "gates:            83 PASS / 1 FAIL / 36 UNKNOWN",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
-   "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
-  },
-  {
-   "id": 21,
-   "qty": "tests",
-   "value": 5,
-   "plus": false,
-   "ratio": null,
-   "scope": "nemoy-svidetel",
-   "source_type": "raw:README",
-   "source_ref": "README nemoy-svidetel",
-   "quote": "all-pass:         5/24",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
-   "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
-  },
-  {
-   "id": 22,
    "qty": "songs",
    "value": 71,
    "plus": false,
@@ -4550,7 +4422,7 @@
    "method": "api"
   },
   {
-   "id": 23,
+   "id": 15,
    "qty": "languages",
    "value": 157,
    "plus": false,
@@ -4566,7 +4438,7 @@
    "method": "api"
   },
   {
-   "id": 24,
+   "id": 16,
    "qty": "worlds",
    "value": 6,
    "plus": false,
@@ -4582,7 +4454,7 @@
    "method": "api"
   },
   {
-   "id": 25,
+   "id": 17,
    "qty": "languages",
    "value": 197,
    "plus": false,
@@ -4598,7 +4470,7 @@
    "method": "api"
   },
   {
-   "id": 26,
+   "id": 18,
    "qty": "pages",
    "value": 15,
    "plus": false,
@@ -4614,7 +4486,7 @@
    "method": "api"
   },
   {
-   "id": 27,
+   "id": 19,
    "qty": "songs",
    "value": 64,
    "plus": false,
@@ -4630,7 +4502,7 @@
    "method": "api"
   },
   {
-   "id": 28,
+   "id": 20,
    "qty": "songs",
    "value": 61,
    "plus": false,
@@ -4646,7 +4518,7 @@
    "method": "api"
   },
   {
-   "id": 29,
+   "id": 21,
    "qty": "tests",
    "value": 16,
    "plus": false,
@@ -4662,7 +4534,7 @@
    "method": "api"
   },
   {
-   "id": 30,
+   "id": 22,
    "qty": "tests",
    "value": 55,
    "plus": false,
@@ -4678,7 +4550,7 @@
    "method": "api"
   },
   {
-   "id": 31,
+   "id": 23,
    "qty": "pages",
    "value": 29,
    "plus": false,
@@ -4694,7 +4566,7 @@
    "method": "api"
   },
   {
-   "id": 32,
+   "id": 24,
    "qty": "tests",
    "value": 19,
    "plus": false,
@@ -4710,7 +4582,7 @@
    "method": "api"
   },
   {
-   "id": 33,
+   "id": 25,
    "qty": "tests",
    "value": 58,
    "plus": false,
@@ -4726,7 +4598,7 @@
    "method": "api"
   },
   {
-   "id": 34,
+   "id": 26,
    "qty": "languages",
    "value": 17,
    "plus": false,
@@ -4742,7 +4614,7 @@
    "method": "api"
   },
   {
-   "id": 35,
+   "id": 27,
    "qty": "tests",
    "value": 18,
    "plus": false,
@@ -4758,7 +4630,7 @@
    "method": "api"
   },
   {
-   "id": 36,
+   "id": 28,
    "qty": "tests",
    "value": 21,
    "plus": false,
@@ -4774,7 +4646,7 @@
    "method": "api"
   },
   {
-   "id": 37,
+   "id": 29,
    "qty": "tools",
    "value": 54,
    "plus": false,
@@ -4790,7 +4662,7 @@
    "method": "api"
   },
   {
-   "id": 38,
+   "id": 30,
    "qty": "tests",
    "value": 54,
    "plus": false,
@@ -4806,7 +4678,7 @@
    "method": "api"
   },
   {
-   "id": 39,
+   "id": 31,
    "qty": "tests",
    "value": 15,
    "plus": false,
@@ -4822,7 +4694,7 @@
    "method": "api"
   },
   {
-   "id": 40,
+   "id": 32,
    "qty": "dependencies",
    "value": 33,
    "plus": false,
@@ -4838,7 +4710,7 @@
    "method": "api"
   },
   {
-   "id": 41,
+   "id": 33,
    "qty": "songs",
    "value": 62,
    "plus": false,
@@ -4854,7 +4726,7 @@
    "method": "api"
   },
   {
-   "id": 42,
+   "id": 34,
    "qty": "pages",
    "value": 26,
    "plus": false,
@@ -4870,7 +4742,7 @@
    "method": "api"
   },
   {
-   "id": 43,
+   "id": 35,
    "qty": "worlds",
    "value": 2026,
    "plus": false,
@@ -4886,7 +4758,7 @@
    "method": "api"
   },
   {
-   "id": 44,
+   "id": 36,
    "qty": "tests",
    "value": 111,
    "plus": false,
@@ -4902,7 +4774,7 @@
    "method": "api"
   },
   {
-   "id": 45,
+   "id": 37,
    "qty": "pages",
    "value": 16,
    "plus": false,
@@ -4918,7 +4790,7 @@
    "method": "api"
   },
   {
-   "id": 46,
+   "id": 38,
    "qty": "tests",
    "value": 23,
    "plus": false,
@@ -4934,7 +4806,7 @@
    "method": "api"
   },
   {
-   "id": 47,
+   "id": 39,
    "qty": "tests",
    "value": 128,
    "plus": false,
@@ -4950,7 +4822,7 @@
    "method": "api"
   },
   {
-   "id": 48,
+   "id": 40,
    "qty": "tests",
    "value": 49,
    "plus": false,
@@ -4966,7 +4838,7 @@
    "method": "api"
   },
   {
-   "id": 49,
+   "id": 41,
    "qty": "tests",
    "value": 31,
    "plus": false,
@@ -4982,7 +4854,7 @@
    "method": "api"
   },
   {
-   "id": 50,
+   "id": 42,
    "qty": "languages",
    "value": 158,
    "plus": false,
@@ -4995,6 +4867,134 @@
    "verdict": "UNVERIFIABLE",
    "delta": null,
    "note": "число относится к отдельному языковому подмножеству/этапу, а не к языкам всего корпуса",
+   "method": "api"
+  },
+  {
+   "id": 43,
+   "qty": "worlds",
+   "value": 12,
+   "plus": false,
+   "ratio": null,
+   "scope": "factum",
+   "source_type": "raw:README",
+   "source_ref": "README factum",
+   "quote": "за 336 сеянцев в двух мирах (SKI 12 поколений, CHEM 30 поколений).",
+   "fact": null,
+   "verdict": "UNVERIFIABLE",
+   "delta": null,
+   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
+   "method": "api"
+  },
+  {
+   "id": 44,
+   "qty": "repositories",
+   "value": 10,
+   "plus": false,
+   "ratio": null,
+   "scope": "factum",
+   "source_type": "raw:README",
+   "source_ref": "README factum",
+   "quote": "(GitHub API: всего репозиториев + ЖИР-репозитории size > 10 MiB).",
+   "fact": null,
+   "verdict": "UNVERIFIABLE",
+   "delta": null,
+   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
+   "method": "api"
+  },
+  {
+   "id": 45,
+   "qty": "tests",
+   "value": 15,
+   "plus": false,
+   "ratio": null,
+   "scope": "factum",
+   "source_type": "raw:README",
+   "source_ref": "README factum",
+   "quote": "python3 run_tests.py                  # 15 тестов модели",
+   "fact": null,
+   "verdict": "UNVERIFIABLE",
+   "delta": null,
+   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
+   "method": "api"
+  },
+  {
+   "id": 46,
+   "qty": "tests",
+   "value": 7,
+   "plus": false,
+   "ratio": null,
+   "scope": "runtime-protocol",
+   "source_type": "raw:README",
+   "source_ref": "README runtime-protocol",
+   "quote": "make verify    # 17 живых приёмок (unittest: 7 ядра + 10 контура)",
+   "fact": null,
+   "verdict": "UNVERIFIABLE",
+   "delta": null,
+   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
+   "method": "api"
+  },
+  {
+   "id": 47,
+   "qty": "dependencies",
+   "value": 310,
+   "plus": false,
+   "ratio": null,
+   "scope": "runtime-protocol",
+   "source_type": "raw:README",
+   "source_ref": "README runtime-protocol",
+   "quote": "Зависимости: Python 3.10+ (stdlib only). Ничего скачивать не нужно.",
+   "fact": null,
+   "verdict": "UNVERIFIABLE",
+   "delta": null,
+   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
+   "method": "api"
+  },
+  {
+   "id": 48,
+   "qty": "tests",
+   "value": 29,
+   "plus": false,
+   "ratio": null,
+   "scope": "nemoy-svidetel",
+   "source_type": "raw:README",
+   "source_ref": "README nemoy-svidetel",
+   "quote": "python3 -m pytest -q tests/             # 29 тестов (19 colleague + 10 merge)",
+   "fact": null,
+   "verdict": "UNVERIFIABLE",
+   "delta": null,
+   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
+   "method": "api"
+  },
+  {
+   "id": 49,
+   "qty": "tests",
+   "value": 83,
+   "plus": false,
+   "ratio": null,
+   "scope": "nemoy-svidetel",
+   "source_type": "raw:README",
+   "source_ref": "README nemoy-svidetel",
+   "quote": "gates:            83 PASS / 1 FAIL / 36 UNKNOWN",
+   "fact": null,
+   "verdict": "UNVERIFIABLE",
+   "delta": null,
+   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
+   "method": "api"
+  },
+  {
+   "id": 50,
+   "qty": "tests",
+   "value": 5,
+   "plus": false,
+   "ratio": null,
+   "scope": "nemoy-svidetel",
+   "source_type": "raw:README",
+   "source_ref": "README nemoy-svidetel",
+   "quote": "all-pass:         5/24",
+   "fact": null,
+   "verdict": "UNVERIFIABLE",
+   "delta": null,
+   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
    "method": "api"
   },
   {
@@ -6287,10 +6287,10 @@
    "source_type": "raw:README",
    "source_ref": "README karta",
    "quote": "| коммитов всего | **21251** |",
-   "fact": 21526,
+   "fact": 21536,
    "verdict": "PASS",
-   "delta": 275,
-   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10644, не используется для total; вырос на +275 с даты утверждения",
+   "delta": 285,
+   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10647, не используется для total; вырос на +285 с даты утверждения",
    "method": "api"
   },
   {
@@ -6319,10 +6319,10 @@
    "source_type": "raw:README",
    "source_ref": "README karta",
    "quote": "| коммитов в живых репо | 21172 |",
-   "fact": 21526,
+   "fact": 21536,
    "verdict": "PASS",
-   "delta": 354,
-   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10644, не используется для total; вырос на +354 с даты утверждения",
+   "delta": 364,
+   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10647, не используется для total; вырос на +364 с даты утверждения",
    "method": "api"
   },
   {
@@ -6479,10 +6479,10 @@
    "source_type": "raw:README",
    "source_ref": "README karta",
    "quote": "| коммитов всего | 16040 | 21251 | **RASSINHRON** | расхождение +5211; перепись организма 2026-12-01, живой счёт через API /commits per_page=100&page=N |",
-   "fact": 21526,
+   "fact": 21536,
    "verdict": "PASS",
-   "delta": 5486,
-   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10644, не используется для total; вырос на +5486 с даты утверждения",
+   "delta": 5496,
+   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10647, не используется для total; вырос на +5496 с даты утверждения",
    "method": "api"
   },
   {
@@ -7692,32 +7692,6 @@
    ]
   },
   {
-   "qty": "tests",
-   "scope": "nemoy-svidetel",
-   "values": [
-    5,
-    29,
-    83
-   ],
-   "sources": [
-    {
-     "value": 29,
-     "source_ref": "README nemoy-svidetel",
-     "quote": "python3 -m pytest -q tests/             # 29 тестов (19 colleague + 10 merge)"
-    },
-    {
-     "value": 83,
-     "source_ref": "README nemoy-svidetel",
-     "quote": "gates:            83 PASS / 1 FAIL / 36 UNKNOWN"
-    },
-    {
-     "value": 5,
-     "source_ref": "README nemoy-svidetel",
-     "quote": "all-pass:         5/24"
-    }
-   ]
-  },
-  {
    "qty": "songs",
    "scope": "singulyar",
    "values": [
@@ -7916,6 +7890,32 @@
      "value": 31,
      "source_ref": "README singulyar",
      "quote": "сохранение и переживание перезагрузки, сброс, 0 ошибок консоли), архивный тест ядра **31/31**."
+    }
+   ]
+  },
+  {
+   "qty": "tests",
+   "scope": "nemoy-svidetel",
+   "values": [
+    5,
+    29,
+    83
+   ],
+   "sources": [
+    {
+     "value": 29,
+     "source_ref": "README nemoy-svidetel",
+     "quote": "python3 -m pytest -q tests/             # 29 тестов (19 colleague + 10 merge)"
+    },
+    {
+     "value": 83,
+     "source_ref": "README nemoy-svidetel",
+     "quote": "gates:            83 PASS / 1 FAIL / 36 UNKNOWN"
+    },
+    {
+     "value": 5,
+     "source_ref": "README nemoy-svidetel",
+     "quote": "all-pass:         5/24"
     }
    ]
   },
@@ -8579,13 +8579,13 @@
   }
  ],
  "fsm": {
-  "run_id": "R20261208T220609Z",
+  "run_id": "R20261208T222339Z",
   "summary": {
-   "run_id": "R20261208T220609Z",
-   "ts": "2026-12-08T22:06:34Z",
+   "run_id": "R20261208T222339Z",
+   "ts": "2026-12-08T22:24:18Z",
    "repos": 91,
-   "commits_sum_clones": 21526,
-   "commits_author_search": 10644,
+   "commits_sum_clones": 21536,
+   "commits_author_search": 10647,
    "claims": 217,
    "claims_pass": 15,
    "claims_fail": 0,
@@ -8593,7 +8593,7 @@
    "degraded_from": null,
    "delta_vs_prev": {
     "repos": 0,
-    "commits_sum_clones": 0,
+    "commits_sum_clones": 10,
     "claims": 0,
     "claims_fail": 0,
     "contradictions": 0
