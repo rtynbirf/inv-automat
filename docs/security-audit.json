@@ -1,0 +1,1813 @@
+{
+ "schema": "inv-automat.security-audit.v1",
+ "generated": "2026-12-08 21:30 UTC",
+ "workflows": 1154,
+ "findings": [
+  {
+   "repo": ".github",
+   "file": "account-facade.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": ".github",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": ".github",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": ".github",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": ".github",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": ".github",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "agryp",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "agryp",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "agryp",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "agryp",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "agryp",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "assembly-protocol",
+   "file": "protocol.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "assembly-protocol",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "assembly-protocol",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "cell-rs",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "cell-rs",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "cell-rs",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "cell-rs",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "cell-rs",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "cell-swarm",
+   "file": "cell-canonical.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/cell-swarm/.github/workflows/cell-canonical.yml"
+  },
+  {
+   "repo": "cell-swarm",
+   "file": "ci.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "cell-swarm",
+   "file": "genome-drift.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "cell-swarm",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "cell-swarm",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "cell-swarm",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "cell-swarm",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "cell-swarm",
+   "file": "wave3-cell-rs.yml",
+   "level": "ВЫСОКИЙ",
+   "note": "curl|sh: curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | "
+  },
+  {
+   "repo": "cell-swarm",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "cell65-host",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "cell65-host",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "cell65-host",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "cell65-host",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "cell65-host",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "code",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "code",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "code",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "code",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "code",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "combain-v2",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "combain-v2",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "combain-v2",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "combain-v2",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "combain-v2",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "commons",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "dogovor",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "dogovor",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "domovenok",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "domovoy",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "domovoy",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "domovoy",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "domovoy",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "domovoy",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "domovoy-ritual",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "domovoy-tweaker",
+   "file": "ci.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "domovoy-tweaker",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "domovoy-tweaker",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "domovoy-tweaker",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "domovoy-tweaker",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "domovoy-tweaker",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "door-zero",
+   "file": "door-zero.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "door-zero",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "door-zero",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "door-zero",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "door-zero",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "door-zero",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "edinyy-svod",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "edinyy-svod",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "edinyy-svod",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "edinyy-svod",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "edinyy-svod",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "ekonomika",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "ekonomika",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "ekonomika",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "ekonomika",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "ekonomika",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "ekspozicii",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "ekspozicii",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "ekspozicii",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "ekspozicii",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "ekspozicii",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "fond-host",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "fond-host",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "fond-host",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "fond-host",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "fond-host",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "free-man",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "free-man",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "free-man",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "free-man",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "free-man",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "github-doctrine",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "github-doctrine",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "github-doctrine",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "github-doctrine",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "github-doctrine",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "github-runbook",
+   "file": "guardian-tripwire.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "github-runbook",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "global-practice-atlas",
+   "file": "ci.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "global-practice-atlas",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "global-practice-atlas",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "global-video-platforms-registry",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "H-PE11-PHOENIX",
+   "file": "guardian-tripwire.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "H-PE11-PHOENIX",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "H-PE11-PHOENIX",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "H-PE11-PHOENIX",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "H-PE11-PHOENIX",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "H-PE11-PHOENIX",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "hologram",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "hologram",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "hologram",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "hologram",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "hologram",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "index",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "index",
+   "file": "pasichnik-audit.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/pasichnik.yml"
+  },
+  {
+   "repo": "index",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "index",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "index",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "index",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "inv-automat",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "invariant-manifest",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "invariant-manifest",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "invariant-manifest",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "invariant-manifest",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "karaoke-dream",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "karaoke-dream",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "karaoke-dream",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "karaoke-dream",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "karaoke-dream",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "karta",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "karta",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "karta",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "karta",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "karta",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "kb",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "kb",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "kb",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "kb",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "kb",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "khozyain",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "khozyain",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "khozyain",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "khozyain",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "language-through-the-ages",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "lean-canon",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "lean-canon",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "lean-canon",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "lean-canon",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "lean-canon",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "lex-naturae",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "lex-naturae",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "lex-naturae",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "lex-naturae",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "lex-naturae",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "lfs-core",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "lfs-core",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "lfs-core",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "lfs-core",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "lfs-core",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "linguistic-code",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "markitdown",
+   "file": "fork-diff.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "markitdown",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "markitdown",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "markitdown",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "markitdown",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "markitdown",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "meta",
+   "file": "meta-drift.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "meta",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "meta-layer-kit",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "nemoy-svidetel",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "neutral-browser",
+   "file": "cargo-deny.yml",
+   "level": "ВЫСОКИЙ",
+   "note": "curl|sh: curl -sSfL -o /tmp/cargo-deny.tgz \\\n            \"https://git"
+  },
+  {
+   "repo": "neutral-browser",
+   "file": "cargo-deny.yml",
+   "level": "ВЫСОКИЙ",
+   "note": "curl|sh: curl -sSfL -o /tmp/cargo-audit.tgz \\\n            \"https://gi"
+  },
+  {
+   "repo": "neutral-browser",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "neutral-browser",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "neutral-browser",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "neutral-browser",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "neutral-browser",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "nous",
+   "file": "guardian-tripwire.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "nous",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "os-forge",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "polimat-hub",
+   "file": "pr-target-gate.yml",
+   "level": "СРЕДНИЙ",
+   "note": "pull_request_target (требует проверки ref)"
+  },
+  {
+   "repo": "polimat-hub",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "polimat-task174",
+   "file": "guardian-tripwire.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "polimat-task174",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "polimat-task174",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "polymat-hive",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "polymat-hive",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "polymat-hive",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "polymat-hive",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "polymat-hive",
+   "file": "triage-agent.yml",
+   "level": "ВЫСОКИЙ",
+   "note": "curl|sh: curl --fail --location --retry 3 --silent --show-error \\\n   "
+  },
+  {
+   "repo": "polymat-hive",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "polymath-atlas",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "POLYMATH-ATLAS-GESTALT-CANON",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "polymath-atlas-v107",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "polymath-core",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "polymath-core",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "polymath-core",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "polymath-core",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "polymath-core",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "polymath-gen",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "polymath-multiagent",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "polymath-multiagent",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "polymath-os",
+   "file": "labels.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "polymath-os",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "polymath-os",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "polymath-os",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "polymath-os",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "polymath-os",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "polymath-stckg-core",
+   "file": "nightly-deep.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "polymath-stckg-core",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "polymath-tools-atlas",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "red-thread-debt-audit",
+   "file": "guardian-tripwire.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "red-thread-debt-audit",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "release-vault",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "release-vault",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "release-vault",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "release-vault",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "release-vault",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "relomat",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "relomat",
+   "file": "test.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "relomat",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "rent-mechanism-q43",
+   "file": "guardian-tripwire.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "rent-mechanism-q43",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "repo-doctrine",
+   "file": "guardian-tripwire.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "repo-doctrine",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "repo-doctrine",
+   "file": "pr-target-guard.yml",
+   "level": "СРЕДНИЙ",
+   "note": "pull_request_target (требует проверки ref)"
+  },
+  {
+   "repo": "repo-doctrine",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "repo-doctrine",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "repo-doctrine",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "repo-doctrine",
+   "file": "wave6-t17-manifest-freshness.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "repo-doctrine",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "repo-seed",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "repo-seed",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "repo-seed",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "repo-seed",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "revo",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "revo",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "revo",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "revo",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "revo",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "rtynbirf",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "rtynbirf",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "rtynbirf",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "rtynbirf",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "rtynbirf",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "rtynbirf.github.io",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "rtynbirf.github.io",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "rtynbirf.github.io",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "rtynbirf.github.io",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "rtynbirf.github.io",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "rumu",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "runtime-protocol",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "runtime-protocol",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "runtime-protocol",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "runtime-protocol",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "runtime-protocol",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "ruvson",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "ruvson",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "ruvson",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "ruvson",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "ruvson",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "ruvson-lyrics",
+   "file": "guardian-tripwire.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "ruvson-lyrics",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "ruvson-lyrics",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "ruvson-lyrics",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "ruvson-lyrics",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "ruvson-lyrics",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "ruvson-rse2",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "singulyar",
+   "file": "oracle-rumu.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "singulyar",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "singulyar",
+   "file": "use-translation-bridge.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "singulyar",
+   "file": "такт_гейт.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "singulyar-a0-audit",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "singulyar-a0-audit",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "singulyar-a0-audit",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "singulyar-a0-audit",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "singulyar-a0-audit",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "singulyar-llm",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "svobodny-dom",
+   "file": "rules.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "task-graph-propagator",
+   "file": "guardian-tripwire.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "task-graph-propagator",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "uace",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "uace",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "uace",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "uace",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "uace",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "uace-pml",
+   "file": "guardian-tripwire.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "uace-pml",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "uace-polymat",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "universal-agent",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "universal-agent",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "voice-atlas-llm",
+   "file": "ledger-guard.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml"
+  },
+  {
+   "repo": "voice-atlas-llm",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "нет явного блока permissions (дефолтный токен широк)"
+  },
+  {
+   "repo": "voice-atlas-llm",
+   "file": "protocol-verify.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/assembly-protocol/.github/workflows/protocol.yml"
+  },
+  {
+   "repo": "voice-atlas-llm",
+   "file": "revo-obhod.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "voice-atlas-llm",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "web-evolution-1991-2026",
+   "file": "exposition-canonical.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/web-evolution-1991-2026/.github/workflows/exposition-canonical.yml"
+  },
+  {
+   "repo": "web-evolution-1991-2026",
+   "file": "guardian-tripwire.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "web-evolution-1991-2026",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "windows-chronicle",
+   "file": "guardian-tripwire.yml",
+   "level": "СРЕДНИЙ",
+   "note": "использование force-push в пайплайне"
+  },
+  {
+   "repo": "windows-chronicle",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  },
+  {
+   "repo": "yazyk-skvoz-epohi",
+   "file": "witness-swarm.yml",
+   "level": "НИЗКИЙ",
+   "note": "сторонний action не запинен по SHA: rtynbirf/khozyain/.github/workflows/witness.yml"
+  }
+ ]
+}
