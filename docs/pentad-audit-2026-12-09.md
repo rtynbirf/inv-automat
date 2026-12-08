@@ -14,3 +14,7 @@ Each source is a distinct repository and a separate GitHub Actions job. The even
 
 ## Expected machine check
 `python3 pentad/pentad.py --replay dm/ledger.jsonl` must verify the append-only hash chain, show three executed source groups, a completed review gate, and no fabricated event. The workflow below executes the production self-test and a real observation tick after this documentation change.
+
+
+## Workflow correction
+The workflow now treats exit code 2 from `--tick` as the documented 'observation changed' signal, not a job failure. It then asserts `dm/state.json` has an intact chain and no `TAMPERED` flag. This change is covered by the workflow run triggered by this commit.
