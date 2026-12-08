@@ -5,6 +5,7 @@ import tempfile
 import unittest
 from datetime import date, timedelta
 from pathlib import Path
+from unittest.mock import patch
 
 from ДОМ import avtomat as A
 
@@ -42,10 +43,11 @@ class DomJournalSafety(unittest.TestCase):
                     "дата_конца": (today - timedelta(days=1)).isoformat()}
             card_path = cards / "test.json"
             card_path.write_text(json.dumps(card, ensure_ascii=False), encoding="utf-8")
-            self.assertEqual(A.run_amnesty(root, "test-card", "признание", today), A.EXIT_OK)
-            after_first = card_path.read_text(encoding="utf-8")
-            journal_first = (dom / A.JOURNAL_FILENAME).read_text(encoding="utf-8")
-            self.assertEqual(A.run_amnesty(root, "test-card", "признание", today), A.EXIT_OK)
+            with patch.object(A, "find_dom", return_value=dom):
+                self.assertEqual(A.run_amnesty(root, "test-card", "признание", today), A.EXIT_OK)
+                after_first = card_path.read_text(encoding="utf-8")
+                journal_first = (dom / A.JOURNAL_FILENAME).read_text(encoding="utf-8")
+                self.assertEqual(A.run_amnesty(root, "test-card", "признание", today), A.EXIT_OK)
             self.assertEqual(card_path.read_text(encoding="utf-8"), after_first)
             self.assertEqual((dom / A.JOURNAL_FILENAME).read_text(encoding="utf-8"), journal_first)
             self.assertTrue(A.journal_chain_verify(dom / A.JOURNAL_FILENAME)[0])
