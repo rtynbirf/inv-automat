@@ -27,7 +27,14 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
+          set +e
           python3 pentad/pentad.py --tick dm/ledger.jsonl --observe "https://api.github.com/repos/rtynbirf/inv-automat" --emit dm/state.json
+          rc=$?
+          set -e
+          if [ "$rc" -ne 0 ] && [ "$rc" -ne 2 ]; then
+            exit "$rc"
+          fi
+          python3 -c 'import json; s=json.load(open("dm/state.json", encoding="utf-8")); assert s["chain"]["ok"], s["chain"]; assert "TAMPERED" not in s["flags"], s["flags"]; print("PENTAD_CHAIN_OK", s["chain"], "STATE", s["state"])'
       - name: запись (ЗАПИСАТЬ)
         run: |
           set -euo pipefail
