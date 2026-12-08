@@ -370,6 +370,37 @@
         "subsequent real repository observations n39 and n40 restarted the cycle to РАЗЛИЧИТЬ"
       ],
       "assessment": "First real production Pentad cycle is recorded; the cycle closed only for the narrow question of exact-command reproducibility across these three repositories. New observations correctly reopened the cycle. This does not prove unrelated claims or complete the 91-repository dependency graph."
+    },
+    {
+      "repo": "inv-automat",
+      "claim": "Full inventory run cloned all 91 repositories, read all 91 READMEs, and produced a complete report artifact",
+      "workflow_run": 48172576376,
+      "job_id": 147854228653,
+      "tested_sha": "022e0b1d209f9e9bc0cb011b2b98e0a5f4604b29",
+      "result": "success",
+      "counts": {
+        "repositories_cloned": 91,
+        "readmes": 91,
+        "claims": 217,
+        "pass": 15,
+        "fail": 0,
+        "unverifiable": 202
+      },
+      "artifact_id": 16223880757,
+      "artifact_sha256": "1dda273d1bdb1fbb9ddffa4fc34df090873ec3c5c1ca983029126b2f9c332c72",
+      "primary_source": "GitHub Actions job log and uploaded artifact",
+      "assessment": "Valid complete inventory for this run SHA; not a fresh run on subsequent branch commits."
+    },
+    {
+      "repo": "inv-automat",
+      "claim": "GitHub Pages built and deployed the inv-automat report site",
+      "workflow_run": 48172926894,
+      "job_id": 147855653140,
+      "tested_sha": "3fdb995e9d128f1896781e0960e99a1df51e6436",
+      "result": "success",
+      "environment_url": "https://rtynbirf.github.io/inv-automat/",
+      "primary_source": "GitHub Pages deploy job log",
+      "assessment": "GitHub deployment confirmed; independent HTTP fetch of the deployed content not confirmed."
     }
   ],
   "pages_deployment": {
