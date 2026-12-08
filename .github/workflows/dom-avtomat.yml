@@ -1,9 +1,8 @@
 name: dom-avtomat
 on:
-  push:
-  workflow_dispatch:
   schedule:
-    - cron: "45 5 * * *" * * 1"
+    - cron: "45 5 * * *"
+  workflow_dispatch:
 permissions:
   contents: read
   actions: read
