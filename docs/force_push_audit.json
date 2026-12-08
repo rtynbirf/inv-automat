@@ -1,0 +1,856 @@
+{
+  "generated_at": "2026-12-08T22:33:51Z",
+  "repos_total": 91,
+  "repos_with_workflows": 91,
+  "workflow_files_scanned": 1154,
+  "hits": [
+    {
+      "repo": "domovoy-tweaker",
+      "file": ".github/workflows/ci.yml",
+      "line_no": 472,
+      "pattern_class": "FORCE_PUSH",
+      "line": "git push --force https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git ci-report:ci-report",
+      "note": ""
+    },
+    {
+      "repo": "karta",
+      "file": ".github/workflows/universe-bundle.yml",
+      "line_no": 63,
+      "pattern_class": "RELEASE_CLOBBER",
+      "line": "gh release upload \"$TAG\" \"$f\" -R ${{ github.repository }} --clobber \\",
+      "note": ""
+    }
+  ],
+  "summary": {
+    "FORCE_PUSH": 1,
+    "FORCE_WITH_LEASE": 0,
+    "ACTION_INPUT_FORCE": 0,
+    "RELEASE_CLOBBER": 1
+  },
+  "repos_with_hits": [
+    "domovoy-tweaker",
+    "karta"
+  ],
+  "clean_repos": 89,
+  "per_repo": [
+    {
+      "repo": ".github",
+      "default_branch": "main",
+      "workflow_files": 24,
+      "uses_git_push": true,
+      "concurrency_files": 9,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "H-PE11-PHOENIX",
+      "default_branch": "main",
+      "workflow_files": 17,
+      "uses_git_push": true,
+      "concurrency_files": 4,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "POLYMATH-ATLAS-GESTALT-CANON",
+      "default_branch": "main",
+      "workflow_files": 11,
+      "uses_git_push": true,
+      "concurrency_files": 4,
+      "pushes_default_branch": false,
+      "hits": 0
+    },
+    {
+      "repo": "agryp",
+      "default_branch": "main",
+      "workflow_files": 17,
+      "uses_git_push": true,
+      "concurrency_files": 2,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "assembly-protocol",
+      "default_branch": "main",
+      "workflow_files": 12,
+      "uses_git_push": true,
+      "concurrency_files": 1,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "cell-rs",
+      "default_branch": "main",
+      "workflow_files": 14,
+      "uses_git_push": true,
+      "concurrency_files": 2,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "cell-swarm",
+      "default_branch": "main",
+      "workflow_files": 25,
+      "uses_git_push": true,
+      "concurrency_files": 6,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "cell65-host",
+      "default_branch": "main",
+      "workflow_files": 19,
+      "uses_git_push": true,
+      "concurrency_files": 3,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "code",
+      "default_branch": "main",
+      "workflow_files": 12,
+      "uses_git_push": true,
+      "concurrency_files": 1,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "combain-v2",
+      "default_branch": "main",
+      "workflow_files": 16,
+      "uses_git_push": true,
+      "concurrency_files": 3,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "commons",
+      "default_branch": "main",
+      "workflow_files": 13,
+      "uses_git_push": true,
+      "concurrency_files": 4,
+      "pushes_default_branch": false,
+      "hits": 0
+    },
+    {
+      "repo": "disciplina-myshleniya",
+      "default_branch": "main",
+      "workflow_files": 2,
+      "uses_git_push": true,
+      "concurrency_files": 1,
+      "pushes_default_branch": false,
+      "hits": 0
+    },
+    {
+      "repo": "dogovor",
+      "default_branch": "main",
+      "workflow_files": 9,
+      "uses_git_push": true,
+      "concurrency_files": 1,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "domovenok",
+      "default_branch": "main",
+      "workflow_files": 8,
+      "uses_git_push": true,
+      "concurrency_files": 1,
+      "pushes_default_branch": false,
+      "hits": 0
+    },
+    {
+      "repo": "domovoy",
+      "default_branch": "main",
+      "workflow_files": 12,
+      "uses_git_push": true,
+      "concurrency_files": 1,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "domovoy-ritual",
+      "default_branch": "main",
+      "workflow_files": 10,
+      "uses_git_push": true,
+      "concurrency_files": 1,
+      "pushes_default_branch": false,
+      "hits": 0
+    },
+    {
+      "repo": "domovoy-tweaker",
+      "default_branch": "main",
+      "workflow_files": 15,
+      "uses_git_push": true,
+      "concurrency_files": 5,
+      "pushes_default_branch": true,
+      "hits": 1
+    },
+    {
+      "repo": "door-zero",
+      "default_branch": "main",
+      "workflow_files": 13,
+      "uses_git_push": true,
+      "concurrency_files": 1,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "edinyy-svod",
+      "default_branch": "main",
+      "workflow_files": 13,
+      "uses_git_push": true,
+      "concurrency_files": 1,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "ekonomika",
+      "default_branch": "main",
+      "workflow_files": 13,
+      "uses_git_push": true,
+      "concurrency_files": 1,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "ekspozicii",
+      "default_branch": "main",
+      "workflow_files": 12,
+      "uses_git_push": true,
+      "concurrency_files": 1,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "factum",
+      "default_branch": "main",
+      "workflow_files": 6,
+      "uses_git_push": true,
+      "concurrency_files": 4,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "fond-host",
+      "default_branch": "main",
+      "workflow_files": 13,
+      "uses_git_push": true,
+      "concurrency_files": 2,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "free-man",
+      "default_branch": "main",
+      "workflow_files": 14,
+      "uses_git_push": true,
+      "concurrency_files": 1,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "genesis-v05",
+      "default_branch": "main",
+      "workflow_files": 3,
+      "uses_git_push": true,
+      "concurrency_files": 0,
+      "pushes_default_branch": false,
+      "hits": 0
+    },
+    {
+      "repo": "github-doctrine",
+      "default_branch": "main",
+      "workflow_files": 12,
+      "uses_git_push": true,
+      "concurrency_files": 1,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "github-runbook",
+      "default_branch": "main",
+      "workflow_files": 27,
+      "uses_git_push": true,
+      "concurrency_files": 12,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "global-practice-atlas",
+      "default_branch": "main",
+      "workflow_files": 10,
+      "uses_git_push": true,
+      "concurrency_files": 1,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "global-video-platforms-registry",
+      "default_branch": "main",
+      "workflow_files": 12,
+      "uses_git_push": true,
+      "concurrency_files": 3,
+      "pushes_default_branch": false,
+      "hits": 0
+    },
+    {
+      "repo": "hologram",
+      "default_branch": "main",
+      "workflow_files": 13,
+      "uses_git_push": true,
+      "concurrency_files": 2,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "index",
+      "default_branch": "main",
+      "workflow_files": 20,
+      "uses_git_push": true,
+      "concurrency_files": 4,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "inv-automat",
+      "default_branch": "main",
+      "workflow_files": 8,
+      "uses_git_push": true,
+      "concurrency_files": 2,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "invariant-manifest",
+      "default_branch": "main",
+      "workflow_files": 12,
+      "uses_git_push": true,
+      "concurrency_files": 1,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "karaoke-dream",
+      "default_branch": "main",
+      "workflow_files": 16,
+      "uses_git_push": true,
+      "concurrency_files": 3,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "karta",
+      "default_branch": "main",
+      "workflow_files": 18,
+      "uses_git_push": true,
+      "concurrency_files": 4,
+      "pushes_default_branch": true,
+      "hits": 1
+    },
+    {
+      "repo": "kb",
+      "default_branch": "main",
+      "workflow_files": 12,
+      "uses_git_push": true,
+      "concurrency_files": 1,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "khozyain",
+      "default_branch": "main",
+      "workflow_files": 16,
+      "uses_git_push": true,
+      "concurrency_files": 3,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "language-through-the-ages",
+      "default_branch": "main",
+      "workflow_files": 8,
+      "uses_git_push": true,
+      "concurrency_files": 1,
+      "pushes_default_branch": false,
+      "hits": 0
+    },
+    {
+      "repo": "lean-canon",
+      "default_branch": "main",
+      "workflow_files": 13,
+      "uses_git_push": true,
+      "concurrency_files": 1,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "lex-domus",
+      "default_branch": "main",
+      "workflow_files": 3,
+      "uses_git_push": true,
+      "concurrency_files": 0,
+      "pushes_default_branch": false,
+      "hits": 0
+    },
+    {
+      "repo": "lex-naturae",
+      "default_branch": "main",
+      "workflow_files": 12,
+      "uses_git_push": true,
+      "concurrency_files": 2,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "lfs-core",
+      "default_branch": "main",
+      "workflow_files": 12,
+      "uses_git_push": true,
+      "concurrency_files": 1,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "linguistic-code",
+      "default_branch": "main",
+      "workflow_files": 7,
+      "uses_git_push": true,
+      "concurrency_files": 0,
+      "pushes_default_branch": false,
+      "hits": 0
+    },
+    {
+      "repo": "markitdown",
+      "default_branch": "main",
+      "workflow_files": 14,
+      "uses_git_push": true,
+      "concurrency_files": 2,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "meta",
+      "default_branch": "main",
+      "workflow_files": 7,
+      "uses_git_push": true,
+      "concurrency_files": 1,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "meta-layer-kit",
+      "default_branch": "main",
+      "workflow_files": 6,
+      "uses_git_push": true,
+      "concurrency_files": 2,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "mirror-vault",
+      "default_branch": "main",
+      "workflow_files": 3,
+      "uses_git_push": false,
+      "concurrency_files": 0,
+      "pushes_default_branch": false,
+      "hits": 0
+    },
+    {
+      "repo": "nemoy-svidetel",
+      "default_branch": "main",
+      "workflow_files": 5,
+      "uses_git_push": true,
+      "concurrency_files": 2,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "neutral-browser",
+      "default_branch": "main",
+      "workflow_files": 16,
+      "uses_git_push": true,
+      "concurrency_files": 3,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "noosetka",
+      "default_branch": "main",
+      "workflow_files": 3,
+      "uses_git_push": true,
+      "concurrency_files": 0,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "nous",
+      "default_branch": "main",
+      "workflow_files": 19,
+      "uses_git_push": true,
+      "concurrency_files": 4,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "os-forge",
+      "default_branch": "main",
+      "workflow_files": 11,
+      "uses_git_push": true,
+      "concurrency_files": 2,
+      "pushes_default_branch": false,
+      "hits": 0
+    },
+    {
+      "repo": "phoenix-engine",
+      "default_branch": "main",
+      "workflow_files": 2,
+      "uses_git_push": true,
+      "concurrency_files": 1,
+      "pushes_default_branch": false,
+      "hits": 0
+    },
+    {
+      "repo": "polimat-hub",
+      "default_branch": "main",
+      "workflow_files": 21,
+      "uses_git_push": true,
+      "concurrency_files": 11,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "polimat-task174",
+      "default_branch": "main",
+      "workflow_files": 10,
+      "uses_git_push": true,
+      "concurrency_files": 3,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "polymat-hive",
+      "default_branch": "main",
+      "workflow_files": 17,
+      "uses_git_push": true,
+      "concurrency_files": 5,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "polymath-atlas",
+      "default_branch": "main",
+      "workflow_files": 11,
+      "uses_git_push": true,
+      "concurrency_files": 2,
+      "pushes_default_branch": false,
+      "hits": 0
+    },
+    {
+      "repo": "polymath-atlas-v107",
+      "default_branch": "main",
+      "workflow_files": 11,
+      "uses_git_push": true,
+      "concurrency_files": 2,
+      "pushes_default_branch": false,
+      "hits": 0
+    },
+    {
+      "repo": "polymath-core",
+      "default_branch": "main",
+      "workflow_files": 13,
+      "uses_git_push": true,
+      "concurrency_files": 1,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "polymath-gen",
+      "default_branch": "main",
+      "workflow_files": 9,
+      "uses_git_push": true,
+      "concurrency_files": 1,
+      "pushes_default_branch": false,
+      "hits": 0
+    },
+    {
+      "repo": "polymath-multiagent",
+      "default_branch": "main",
+      "workflow_files": 11,
+      "uses_git_push": true,
+      "concurrency_files": 3,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "polymath-os",
+      "default_branch": "main",
+      "workflow_files": 29,
+      "uses_git_push": true,
+      "concurrency_files": 15,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "polymath-stckg-core",
+      "default_branch": "main",
+      "workflow_files": 11,
+      "uses_git_push": true,
+      "concurrency_files": 3,
+      "pushes_default_branch": false,
+      "hits": 0
+    },
+    {
+      "repo": "polymath-tools-atlas",
+      "default_branch": "main",
+      "workflow_files": 12,
+      "uses_git_push": true,
+      "concurrency_files": 3,
+      "pushes_default_branch": false,
+      "hits": 0
+    },
+    {
+      "repo": "red-thread-debt-audit",
+      "default_branch": "main",
+      "workflow_files": 11,
+      "uses_git_push": true,
+      "concurrency_files": 3,
+      "pushes_default_branch": false,
+      "hits": 0
+    },
+    {
+      "repo": "release-vault",
+      "default_branch": "main",
+      "workflow_files": 18,
+      "uses_git_push": true,
+      "concurrency_files": 6,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "relomat",
+      "default_branch": "main",
+      "workflow_files": 8,
+      "uses_git_push": true,
+      "concurrency_files": 1,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "rent-mechanism-q43",
+      "default_branch": "main",
+      "workflow_files": 11,
+      "uses_git_push": true,
+      "concurrency_files": 2,
+      "pushes_default_branch": false,
+      "hits": 0
+    },
+    {
+      "repo": "repo-doctrine",
+      "default_branch": "main",
+      "workflow_files": 24,
+      "uses_git_push": true,
+      "concurrency_files": 13,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "repo-seed",
+      "default_branch": "main",
+      "workflow_files": 11,
+      "uses_git_push": true,
+      "concurrency_files": 1,
+      "pushes_default_branch": false,
+      "hits": 0
+    },
+    {
+      "repo": "revo",
+      "default_branch": "main",
+      "workflow_files": 15,
+      "uses_git_push": true,
+      "concurrency_files": 4,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "rtynbirf",
+      "default_branch": "main",
+      "workflow_files": 30,
+      "uses_git_push": true,
+      "concurrency_files": 15,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "rtynbirf.github.io",
+      "default_branch": "main",
+      "workflow_files": 19,
+      "uses_git_push": true,
+      "concurrency_files": 5,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "rumu",
+      "default_branch": "main",
+      "workflow_files": 8,
+      "uses_git_push": true,
+      "concurrency_files": 1,
+      "pushes_default_branch": false,
+      "hits": 0
+    },
+    {
+      "repo": "runtime-protocol",
+      "default_branch": "main",
+      "workflow_files": 16,
+      "uses_git_push": true,
+      "concurrency_files": 3,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "ruvson",
+      "default_branch": "main",
+      "workflow_files": 12,
+      "uses_git_push": true,
+      "concurrency_files": 1,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "ruvson-lyrics",
+      "default_branch": "main",
+      "workflow_files": 17,
+      "uses_git_push": true,
+      "concurrency_files": 4,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "ruvson-rse2",
+      "default_branch": "main",
+      "workflow_files": 12,
+      "uses_git_push": true,
+      "concurrency_files": 2,
+      "pushes_default_branch": false,
+      "hits": 0
+    },
+    {
+      "repo": "singulyar",
+      "default_branch": "main",
+      "workflow_files": 27,
+      "uses_git_push": true,
+      "concurrency_files": 9,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "singulyar-a0-audit",
+      "default_branch": "main",
+      "workflow_files": 12,
+      "uses_git_push": true,
+      "concurrency_files": 2,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "singulyar-llm",
+      "default_branch": "main",
+      "workflow_files": 11,
+      "uses_git_push": true,
+      "concurrency_files": 2,
+      "pushes_default_branch": false,
+      "hits": 0
+    },
+    {
+      "repo": "svobodny-dom",
+      "default_branch": "main",
+      "workflow_files": 3,
+      "uses_git_push": false,
+      "concurrency_files": 0,
+      "pushes_default_branch": false,
+      "hits": 0
+    },
+    {
+      "repo": "task-graph-propagator",
+      "default_branch": "main",
+      "workflow_files": 10,
+      "uses_git_push": true,
+      "concurrency_files": 2,
+      "pushes_default_branch": false,
+      "hits": 0
+    },
+    {
+      "repo": "uace",
+      "default_branch": "main",
+      "workflow_files": 12,
+      "uses_git_push": true,
+      "concurrency_files": 1,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "uace-pml",
+      "default_branch": "main",
+      "workflow_files": 12,
+      "uses_git_push": true,
+      "concurrency_files": 2,
+      "pushes_default_branch": false,
+      "hits": 0
+    },
+    {
+      "repo": "uace-polymat",
+      "default_branch": "main",
+      "workflow_files": 11,
+      "uses_git_push": true,
+      "concurrency_files": 1,
+      "pushes_default_branch": false,
+      "hits": 0
+    },
+    {
+      "repo": "universal-agent",
+      "default_branch": "main",
+      "workflow_files": 5,
+      "uses_git_push": true,
+      "concurrency_files": 2,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "voice-atlas-llm",
+      "default_branch": "main",
+      "workflow_files": 15,
+      "uses_git_push": true,
+      "concurrency_files": 3,
+      "pushes_default_branch": true,
+      "hits": 0
+    },
+    {
+      "repo": "web-evolution-1991-2026",
+      "default_branch": "main",
+      "workflow_files": 10,
+      "uses_git_push": true,
+      "concurrency_files": 1,
+      "pushes_default_branch": false,
+      "hits": 0
+    },
+    {
+      "repo": "windows-chronicle",
+      "default_branch": "main",
+      "workflow_files": 9,
+      "uses_git_push": true,
+      "concurrency_files": 2,
+      "pushes_default_branch": false,
+      "hits": 0
+    },
+    {
+      "repo": "yazyk-skvoz-epohi",
+      "default_branch": "main",
+      "workflow_files": 10,
+      "uses_git_push": true,
+      "concurrency_files": 2,
+      "pushes_default_branch": false,
+      "hits": 0
+    }
+  ]
+}
