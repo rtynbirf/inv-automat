@@ -1,7 +1,7 @@
 {
  "meta": {
   "mechanism": "inv-automat FSM",
-  "run_started": "R20261208T204140Z",
+  "run_started": "R20261208T204220Z",
   "user": "rtynbirf",
   "errors": [],
   "calls": {
@@ -12,7 +12,7 @@
   },
   "git_clones": 91,
   "profile_source": "core /users (живой)",
-  "run_finished": "2026-12-08T20:42:05Z"
+  "run_finished": "2026-12-08T20:42:55Z"
  },
  "profile": {
   "login": "rtynbirf",
@@ -62,8 +62,8 @@
   },
   "repos_tab_count": null,
   "commits_author_search": 10633,
-  "commits_sum_clones": 21498,
-  "commits_sum_clones_union": 21498,
+  "commits_sum_clones": 21499,
+  "commits_sum_clones_union": 21499,
   "per_repo": {
    ".github": 812,
    "agryp": 301,
@@ -143,7 +143,7 @@
    "ruvson": 236,
    "ruvson-lyrics": 286,
    "ruvson-rse2": 138,
-   "singulyar": 395,
+   "singulyar": 396,
    "singulyar-a0-audit": 147,
    "singulyar-llm": 143,
    "svobodny-dom": 24,
@@ -175,7 +175,7 @@
    "size_kb": 2563,
    "created_at": "2026-11-20T18:22:48Z",
    "updated_at": "2026-12-02T11:56:21Z",
-   "pushed_at": "2026-12-08T20:41:37Z",
+   "pushed_at": "2026-12-08T20:42:21Z",
    "days_since_push": 0,
    "archived": false,
    "fork": false,
@@ -2515,8 +2515,8 @@
    ],
    "homepage": "https://rtynbirf.github.io",
    "has_issues": true,
-   "git_commits": 395,
-   "git_last_commit_at": "2026-12-08T16:41:16+03:00",
+   "git_commits": 396,
+   "git_last_commit_at": "2026-12-08T20:42:30Z",
    "git_file_count": 2881,
    "git_error": null
   },
@@ -3586,8 +3586,8 @@
    "file_count": 95
   },
   "singulyar": {
-   "commits": 395,
-   "last_commit_at": "2026-12-08T16:41:16+03:00",
+   "commits": 396,
+   "last_commit_at": "2026-12-08T20:42:30Z",
    "file_count": 2881
   },
   "singulyar-a0-audit": {
@@ -3798,13 +3798,13 @@
   ],
   "newest_push": [
    "inv-automat",
-   "2026-12-08T20:41:37Z"
+   "2026-12-08T20:42:21Z"
   ],
   "oldest_created": [
    "cell65-host",
    "2026-09-30T06:34:33Z"
   ],
-  "commits_sum_clones": 21498,
+  "commits_sum_clones": 21499,
   "clone_ok": 91,
   "clone_fail": 0
  },
@@ -4224,10 +4224,10 @@
    "source_type": "raw:README",
    "source_ref": "README профиля @ rtynbirf",
    "quote": "| Коммитов всего | **21240** |",
-   "fact": 21498,
+   "fact": 21499,
    "verdict": "PASS",
-   "delta": 258,
-   "note": "сумма git rev-list по клонам (все авторы) | прочие источники: search /commits (автор)=10633; вырос на +258 с даты утверждения",
+   "delta": 259,
+   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10633, не используется для total; вырос на +259 с даты утверждения",
    "method": "api"
   },
   {
@@ -4352,10 +4352,10 @@
    "source_type": "raw:витрина",
    "source_ref": "rtynbirf.github.io",
    "quote": "91 public repositories, 17000+ commits since 2022.",
-   "fact": 21498,
+   "fact": 21499,
    "verdict": "PASS",
    "delta": null,
-   "note": "сумма git rev-list по клонам (все авторы); требовалось ≥17000; прочие: search /commits (автор)=10633",
+   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10633, не используется для total; требовалось ≥17000",
    "method": "api"
   },
   {
@@ -5824,10 +5824,10 @@
    "source_type": "raw:README",
    "source_ref": "README karta",
    "quote": "| коммитов всего | **21251** |",
-   "fact": 21498,
+   "fact": 21499,
    "verdict": "PASS",
-   "delta": 247,
-   "note": "сумма git rev-list по клонам (все авторы) | прочие источники: search /commits (автор)=10633; вырос на +247 с даты утверждения",
+   "delta": 248,
+   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10633, не используется для total; вырос на +248 с даты утверждения",
    "method": "api"
   },
   {
@@ -5856,10 +5856,10 @@
    "source_type": "raw:README",
    "source_ref": "README karta",
    "quote": "| коммитов в живых репо | 21172 |",
-   "fact": 21498,
+   "fact": 21499,
    "verdict": "PASS",
-   "delta": 326,
-   "note": "сумма git rev-list по клонам (все авторы) | прочие источники: search /commits (автор)=10633; вырос на +326 с даты утверждения",
+   "delta": 327,
+   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10633, не используется для total; вырос на +327 с даты утверждения",
    "method": "api"
   },
   {
@@ -6016,10 +6016,10 @@
    "source_type": "raw:README",
    "source_ref": "README karta",
    "quote": "| коммитов всего | 16040 | 21251 | **RASSINHRON** | расхождение +5211; перепись организма 2026-12-01, живой счёт через API /commits per_page=100&page=N |",
-   "fact": 10633,
-   "verdict": "FAIL",
-   "delta": null,
-   "note": "search /commits (автор) | прочие источники: сумма git rev-list по клонам (все авторы)=21498; расхождение -5407 (33.7%)",
+   "fact": 21499,
+   "verdict": "PASS",
+   "delta": 5459,
+   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10633, не используется для total; вырос на +5459 с даты утверждения",
    "method": "api"
   },
   {
@@ -6841,13 +6841,13 @@
   {
    "id": 166,
    "qty": "songs",
-   "value": 68,
+   "value": 71,
    "plus": false,
    "ratio": null,
    "scope": "singulyar",
    "source_type": "raw:README",
    "source_ref": "README singulyar",
-   "quote": "| Песни фонда | **68** | фонд ·02/·32 — тела фонда на ветке `minus-fond` (F-023), rumu несёт общак `minus/`; очередь: `data/фонд.json` |",
+   "quote": "| Песни фонда | **71** | фонд ·02/·32 — тела фонда на ветке `minus-fond` (F-023), rumu несёт общак `minus/`; очередь: `data/фонд.json` |",
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
@@ -6968,30 +6968,14 @@
   },
   {
    "id": 174,
-   "qty": "languages",
-   "value": 38,
-   "plus": false,
-   "ratio": null,
-   "scope": "singulyar",
-   "source_type": "raw:README",
-   "source_ref": "README singulyar",
-   "quote": "(uk/be/sr/kk отличимы от ru по буквам; han/kana эвристика для ja/zh), ручной override 38 языков,",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
-   "delta": null,
-   "note": "число относится к отдельному языковому подмножеству/этапу, а не к языкам всего корпуса",
-   "method": "api"
-  },
-  {
-   "id": 175,
    "qty": "tests",
-   "value": 51,
+   "value": 58,
    "plus": false,
    "ratio": null,
    "scope": "singulyar",
    "source_type": "raw:README",
    "source_ref": "README singulyar",
-   "quote": "- Тесты: логика **51/51** (`node ИНСТРУМЕНТЫ/test_s20_logic.js` — синтаксис, романизация 11, прогоны, чипы 5,",
+   "quote": "- Тесты: логика **58/58** (`node ИНСТРУМЕНТЫ/test_s20_logic.js` — синтаксис, романизация 11, прогоны 2, чипы 5,",
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
@@ -6999,15 +6983,15 @@
    "method": "api"
   },
   {
-   "id": 176,
+   "id": 175,
    "qty": "languages",
-   "value": 18,
+   "value": 17,
    "plus": false,
    "ratio": null,
    "scope": "singulyar",
    "source_type": "raw:README",
    "source_ref": "README singulyar",
-   "quote": "языки 18, фильтр моста 9, голос 6, сплит-регрессии), браузер **28/28** (Playwright: бандл грузится, чипы",
+   "quote": "языки 17, фильтр моста 6, голос 6, сплит-регрессии 3), браузер **28/28** (Playwright: бандл грузится, чипы",
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
@@ -7015,7 +6999,7 @@
    "method": "api"
   },
   {
-   "id": 177,
+   "id": 176,
    "qty": "tests",
    "value": 18,
    "plus": false,
@@ -7031,7 +7015,7 @@
    "method": "api"
   },
   {
-   "id": 178,
+   "id": 177,
    "qty": "tests",
    "value": 21,
    "plus": false,
@@ -7047,7 +7031,7 @@
    "method": "api"
   },
   {
-   "id": 179,
+   "id": 178,
    "qty": "tools",
    "value": 54,
    "plus": false,
@@ -7063,7 +7047,7 @@
    "method": "api"
   },
   {
-   "id": 180,
+   "id": 179,
    "qty": "tests",
    "value": 54,
    "plus": false,
@@ -7079,7 +7063,7 @@
    "method": "api"
   },
   {
-   "id": 181,
+   "id": 180,
    "qty": "tests",
    "value": 15,
    "plus": false,
@@ -7095,7 +7079,7 @@
    "method": "api"
   },
   {
-   "id": 182,
+   "id": 181,
    "qty": "dependencies",
    "value": 33,
    "plus": false,
@@ -7111,7 +7095,7 @@
    "method": "api"
   },
   {
-   "id": 183,
+   "id": 182,
    "qty": "songs",
    "value": 62,
    "plus": false,
@@ -7127,7 +7111,7 @@
    "method": "api"
   },
   {
-   "id": 184,
+   "id": 183,
    "qty": "pages",
    "value": 26,
    "plus": false,
@@ -7143,7 +7127,7 @@
    "method": "api"
   },
   {
-   "id": 185,
+   "id": 184,
    "qty": "worlds",
    "value": 2026,
    "plus": false,
@@ -7159,7 +7143,7 @@
    "method": "api"
   },
   {
-   "id": 186,
+   "id": 185,
    "qty": "tests",
    "value": 111,
    "plus": false,
@@ -7175,7 +7159,7 @@
    "method": "api"
   },
   {
-   "id": 187,
+   "id": 186,
    "qty": "pages",
    "value": 16,
    "plus": false,
@@ -7191,7 +7175,7 @@
    "method": "api"
   },
   {
-   "id": 188,
+   "id": 187,
    "qty": "tests",
    "value": 23,
    "plus": false,
@@ -7207,7 +7191,7 @@
    "method": "api"
   },
   {
-   "id": 189,
+   "id": 188,
    "qty": "tests",
    "value": 128,
    "plus": false,
@@ -7223,7 +7207,7 @@
    "method": "api"
   },
   {
-   "id": 190,
+   "id": 189,
    "qty": "tests",
    "value": 49,
    "plus": false,
@@ -7239,7 +7223,7 @@
    "method": "api"
   },
   {
-   "id": 191,
+   "id": 190,
    "qty": "tests",
    "value": 31,
    "plus": false,
@@ -7255,7 +7239,7 @@
    "method": "api"
   },
   {
-   "id": 192,
+   "id": 191,
    "qty": "languages",
    "value": 158,
    "plus": false,
@@ -7271,7 +7255,7 @@
    "method": "api"
   },
   {
-   "id": 193,
+   "id": 192,
    "qty": "tests",
    "value": 8,
    "plus": false,
@@ -7287,7 +7271,7 @@
    "method": "api"
   },
   {
-   "id": 194,
+   "id": 193,
    "qty": "repositories",
    "value": 26,
    "plus": false,
@@ -7303,7 +7287,7 @@
    "method": "api"
   },
   {
-   "id": 195,
+   "id": 194,
    "qty": "pages",
    "value": 10,
    "plus": true,
@@ -7319,7 +7303,7 @@
    "method": "api"
   },
   {
-   "id": 196,
+   "id": 195,
    "qty": "dependencies",
    "value": 1,
    "plus": false,
@@ -7335,7 +7319,7 @@
    "method": "api"
   },
   {
-   "id": 197,
+   "id": 196,
    "qty": "rooms",
    "value": 6,
    "plus": false,
@@ -7351,7 +7335,7 @@
    "method": "api"
   },
   {
-   "id": 198,
+   "id": 197,
    "qty": "songs",
    "value": 65,
    "plus": false,
@@ -7367,7 +7351,7 @@
    "method": "api"
   },
   {
-   "id": 199,
+   "id": 198,
    "qty": "pages",
    "value": 12,
    "plus": false,
@@ -7383,7 +7367,7 @@
    "method": "api"
   },
   {
-   "id": 200,
+   "id": 199,
    "qty": "languages",
    "value": 6,
    "plus": false,
@@ -7399,7 +7383,7 @@
    "method": "api"
   },
   {
-   "id": 201,
+   "id": 200,
    "qty": "tests_ratio",
    "value": null,
    "ratio": "46/46",
@@ -7415,7 +7399,7 @@
    "method": "api"
   },
   {
-   "id": 202,
+   "id": 201,
    "qty": "tests",
    "value": 24,
    "plus": false,
@@ -7431,7 +7415,7 @@
    "method": "api"
   },
   {
-   "id": 203,
+   "id": 202,
    "qty": "tests",
    "value": 108,
    "plus": false,
@@ -7447,7 +7431,7 @@
    "method": "api"
   },
   {
-   "id": 204,
+   "id": 203,
    "qty": "tests_ratio",
    "value": null,
    "ratio": "4/4",
@@ -7463,7 +7447,7 @@
    "method": "api"
   },
   {
-   "id": 205,
+   "id": 204,
    "qty": "tests_ratio",
    "value": null,
    "ratio": "2/2",
@@ -7479,7 +7463,7 @@
    "method": "api"
   },
   {
-   "id": 206,
+   "id": 205,
    "qty": "tools",
    "value": 100,
    "plus": false,
@@ -7495,7 +7479,7 @@
    "method": "api"
   },
   {
-   "id": 207,
+   "id": 206,
    "qty": "languages",
    "value": 5,
    "plus": false,
@@ -7511,7 +7495,7 @@
    "method": "api"
   },
   {
-   "id": 208,
+   "id": 207,
    "qty": "tools",
    "value": 30,
    "plus": false,
@@ -7527,7 +7511,7 @@
    "method": "api"
   },
   {
-   "id": 209,
+   "id": 208,
    "qty": "pages",
    "value": 1293,
    "plus": false,
@@ -7543,7 +7527,7 @@
    "method": "api"
   },
   {
-   "id": 210,
+   "id": 209,
    "qty": "commits",
    "value": 2387,
    "plus": false,
@@ -7559,7 +7543,7 @@
    "method": "api"
   },
   {
-   "id": 211,
+   "id": 210,
    "qty": "worlds",
    "value": 2023,
    "plus": false,
@@ -7575,7 +7559,7 @@
    "method": "api"
   },
   {
-   "id": 212,
+   "id": 211,
    "qty": "pages",
    "value": 22,
    "plus": false,
@@ -7591,7 +7575,7 @@
    "method": "api"
   },
   {
-   "id": 213,
+   "id": 212,
    "qty": "tests_ratio",
    "value": null,
    "ratio": "67/67",
@@ -7607,7 +7591,7 @@
    "method": "api"
   },
   {
-   "id": 214,
+   "id": 213,
    "qty": "cells",
    "value": 120,
    "plus": false,
@@ -7623,7 +7607,7 @@
    "method": "api"
   },
   {
-   "id": 215,
+   "id": 214,
    "qty": "cells",
    "value": 120,
    "plus": false,
@@ -7639,7 +7623,7 @@
    "method": "api"
   },
   {
-   "id": 216,
+   "id": 215,
    "qty": "tests",
    "value": 31,
    "plus": false,
@@ -7655,7 +7639,7 @@
    "method": "api"
   },
   {
-   "id": 217,
+   "id": 216,
    "qty": "tests",
    "value": 31,
    "plus": false,
@@ -7671,7 +7655,7 @@
    "method": "api"
   },
   {
-   "id": 218,
+   "id": 217,
    "qty": "repositories",
    "value": 85,
    "plus": false,
@@ -7687,7 +7671,7 @@
    "method": "api"
   },
   {
-   "id": 219,
+   "id": 218,
    "qty": "commits",
    "value": 13960,
    "plus": false,
@@ -7703,7 +7687,7 @@
    "method": "api"
   },
   {
-   "id": 220,
+   "id": 219,
    "qty": "tests",
    "value": 3285,
    "plus": false,
@@ -8363,7 +8347,8 @@
     61,
     62,
     64,
-    68
+    68,
+    71
    ],
    "sources": [
     {
@@ -8377,9 +8362,9 @@
      "quote": "Офлайн-ядро караоке-вселенной RUVSON: **64 песни · флагман «Когда теряем» на 157 языках (конвейер: 1"
     },
     {
-     "value": 68,
+     "value": 71,
      "source_ref": "README singulyar",
-     "quote": "| Песни фонда | **68** | фонд ·02/·32 — тела фонда на ветке `minus-fond` (F-023), rumu несёт общак `"
+     "quote": "| Песни фонда | **71** | фонд ·02/·32 — тела фонда на ветке `minus-fond` (F-023), rumu несёт общак `"
     },
     {
      "value": 61,
@@ -8397,8 +8382,7 @@
    "qty": "languages",
    "scope": "singulyar",
    "values": [
-    18,
-    38,
+    17,
     157,
     158,
     197
@@ -8420,14 +8404,9 @@
      "quote": "| Языки флагмана | **197** (цель 200) | versions.json → `счётчики.языков` (157 реальных srt+txt — `Д"
     },
     {
-     "value": 38,
+     "value": 17,
      "source_ref": "README singulyar",
-     "quote": "(uk/be/sr/kk отличимы от ru по буквам; han/kana эвристика для ja/zh), ручной override 38 языков,"
-    },
-    {
-     "value": 18,
-     "source_ref": "README singulyar",
-     "quote": "языки 18, фильтр моста 9, голос 6, сплит-регрессии), браузер **28/28** (Playwright: бандл грузится, "
+     "quote": "языки 17, фильтр моста 6, голос 6, сплит-регрессии 3), браузер **28/28** (Playwright: бандл грузится"
     },
     {
      "value": 158,
@@ -8500,9 +8479,9 @@
     23,
     31,
     49,
-    51,
     54,
     55,
+    58,
     111,
     128
    ],
@@ -8523,9 +8502,9 @@
      "quote": "- Тесты: ·19+сервер 12/12 (node --test, живой сервер на случайном порту), ·18 логика 55/55 (после па"
     },
     {
-     "value": 51,
+     "value": 58,
      "source_ref": "README singulyar",
-     "quote": "- Тесты: логика **51/51** (`node ИНСТРУМЕНТЫ/test_s20_logic.js` — синтаксис, романизация 11, прогоны"
+     "quote": "- Тесты: логика **58/58** (`node ИНСТРУМЕНТЫ/test_s20_logic.js` — синтаксис, романизация 11, прогоны"
     },
     {
      "value": 18,
@@ -8644,23 +8623,23 @@
   }
  ],
  "fsm": {
-  "run_id": "R20261208T204140Z",
+  "run_id": "R20261208T204220Z",
   "summary": {
-   "run_id": "R20261208T204140Z",
-   "ts": "2026-12-08T20:42:05Z",
+   "run_id": "R20261208T204220Z",
+   "ts": "2026-12-08T20:42:55Z",
    "repos": 91,
-   "commits_sum_clones": 21498,
+   "commits_sum_clones": 21499,
    "commits_author_search": 10633,
-   "claims": 220,
-   "claims_pass": 14,
-   "claims_fail": 1,
+   "claims": 219,
+   "claims_pass": 15,
+   "claims_fail": 0,
    "contradictions": 32,
    "degraded_from": null,
    "delta_vs_prev": {
     "repos": 0,
-    "commits_sum_clones": 108,
-    "claims": 0,
-    "claims_fail": 1,
+    "commits_sum_clones": 1,
+    "claims": -1,
+    "claims_fail": -1,
     "contradictions": 0
    }
   },
