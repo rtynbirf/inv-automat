@@ -3,6 +3,12 @@ on:
   schedule:
     - cron: "37 5 * * 1"
   workflow_dispatch:
+  # Разрешаем проверочный прогон только в рабочей ветке PR.
+  # GITHUB_TOKEN не запускает новые workflow от bot-push, поэтому ledger commit
+  # самого автомата не создаёт бесконечный цикл.
+  push:
+    branches:
+      - fix/dom-avtomat-workflow-2026-12-08
 permissions:
   contents: write
 jobs:
