@@ -184,7 +184,10 @@ def journal_chain_verify(journal_path):
 
 
 def journal_append(journal_path, record):
-    """Дописывание с датой, без стирания. Каждая строка несёт хэш предыдущей."""
+    """Дописывание только в целую цепь; повреждённый журнал не маскируется."""
+    ok, _messages, reasons = journal_chain_verify(journal_path)
+    if not ok or reasons:
+        raise ValueError("ЖУРНАЛ ПОРВАН: append запрещён; " + "; ".join(reasons))
     prev = ""
     if journal_path.exists():
         lines = [l for l in journal_path.read_text(encoding="utf-8").splitlines() if l.strip()]
@@ -194,7 +197,24 @@ def journal_append(journal_path, record):
     record["prev"] = prev
     line = json.dumps(record, ensure_ascii=False, sort_keys=True)
     with journal_path.open("a", encoding="utf-8") as fh:
-        fh.write(line + "\n")
+        fh.write(line + "\\n")
+
+
+def journal_has_amnesty(journal_path, card_id, step, new_end):
+    """Распознаёт уже выполненную амнистию, чтобы повтор команды был идемпотентен."""
+    if not journal_path.exists():
+        return False
+    ok, _messages, reasons = journal_chain_verify(journal_path)
+    if not ok or reasons:
+        return False
+    for line in journal_path.read_text(encoding="utf-8").splitlines():
+        if not line.strip():
+            continue
+        rec = json.loads(line)
+        if (rec.get("тип") == "амнистия" and rec.get("карточка") == card_id
+                and rec.get("шаг") == step and rec.get("дата_конца_новая") == new_end):
+            return True
+    return False
 
 
 # ------------------------------------------------------------- пульс
@@ -289,18 +309,26 @@ def run_amnesty(root, card_id, step, today):
         print(f"Карточка {card_id!r} не найдена")
         return EXIT_SANCTION
     f, card = target
+    journal_path = dom / JOURNAL_FILENAME
     computed, _, _ = compute_card(card, today)
     if computed != "ПРОСРОЧЕН":
+        if journal_has_amnesty(journal_path, card_id, step, str(card.get("дата_конца", ""))):
+            print(f"АМНИСТИЯ УЖЕ ПРИМЕНЕНА: {card_id}; повтор безопасен, изменений нет")
+            return EXIT_OK
         print(f"АМНИСТИЯ ОТКАЗАНА: {card_id} вычислен {computed}, а не ПРОСРОЧЕН — амнистировать нечего")
         return EXIT_SANCTION
     new_end = today + timedelta(days=window)
-    card["дата_конца"] = new_end.isoformat()
-    f.write_text(json.dumps(card, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    journal_append(dom / JOURNAL_FILENAME, {
+    chain_ok, _chain_messages, chain_reasons = journal_chain_verify(journal_path)
+    if not chain_ok or chain_reasons:
+        print("АМНИСТИЯ ОТКАЗАНА: журнал повреждён; карточка не изменена")
+        return EXIT_SANCTION
+    journal_append(journal_path, {
         "дата": today.isoformat(), "тип": "амнистия", "карточка": card_id,
         "шаг": step, "исполнитель": os.environ.get("ДОМ_ИСПОЛНИТЕЛЬ", "дом-автомат"),
         "дата_конца_новая": new_end.isoformat(),
     })
+    card["дата_конца"] = new_end.isoformat()
+    f.write_text(json.dumps(card, ensure_ascii=False, indent=1) + "\\n", encoding="utf-8")
     print(f"АМНИСТИЯ ДАНА: {card_id} ПРОСРОЧЕН -> ПИЛОТ до {new_end}; запись в журнале осталась")
     return EXIT_OK
 
