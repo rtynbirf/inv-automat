@@ -5,6 +5,10 @@ on:
     branches:
       - main
   workflow_dispatch:
+  # Автопроверка коммитов рабочей ветки без ожидания PR approval gate.
+  push:
+    branches:
+      - fix/dom-avtomat-workflow-2026-12-08
   schedule:
     - cron: "50 5 * * *"
 permissions:
