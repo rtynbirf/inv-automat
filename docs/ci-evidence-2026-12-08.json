@@ -336,6 +336,23 @@
         "scope explicitly selects 7 test_runtime_protocol methods + 10 reconciliation methods, including TestSwarmEmergence"
       ],
       "assessment": "The previous make verify result of 91 tests is the full repository suite, not a 17-test-only run. A dedicated workflow now selects the documented acceptance subset; awaiting final log."
+    },
+    {
+      "repo": "runtime-protocol",
+      "claim_id": 31,
+      "claim": "17 live acceptance tests (7 core + 10 contour)",
+      "workflow_run": 48167525146,
+      "job_id": 147836302649,
+      "tested_sha": "85596150ce43114cedc597fed519335d8f317d9b",
+      "result": "success",
+      "primary_source": "GitHub Actions acceptance-scope job log",
+      "log_facts": [
+        "tested_sha=85596150ce43114cedc597fed519335d8f317d9b",
+        "Ran 17 tests in 0.194s",
+        "OK",
+        "explicit selector includes 7 test_runtime_protocol methods + 10 reconciliation methods"
+      ],
+      "assessment": "The documented 17-test acceptance subset reproduced exactly. The broader make verify command separately runs 91 tests; README now distinguishes the two scopes on the audit branch."
     }
   ],
   "pages_deployment": {
