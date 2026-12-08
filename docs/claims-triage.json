@@ -103,7 +103,11 @@
       "source_ref": "README revo",
       "quote": "- ✅ v2 автономия: compose → render → критик → рефайн → autolog; selftest **24/24** (ядро + сервер + проекты + M5 + M6);",
       "reason": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-      "triage": "INTERNAL_RUNTIME_EVIDENCE"
+      "triage": "INTERNAL_RUNTIME_EVIDENCE",
+      "evidence_status": "PRIMARY_EVIDENCE_CAPTURED",
+      "evidence_ref": "https://github.com/rtynbirf/revo/actions/runs/48138360536",
+      "tested_sha": "f793444d998daa5a0c69cd51966d1338ef346249",
+      "evidence_note": "Log explicitly enumerates PASS 1..24 and selftest 24/24. Verdict remains UNVERIFIABLE pending next inventory run."
     },
     {
       "id": 18,
