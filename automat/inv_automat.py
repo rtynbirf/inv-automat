@@ -253,6 +253,7 @@ class Automat:
             "public_repos": (self.c["user_core"] or {}).get("public_repos"),
             "search_repos_total": self.c["stotal"],
             "core_repos_len": len(self.c["crepos"]) if self.c["crepos"] is not None else None,
+            "repo_name_diff": self.c.get("repo_name_diff", {"core_only": [], "search_only": []}),
             "repos_tab_count": None,
             "commits_author_search": self.c["commits_author"],
             "commits_sum_clones": commits_sum if gitdata else None,
