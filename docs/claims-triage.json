@@ -1,15 +1,16 @@
 {
   "schema": "inv-automat.claims-triage.v1",
   "generated_from": {
-    "run_id": "R20261208T201117Z",
-    "run_finished": "2026-12-08T20:11:43Z",
-    "inventory_sha": "75ad231d66eeea1be6d1a10768236d38cf503f5d"
+    "run_id": "R20261208T204537Z",
+    "run_finished": "2026-12-08T20:46:03Z",
+    "inventory_blob_sha": "cae4c4c3688957c7e82e47f5854b4d424a92cd1e",
+    "source_commit": "411a6e11fd993cbed77ec9e0a3a9aacbb1002bf6"
   },
   "summary": {
-    "total_claims": 220,
-    "unverifiable": 205,
+    "total_claims": 219,
+    "unverifiable": 204,
     "by_triage": {
-      "INTERNAL_RUNTIME_EVIDENCE": 147,
+      "INTERNAL_RUNTIME_EVIDENCE": 146,
       "STALE_EVIDENCE": 6,
       "NO_DEEP_HANDLER": 28,
       "UNCLASSIFIED": 2,
@@ -17,7 +18,7 @@
       "SEMANTIC_SCOPE": 11
     }
   },
-  "rule": "UNVERIFIABLE is not PASS. Triage categories prioritize evidence acquisition; they do not alter verdicts.",
+  "rule": "UNVERIFIABLE is not PASS. Triage categories prioritize evidence acquisition; they do not alter verdicts. This file is synchronized to the latest inventory; removed claims are not carried forward.",
   "claims": [
     {
       "id": 8,
@@ -2466,18 +2467,6 @@
       "quote": "9493 коммита · 3 подписчика · ρ̇ > 0** (снимок суточной сверки; проверка —",
       "reason": "репозиторные подписчики/подписки нельзя сравнивать со счётчиком аккаунта",
       "triage": "UNCLASSIFIED"
-    },
-    {
-      "id": 220,
-      "quantity": "worlds",
-      "value": 11,
-      "ratio": null,
-      "scope": "nous",
-      "source_type": "raw:README",
-      "source_ref": "README nous",
-      "quote": "мир — **УСТОЯЛО 11 · ПОПРАВЛЕНО 2 · СНИМОК 2**; дом — **две гипотезы",
-      "reason": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-      "triage": "INTERNAL_RUNTIME_EVIDENCE"
     }
   ]
 }
