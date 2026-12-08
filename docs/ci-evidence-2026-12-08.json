@@ -353,6 +353,23 @@
         "explicit selector includes 7 test_runtime_protocol methods + 10 reconciliation methods"
       ],
       "assessment": "The documented 17-test acceptance subset reproduced exactly. The broader make verify command separately runs 91 tests; README now distinguishes the two scopes on the audit branch."
+    },
+    {
+      "repo": "inv-automat",
+      "claim": "Pentad can replay primary evidence, compare competing hypotheses, and close a bounded evidence gap",
+      "workflow_run": 48171388333,
+      "job_id": 147850013528,
+      "tested_sha": "d194733f223e8e2f35c633a13a1c878138cda36c",
+      "result": "success",
+      "primary_source": "GitHub Actions Pentad job log plus dm/ledger.jsonl and dm/state.json",
+      "log_facts": [
+        "Pentad selftest passed all 32 checks",
+        "production ledger chain verified: ok=true, 40 events",
+        "three EXECUTED tests cite separate GitHub Actions jobs in factum, nemoy-svidetel, runtime-protocol",
+        "review event n38 reached ZAMKНУТО with three independent source groups",
+        "subsequent real repository observations n39 and n40 restarted the cycle to РАЗЛИЧИТЬ"
+      ],
+      "assessment": "First real production Pentad cycle is recorded; the cycle closed only for the narrow question of exact-command reproducibility across these three repositories. New observations correctly reopened the cycle. This does not prove unrelated claims or complete the 91-repository dependency graph."
     }
   ],
   "pages_deployment": {
@@ -477,5 +494,14 @@
     ],
     "status": "PARTIAL_NOT_COMPLETE",
     "next_required": "Enumerate all 91 default-branch trees and inspect every workflow, manifest, action ref, API endpoint, dispatch, clone/download and runtime import; validate edges at pinned commits."
+  },
+  "dependency_audit": {
+    "report": "docs/dependency-audit-2026-12-09.json",
+    "tree_inventory": "91/91 recursive trees, no truncation/errors",
+    "content_inspected": {
+      "witness_swarms": "91 checked; 78 present; all 78 fetched",
+      "protocol_verify": "20 repositories inspected; 11 reusable-workflow callers found"
+    },
+    "status": "PARTIAL_GRAPH_NOT_COMPLETE"
   }
 }
