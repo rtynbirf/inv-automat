@@ -197,7 +197,7 @@ def journal_append(journal_path, record):
     record["prev"] = prev
     line = json.dumps(record, ensure_ascii=False, sort_keys=True)
     with journal_path.open("a", encoding="utf-8") as fh:
-        fh.write(line + "\\n")
+        fh.write(line + "\n")
 
 
 def journal_has_amnesty(journal_path, card_id, step, new_end):
@@ -328,7 +328,7 @@ def run_amnesty(root, card_id, step, today):
         "дата_конца_новая": new_end.isoformat(),
     })
     card["дата_конца"] = new_end.isoformat()
-    f.write_text(json.dumps(card, ensure_ascii=False, indent=1) + "\\n", encoding="utf-8")
+    f.write_text(json.dumps(card, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"АМНИСТИЯ ДАНА: {card_id} ПРОСРОЧЕН -> ПИЛОТ до {new_end}; запись в журнале осталась")
     return EXIT_OK
 
