@@ -208,5 +208,39 @@
       "errors": []
     },
     "artifact_verified": "Downloaded ZIP; parsed JSON; state=DONE; ledger contains 9 entries for this run; HTML present (514184 bytes)."
+  },
+  "latest_inventory": {
+    "run_id": "R20261208T204309Z",
+    "workflow_run": 48156790565,
+    "sha": "153f71a4c5f6646c194f49671a4b64519ff21aa2",
+    "result": "success",
+    "artifact_id": 16213705975,
+    "artifact_name": "inventory-evidence-48156790565-1",
+    "summary": {
+      "repositories": 91,
+      "clone_ok": 91,
+      "clone_fail": 0,
+      "claims": 219,
+      "pass": 15,
+      "fail": 0,
+      "unverifiable": 204,
+      "contradictions": 32,
+      "errors": []
+    },
+    "state": "DONE",
+    "ledger_entries": 136,
+    "ledger_entries_for_run": 9,
+    "inventory_sha256": "bf16bfbe67dd4970c465430e588b7ab0cc747d5b33a46643bf69379150cb6bb9",
+    "artifact_downloaded_and_parsed": true,
+    "note": "FAIL=0 after global commit total verifier fix. Claim count is 219 (previous snapshot 220); do not infer a resolved claim without explaining the source/scope change."
+  },
+  "regression_test": {
+    "run_id": 48156790584,
+    "sha": "153f71a4c5f6646c194f49671a4b64519ff21aa2",
+    "result": "passed",
+    "job_id": 147798241375,
+    "tests": 33,
+    "output": "Ran 33 tests in 0.044s; OK",
+    "test": "test_global_commit_total_uses_all_authors_not_author_search"
   }
 }
