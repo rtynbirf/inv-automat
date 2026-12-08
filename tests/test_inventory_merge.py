@@ -22,6 +22,15 @@ class InventoryNameMerge(unittest.TestCase):
         self.assertEqual(M.repo_name_diff(core, search), {
             "comparable": True, "core_only": ["beta"], "search_only": ["gamma"]})
 
+    def test_canonical_commit_total_excludes_search_only_rows(self):
+        gitdata = {
+            "core": {"commits": 4},
+            "search-only": {"commits": 10},
+            "failed": {"error": "clone failed"},
+        }
+        self.assertEqual(M.sum_commits(gitdata, ["core", "failed"]), 4)
+        self.assertEqual(M.sum_commits(gitdata), 14)
+
     def test_missing_core_falls_back_without_fake_difference(self):
         search = [{"name": "alpha"}]
         self.assertEqual(M.merge_repo_names(None, search), ["alpha"])
