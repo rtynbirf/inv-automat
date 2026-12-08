@@ -46,6 +46,20 @@ class ClaimVerificationSemantics(unittest.TestCase):
             deep_map={("singulyar", "languages"): {"value": 12, "method": "corpus index"}})
         self.assertEqual(result["verdict"], "UNVERIFIABLE")
 
+    def test_bridge_filter_languages_are_not_total_corpus_languages(self):
+        result = self.verify(
+            "languages", 18, "singulyar",
+            "языки 18, фильтр моста 9, голос 6",
+            deep_map={("singulyar", "languages"): {"value": 12, "method": "corpus index"}})
+        self.assertEqual(result["verdict"], "UNVERIFIABLE")
+
+    def test_supplemental_tools_are_not_the_whole_catalog(self):
+        result = self.verify(
+            "tools", 107, "polymath-tools-atlas",
+            "Дополнения ПОЛИМАТа: 107 инструментов",
+            deep_map={("polymath-tools-atlas", "tools"): {"value": 665, "method": "json-list"}})
+        self.assertEqual(result["verdict"], "UNVERIFIABLE")
+
     def test_stale_corpus_index_cannot_fail_a_current_claim(self):
         result = self.verify(
             "songs", 68, "singulyar", "Всего в корпусе 68 песен",
