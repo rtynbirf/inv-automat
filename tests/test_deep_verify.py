@@ -30,20 +30,23 @@ class TestDeepVerifyContract(unittest.TestCase):
             self.assertIn("qty", r)
             self.assertIn("scope", r)
 
-    def test_every_unverifiable_has_a_check_spec(self):
-        """Каждое UNVERIFIABLE-утверждение инвентаризации имеет предметную проверку."""
+    def test_every_deep_result_has_a_check_spec(self):
+        """Каждое заявление среза deep-проверки имеет запись в таблице проверок.
+
+        Инвентаризация перечитывает живые источники каждый прогон — номера и
+        значения заявлений дрейфуют, поэтому инвариант держится на срезе
+        deep-verification.json (тот же срез, против которого строилась таблица)."""
         sys.path.insert(0, os.path.join(ROOT, "automat"))
         from deep_checks import CHECKS  # noqa: PLC0415
-        inv = json.load(open(os.path.join(ROOT, "docs", "inventory.json"), encoding="utf-8"))
-        un = [c for c in inv["claims"] if c.get("verdict") == "UNVERIFIABLE"]
+        dv = json.load(open(os.path.join(ROOT, "docs", "deep-verification.json"), encoding="utf-8"))
         keys = {tuple(ch["key"]) for ch in CHECKS}
         missing = []
-        for c in un:
-            k = (c.get("qty"), c.get("scope") or "global", str(c.get("value")),
-                 (c.get("quote") or "").strip()[:48])
+        for r in dv["results"]:
+            k = (r.get("qty"), r.get("scope") or "global", str(r.get("value")),
+                 (r.get("quote") or "").strip()[:48])
             if k not in keys:
-                missing.append(c.get("id"))
-        self.assertEqual(missing, [], f"без проверки остались: {missing}")
+                missing.append(r.get("claim_id"))
+        self.assertEqual(missing, [], f"в таблице нет проверок для: {missing}")
 
     def test_no_verdict_without_evidence(self):
         """PASS/FAIL обязаны нести фактический счёт или вывод прогона."""
@@ -83,10 +86,14 @@ class TestApplyDeepResults(unittest.TestCase):
             {"id": 4, "qty": "worlds", "scope": "repa", "value": 2025, "quote": "год 2025", "verdict": "UNVERIFIABLE"},
             {"id": 5, "qty": "cells", "scope": "repa", "value": 80, "quote": "80 клеток", "verdict": "UNVERIFIABLE"},
         ]
+        doc["results"][0]["fact"] = [55, 55]  # составной факт из парсера «N/N»
+        json.dump(doc, open(tmp.name, "w", encoding="utf-8"), ensure_ascii=False)
         n = deep_verify.apply_deep_results(claims, path=tmp.name)
         os.unlink(tmp.name)
         self.assertEqual(n, 5)
         self.assertEqual(claims[0]["verdict"], "PASS")
+        self.assertIsInstance(claims[0]["fact"], str, "составной факт обязан стать строкой (REPORT форматирует fact численно)")
+        self.assertEqual(claims[0]["fact"], "55/55")
         self.assertEqual(claims[1]["verdict"], "FAIL")
         self.assertEqual(claims[2]["verdict"], "DRIFT")
         self.assertEqual(claims[3]["verdict"], "UNVERIFIABLE")

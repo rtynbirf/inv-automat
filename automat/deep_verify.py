@@ -637,7 +637,13 @@ def apply_deep_results(claims, path=None):
         if not r:
             continue
         n += 1
-        c["fact"] = r.get("fact")
+        fact = r.get("fact")
+        if isinstance(fact, (list, tuple)):
+            # пары «N/N» и прочие составные факты приводятся к строке:
+            # REPORT форматирует fact численно, список/кортеж ломает его
+            fact = "/".join(map(str, fact)) if fact and all(
+                isinstance(x, (int, str)) for x in fact) else str(fact)
+        c["fact"] = fact
         c["method"] = "deep"
         if r["verdict"] == "PASS":
             c["verdict"] = "PASS"

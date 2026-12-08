@@ -1086,6 +1086,10 @@ def esc(s):
 def fmt_int(n):
     if n is None:
         return "—"
+    if isinstance(n, str):
+        return n  # составные факты deep-слоя приходят строками («55/55»)
+    if isinstance(n, (list, tuple)):
+        return "/".join(map(str, n))
     return f"{n:,}".replace(",", " ")
 
 

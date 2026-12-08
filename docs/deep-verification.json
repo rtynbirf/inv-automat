@@ -1,6 +1,6 @@
 {
  "schema": "inv-automat.deep-verification.v1",
- "run": "R20261208T212808Z",
+ "run": "R20261208T214818Z",
  "user": "rtynbirf",
  "claims_total": 220,
  "unverifiable_total": 205,
@@ -170,7 +170,7 @@
    "spec_note": "снимок README: 295; живой прогон 291 passed / 0 failed",
    "fact": 291,
    "verdict": "STALE",
-   "note": "снимок: заявлено 295, живой факт 291; $ bash -c 'cd runtime && python3 -m pytest -q 2>&1 | tail -3' → rc=0; .....................sss................................................ [ 97%] | ...s...                                                                  [100%] | 291 passed, 4 skipped in 12.88s",
+   "note": "снимок: заявлено 295, живой факт 291; $ bash -c 'cd runtime && python3 -m pytest -q 2>&1 | tail -3' → rc=0; .....................sss................................................ [ 97%] | ...s...                                                                  [100%] | 291 passed, 4 skipped in 11.68s",
    "quote": "| 01  | SINGULYAR EIR passes all 295 tests (including real `os._exit` between effect and recording, +12 new for v0.6 phrase matching) | `cd "
   },
   {
@@ -344,7 +344,7 @@
    "spec_note": "7 фаз исполнены; итог прогона — OVERALL ALL PASS (свидетель в выводе)",
    "fact": "ok",
    "verdict": "PASS",
-   "note": "rc=0 — прогон завершился rc=0; $ python3 src/runtime/harness/confession_test.py → rc=0; ------------------------------------------------------------- |   OVERALL: ALL PASS — enforcement layer detects simulation mechanically |   Journal: /tmp/mvah-run-14548/reports/receipts.jsonl (18 receipts, chain intact: True) |   Artifacts: /tmp/mvah-run-14548",
+   "note": "rc=0 — прогон завершился rc=0; $ python3 src/runtime/harness/confession_test.py → rc=0; ------------------------------------------------------------- |   OVERALL: ALL PASS — enforcement layer detects simulation mechanically |   Journal: /tmp/mvah-run-16863/reports/receipts.jsonl (18 receipts, chain intact: True) |   Artifacts: /tmp/mvah-run-16863",
    "quote": "python3 src/runtime/harness/confession_test.py   # живой прогон 7 фаз: фабрикации, scope, бюджет, сбой, подделка журнала"
   },
   {
@@ -668,7 +668,7 @@
    "spec_note": "",
    "fact": 11,
    "verdict": "PASS",
-   "note": "unittest: Ran 11 tests; $ python3 test_relomat.py → rc=0; TestCanon.test_roles_are_sets_from_dual_codes) ... ok | test_same_requires_role_intersection (__main__.TestCanon.test_same_requires_role_intersection) ... ok | ---------------------------------------------------------------------- | Ran 11 tests in 0.001s | OK",
+   "note": "unittest: Ran 11 tests; $ python3 test_relomat.py → rc=0; TestCanon.test_roles_are_sets_from_dual_codes) ... ok | test_same_requires_role_intersection (__main__.TestCanon.test_same_requires_role_intersection) ... ok | ---------------------------------------------------------------------- | Ran 11 tests in 0.002s | OK",
    "quote": "**ВЕРСИЯ:** 1.0 · **ДАТА:** 2026-11-20 · **СТАТУС:** работает (unittest 11/11 · пары 43/43 · эмерджентные 11/11)"
   },
   {
@@ -728,7 +728,7 @@
    "spec_note": "",
    "fact": 11,
    "verdict": "PASS",
-   "note": "unittest: Ran 11 tests; $ python3 test_relomat.py → rc=0; TestCanon.test_roles_are_sets_from_dual_codes) ... ok | test_same_requires_role_intersection (__main__.TestCanon.test_same_requires_role_intersection) ... ok | ---------------------------------------------------------------------- | Ran 11 tests in 0.002s | OK",
+   "note": "unittest: Ran 11 tests; $ python3 test_relomat.py → rc=0; TestCanon.test_roles_are_sets_from_dual_codes) ... ok | test_same_requires_role_intersection (__main__.TestCanon.test_same_requires_role_intersection) ... ok | ---------------------------------------------------------------------- | Ran 11 tests in 0.001s | OK",
    "quote": "Исполнение канона — автомат **relomat** (см. соседний репозиторий): unittest 11/11, верификация строк"
   },
   {
@@ -911,7 +911,7 @@
    "spec_note": "",
    "fact": 71,
    "verdict": "PASS",
-   "note": "pytest: 71 passed; выросло 68→71; $ python3 -m pytest -q test_lex_naturae.py → rc=0; .......................................................................  [100%] | 71 passed in 0.37s",
+   "note": "pytest: 71 passed; выросло 68→71; $ python3 -m pytest -q test_lex_naturae.py → rc=0; .......................................................................  [100%] | 71 passed in 0.41s",
    "quote": "Независимый аудит v0.6→v0.7 выполнен Z.ai (не автором v0.6). 20 атак, не входящих в 68 тестов автора. 19 отбиты v0.6; 1 gap (BOM) исправлен "
   },
   {
@@ -983,7 +983,7 @@
    "spec_note": "",
    "fact": 42,
    "verdict": "PASS",
-   "note": "pytest: 42 passed; выросло 29→42; $ python3 -m pytest -q tests/ → rc=0; ..........................................                               [100%] | 42 passed in 0.27s",
+   "note": "pytest: 42 passed; выросло 29→42; $ python3 -m pytest -q tests/ → rc=0; ..........................................                               [100%] | 42 passed in 0.36s",
    "quote": "python3 -m pytest -q tests/             # 29 тестов (19 colleague + 10 merge)"
   },
   {
@@ -1019,7 +1019,7 @@
    "spec_note": "",
    "fact": 5,
    "verdict": "FAIL",
-   "note": "заявлено 15, фактически пройдено 5; $ python3 -m pytest -q tests/test_core.py → rc=0; .....                                                                    [100%] | 5 passed in 0.19s",
+   "note": "заявлено 15, фактически пройдено 5; $ python3 -m pytest -q tests/test_core.py → rc=0; .....                                                                    [100%] | 5 passed in 0.24s",
    "quote": "| `v0.6.1` | большой аудит | commitment ценен; функциональная ценность целей НЕ подтверждена; decay/harsh; 15 тестов |"
   },
   {
@@ -1199,7 +1199,7 @@
    "spec_note": "",
    "fact": 11,
    "verdict": "PASS",
-   "note": "unittest: Ran 11 tests; $ python3 test_relomat.py → rc=0; TestCanon.test_roles_are_sets_from_dual_codes) ... ok | test_same_requires_role_intersection (__main__.TestCanon.test_same_requires_role_intersection) ... ok | ---------------------------------------------------------------------- | Ran 11 tests in 0.001s | OK",
+   "note": "unittest: Ran 11 tests; $ python3 test_relomat.py → rc=0; TestCanon.test_roles_are_sets_from_dual_codes) ... ok | test_same_requires_role_intersection (__main__.TestCanon.test_same_requires_role_intersection) ... ok | ---------------------------------------------------------------------- | Ran 11 tests in 0.002s | OK",
    "quote": "| [relomat](relomat) | НЕРАЗДЕКОДИРОВАН | 144 | 2066 KB | РЕЛОМАТ — канон типизированных отношений как конечный детерминированный автомат: S"
   },
   {
@@ -1211,7 +1211,7 @@
    "spec_note": "",
    "fact": 31,
    "verdict": "PASS",
-   "note": "unittest: Ran 31 tests; $ python3 test_v05.py → rc=0; tness.test_24_fixed_point_trajectory_verified) ... ok | test_25_tampered_trajectory_refuted (__main__.TestWitness.test_25_tampered_trajectory_refuted) ... ok | ---------------------------------------------------------------------- | Ran 31 tests in 0.032s | OK",
+   "note": "unittest: Ran 31 tests; $ python3 test_v05.py → rc=0; tness.test_24_fixed_point_trajectory_verified) ... ok | test_25_tampered_trajectory_refuted (__main__.TestWitness.test_25_tampered_trajectory_refuted) ... ok | ---------------------------------------------------------------------- | Ran 31 tests in 0.033s | OK",
    "quote": "| [genesis-v05](genesis-v05) | НЕРАЗДЕКОДИРОВАН | 46 | 1130 KB | GENESIS v0.5: Operator Genesis + неподвижная точка x*=T(x*) — метаоператор "
   },
   {
@@ -1475,7 +1475,7 @@
    "spec_note": "",
    "fact": 30,
    "verdict": "STALE",
-   "note": "снимок: заявлено None, живой факт 30; $ python3 -m pytest -q tests/ 2>&1 | tail -3 → rc=0; -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html | 30 passed, 1 warning in 2.78s",
+   "note": "снимок: заявлено None, живой факт 30; $ python3 -m pytest -q tests/ 2>&1 | tail -3 → rc=0; -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html | 30 passed, 1 warning in 2.81s",
    "quote": "проверенный Voice Fidelity Engine 0.5.0 (41/41 тестов воспроизведены независимо)."
   },
   {
@@ -1751,7 +1751,7 @@
    "spec_note": "",
    "fact": null,
    "verdict": "STILL_UNVERIFIABLE",
-   "note": "число пройденных тестов не распознано; $ node --test tests/ → rc=1;   requireStack: [] | } | Node.js v24.23.0 | ✖ tests (31.144167ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 37.622572 | ✖ failing tests: | test at tests:1:1 | ✖ tests (31.144167ms) |   'test failed'",
+   "note": "число пройденных тестов не распознано; $ node --test tests/ → rc=1;   requireStack: [] | } | Node.js v24.23.0 | ✖ tests (31.771062ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 38.551313 | ✖ failing tests: | test at tests:1:1 | ✖ tests (31.771062ms) |   'test failed'",
    "quote": "tests/                # node:test — 21 тест чистой логики"
   },
   {
@@ -1763,7 +1763,7 @@
    "spec_note": "",
    "fact": null,
    "verdict": "STILL_UNVERIFIABLE",
-   "note": "число пройденных тестов не распознано; $ node --test tests/ → rc=1;   requireStack: [] | } | Node.js v24.23.0 | ✖ tests (30.175191ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 36.919118 | ✖ failing tests: | test at tests:1:1 | ✖ tests (30.175191ms) |   'test failed'",
+   "note": "число пройденных тестов не распознано; $ node --test tests/ → rc=1;   requireStack: [] | } | Node.js v24.23.0 | ✖ tests (30.141152ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 36.489286 | ✖ failing tests: | test at tests:1:1 | ✖ tests (30.141152ms) |   'test failed'",
    "quote": "npm test        # unit-тесты чистой логики (Node ≥ 18, без зависимостей)"
   },
   {
@@ -1775,7 +1775,7 @@
    "spec_note": "",
    "fact": 198,
    "verdict": "PASS",
-   "note": "pytest: 198 passed; выросло 90→198; $ python3 -m pytest -q → rc=0; .................................................................. [ 36%] | ........................................................................ [ 72%] | ......................................................                   [100%] | 198 passed in 25.03s",
+   "note": "pytest: 198 passed; выросло 90→198; $ python3 -m pytest -q → rc=0; .................................................................. [ 36%] | ........................................................................ [ 72%] | ......................................................                   [100%] | 198 passed in 25.17s",
    "quote": "pytest -q      # 90 тестов: контракт навыков, параллельность, синтез, MCP, SSE,"
   },
   {
@@ -1991,7 +1991,7 @@
    "spec_note": "",
    "fact": 11,
    "verdict": "STALE",
-   "note": "заявка с даты: 21; сейчас проб-скрипт выполняется (rc=0) с другим счётом: 11; $ node ИНСТРУМЕНТЫ/test_nit_s55_mosty.mjs → rc=0; а в SG65 (СИНГУЛЯР_26_ЛИНИЯ.html) (0.612165ms) | ✔ обратная нить: ·55 помнит все девять дверей (сг47-помеченные мосты с их стороны) (0.402488ms) | ℹ tests 11 | ℹ suites 0 | ℹ pass 11 | ℹ fail 0 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 21.586401",
+   "note": "заявка с даты: 21; сейчас проб-скрипт выполняется (rc=0) с другим счётом: 11; $ node ИНСТРУМЕНТЫ/test_nit_s55_mosty.mjs → rc=0; ка в SG65 (СИНГУЛЯР_26_ЛИНИЯ.html) (0.603993ms) | ✔ обратная нить: ·55 помнит все девять дверей (сг47-помеченные мосты с их стороны) (0.407458ms) | ℹ tests 11 | ℹ suites 0 | ℹ pass 11 | ℹ fail 0 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 16.40199",
    "quote": "- Тесты: мосты 21/21 (+6 memory.decide), ·21 логика расширена (след), новый"
   },
   {
@@ -2027,7 +2027,7 @@
    "spec_note": "",
    "fact": 30,
    "verdict": "STALE",
-   "note": "заявка с даты: 15; сейчас проб-скрипт выполняется (rc=0) с другим счётом: 30; $ node ИНСТРУМЕНТЫ/test_crystal_bridges.mjs → rc=0; al: без подписи — честный текст; причина попадает в событие (0.044689ms) | ✔ call.signal: публикация через мост и schema-легальность (0.222695ms) | ℹ tests 30 | ℹ suites 0 | ℹ pass 30 | ℹ fail 0 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 19.14496",
+   "note": "заявка с даты: 15; сейчас проб-скрипт выполняется (rc=0) с другим счётом: 30; $ node ИНСТРУМЕНТЫ/test_crystal_bridges.mjs → rc=0; al: без подписи — честный текст; причина попадает в событие (0.045831ms) | ✔ call.signal: публикация через мост и schema-легальность (0.224301ms) | ℹ tests 30 | ℹ suites 0 | ℹ pass 30 | ℹ fail 0 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 14.80298",
    "quote": "- Тесты: мосты 15/15 (`node --test ИНСТРУМЕНТЫ/test_crystal_bridges.mjs`),"
   },
   {
@@ -2456,7 +2456,7 @@
    "spec_note": "",
    "fact": 31,
    "verdict": "PASS",
-   "note": "unittest: Ran 31 tests; $ python3 test_v05.py → rc=0; tness.test_24_fixed_point_trajectory_verified) ... ok | test_25_tampered_trajectory_refuted (__main__.TestWitness.test_25_tampered_trajectory_refuted) ... ok | ---------------------------------------------------------------------- | Ran 31 tests in 0.032s | OK",
+   "note": "unittest: Ran 31 tests; $ python3 test_v05.py → rc=0; tness.test_24_fixed_point_trajectory_verified) ... ok | test_25_tampered_trajectory_refuted (__main__.TestWitness.test_25_tampered_trajectory_refuted) ... ok | ---------------------------------------------------------------------- | Ran 31 tests in 0.045s | OK",
    "quote": "GENESIS v0.5: Operator Genesis + неподвижная точка x*=T(x*) — метаоператор M, Ψ-эмерджентность, Reconcile, свидетель W; 31 тест; CI eженедел"
   },
   {
@@ -2468,7 +2468,7 @@
    "spec_note": "",
    "fact": 31,
    "verdict": "PASS",
-   "note": "unittest: Ran 31 tests; $ python3 test_v05.py → rc=0; tness.test_24_fixed_point_trajectory_verified) ... ok | test_25_tampered_trajectory_refuted (__main__.TestWitness.test_25_tampered_trajectory_refuted) ... ok | ---------------------------------------------------------------------- | Ran 31 tests in 0.041s | OK",
+   "note": "unittest: Ran 31 tests; $ python3 test_v05.py → rc=0; tness.test_24_fixed_point_trajectory_verified) ... ok | test_25_tampered_trajectory_refuted (__main__.TestWitness.test_25_tampered_trajectory_refuted) ... ok | ---------------------------------------------------------------------- | Ran 31 tests in 0.032s | OK",
    "quote": "python3 test_v05.py            # 31 тест"
   },
   {

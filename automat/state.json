@@ -2,94 +2,94 @@
  "state": "DONE",
  "history": [
   {
-   "ts": "2026-12-08T20:17:05Z",
-   "from": "VERIFY",
-   "guard": "ok",
-   "to": "LEDGER"
-  },
-  {
-   "ts": "2026-12-08T20:17:05Z",
-   "from": "LEDGER",
-   "guard": "ok",
+   "ts": "2026-12-08T21:49:35Z",
+   "from": "DEGRADED",
+   "guard": "report",
    "to": "REPORT"
   },
   {
-   "ts": "2026-12-08T20:17:05Z",
+   "ts": "2026-12-08T21:49:35Z",
    "from": "REPORT",
-   "guard": "ok",
-   "to": "PUBLISH"
+   "guard": "degraded",
+   "to": "DEGRADED"
   },
   {
-   "ts": "2026-12-08T20:17:05Z",
-   "from": "PUBLISH",
-   "guard": "ok",
-   "to": "DONE"
+   "ts": "2026-12-08T21:49:35Z",
+   "from": "DEGRADED",
+   "guard": "report",
+   "to": "REPORT"
   },
   {
-   "ts": "2026-12-08T20:32:59Z",
+   "ts": "2026-12-08T21:49:35Z",
+   "from": "REPORT",
+   "guard": "halt",
+   "to": "HALT"
+  },
+  {
+   "ts": "2026-12-08T21:49:53Z",
    "from": "IDLE",
    "guard": "start",
    "to": "BOOT"
   },
   {
-   "ts": "2026-12-08T20:32:59Z",
+   "ts": "2026-12-08T21:49:53Z",
    "from": "BOOT",
    "guard": "ok",
    "to": "INVENTORY"
   },
   {
-   "ts": "2026-12-08T20:33:14Z",
+   "ts": "2026-12-08T21:50:25Z",
    "from": "INVENTORY",
    "guard": "ok",
    "to": "CLAIMS"
   },
   {
-   "ts": "2026-12-08T20:33:24Z",
+   "ts": "2026-12-08T21:50:28Z",
    "from": "CLAIMS",
    "guard": "ok",
    "to": "VERIFY"
   },
   {
-   "ts": "2026-12-08T20:33:25Z",
+   "ts": "2026-12-08T21:50:29Z",
    "from": "VERIFY",
    "guard": "ok",
    "to": "LEDGER"
   },
   {
-   "ts": "2026-12-08T20:33:25Z",
+   "ts": "2026-12-08T21:50:29Z",
    "from": "LEDGER",
    "guard": "ok",
    "to": "REPORT"
   },
   {
-   "ts": "2026-12-08T20:33:25Z",
+   "ts": "2026-12-08T21:50:29Z",
    "from": "REPORT",
    "guard": "ok",
    "to": "PUBLISH"
   },
   {
-   "ts": "2026-12-08T20:33:25Z",
+   "ts": "2026-12-08T21:50:29Z",
    "from": "PUBLISH",
    "guard": "ok",
    "to": "DONE"
   }
  ],
- "run_id": "R20261208T203259Z",
- "updated": "2026-12-08T20:33:25Z",
+ "run_id": "R20261208T214953Z",
+ "updated": "2026-12-08T21:50:29Z",
  "last_summary": {
-  "run_id": "R20261208T203259Z",
-  "ts": "2026-12-08T20:33:25Z",
+  "run_id": "R20261208T214953Z",
+  "ts": "2026-12-08T21:50:29Z",
   "repos": 91,
-  "commits_sum_clones": 21381,
-  "commits_author_search": 10573,
-  "claims": 220,
-  "claims_pass": 15,
-  "claims_fail": 0,
+  "commits_sum_clones": 21518,
+  "commits_author_search": 10642,
+  "claims": 217,
+  "claims_pass": 73,
+  "claims_fail": 3,
   "contradictions": 32,
   "degraded_from": null,
   "delta_vs_prev": {
    "repos": 0,
-   "commits_sum_clones": 94,
+   "commits_sum_clones": 0,
    "claims": 0,
    "claims_fail": 0,
    "contradictions": 0
