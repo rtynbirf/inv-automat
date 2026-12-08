@@ -1,7 +1,7 @@
 {
  "meta": {
   "mechanism": "inv-automat FSM",
-  "run_started": "R20261208T222809Z",
+  "run_started": "R20261208T222936Z",
   "user": "rtynbirf",
   "errors": [],
   "calls": {
@@ -12,7 +12,7 @@
   },
   "git_clones": 91,
   "profile_source": "core /users (живой)",
-  "run_finished": "2026-12-08T22:28:55Z"
+  "run_finished": "2026-12-08T22:30:13Z"
  },
  "profile": {
   "login": "rtynbirf",
@@ -175,7 +175,7 @@
    "size_kb": 4147,
    "created_at": "2026-11-20T18:22:48Z",
    "updated_at": "2026-12-02T11:56:21Z",
-   "pushed_at": "2026-12-08T22:27:59Z",
+   "pushed_at": "2026-12-08T22:29:29Z",
    "days_since_push": 0,
    "archived": false,
    "fork": false,
@@ -192,6 +192,38 @@
    "git_commits": 277,
    "git_last_commit_at": "2026-12-08T22:07:42Z",
    "git_file_count": 73,
+   "git_error": null
+  },
+  {
+   "name": "singulyar",
+   "full_name": "rtynbirf/singulyar",
+   "html_url": "https://github.com/rtynbirf/singulyar",
+   "description": "СИНГУЛЯР — пространство человеческих возможностей: общение, связь, творчество и автономные инструменты · редизайн пространственной архитектуры и мобильной адаптации связи · караоке-вселенная RUVSON · хаб + 52 двери · PWA (офлайн, без слежки)",
+   "language": "HTML",
+   "license": "MIT",
+   "stars": 0,
+   "forks": 0,
+   "open_issues": 9,
+   "size_kb": 823163,
+   "created_at": "2026-10-01T16:50:34Z",
+   "updated_at": "2026-12-08T20:46:37Z",
+   "pushed_at": "2026-12-08T22:28:54Z",
+   "days_since_push": 0,
+   "archived": false,
+   "fork": false,
+   "default_branch": "main",
+   "topics": [
+    "karaoke",
+    "offline",
+    "pid1",
+    "player",
+    "ruvson"
+   ],
+   "homepage": "https://rtynbirf.github.io",
+   "has_issues": true,
+   "git_commits": 397,
+   "git_last_commit_at": "2026-12-08T20:48:24Z",
+   "git_file_count": 2881,
    "git_error": null
   },
   {
@@ -226,38 +258,6 @@
    "git_commits": 692,
    "git_last_commit_at": "2026-12-08T22:22:42Z",
    "git_file_count": 166,
-   "git_error": null
-  },
-  {
-   "name": "singulyar",
-   "full_name": "rtynbirf/singulyar",
-   "html_url": "https://github.com/rtynbirf/singulyar",
-   "description": "СИНГУЛЯР — пространство человеческих возможностей: общение, связь, творчество и автономные инструменты · редизайн пространственной архитектуры и мобильной адаптации связи · караоке-вселенная RUVSON · хаб + 52 двери · PWA (офлайн, без слежки)",
-   "language": "HTML",
-   "license": "MIT",
-   "stars": 0,
-   "forks": 0,
-   "open_issues": 9,
-   "size_kb": 823163,
-   "created_at": "2026-10-01T16:50:34Z",
-   "updated_at": "2026-12-08T20:46:37Z",
-   "pushed_at": "2026-12-08T22:21:12Z",
-   "days_since_push": 0,
-   "archived": false,
-   "fork": false,
-   "default_branch": "main",
-   "topics": [
-    "karaoke",
-    "offline",
-    "pid1",
-    "player",
-    "ruvson"
-   ],
-   "homepage": "https://rtynbirf.github.io",
-   "has_issues": true,
-   "git_commits": 397,
-   "git_last_commit_at": "2026-12-08T20:48:24Z",
-   "git_file_count": 2881,
    "git_error": null
   },
   {
@@ -3706,8 +3706,8 @@
   "stale_30d": [],
   "fresh_7d": [
    "inv-automat",
-   "cell-swarm",
    "singulyar",
+   "cell-swarm",
    "factum",
    "runtime-protocol",
    "nemoy-svidetel",
@@ -3798,7 +3798,7 @@
   ],
   "newest_push": [
    "inv-automat",
-   "2026-12-08T22:27:59Z"
+   "2026-12-08T22:29:29Z"
   ],
   "oldest_created": [
    "cell65-host",
@@ -4183,16 +4183,16 @@
   "events": {
    "count": 300,
    "types": {
+    "PullRequestEvent": 7,
     "PushEvent": 191,
     "CreateEvent": 16,
-    "DeleteEvent": 48,
-    "PullRequestEvent": 6,
+    "DeleteEvent": 47,
     "IssueCommentEvent": 39
    },
    "push_commits": 0,
    "window": [
-    "2026-12-07T22:55:12Z",
-    "2026-12-07T16:36:31Z"
+    "2026-12-08T22:28:55Z",
+    "2026-12-07T08:58:50Z"
    ]
   }
  },
@@ -8579,10 +8579,10 @@
   }
  ],
  "fsm": {
-  "run_id": "R20261208T222809Z",
+  "run_id": "R20261208T222936Z",
   "summary": {
-   "run_id": "R20261208T222809Z",
-   "ts": "2026-12-08T22:28:55Z",
+   "run_id": "R20261208T222936Z",
+   "ts": "2026-12-08T22:30:13Z",
    "repos": 91,
    "commits_sum_clones": 21536,
    "commits_author_search": 10647,

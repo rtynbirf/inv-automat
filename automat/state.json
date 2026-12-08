@@ -2,83 +2,83 @@
  "state": "DONE",
  "history": [
   {
-   "ts": "2026-12-08T22:27:39Z",
+   "ts": "2026-12-08T22:28:55Z",
    "from": "VERIFY",
    "guard": "ok",
    "to": "LEDGER"
   },
   {
-   "ts": "2026-12-08T22:27:39Z",
+   "ts": "2026-12-08T22:28:55Z",
    "from": "LEDGER",
    "guard": "ok",
    "to": "REPORT"
   },
   {
-   "ts": "2026-12-08T22:27:39Z",
+   "ts": "2026-12-08T22:28:55Z",
    "from": "REPORT",
    "guard": "ok",
    "to": "PUBLISH"
   },
   {
-   "ts": "2026-12-08T22:27:39Z",
+   "ts": "2026-12-08T22:28:55Z",
    "from": "PUBLISH",
    "guard": "ok",
    "to": "DONE"
   },
   {
-   "ts": "2026-12-08T22:28:09Z",
+   "ts": "2026-12-08T22:29:36Z",
    "from": "IDLE",
    "guard": "start",
    "to": "BOOT"
   },
   {
-   "ts": "2026-12-08T22:28:10Z",
+   "ts": "2026-12-08T22:29:36Z",
    "from": "BOOT",
    "guard": "ok",
    "to": "INVENTORY"
   },
   {
-   "ts": "2026-12-08T22:28:36Z",
+   "ts": "2026-12-08T22:29:56Z",
    "from": "INVENTORY",
    "guard": "ok",
    "to": "CLAIMS"
   },
   {
-   "ts": "2026-12-08T22:28:54Z",
+   "ts": "2026-12-08T22:30:12Z",
    "from": "CLAIMS",
    "guard": "ok",
    "to": "VERIFY"
   },
   {
-   "ts": "2026-12-08T22:28:55Z",
+   "ts": "2026-12-08T22:30:13Z",
    "from": "VERIFY",
    "guard": "ok",
    "to": "LEDGER"
   },
   {
-   "ts": "2026-12-08T22:28:55Z",
+   "ts": "2026-12-08T22:30:13Z",
    "from": "LEDGER",
    "guard": "ok",
    "to": "REPORT"
   },
   {
-   "ts": "2026-12-08T22:28:55Z",
+   "ts": "2026-12-08T22:30:13Z",
    "from": "REPORT",
    "guard": "ok",
    "to": "PUBLISH"
   },
   {
-   "ts": "2026-12-08T22:28:55Z",
+   "ts": "2026-12-08T22:30:13Z",
    "from": "PUBLISH",
    "guard": "ok",
    "to": "DONE"
   }
  ],
- "run_id": "R20261208T222809Z",
- "updated": "2026-12-08T22:28:55Z",
+ "run_id": "R20261208T222936Z",
+ "updated": "2026-12-08T22:30:13Z",
  "last_summary": {
-  "run_id": "R20261208T222809Z",
-  "ts": "2026-12-08T22:28:55Z",
+  "run_id": "R20261208T222936Z",
+  "ts": "2026-12-08T22:30:13Z",
   "repos": 91,
   "commits_sum_clones": 21536,
   "commits_author_search": 10647,
