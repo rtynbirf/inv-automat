@@ -634,6 +634,56 @@ def deep_check(target, gitdata, http, user, branches):
 
 
 # ------------------------------------------------------- верификация
+def _claim_is_contextual_not_comparable(claim):
+    """True when a numeric mention is not the same measure as the available aggregate."""
+    qty = claim.get("qty")
+    scope = claim.get("scope")
+    quote = (claim.get("quote") or "").lower()
+
+    # /users/{login} counts account followers; repository subscribers/watchers
+    # are a different GitHub metric and cannot be compared to that value.
+    if qty in ("followers", "following") and scope != "global":
+        return "репозиторные подписчики/подписки нельзя сравнивать со счётчиком аккаунта"
+
+    if qty == "commits" and scope != "global" and re.search(
+            r"(?:data/|флот|fleet|85\s*репо|mirror-part|тело\s+singulyar|"
+            r"снимок\s+суточной\s+сверки|историческ\w*\s+снимок)",
+            quote, re.IGNORECASE):
+        return "число относится к вложенному/историческому снимку, а не к истории коммитов этого репозитория"
+
+    if qty == "songs" and re.search(
+            r"(?:фонд|минусовк|minus/|локальн\w*\s+минус)",
+            quote, re.IGNORECASE):
+        return "число относится к подмножеству фонда/минусовок, а не ко всему корпусу"
+
+    if qty == "languages" and re.search(
+            r"(?:конвейер|pipeline|override|флагман|перевод|группа\s*[12]|"
+            r"ручн\w*\s+override)",
+            quote, re.IGNORECASE):
+        return "число относится к отдельному языковому подмножеству/этапу, а не к языкам всего корпуса"
+
+    if qty == "tools" and re.search(
+            r"(?:дополнени\w*|знани\w*\s+модел|веб-данн\w*)",
+            quote, re.IGNORECASE):
+        return "число относится к дополнениям/подмножеству инструментов, а не ко всему каталогу"
+
+    return None
+
+
+def _stale_deep_evidence_date(hit, max_age_days=30):
+    """Return the date of stale dated evidence, or None when fresh/undated."""
+    method = (hit or {}).get("method") or ""
+    match = re.search(r"сборка\s+(\d{4}-\d{2}-\d{2})", method)
+    if not match:
+        return None
+    try:
+        evidence_day = datetime.strptime(match.group(1), "%Y-%m-%d").date()
+        age = (datetime.now(timezone.utc).date() - evidence_day).days
+    except ValueError:
+        return match.group(1)
+    return match.group(1) if age > max_age_days else None
+
+
 def verify_claim(claim, facts, deep_map):
     """Сверяет claim с живыми фактами. Заполняет fact/verdict/delta/note."""
     qty, scope = claim["qty"], claim["scope"]
@@ -677,6 +727,10 @@ def verify_claim(claim, facts, deep_map):
         return out
 
     if qty == "commits":
+        contextual = _claim_is_contextual_not_comparable(claim)
+        if contextual:
+            finish("UNVERIFIABLE", None, contextual)
+            return out
         q = (claim.get("quote") or "")
         if re.search(r"за\s+(?:январ|феврал|март|апрел|ма[йея]|июн|июл|"
                      r"август|сентябр|октябр|ноябр|декабр|\d{4})", q,
@@ -747,6 +801,10 @@ def verify_claim(claim, facts, deep_map):
         return out
 
     if qty in ("followers", "following"):
+        contextual = _claim_is_contextual_not_comparable(claim)
+        if contextual:
+            finish("UNVERIFIABLE", None, contextual)
+            return out
         fact = facts.get(qty)
         if fact is None:
             finish("UNVERIFIABLE", None, "нет core /users")
@@ -755,8 +813,17 @@ def verify_claim(claim, facts, deep_map):
         return out
 
     if qty in ("songs", "languages", "tools"):
+        contextual = _claim_is_contextual_not_comparable(claim)
+        if contextual:
+            finish("UNVERIFIABLE", None, contextual)
+            return out
         hit = deep_map.get((scope, qty))
         if hit:
+            stale_date = _stale_deep_evidence_date(hit)
+            if stale_date:
+                finish("UNVERIFIABLE", None,
+                       f"deep-источник устарел: сборка {stale_date}; нужен свежий замер")
+                return out
             ok = hit["value"] == value or (plus and hit["value"] >= value)
             finish("PASS" if ok else "FAIL", hit["value"],
                    f"deep: {hit.get('method', '')} [{hit.get('repo')}]",
@@ -765,6 +832,11 @@ def verify_claim(claim, facts, deep_map):
         if scope == "global":
             g = deep_map.get(("*", qty))
             if g:
+                stale_date = _stale_deep_evidence_date(g)
+                if stale_date:
+                    finish("UNVERIFIABLE", None,
+                           f"deep-источник устарел: сборка {stale_date}; нужен свежий замер")
+                    return out
                 ok = g["value"] == value or (plus and g["value"] >= value)
                 finish("PASS" if ok else "FAIL", g["value"],
                        "deep (единственный источник): "
