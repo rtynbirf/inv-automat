@@ -14,7 +14,7 @@ permissions:
 # Inventory writes its ledger back to the same branch. Serialize runs so two
 # commits cannot race through clone/ledger/report publication concurrently.
 concurrency:
-  group: inv-automat-${{ github.ref }}
+  group: automaton-state-${{ github.ref }}
   cancel-in-progress: false
 jobs:
   automat:
