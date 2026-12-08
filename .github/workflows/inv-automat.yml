@@ -11,6 +11,11 @@ on:
       - fix/dom-avtomat-workflow-2026-12-08
 permissions:
   contents: write
+# Inventory writes its ledger back to the same branch. Serialize runs so two
+# commits cannot race through clone/ledger/report publication concurrently.
+concurrency:
+  group: inv-automat-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
   automat:
     runs-on: ubuntu-latest
