@@ -61,6 +61,22 @@ class TestDeepVerifyContract(unittest.TestCase):
 
 
 class TestApplyDeepResults(unittest.TestCase):
+    def test_merge_results_keeps_prior_evidence(self):
+        """Кумулятивный реестр: прошлые доказательства живут, новые обновляют по ключу."""
+        prev = [{"qty": "tests", "scope": "repa", "value": 10, "verdict": "PASS",
+                 "fact": 10, "quote": "selftest 10/10"}]
+        new = [{"qty": "tests", "scope": "repa", "value": 10, "verdict": "FAIL",
+                "fact": 3, "quote": "selftest 10/10"},
+               {"qty": "songs", "scope": "repa", "value": 5, "verdict": "PASS",
+                "fact": 5, "quote": "песен 5"}]
+        out, summary = deep_verify.merge_results(prev, new)
+        keys = {(x["qty"], x["scope"]) for x in out}
+        self.assertEqual(keys, {("tests", "repa"), ("songs", "repa")})
+        byk = {(x["qty"], x["scope"]): x for x in out}
+        self.assertEqual(byk[("tests", "repa")]["verdict"], "FAIL", "новое свидетельство обязано обновить старое")
+        self.assertEqual(byk[("songs", "repa")]["verdict"], "PASS")
+        self.assertEqual(summary["FAIL"], 1)
+
     def test_apply_maps_verdicts(self):
         """PASS→PASS, FAIL→FAIL, STALE→DRIFT, остальные остаются UNVERIFIABLE с причиной."""
         import tempfile

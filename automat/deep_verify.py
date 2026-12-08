@@ -538,6 +538,24 @@ def compare(claim, fact, spec, note):
     return "FAIL", f"заявлено {value}, факт {fact}; {note}"
 
 
+def _result_key(r):
+    return (r.get("qty"), r.get("scope") or "global", str(r.get("value")),
+            (r.get("quote") or "").strip()[:48])
+
+
+def merge_results(prev_results, new_results):
+    """Кумулятивный реестр доказательств: новые результаты обновляют по ключу,
+    доказательства прошлых прогонов сохраняются."""
+    merged = {_result_key(r): r for r in prev_results}
+    for r in new_results:
+        merged[_result_key(r)] = r
+    out = list(merged.values())
+    summary = {}
+    for r in out:
+        summary[r["verdict"]] = summary.get(r["verdict"], 0) + 1
+    return out, summary
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--user", default="rtynbirf")
@@ -608,8 +626,24 @@ def main():
         "summary": summary,
         "results": results,
     }
+    # НАКОПЛЕНИЕ СВИДЕТЕЛЬСТВ: deep-verification.json — кумулятивный реестр.
+    # Прогон добавляет/обновляет результаты по ключу заявления, но не выбрасывает
+    # доказательства прошлых прогонов (заявления, ставшие PASS в прошлом цикле,
+    # в текущем UN-срезе отсутствуют — их доказательства обязаны выжить).
     os.makedirs(args.out, exist_ok=True)
     out_json = os.path.join(args.out, "deep-verification.json")
+    carried = 0
+    if os.path.isfile(out_json):
+        try:
+            prev = json.load(open(out_json, encoding="utf-8"))
+            results, summary = merge_results(prev.get("results", []), results)
+            carried = len(prev.get("results", []))
+            doc["results"] = results
+            doc["checked"] = len(results)
+            doc["summary"] = summary
+            doc["carried_from_previous"] = carried
+        except Exception as e:  # noqa: BLE001 — честная полная перезапись при битом файле
+            print(f"[deep] накопление не удалось ({e}) — пишется свежий срез")
     json.dump(doc, open(out_json, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(json.dumps({"checked": len(results), "summary": summary,
                       "out": out_json}, ensure_ascii=False))
