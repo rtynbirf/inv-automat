@@ -33,6 +33,11 @@ class InventoryWorkflowContract(unittest.TestCase):
         self.assertIn("name: Сохранить артефакты инвентаризации\n        if: always()", self.text)
         self.assertIn("if-no-files-found: warn", self.text)
 
+    def test_evidence_push_rebases_without_force(self):
+        self.assertIn('git rebase "origin/${GITHUB_REF_NAME}"', self.text)
+        self.assertIn('git push origin "HEAD:${GITHUB_REF_NAME}"', self.text)
+        self.assertNotIn("git push --force", self.text)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
