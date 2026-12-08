@@ -507,5 +507,46 @@
     "code_search": "GitHub code search produced no indexed results for tested cross-repo queries; absence of results is not evidence of no dependency",
     "status": "PARTIAL_GRAPH_NOT_COMPLETE"
   },
-  "next_audit": "Fetch and parse every workflow file, manifests, scripts, API calls, dispatch targets, git clone/download operations, and runtime imports for all 91 repositories; resolve mutable refs to current target commit SHAs and inspect all transitive reusable workflows."
+  "next_audit": "Fetch and parse every workflow file, manifests, scripts, API calls, dispatch targets, git clone/download operations, and runtime imports for all 91 repositories; resolve mutable refs to current target commit SHAs and inspect all transitive reusable workflows.",
+  "pages_publication": {
+    "repository": "rtynbirf/inv-automat",
+    "workflow_run": 48172926894,
+    "conclusion": "success",
+    "commit": "3fdb995e9d128f1896781e0960e99a1df51e6436",
+    "deployment_job": 147855653140,
+    "environment_url": "https://rtynbirf.github.io/inv-automat/",
+    "external_http_probe": "not confirmed; web fetch did not return a readable response",
+    "assessment": "GitHub Pages build and deploy completed successfully and emitted the environment URL. External HTTP content response remains unverified."
+  },
+  "claims_inventory": {
+    "source": "docs/claims-triage.json",
+    "claims": 217,
+    "unverifiable": 202,
+    "triaged": 202,
+    "by_triage": {
+      "INTERNAL_RUNTIME_EVIDENCE": 143,
+      "STALE_EVIDENCE": 9,
+      "NO_DEEP_HANDLER": 28,
+      "UNCLASSIFIED": 1,
+      "CI_REQUIRED": 11,
+      "SEMANTIC_SCOPE": 10
+    },
+    "note": "Counts confirmed by parsing the committed triage JSON. No claims are reclassified by this audit note."
+  },
+  "inventory_run": {
+    "run_id": 48172576376,
+    "run_url": "https://github.com/rtynbirf/inv-automat/actions/runs/48172576376",
+    "tested_sha": "022e0b1d209f9e9bc0cb011b2b98e0a5f4604b29",
+    "run_started": "2026-12-08T22:06:09Z",
+    "run_finished": "2026-12-08T22:06:34Z",
+    "git_clones": 91,
+    "readmes": 91,
+    "claims": 217,
+    "pass": 15,
+    "fail": 0,
+    "unverifiable": 202,
+    "artifact_id": 16223880757,
+    "artifact_sha256": "1dda273d1bdb1fbb9ddffa4fc34df090873ec3c5c1ca983029126b2f9c332c72",
+    "result": "success"
+  }
 }
