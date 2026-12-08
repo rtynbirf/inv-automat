@@ -160,7 +160,27 @@
       "id": 16212229419,
       "size": 203704
     },
-    "assessment": "GitHub Pages workflow completed successfully. External HTTP fetch of the deployed page was not independently confirmed."
+    "assessment": "GitHub Pages workflow completed successfully. External HTTP fetch of the deployed page was not independently confirmed.",
+    "artifact_inspection": {
+      "artifact_downloaded": true,
+      "artifact_id": 16212229419,
+      "contents": [
+        "index.html",
+        "inventory.json",
+        "ci-evidence-2026-12-08.json",
+        "claims-triage.json",
+        "CLAIMS_TRIAGE.html",
+        "CI_EVIDENCE_2026-12-08.html"
+      ],
+      "published_inventory_run": "R20261208T203259Z",
+      "published_claims": 220,
+      "published_pass": 15,
+      "published_unverifiable": 205,
+      "index_html_bytes": 447690,
+      "inventory_json_bytes": 276286,
+      "sha256_index_html": "975ca4c86caa399702b00b15547506277e33b1e15ef5891340b433a71fd67ecd",
+      "comparison": "Pages artifact is from main SHA e098dcb; latest completed PR-branch inventory artifact is run R20261208T203731Z on SHA eeba704. They are different branch snapshots, so Pages has not yet published the newer PR-branch inventory. PR remains open; no merge performed."
+    }
   },
   "caution": "These CI observations are evidence records, not blanket verdict upgrades. No UNVERIFIABLE verdict is changed in this file.",
   "inventory_artifact": {
