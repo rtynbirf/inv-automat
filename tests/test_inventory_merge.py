@@ -20,10 +20,13 @@ class InventoryNameMerge(unittest.TestCase):
         core = [{"name": "alpha"}, {"name": "beta"}]
         search = [{"name": "alpha"}, {"name": "gamma"}]
         self.assertEqual(M.repo_name_diff(core, search), {
-            "core_only": ["beta"], "search_only": ["gamma"]})
+            "comparable": True, "core_only": ["beta"], "search_only": ["gamma"]})
 
-    def test_missing_core_falls_back_to_search_names(self):
-        self.assertEqual(M.merge_repo_names(None, [{"name": "alpha"}]), ["alpha"])
+    def test_missing_core_falls_back_without_fake_difference(self):
+        search = [{"name": "alpha"}]
+        self.assertEqual(M.merge_repo_names(None, search), ["alpha"])
+        self.assertEqual(M.repo_name_diff(None, search), {
+            "comparable": False, "core_only": [], "search_only": []})
 
 
 if __name__ == "__main__":
