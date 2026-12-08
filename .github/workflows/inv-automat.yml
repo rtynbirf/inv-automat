@@ -41,4 +41,16 @@ jobs:
           git config user.email "inv-automat@users.noreply.github.com"
           git add automat/ledger automat/state.json docs || true
           git commit -m "inv-automat: прогон $(date -u '+%F %T') — свидетельства в ledger" || echo "нет изменений"
-          git push
+          # Другие автоматические агенты могут обновить ветку во время inventory.
+          # Rebase перед push сохраняет чужие коммиты и не использует force-push.
+          for attempt in 1 2 3; do
+            git fetch origin "${GITHUB_REF_NAME}"
+            git rebase "origin/${GITHUB_REF_NAME}"
+            if git push origin "HEAD:${GITHUB_REF_NAME}"; then
+              exit 0
+            fi
+            echo "push race на попытке ${attempt}; повторяю после fetch/rebase"
+            sleep 2
+          done
+          echo "Не удалось опубликовать свидетельства после 3 безопасных попыток" >&2
+          exit 1
