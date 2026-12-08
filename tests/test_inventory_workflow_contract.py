@@ -40,8 +40,8 @@ class InventoryWorkflowContract(unittest.TestCase):
 
     def test_smoke_push_trigger_is_scoped_to_work_branch(self):
         smoke = (ROOT / ".github" / "workflows" / "smoke.yml").read_text(encoding="utf-8")
-        trigger_block = smoke.split("\\npermissions:", 1)[0]
-        self.assertIn("  push:\\n    branches:\\n      - fix/dom-avtomat-workflow-2026-12-08", trigger_block)
+        trigger_block = smoke.split("\npermissions:", 1)[0]
+        self.assertIn("  push:\n    branches:\n      - fix/dom-avtomat-workflow-2026-12-08", trigger_block)
 
 
 if __name__ == "__main__":
