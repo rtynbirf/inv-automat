@@ -1,0 +1,511 @@
+{
+  "audit_date": "2026-12-09",
+  "owner": "rtynbirf",
+  "repository_inventory": {
+    "repositories": 91,
+    "recursive_tree_fetches": 91,
+    "tree_truncated": 0,
+    "tree_fetch_errors": 0,
+    "scope": "default branches; all repository trees returned non-truncated"
+  },
+  "reusable_workflow_edges": [
+    {
+      "target": "rtynbirf/khozyain/.github/workflows/witness.yml",
+      "target_ref": "main or pinned commit",
+      "source_workflow": ".github/workflows/witness-swarm.yml",
+      "source_blob_sha": "58c6b6dc3efc7fdb397d577ea2527570f783e0ed",
+      "sources": [
+        {
+          "repo": "cell65-host",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "singulyar",
+          "ref": "1607af9108744f221251d75c85355895cbc92bfe",
+          "mutable": false
+        },
+        {
+          "repo": "singulyar-llm",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "polymath-os",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "H-PE11-PHOENIX",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "rtynbirf.github.io",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "global-video-platforms-registry",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "voice-atlas-llm",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "ruvson-lyrics",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "ruvson-rse2",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "karaoke-dream",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "os-forge",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "nous",
+          "ref": "5ea8c82ac715d6cbe8049e7b410296ab12321b0e",
+          "mutable": false
+        },
+        {
+          "repo": "windows-chronicle",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "repo-doctrine",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "github-runbook",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "commons",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "domovoy-tweaker",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "polymath-atlas-v107",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "neutral-browser",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "uace-pml",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "task-graph-propagator",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "rent-mechanism-q43",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "red-thread-debt-audit",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "cell-swarm",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "polimat-task174",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "polymath-tools-atlas",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": ".github",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "agryp",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "runtime-protocol",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "web-evolution-1991-2026",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "language-through-the-ages",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "universal-agent",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "edinyy-svod",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "release-vault",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "cell-rs",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "markitdown",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "polimat-hub",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "rumu",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "rtynbirf",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "polymath-gen",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "revo",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "polymath-stckg-core",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "uace-polymat",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "combain-v2",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "polymath-atlas",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "domovenok",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "polymat-hive",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "polymath-multiagent",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "POLYMATH-ATLAS-GESTALT-CANON",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "yazyk-skvoz-epohi",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "domovoy-ritual",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "linguistic-code",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "github-doctrine",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "ekonomika",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "uace",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "lean-canon",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "domovoy",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "ekspozicii",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "ruvson",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "polymath-core",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "index",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "free-man",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "hologram",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "door-zero",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "singulyar-a0-audit",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "fond-host",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "lex-naturae",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "karta",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "kb",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "code",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "invariant-manifest",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "lfs-core",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "repo-seed",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "assembly-protocol",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "dogovor",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "relomat",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "global-practice-atlas",
+          "ref": "main",
+          "mutable": true
+        }
+      ],
+      "source_repo_count": 78,
+      "unpinned_main_refs": 76,
+      "pinned_refs": [
+        {
+          "repo": "singulyar",
+          "sha": "1607af9108744f221251d75c85355895cbc92bfe"
+        },
+        {
+          "repo": "nous",
+          "sha": "5ea8c82ac715d6cbe8049e7b410296ab12321b0e"
+        }
+      ],
+      "finding": "78 repositories call the same reusable witness workflow; 76 float on main, two pin immutable commits. Target implementation is checked out from khozyain/main inside witness.yml, so pinning the caller edge alone does not freeze the implementation."
+    },
+    {
+      "target": "rtynbirf/assembly-protocol/.github/workflows/protocol.yml",
+      "target_ref": "main or pinned commit",
+      "source_workflow": ".github/workflows/protocol-verify.yml",
+      "sources": [
+        {
+          "repo": "cell65-host",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "singulyar",
+          "ref": "2ff1255b801c188fc11f39da378516f6d50fbb73",
+          "mutable": false
+        },
+        {
+          "repo": "polymath-os",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "H-PE11-PHOENIX",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "rtynbirf.github.io",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "voice-atlas-llm",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "ruvson-lyrics",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "karaoke-dream",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "repo-doctrine",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "domovoy-tweaker",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "neutral-browser",
+          "ref": "main",
+          "mutable": true
+        }
+      ],
+      "source_repo_count": 11,
+      "unpinned_main_refs": 10,
+      "pinned_refs": [
+        {
+          "repo": "singulyar",
+          "sha": "2ff1255b801c188fc11f39da378516f6d50fbb73"
+        }
+      ],
+      "finding": "11 confirmed callers in the first 20 repositories whose protocol-verify workflow was content-inspected. Reusable target then checks out assembly-protocol/main again for its compendium and FSM scripts."
+    }
+  ],
+  "additional_observations": [
+    {
+      "repo": "singulyar",
+      "workflow": ".github/workflows/inv-witness.yml",
+      "finding": "contains an explicit POST to https://api.github.com/repos/rtynbirf/singulyar/dispatches; this is a self-dispatch, not a cross-repository edge."
+    }
+  ],
+  "coverage": {
+    "recursive_tree_inventory": "complete for 91/91",
+    "witness_swarms": "all 91 checked; 78 present and content-fetched; 13 absent",
+    "protocol_verify": "content-fetched for first 20 repositories only; 11 caller edges found",
+    "other_workflows": "not yet content-inspected exhaustively",
+    "code_search": "GitHub code search produced no indexed results for tested cross-repo queries; absence of results is not evidence of no dependency",
+    "status": "PARTIAL_GRAPH_NOT_COMPLETE"
+  },
+  "next_audit": "Fetch and parse every workflow file, manifests, scripts, API calls, dispatch targets, git clone/download operations, and runtime imports for all 91 repositories; resolve mutable refs to current target commit SHAs and inspect all transitive reusable workflows."
+}
