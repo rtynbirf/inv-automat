@@ -192,6 +192,38 @@
         "illegal transitions caught 6/6"
       ],
       "assessment": "Primary CI evidence proves the protocol vector/FSM suite at 15/15 plus 6 illegal transitions. README says 17 live acceptances; the 15/17 scope/count mismatch remains unresolved. Do not mark PASS."
+    },
+    {
+      "repo": "inv-automat",
+      "claim_id": null,
+      "claim": "CI smoke suite and pentad selftest on inv-automat",
+      "workflow_run": 48160011222,
+      "job_id": 147809711586,
+      "tested_sha": "8c551fb1de88abca55ffc06fa5b6eed6fb539cab",
+      "result": "success",
+      "primary_source": "GitHub Actions job log",
+      "log_facts": [
+        "python3 -m unittest discover -s tests -v",
+        "Ran 33 tests in 0.013s",
+        "OK"
+      ],
+      "scope": "Exact test suite under tests/ on this SHA; not a claim about all 91 repositories."
+    },
+    {
+      "repo": "inv-automat",
+      "claim_id": null,
+      "claim": "Pentad selftest and live observation tick",
+      "workflow_run": 48160011199,
+      "job_id": 147809711210,
+      "tested_sha": "8c551fb1de88abca55ffc06fa5b6eed6fb539cab",
+      "result": "workflow-success-with-observation-failure-swallowed",
+      "primary_source": "GitHub Actions job log",
+      "log_facts": [
+        "Pentad selftest assertions printed PASS",
+        "live --observe command failed and was converted to a warning via || echo",
+        "push/rebase conflict occurred; rebase failure was ignored and subsequent push returned Everything up-to-date"
+      ],
+      "scope": "Not valid proof of a successful live observation or persisted tick. Triggered workflow hardening in commit 9fac4505."
     }
   ],
   "pages_deployment": {
@@ -290,5 +322,17 @@
     "tests": 33,
     "output": "Ran 33 tests in 0.044s; OK",
     "test": "test_global_commit_total_uses_all_authors_not_author_search"
+  },
+  "runtime_dependency_audit": {
+    "graph_file": "docs/dependency-graph.partial.json",
+    "graph_status": "partial",
+    "captured_edges": 3,
+    "coverage": "not a complete cross-repository dependency graph",
+    "findings": [
+      "ACCOUNT_TOKEN appears in singulyar workflow dispatch; effective token permissions are not established by evidence",
+      "Pages build downloads ort-wasm from singulyar at pinned SHA; checksum and size checks reported",
+      "Pages workflow consumes named branches and releases from singulyar; graph records same-repository flow"
+    ],
+    "missing": "No exhaustive workflow/service/action/secret dependency scan across all 91 repositories yet."
   }
 }
