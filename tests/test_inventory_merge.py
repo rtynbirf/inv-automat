@@ -1,0 +1,30 @@
+#!/usr/bin/env python3
+"""Regression tests for the Core/Search repository inventory union."""
+import unittest
+
+from automat import inv_mechanism as M
+
+
+class InventoryNameMerge(unittest.TestCase):
+    def test_core_only_repository_is_not_dropped(self):
+        core = [{"name": "alpha"}, {"name": "beta"}]
+        search = [{"name": "alpha"}]
+        self.assertEqual(M.merge_repo_names(core, search), ["alpha", "beta"])
+
+    def test_names_are_deduplicated_case_insensitively(self):
+        core = [{"name": "Singulyar"}]
+        search = [{"name": "singulyar"}, {"name": "other"}]
+        self.assertEqual(M.merge_repo_names(core, search), ["other", "Singulyar"])
+
+    def test_name_differences_are_reported_exactly(self):
+        core = [{"name": "alpha"}, {"name": "beta"}]
+        search = [{"name": "alpha"}, {"name": "gamma"}]
+        self.assertEqual(M.repo_name_diff(core, search), {
+            "core_only": ["beta"], "search_only": ["gamma"]})
+
+    def test_missing_core_falls_back_to_search_names(self):
+        self.assertEqual(M.merge_repo_names(None, [{"name": "alpha"}]), ["alpha"])
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)
