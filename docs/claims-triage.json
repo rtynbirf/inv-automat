@@ -227,7 +227,11 @@
       "source_ref": "README lex-naturae",
       "quote": "Независимый аудит v0.6→v0.7 выполнен Z.ai (не автором v0.6). 20 атак, не входящих в 68 тестов автора. 19 отбиты v0.6; 1 gap (BOM) исправлен в v0.7. Отчёт: [`AUD",
       "reason": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-      "triage": "INTERNAL_RUNTIME_EVIDENCE"
+      "triage": "INTERNAL_RUNTIME_EVIDENCE",
+      "evidence_status": "PRIMARY_EVIDENCE_CAPTURED_MISMATCH_REMAINS",
+      "evidence_ref": "https://github.com/rtynbirf/lex-naturae/actions/runs/47949019504",
+      "tested_sha": "bbb4c81aaf585fc111e1dbe449cfc28ecaf08d68",
+      "evidence_note": "Runtime evidence proves 71 tests in the executed file on this SHA. README says 68 author tests; count mismatch and suite provenance are unresolved. Do not mark PASS."
     },
     {
       "id": 28,
@@ -275,7 +279,11 @@
       "source_ref": "README runtime-protocol",
       "quote": "make verify    # 17 живых приёмок (unittest: 7 ядра + 10 контура)",
       "reason": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-      "triage": "INTERNAL_RUNTIME_EVIDENCE"
+      "triage": "INTERNAL_RUNTIME_EVIDENCE",
+      "evidence_status": "PRIMARY_EVIDENCE_CAPTURED_MISMATCH_REMAINS",
+      "evidence_ref": "https://github.com/rtynbirf/runtime-protocol/actions/runs/47948901534",
+      "tested_sha": "6ef74ae99540af3ad94da9d63a479a8a59eb1cd7",
+      "evidence_note": "Primary CI evidence proves the protocol vector/FSM suite at 15/15 plus 6 illegal transitions. README says 17 live acceptances; the 15/17 scope/count mismatch remains unresolved. Do not mark PASS."
     },
     {
       "id": 32,
