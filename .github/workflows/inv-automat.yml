@@ -17,6 +17,18 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 automat/inv_automat.py --user rtynbirf --repo-dir .
+      - name: Сохранить артефакты инвентаризации
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: inventory-evidence-${{ github.run_id }}-${{ github.run_attempt }}
+          if-no-files-found: warn
+          retention-days: 90
+          path: |
+            docs/inventory.json
+            docs/index.html
+            automat/ledger/runs.jsonl
+            automat/state.json
       - name: Коммит свидетельств (append-only ledger + отчёт)
         run: |
           git config user.name "inv-automat[bot]"
