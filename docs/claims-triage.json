@@ -284,10 +284,10 @@
       "quote": "make verify    # 17 живых приёмок (unittest: 7 ядра + 10 контура)",
       "reason": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
       "triage": "INTERNAL_RUNTIME_EVIDENCE",
-      "evidence_status": "DEDICATED_SCOPE_RUN_PENDING",
+      "evidence_status": "EXACT_17_ACCEPTANCE_SCOPE_REPRODUCED",
       "evidence_ref": "https://github.com/rtynbirf/runtime-protocol/actions/runs/48167525146",
-      "tested_sha": "1814733c383b75d476930be25742475d6e24eb8f",
-      "evidence_note": "The 91-test make verify suite is broader than the documented 17 acceptance tests. Dedicated 17-test selector workflow is running."
+      "tested_sha": "85596150ce43114cedc597fed519335d8f317d9b",
+      "evidence_note": "Dedicated selector ran exactly 17 tests: 7 core + 10 contour. make verify remains broader at 91 total."
     },
     {
       "id": 32,
