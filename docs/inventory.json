@@ -1,7 +1,7 @@
 {
  "meta": {
   "mechanism": "inv-automat FSM",
-  "run_started": "R20261208T205926Z",
+  "run_started": "R20261208T210025Z",
   "user": "rtynbirf",
   "errors": [],
   "calls": {
@@ -12,7 +12,7 @@
   },
   "git_clones": 91,
   "profile_source": "core /users (живой)",
-  "run_finished": "2026-12-08T21:00:13Z"
+  "run_finished": "2026-12-08T21:00:59Z"
  },
  "profile": {
   "login": "rtynbirf",
@@ -175,7 +175,7 @@
    "size_kb": 2563,
    "created_at": "2026-11-20T18:22:48Z",
    "updated_at": "2026-12-02T11:56:21Z",
-   "pushed_at": "2026-12-08T20:59:28Z",
+   "pushed_at": "2026-12-08T21:00:17Z",
    "days_since_push": 0,
    "archived": false,
    "fork": false,
@@ -192,6 +192,38 @@
    "git_commits": 263,
    "git_last_commit_at": "2026-12-08T20:38:18Z",
    "git_file_count": 60,
+   "git_error": null
+  },
+  {
+   "name": "singulyar",
+   "full_name": "rtynbirf/singulyar",
+   "html_url": "https://github.com/rtynbirf/singulyar",
+   "description": "СИНГУЛЯР — пространство человеческих возможностей: общение, связь, творчество и автономные инструменты · редизайн пространственной архитектуры и мобильной адаптации связи · караоке-вселенная RUVSON · хаб + 52 двери · PWA (офлайн, без слежки)",
+   "language": "HTML",
+   "license": "MIT",
+   "stars": 0,
+   "forks": 0,
+   "open_issues": 8,
+   "size_kb": 819311,
+   "created_at": "2026-10-01T16:50:34Z",
+   "updated_at": "2026-12-08T20:46:37Z",
+   "pushed_at": "2026-12-08T20:59:39Z",
+   "days_since_push": 0,
+   "archived": false,
+   "fork": false,
+   "default_branch": "main",
+   "topics": [
+    "karaoke",
+    "offline",
+    "pid1",
+    "player",
+    "ruvson"
+   ],
+   "homepage": "https://rtynbirf.github.io",
+   "has_issues": true,
+   "git_commits": 397,
+   "git_last_commit_at": "2026-12-08T20:48:24Z",
+   "git_file_count": 2881,
    "git_error": null
   },
   {
@@ -286,38 +318,6 @@
    "git_commits": 321,
    "git_last_commit_at": "2026-12-08T20:49:30Z",
    "git_file_count": 86,
-   "git_error": null
-  },
-  {
-   "name": "singulyar",
-   "full_name": "rtynbirf/singulyar",
-   "html_url": "https://github.com/rtynbirf/singulyar",
-   "description": "СИНГУЛЯР — пространство человеческих возможностей: общение, связь, творчество и автономные инструменты · редизайн пространственной архитектуры и мобильной адаптации связи · караоке-вселенная RUVSON · хаб + 52 двери · PWA (офлайн, без слежки)",
-   "language": "HTML",
-   "license": "MIT",
-   "stars": 0,
-   "forks": 0,
-   "open_issues": 9,
-   "size_kb": 819311,
-   "created_at": "2026-10-01T16:50:34Z",
-   "updated_at": "2026-12-08T20:46:37Z",
-   "pushed_at": "2026-12-08T20:48:25Z",
-   "days_since_push": 0,
-   "archived": false,
-   "fork": false,
-   "default_branch": "main",
-   "topics": [
-    "karaoke",
-    "offline",
-    "pid1",
-    "player",
-    "ruvson"
-   ],
-   "homepage": "https://rtynbirf.github.io",
-   "has_issues": true,
-   "git_commits": 397,
-   "git_last_commit_at": "2026-12-08T20:48:24Z",
-   "git_file_count": 2881,
    "git_error": null
   },
   {
@@ -3657,7 +3657,7 @@
   "forks_total": 1,
   "size_kb_total": 1722338,
   "size_gb_total": 1.64,
-  "open_issues_total": 328,
+  "open_issues_total": 327,
   "languages": {
    "Python": 68,
    "HTML": 9,
@@ -3706,10 +3706,10 @@
   "stale_30d": [],
   "fresh_7d": [
    "inv-automat",
+   "singulyar",
    ".github",
    "index",
    "rtynbirf.github.io",
-   "singulyar",
    "release-vault",
    "H-PE11-PHOENIX",
    "polymath-tools-atlas",
@@ -3798,7 +3798,7 @@
   ],
   "newest_push": [
    "inv-automat",
-   "2026-12-08T20:59:28Z"
+   "2026-12-08T21:00:17Z"
   ],
   "oldest_created": [
    "cell65-host",
@@ -4183,17 +4183,17 @@
   "events": {
    "count": 300,
    "types": {
-    "IssueCommentEvent": 49,
+    "PullRequestEvent": 10,
+    "IssueCommentEvent": 48,
     "PushEvent": 182,
-    "PullRequestEvent": 9,
     "DeleteEvent": 41,
     "CreateEvent": 18,
     "IssuesEvent": 1
    },
    "push_commits": 0,
    "window": [
-    "2026-12-08T20:49:27Z",
-    "2026-12-08T00:02:04Z"
+    "2026-12-08T20:59:39Z",
+    "2026-12-08T00:02:08Z"
    ]
   }
  },
@@ -4408,38 +4408,6 @@
   },
   {
    "id": 14,
-   "qty": "worlds",
-   "value": 2025,
-   "plus": false,
-   "ratio": null,
-   "scope": ".github",
-   "source_type": "raw:README",
-   "source_ref": "README .github",
-   "quote": "- `УСТАВ-ЭМЕРДЖЕНТНЫЙ.md` — эмерджентный слой: 8 сходящихся принципов П1–П8 + 7 уставов У-1–У-7 (синтез мировых практик 2025–2026).",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
-   "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
-  },
-  {
-   "id": 15,
-   "qty": "repositories",
-   "value": 63,
-   "plus": false,
-   "ratio": null,
-   "scope": "index",
-   "source_type": "raw:README",
-   "source_ref": "README index",
-   "quote": "Канон правил агентов: `.github/AGENTS.md` (наследуется всеми 63 репо).",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
-   "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
-  },
-  {
-   "id": 16,
    "qty": "songs",
    "value": 71,
    "plus": false,
@@ -4455,7 +4423,7 @@
    "method": "api"
   },
   {
-   "id": 17,
+   "id": 15,
    "qty": "languages",
    "value": 157,
    "plus": false,
@@ -4471,7 +4439,7 @@
    "method": "api"
   },
   {
-   "id": 18,
+   "id": 16,
    "qty": "worlds",
    "value": 6,
    "plus": false,
@@ -4487,7 +4455,7 @@
    "method": "api"
   },
   {
-   "id": 19,
+   "id": 17,
    "qty": "languages",
    "value": 197,
    "plus": false,
@@ -4503,7 +4471,7 @@
    "method": "api"
   },
   {
-   "id": 20,
+   "id": 18,
    "qty": "pages",
    "value": 15,
    "plus": false,
@@ -4519,7 +4487,7 @@
    "method": "api"
   },
   {
-   "id": 21,
+   "id": 19,
    "qty": "songs",
    "value": 64,
    "plus": false,
@@ -4535,7 +4503,7 @@
    "method": "api"
   },
   {
-   "id": 22,
+   "id": 20,
    "qty": "songs",
    "value": 61,
    "plus": false,
@@ -4551,7 +4519,7 @@
    "method": "api"
   },
   {
-   "id": 23,
+   "id": 21,
    "qty": "tests",
    "value": 16,
    "plus": false,
@@ -4567,7 +4535,7 @@
    "method": "api"
   },
   {
-   "id": 24,
+   "id": 22,
    "qty": "tests",
    "value": 55,
    "plus": false,
@@ -4583,7 +4551,7 @@
    "method": "api"
   },
   {
-   "id": 25,
+   "id": 23,
    "qty": "pages",
    "value": 29,
    "plus": false,
@@ -4599,7 +4567,7 @@
    "method": "api"
   },
   {
-   "id": 26,
+   "id": 24,
    "qty": "tests",
    "value": 19,
    "plus": false,
@@ -4615,7 +4583,7 @@
    "method": "api"
   },
   {
-   "id": 27,
+   "id": 25,
    "qty": "tests",
    "value": 58,
    "plus": false,
@@ -4631,7 +4599,7 @@
    "method": "api"
   },
   {
-   "id": 28,
+   "id": 26,
    "qty": "languages",
    "value": 17,
    "plus": false,
@@ -4647,7 +4615,7 @@
    "method": "api"
   },
   {
-   "id": 29,
+   "id": 27,
    "qty": "tests",
    "value": 18,
    "plus": false,
@@ -4663,7 +4631,7 @@
    "method": "api"
   },
   {
-   "id": 30,
+   "id": 28,
    "qty": "tests",
    "value": 21,
    "plus": false,
@@ -4679,7 +4647,7 @@
    "method": "api"
   },
   {
-   "id": 31,
+   "id": 29,
    "qty": "tools",
    "value": 54,
    "plus": false,
@@ -4695,7 +4663,7 @@
    "method": "api"
   },
   {
-   "id": 32,
+   "id": 30,
    "qty": "tests",
    "value": 54,
    "plus": false,
@@ -4711,7 +4679,7 @@
    "method": "api"
   },
   {
-   "id": 33,
+   "id": 31,
    "qty": "tests",
    "value": 15,
    "plus": false,
@@ -4727,7 +4695,7 @@
    "method": "api"
   },
   {
-   "id": 34,
+   "id": 32,
    "qty": "dependencies",
    "value": 33,
    "plus": false,
@@ -4743,7 +4711,7 @@
    "method": "api"
   },
   {
-   "id": 35,
+   "id": 33,
    "qty": "songs",
    "value": 62,
    "plus": false,
@@ -4759,7 +4727,7 @@
    "method": "api"
   },
   {
-   "id": 36,
+   "id": 34,
    "qty": "pages",
    "value": 26,
    "plus": false,
@@ -4775,7 +4743,7 @@
    "method": "api"
   },
   {
-   "id": 37,
+   "id": 35,
    "qty": "worlds",
    "value": 2026,
    "plus": false,
@@ -4791,7 +4759,7 @@
    "method": "api"
   },
   {
-   "id": 38,
+   "id": 36,
    "qty": "tests",
    "value": 111,
    "plus": false,
@@ -4807,7 +4775,7 @@
    "method": "api"
   },
   {
-   "id": 39,
+   "id": 37,
    "qty": "pages",
    "value": 16,
    "plus": false,
@@ -4823,7 +4791,7 @@
    "method": "api"
   },
   {
-   "id": 40,
+   "id": 38,
    "qty": "tests",
    "value": 23,
    "plus": false,
@@ -4839,7 +4807,7 @@
    "method": "api"
   },
   {
-   "id": 41,
+   "id": 39,
    "qty": "tests",
    "value": 128,
    "plus": false,
@@ -4855,7 +4823,7 @@
    "method": "api"
   },
   {
-   "id": 42,
+   "id": 40,
    "qty": "tests",
    "value": 49,
    "plus": false,
@@ -4871,7 +4839,7 @@
    "method": "api"
   },
   {
-   "id": 43,
+   "id": 41,
    "qty": "tests",
    "value": 31,
    "plus": false,
@@ -4887,7 +4855,7 @@
    "method": "api"
   },
   {
-   "id": 44,
+   "id": 42,
    "qty": "languages",
    "value": 158,
    "plus": false,
@@ -4900,6 +4868,38 @@
    "verdict": "UNVERIFIABLE",
    "delta": null,
    "note": "число относится к отдельному языковому подмножеству/этапу, а не к языкам всего корпуса",
+   "method": "api"
+  },
+  {
+   "id": 43,
+   "qty": "worlds",
+   "value": 2025,
+   "plus": false,
+   "ratio": null,
+   "scope": ".github",
+   "source_type": "raw:README",
+   "source_ref": "README .github",
+   "quote": "- `УСТАВ-ЭМЕРДЖЕНТНЫЙ.md` — эмерджентный слой: 8 сходящихся принципов П1–П8 + 7 уставов У-1–У-7 (синтез мировых практик 2025–2026).",
+   "fact": null,
+   "verdict": "UNVERIFIABLE",
+   "delta": null,
+   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
+   "method": "api"
+  },
+  {
+   "id": 44,
+   "qty": "repositories",
+   "value": 63,
+   "plus": false,
+   "ratio": null,
+   "scope": "index",
+   "source_type": "raw:README",
+   "source_ref": "README index",
+   "quote": "Канон правил агентов: `.github/AGENTS.md` (наследуется всеми 63 репо).",
+   "fact": null,
+   "verdict": "UNVERIFIABLE",
+   "delta": null,
+   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
    "method": "api"
   },
   {
@@ -8580,10 +8580,10 @@
   }
  ],
  "fsm": {
-  "run_id": "R20261208T205926Z",
+  "run_id": "R20261208T210025Z",
   "summary": {
-   "run_id": "R20261208T205926Z",
-   "ts": "2026-12-08T21:00:13Z",
+   "run_id": "R20261208T210025Z",
+   "ts": "2026-12-08T21:00:59Z",
    "repos": 91,
    "commits_sum_clones": 21514,
    "commits_author_search": 10641,
