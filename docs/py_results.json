@@ -1,0 +1,391 @@
+[
+ {
+  "repo": "factum",
+  "claim_ids": [
+   45
+  ],
+  "claim_text": "python3 run_tests.py — 15 тестов модели",
+  "command": "python3 run_tests.py",
+  "cwd": "/tmp/verify/py/factum",
+  "observed": "15 passed",
+  "verdict": "PASS",
+  "evidence": "tail: 'PASS test_ski_forms_are_projections' ... '15 passed', exit 0"
+ },
+ {
+  "repo": "nemoy-svidetel",
+  "claim_ids": [
+   48
+  ],
+  "claim_text": "pytest -q tests/ — 29 тестов (19 colleague + 10 merge)",
+  "command": "python3 -m pytest -q tests/",
+  "cwd": "/tmp/verify/py/nemoy-svidetel",
+  "observed": "42 passed",
+  "verdict": "FAIL",
+  "evidence": "'42 passed in 0.20s'; 42 tests collected (test_branch_reconciliation.py + test_metamorphic.py) vs claim 29"
+ },
+ {
+  "repo": "runtime-protocol",
+  "claim_ids": [
+   46,
+   47
+  ],
+  "claim_text": "make verify — 17 живых приёмок (unittest: 7 ядра + 10 контура)",
+  "command": "make verify",
+  "cwd": "/tmp/verify/py/runtime-protocol",
+  "observed": "Ran 91 tests, OK",
+  "verdict": "FAIL",
+  "evidence": "Makefile verify = python3 -m unittest discover -v; output 'Ran 91 tests in 2.250s OK' vs claim 17"
+ },
+ {
+  "repo": "runtime-protocol",
+  "claim_ids": [
+   310
+  ],
+  "claim_text": "Python 3.10+ stdlib only",
+  "command": "import scan of *.py + make verify on py3.12",
+  "cwd": "/tmp/verify/py/runtime-protocol",
+  "observed": "ALL STDLIB / LOCAL",
+  "verdict": "PASS",
+  "evidence": "All imports stdlib (os/sys/json/unittest/dataclasses/enum/typing/tempfile/datetime/copy/random); make verify green on Python 3.12.16"
+ },
+ {
+  "repo": "lex-naturae",
+  "claim_ids": [
+   119
+  ],
+  "claim_text": "68 тестов автора + 19/20 атак",
+  "command": "python3 -m pytest test_lex_naturae.py -q",
+  "cwd": "/tmp/verify/py/lex-naturae",
+  "observed": "71 passed",
+  "verdict": "FAIL",
+  "evidence": "'71 passed in 0.34s' (71 collected). Matches CI evidence '71 passed'; README count 68 (v0.6, line 106) + 19/20 audit attacks (line 115) != 71"
+ },
+ {
+  "repo": "relomat",
+  "claim_ids": [
+   106
+  ],
+  "claim_text": "unittest 11/11",
+  "command": "python3 -m unittest discover -v",
+  "cwd": "/tmp/verify/py/relomat",
+  "observed": "Ran 11 tests, OK",
+  "verdict": "PASS",
+  "evidence": "'Ran 11 tests in 0.002s OK'"
+ },
+ {
+  "repo": "relomat",
+  "claim_ids": [
+   107
+  ],
+  "claim_text": "пары 43/43, эмерджентные 11/11",
+  "command": "python3 run_all.py",
+  "cwd": "/tmp/verify/py/relomat",
+  "observed": "пары 43/43, эмерджентные 11/11",
+  "verdict": "PASS",
+  "evidence": "'РЕЛОМАТ: пар 43, согласий 43, доля 100%'; 'РЕЛОМАТ на эмерджентных: 11/11'; 'МЕХАНИЗМ: все проверки сошлись', exit 0; data/pairs.json=43, emergent=11"
+ },
+ {
+  "repo": "lex-domus",
+  "claim_ids": [
+   111
+  ],
+  "claim_text": "валидатор claim→evidence v0.7, 71 тест (CI: python3 tests/test_smoke.py)",
+  "command": "python3 tests/test_smoke.py",
+  "cwd": "/tmp/verify/py/lex-domus",
+  "observed": "Ran 3 tests, OK",
+  "verdict": "FAIL",
+  "evidence": "Smoke guard = 3 unittest checks (LICENSE/SECURITY/non-empty). tests/ has only test_smoke.py; no 71-test suite in repo"
+ },
+ {
+  "repo": "uace-pml",
+  "claim_ids": [
+   71
+  ],
+  "claim_text": "python3 scripts/verify_v291.py — 21/21 PASS",
+  "command": "python3 scripts/verify_v291.py",
+  "cwd": "/tmp/verify/py/uace-pml",
+  "observed": "exit 1, ENOENT",
+  "verdict": "FAIL",
+  "evidence": "node ENOENT: '/home/z/my-project/download/uace-pml-v29.0.1-evidence.user.js' — hardcoded author-machine paths in script"
+ },
+ {
+  "repo": "uace-pml",
+  "claim_ids": [
+   72
+  ],
+  "claim_text": "python3 scripts/test_negative.py — негативный тест 8/8",
+  "command": "python3 scripts/test_negative.py",
+  "cwd": "/tmp/verify/py/uace-pml",
+  "observed": "8 passed, 0 failed (of 8)",
+  "verdict": "PASS",
+  "evidence": "'# Result: 8 passed, 0 failed (of 8)'; '# NEGATIVE GATE GREEN'; exit 0"
+ },
+ {
+  "repo": "polymath-os",
+  "claim_ids": [
+   82
+  ],
+  "claim_text": "clone + make verify → 33/33 PASS",
+  "command": "make verify",
+  "cwd": "/tmp/verify/py/polymath-os",
+  "observed": "33 passed, 0 failed (of 33 claims)",
+  "verdict": "PASS",
+  "evidence": "'Result: 33 passed, 0 failed (of 33 claims)  All claims verified. Repo is reproducible.', exit 0"
+ },
+ {
+  "repo": "polymath-os",
+  "claim_ids": [
+   75
+  ],
+  "claim_text": "SINGULYAR EIR passes all 295 tests",
+  "command": "python3 -m pytest tests/ -q (in runtime/); python3 scripts/check.py",
+  "cwd": "/tmp/verify/py/polymath-os/runtime",
+  "observed": "291 passed, 4 skipped (295 collected)",
+  "verdict": "PASS",
+  "evidence": "'291 passed, 4 skipped in 14.85s' — 295 collected, 0 failed; runtime check.py 'ALL CHECKS PASSED'; make verify check 01 green"
+ },
+ {
+  "repo": "polymath-os",
+  "claim_ids": [
+   76
+  ],
+  "claim_text": "ARCHIVARIUS selftest 84/84",
+  "command": "python3 runtime/archivarius/selftest.py",
+  "cwd": "/tmp/verify/py/polymath-os",
+  "observed": "84/84 PASS, 0 FAIL",
+  "verdict": "PASS",
+  "evidence": "'ИТОГ: 84/84 PASS, 0 FAIL'; 'ARCHIVARIUS SELFTEST: PASS 84/84', exit 0"
+ },
+ {
+  "repo": "polymath-os",
+  "claim_ids": [
+   77
+  ],
+  "claim_text": "Polymath-agent v3.8.0 selftest 130/130",
+  "command": "python3 tooling/agents/polymath-agent/selftest.py",
+  "cwd": "/tmp/verify/py/polymath-os",
+  "observed": "130/130 зелёных",
+  "verdict": "PASS",
+  "evidence": "'Итого: 130/130 зелёных'; 'POLYMATH-AGENT SELFTEST: PASS 130/130', exit 0"
+ },
+ {
+  "repo": "polymath-os",
+  "claim_ids": [
+   78
+  ],
+  "claim_text": "HOLOS agent selftest 60/60",
+  "command": "python3 tooling/agents/holos-agent/selftest.py",
+  "cwd": "/tmp/verify/py/polymath-os",
+  "observed": "60/60 PASS, 0 FAIL",
+  "verdict": "PASS",
+  "evidence": "'ИТОГ SELFTEST: 60/60 PASS, 0 FAIL', exit 0"
+ },
+ {
+  "repo": "polymath-os",
+  "claim_ids": [
+   79
+  ],
+  "claim_text": "POLIMAT_PIPELINE selftest 13/13",
+  "command": "python3 tooling/pipeline/selftest.py",
+  "cwd": "/tmp/verify/py/polymath-os",
+  "observed": "13/13 PASS",
+  "verdict": "PASS",
+  "evidence": "'T13 PASS api_req: 204/пустое тело → {}'; 'Result: 13/13 PASS', exit 0"
+ },
+ {
+  "repo": "polymath-os",
+  "claim_ids": [
+   80
+  ],
+  "claim_text": "POLIMAT-ARCHIVARIUS selftest 30/30",
+  "command": "python3 tooling/agents/polimat-archivarius/selftest.py",
+  "cwd": "/tmp/verify/py/polymath-os",
+  "observed": "30/30 PASS, 0 FAIL",
+  "verdict": "PASS",
+  "evidence": "'ИТОГ SELFTEST: 30/30 PASS, 0 FAIL'; 'POLIMAT-ARCHIVARIUS SELFTEST: 30/30 PASS', exit 0"
+ },
+ {
+  "repo": "polymath-os",
+  "claim_ids": [
+   81
+  ],
+  "claim_text": "Polymath-agent v3.10.0 selftest 135/135",
+  "command": "python3 tooling/agents/polymath-agent-v3100/selftest.py",
+  "cwd": "/tmp/verify/py/polymath-os",
+  "observed": "135/135 зелёных",
+  "verdict": "PASS",
+  "evidence": "'Итого: 135/135 зелёных'; 'POLYMATH-AGENT v3.10.0 SELFTEST: PASS 135/135', exit 0; v3.10.1 sibling also 135/135"
+ },
+ {
+  "repo": "genesis-v05",
+  "claim_ids": [
+   214
+  ],
+  "claim_text": "python3 test_v05.py — 31 тест",
+  "command": "python3 test_v05.py",
+  "cwd": "/tmp/verify/py/genesis-v05",
+  "observed": "Ran 31 tests, OK",
+  "verdict": "PASS",
+  "evidence": "unittest 'Ran 31 tests in 0.032s OK', exit 0"
+ },
+ {
+  "repo": "genesis-v05",
+  "claim_ids": [
+   215,
+   216
+  ],
+  "claim_text": "data/genesis-v04.json — реальные находки флота: 85 репо, 13960 коммитов",
+  "command": "jq '.base_summary.limits.repos_scanned, .history.repos, .history.total_commits' data/genesis-v04.json",
+  "cwd": "/tmp/verify/py/genesis-v05",
+  "observed": "repos_scanned=85, history.repos=85, total_commits=13960",
+  "verdict": "PASS",
+  "evidence": "jq: base_summary.limits.repos_scanned=85; history.repos=85; history.total_commits=13960 — both numbers present in the file"
+ },
+ {
+  "repo": "genesis-v05",
+  "claim_ids": [
+   217
+  ],
+  "claim_text": "свидетель 3285 PASS / 0 FAIL",
+  "command": "jq '.base_summary.witness' data/genesis-v04.json; python3 witness_v05.py",
+  "cwd": "/tmp/verify/py/genesis-v05",
+  "observed": "witness PASS=3285 FAIL=0; witness_v05: honest CONFIRMED, fake REFUTED",
+  "verdict": "PASS",
+  "evidence": "jq: base_summary.witness {\"PASS\":3285,\"FAIL\":0}; witness_v05.py exit 0 with verdicts honest=CONFIRMED, fake=REFUTED"
+ },
+ {
+  "repo": "edinyy-svod",
+  "claim_ids": [
+   153
+  ],
+  "claim_text": "независимый прогон из чистого клона — 60/60 PASS",
+  "command": "python3 -m singulyar_host.run_all",
+  "cwd": "/tmp/verify/py/edinyy-svod/singulyar_host",
+  "observed": "ИТОГО: 60/60 PASS",
+  "verdict": "PASS",
+  "evidence": "'ИТОГО: 60/60 PASS; общий вердикт: ЯДРО ДЕРЖИТСЯ' (Х-007–Х-066 all PASS), exit 0"
+ },
+ {
+  "repo": "edinyy-svod",
+  "claim_ids": [
+   154
+  ],
+  "claim_text": "pytest 40/40; ДМ-автомат 67/67; закон dm/automaton_delta.json байт-тожественен",
+  "command": "python3 -m pytest tests/ -q; python3 -m pytest tests/ -q (disciplina); sha256sum",
+  "cwd": "/tmp/verify/py/edinyy-svod/singulyar_host",
+  "observed": "40 passed; ДМ: 67 passed; sha256 b7887dc0... identical",
+  "verdict": "PASS",
+  "evidence": "pytest singulyar_host/tests: 40 passed; ДМ-автомат (disciplina-myshleniya tests/): 67 passed + verify.py ok; dm/automaton_delta.json sha256 == disciplina copy"
+ },
+ {
+  "repo": "polymath-multiagent",
+  "claim_ids": [
+   189
+  ],
+  "claim_text": "pytest -q — 90 тестов (контракт навыков, параллельность, синтез, MCP, SSE)",
+  "command": "python3 -m pytest -q",
+  "cwd": "/tmp/verify/py/polymath-multiagent",
+  "observed": "198 passed",
+  "verdict": "FAIL",
+  "evidence": "'198 passed in 25.17s', exit 0 — suite green but 198 != 90 claimed"
+ },
+ {
+  "repo": "polimat-task174",
+  "claim_ids": [
+   69
+  ],
+  "claim_text": "selftest 135/135",
+  "command": "python3 external/super_z_core_v3101/polymath_agent_v3.10.0.py --selftest",
+  "cwd": "/tmp/verify/py/polimat-task174",
+  "observed": "135/135 зелёных",
+  "verdict": "PASS",
+  "evidence": "'Итого: 135/135 зелёных'; T140 meta-gate + T141 positive control PASS; exit 0"
+ },
+ {
+  "repo": "polimat-task174",
+  "claim_ids": [
+   69
+  ],
+  "claim_text": "лестница 16 веток ZERO-FLIP",
+  "command": "bash external/super_z_core_v3101/build/run_ladder_v3101.sh",
+  "cwd": "/tmp/verify/py/polimat-task174",
+  "observed": "переключений 16 (все ветки FLIP, exit=2)",
+  "verdict": "FAIL",
+  "evidence": "'=== лестница 16 веток: переключений 16 ===' — branch inputs hardcoded to /home/z/my-project/... absent in clone; ZERO-FLIP not reproduced"
+ },
+ {
+  "repo": "polimat-task174",
+  "claim_ids": [
+   69
+  ],
+  "claim_text": "батареи 6/6 REPRODUCED=0",
+  "command": "ls external/super_z_core_v3101/release/artifacts (battery_*.txt); build/package_v3101.py",
+  "cwd": "/tmp/verify/py/polimat-task174",
+  "observed": "no runnable entry; artifacts copied from /home/z/my-project/scripts/v3101_ws/",
+  "verdict": "ENV_BLOCKED",
+  "evidence": "Only static proof_*_harness__v3101.txt artifacts committed; battery generator path hardcoded '/home/z/my-project/scripts/v3101_ws/' — not reproducible from clone"
+ },
+ {
+  "repo": "nous",
+  "claim_ids": [
+   87
+  ],
+  "claim_text": "confession_test.py — живой прогон 7 фаз",
+  "command": "python3 src/runtime/harness/confession_test.py",
+  "cwd": "/tmp/verify/py/nous",
+  "observed": "7 phases PASS, OVERALL: ALL PASS",
+  "verdict": "PASS",
+  "evidence": "[PASS] A honest / B simulant / C partial-fail / D scope-escape / G budget-stop / F reset / E journal-tamper; 'OVERALL: ALL PASS'; 18 receipts, chain intact"
+ },
+ {
+  "repo": "voice-atlas-llm",
+  "claim_ids": [
+   164
+  ],
+  "claim_text": "Voice Fidelity Engine 0.5.0 — 41/41 тестов воспроизведены независимо",
+  "command": "python3 -m pytest -q (root); python3 scripts/test_split_smoke.py",
+  "cwd": "/tmp/verify/py/voice-atlas-llm",
+  "observed": "30 passed; split smoke ModuleNotFoundError",
+  "verdict": "FAIL",
+  "evidence": "'30 passed in 2.68s' (tests/ = 30 tests); scripts/test_split_smoke.py fails: hardcoded REPO '/home/z/my-project/voice-atlas-llm' -> ModuleNotFoundError 'data'; 41 not reproducible"
+ },
+ {
+  "repo": "invariant-manifest",
+  "claim_ids": [
+   95
+  ],
+  "claim_text": "Слепой клон-суд ... Механика: 8/8 PASS",
+  "command": "python3 test_mutations.py",
+  "cwd": "/tmp/verify/py/invariant-manifest",
+  "observed": "Ran 8 tests, OK",
+  "verdict": "PASS",
+  "evidence": "'Ran 8 tests in 0.005s OK', exit 0; README: 'python3 test_mutations.py # 8/8 PASS, exit 0'"
+ },
+ {
+  "repo": "disciplina-myshleniya",
+  "claim_ids": [
+   210,
+   211,
+   212
+  ],
+  "claim_text": "10×12 = 120 клеток (10 переходов, 40 именованных запретов, 70 наблюдений, дыр 0)",
+  "command": "jq '.report' data/automaton_delta.json; python3 -m pytest tests/ -q; python3 verify.py",
+  "cwd": "/tmp/verify/py/disciplina-myshleniya",
+  "observed": "cells=120, transitions=10, named_prohibitions=40, observation_cells=70, holes=0",
+  "verdict": "PASS",
+  "evidence": "report: {alphabet:12, states:10, cells:120, transitions:10, named_prohibitions:40, observation_cells:70, holes:0, reachable:10, dead:[]}; tests: 67 passed; verify.py ok:true"
+ },
+ {
+  "repo": "global-practice-atlas",
+  "claim_ids": [
+   108,
+   109
+  ],
+  "claim_text": "автомат relomat: unittest 11/11, верификация строк атласа 43/43 (CI witness)",
+  "command": "python3 qa_atlas.py; CI run 48154177709",
+  "cwd": "/tmp/verify/py/global-practice-atlas",
+  "observed": "QA: все проверки сошлись; РЕЛОМАТ 43/43, эмерджентные 11/11, CI перепрогон 43/43",
+  "verdict": "CI_PASSED_EVIDENCE",
+  "evidence": "README L73-74 claims found (unittest 11/11, строки атласа 43/43); qa_atlas.py all OK incl. 'РЕЛОМАТ перепрогнан в CI независимо'; CI: actions/runs/48154177709"
+ }
+]

@@ -1,23 +1,25 @@
 {
   "schema": "inv-automat.claims-triage.v1",
   "generated_from": {
-    "run_id": "R20261208T201117Z",
-    "run_finished": "2026-12-08T20:11:43Z",
-    "inventory_sha": "75ad231d66eeea1be6d1a10768236d38cf503f5d"
+    "run_id": "R20261208T204907Z",
+    "run_finished": "2026-12-08T20:49:36Z",
+    "inventory_blob_sha": "6b6e08e9938736b6222b773eba2fdc20f1a50a35",
+    "source_commit": "50bc00a7b4a84e164955b4017edf1a57b2ea0da9"
   },
   "summary": {
-    "total_claims": 220,
-    "unverifiable": 205,
+    "total_claims": 217,
+    "unverifiable": 202,
+    "triaged": 202,
     "by_triage": {
-      "INTERNAL_RUNTIME_EVIDENCE": 147,
-      "STALE_EVIDENCE": 6,
+      "INTERNAL_RUNTIME_EVIDENCE": 143,
+      "STALE_EVIDENCE": 9,
       "NO_DEEP_HANDLER": 28,
-      "UNCLASSIFIED": 2,
+      "UNCLASSIFIED": 1,
       "CI_REQUIRED": 11,
-      "SEMANTIC_SCOPE": 11
+      "SEMANTIC_SCOPE": 10
     }
   },
-  "rule": "UNVERIFIABLE is not PASS. Triage categories prioritize evidence acquisition; they do not alter verdicts.",
+  "rule": "UNVERIFIABLE is not PASS. Triage categories prioritize evidence acquisition; they do not alter verdicts. This file is synchronized to the latest inventory; removed claims are not carried forward.",
   "claims": [
     {
       "id": 8,
@@ -101,7 +103,11 @@
       "source_ref": "README revo",
       "quote": "- ✅ v2 автономия: compose → render → критик → рефайн → autolog; selftest **24/24** (ядро + сервер + проекты + M5 + M6);",
       "reason": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-      "triage": "INTERNAL_RUNTIME_EVIDENCE"
+      "triage": "INTERNAL_RUNTIME_EVIDENCE",
+      "evidence_status": "PRIMARY_EVIDENCE_CAPTURED",
+      "evidence_ref": "https://github.com/rtynbirf/revo/actions/runs/48138360536",
+      "tested_sha": "f793444d998daa5a0c69cd51966d1338ef346249",
+      "evidence_note": "Log explicitly enumerates PASS 1..24 and selftest 24/24. Verdict remains UNVERIFIABLE pending next inventory run."
     },
     {
       "id": 18,
@@ -149,7 +155,11 @@
       "source_ref": "README factum",
       "quote": "python3 run_tests.py                  # 15 тестов модели",
       "reason": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-      "triage": "INTERNAL_RUNTIME_EVIDENCE"
+      "triage": "INTERNAL_RUNTIME_EVIDENCE",
+      "evidence_status": "EXACT_COMMAND_REPRODUCED",
+      "evidence_ref": "https://github.com/rtynbirf/factum/actions/runs/48166501419",
+      "evidence_note": "Exact README command and count reproduced. Proves 15 model tests on this audit SHA.",
+      "tested_sha": "e2aa7b2a6bfc1961b8a1104b7bf04fbe695e92bd"
     },
     {
       "id": 22,
@@ -221,7 +231,11 @@
       "source_ref": "README lex-naturae",
       "quote": "Независимый аудит v0.6→v0.7 выполнен Z.ai (не автором v0.6). 20 атак, не входящих в 68 тестов автора. 19 отбиты v0.6; 1 gap (BOM) исправлен в v0.7. Отчёт: [`AUD",
       "reason": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-      "triage": "INTERNAL_RUNTIME_EVIDENCE"
+      "triage": "INTERNAL_RUNTIME_EVIDENCE",
+      "evidence_status": "PRIMARY_EVIDENCE_CAPTURED_MISMATCH_REMAINS",
+      "evidence_ref": "https://github.com/rtynbirf/lex-naturae/actions/runs/47949019504",
+      "tested_sha": "bbb4c81aaf585fc111e1dbe449cfc28ecaf08d68",
+      "evidence_note": "Runtime evidence proves 71 tests in the executed file on this SHA. README says 68 author tests; count mismatch and suite provenance are unresolved. Do not mark PASS."
     },
     {
       "id": 28,
@@ -269,7 +283,11 @@
       "source_ref": "README runtime-protocol",
       "quote": "make verify    # 17 живых приёмок (unittest: 7 ядра + 10 контура)",
       "reason": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-      "triage": "INTERNAL_RUNTIME_EVIDENCE"
+      "triage": "INTERNAL_RUNTIME_EVIDENCE",
+      "evidence_status": "EXACT_17_ACCEPTANCE_SCOPE_REPRODUCED",
+      "evidence_ref": "https://github.com/rtynbirf/runtime-protocol/actions/runs/48167525146",
+      "tested_sha": "85596150ce43114cedc597fed519335d8f317d9b",
+      "evidence_note": "Dedicated selector ran exactly 17 tests: 7 core + 10 contour. make verify remains broader at 91 total."
     },
     {
       "id": 32,
@@ -293,7 +311,11 @@
       "source_ref": "README nemoy-svidetel",
       "quote": "python3 -m pytest -q tests/             # 29 тестов (19 colleague + 10 merge)",
       "reason": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-      "triage": "INTERNAL_RUNTIME_EVIDENCE"
+      "triage": "INTERNAL_RUNTIME_EVIDENCE",
+      "evidence_status": "COUNT_RECONCILED_29_PLUS_13",
+      "evidence_ref": "https://github.com/rtynbirf/nemoy-svidetel/actions/runs/48167442386",
+      "evidence_note": "42 collected = 29 DGF-NCG/merge tests + 13 metamorphic tests; README corrected on audit branch.",
+      "tested_sha": "1536fe9326616012a24b9b916e6deb52297ce3a0"
     },
     {
       "id": 34,
@@ -464,28 +486,14 @@
       "triage": "NO_DEEP_HANDLER"
     },
     {
-      "id": 48,
-      "quantity": "repositories",
-      "value": 1,
-      "ratio": null,
-      "scope": "kb",
-      "source_type": "raw:README",
-      "source_ref": "README kb",
-      "quote": "> 1 смысл = 1 репо: это хранилище ЗНАНИЙ (тексты, досье, гайды), не кода и не адресов",
-      "reason": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-      "triage": "INTERNAL_RUNTIME_EVIDENCE"
-    },
-    {
-      "id": 49,
-      "quantity": "repositories",
-      "value": 91,
-      "ratio": null,
-      "scope": "karta",
-      "source_type": "raw:README",
-      "source_ref": "README karta",
-      "quote": "| репо всего | **91** |",
-      "reason": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-      "triage": "INTERNAL_RUNTIME_EVIDENCE"
+      "id": 50,
+      "scope": "polymath-tools-atlas",
+      "quantity": "tools",
+      "claim": "- Дополнения ПОЛИМАТа (знания модели + веб-данные 2025-2026): 120 инструментов (список SUPPLEMENTS в scripts/02_add_supplements.py)",
+      "triage": "STALE_EVIDENCE",
+      "status": "OPEN",
+      "reason": "Newly present in latest inventory; category is heuristic routing only, verdict remains UNVERIFIABLE.",
+      "evidence_required": "Primary source plus reproducible run on the relevant commit SHA"
     },
     {
       "id": 51,
@@ -498,6 +506,16 @@
       "quote": "| коммитов в живых репо | 21172 |",
       "reason": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
       "triage": "INTERNAL_RUNTIME_EVIDENCE"
+    },
+    {
+      "id": 52,
+      "scope": "agryp",
+      "quantity": "tools",
+      "claim": "санитайзеры ASan+UBSan; каталог инструментов 2444 позиции × 34 категории;",
+      "triage": "STALE_EVIDENCE",
+      "status": "OPEN",
+      "reason": "Newly present in latest inventory; category is heuristic routing only, verdict remains UNVERIFIABLE.",
+      "evidence_required": "Primary source plus reproducible run on the relevant commit SHA"
     },
     {
       "id": 53,
@@ -606,6 +624,16 @@
       "quote": "| репо всего | 88 | 91 | **RASSINHRON** | расхождение +3; перепись организма 2026-12-01 (такт «ФОНД 71 ЕДИНЫЙ»: API /user/repos, 88 тел) — замена аудита 16.11 (",
       "reason": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
       "triage": "INTERNAL_RUNTIME_EVIDENCE"
+    },
+    {
+      "id": 62,
+      "scope": "uace-pml",
+      "quantity": "tests",
+      "claim": "| **v29.0.1-evidence** (HOTFIX H1–H13) | `download/uace-pml-v29.0.1-evidence.user.js` | `8e267bf454c08cdaabf183aa24d0d7ad` | node --check PASS · core 195/195 · ",
+      "triage": "INTERNAL_RUNTIME_EVIDENCE",
+      "status": "OPEN",
+      "reason": "Newly present in latest inventory; category is heuristic routing only, verdict remains UNVERIFIABLE.",
+      "evidence_required": "Primary source plus reproducible run on the relevant commit SHA"
     },
     {
       "id": 63,
@@ -1424,18 +1452,6 @@
       "triage": "INTERNAL_RUNTIME_EVIDENCE"
     },
     {
-      "id": 131,
-      "quantity": "dependencies",
-      "value": 5,
-      "ratio": null,
-      "scope": "karaoke-dream",
-      "source_type": "raw:README",
-      "source_ref": "README karaoke-dream",
-      "quote": "| [`docs/04-roadmap.md`](docs/04-roadmap.md) | фазы 0–5, зависимости, KPI |",
-      "reason": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-      "triage": "INTERNAL_RUNTIME_EVIDENCE"
-    },
-    {
       "id": 132,
       "quantity": "songs",
       "value": 63,
@@ -1446,18 +1462,6 @@
       "quote": "ruvson-catalog.js     # каталог RUVSON целиком: 63 трека с текстами (генерируется из ruvson-lyrics)",
       "reason": "в этом репо нет deep-источника; глубокий счёт сделан для: singulyar: songs=61, singulyar: languages=12, polymath-tools-atlas: tools=665",
       "triage": "NO_DEEP_HANDLER"
-    },
-    {
-      "id": 133,
-      "quantity": "tests",
-      "value": 21,
-      "ratio": null,
-      "scope": "karaoke-dream",
-      "source_type": "raw:README",
-      "source_ref": "README karaoke-dream",
-      "quote": "tests/                # node:test — 21 тест чистой логики",
-      "reason": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-      "triage": "INTERNAL_RUNTIME_EVIDENCE"
     },
     {
       "id": 134,
@@ -1566,18 +1570,6 @@
       "quote": "| Языки флагмана | **197** (цель 200) | versions.json → `счётчики.языков` (157 реальных srt+txt — `ДАННЫЕ/флагман_157_языков/` + 40 конвейера группа1/группа2 = ",
       "reason": "число относится к отдельному языковому подмножеству/этапу, а не к языкам всего корпуса",
       "triage": "SEMANTIC_SCOPE"
-    },
-    {
-      "id": 143,
-      "quantity": "pages",
-      "value": 15,
-      "ratio": null,
-      "scope": "singulyar",
-      "source_type": "raw:README",
-      "source_ref": "README singulyar",
-      "quote": "СИНГУЛЯР_27_ФУНДАМЕНТ.html        ·27 «ФУНДАМЕНТ» — визуальный канон v3.0 «Ambient OS»: 15 страниц",
-      "reason": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-      "triage": "INTERNAL_RUNTIME_EVIDENCE"
     },
     {
       "id": 144,
@@ -2216,6 +2208,26 @@
       "triage": "SEMANTIC_SCOPE"
     },
     {
+      "id": 197,
+      "scope": "linguistic-code",
+      "quantity": "languages",
+      "claim": "6 языковых эпох — каждая своим словарем, без анахронизмов.",
+      "triage": "STALE_EVIDENCE",
+      "status": "OPEN",
+      "reason": "Newly present in latest inventory; category is heuristic routing only, verdict remains UNVERIFIABLE.",
+      "evidence_required": "Primary source plus reproducible run on the relevant commit SHA"
+    },
+    {
+      "id": 198,
+      "scope": "svobodny-dom",
+      "quantity": "tests_ratio",
+      "claim": "- юнит-свидетель логики: **46/46 PASS** (Node 24, `node tools/tests.mjs`), вкл. ограду лимитов и id-диапазонов;",
+      "triage": "INTERNAL_RUNTIME_EVIDENCE",
+      "status": "OPEN",
+      "reason": "Newly present in latest inventory; category is heuristic routing only, verdict remains UNVERIFIABLE.",
+      "evidence_required": "Primary source plus reproducible run on the relevant commit SHA"
+    },
+    {
       "id": 199,
       "quantity": "tools",
       "value": 107,
@@ -2442,42 +2454,9 @@
       "quote": "SWARM-SYNC 20 XI 2026 · дубль два (режим анти-галлюцинации): **80 клеток ·",
       "reason": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
       "triage": "INTERNAL_RUNTIME_EVIDENCE"
-    },
-    {
-      "id": 218,
-      "quantity": "commits",
-      "value": 9493,
-      "ratio": null,
-      "scope": "nous",
-      "source_type": "raw:README",
-      "source_ref": "README nous",
-      "quote": "9493 коммита · 3 подписчика · ρ̇ > 0** (снимок суточной сверки; проверка —",
-      "reason": "число относится к вложенному/историческому снимку, а не к истории коммитов этого репозитория",
-      "triage": "SEMANTIC_SCOPE"
-    },
-    {
-      "id": 219,
-      "quantity": "followers",
-      "value": 3,
-      "ratio": null,
-      "scope": "nous",
-      "source_type": "raw:README",
-      "source_ref": "README nous",
-      "quote": "9493 коммита · 3 подписчика · ρ̇ > 0** (снимок суточной сверки; проверка —",
-      "reason": "репозиторные подписчики/подписки нельзя сравнивать со счётчиком аккаунта",
-      "triage": "UNCLASSIFIED"
-    },
-    {
-      "id": 220,
-      "quantity": "worlds",
-      "value": 11,
-      "ratio": null,
-      "scope": "nous",
-      "source_type": "raw:README",
-      "source_ref": "README nous",
-      "quote": "мир — **УСТОЯЛО 11 · ПОПРАВЛЕНО 2 · СНИМОК 2**; дом — **две гипотезы",
-      "reason": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-      "triage": "INTERNAL_RUNTIME_EVIDENCE"
     }
-  ]
+  ],
+  "synchronization": {
+    "note": "Only current UNVERIFIABLE claims are listed. PASS/FAIL claims are excluded. Categories route evidence collection only and never alter verdicts."
+  }
 }

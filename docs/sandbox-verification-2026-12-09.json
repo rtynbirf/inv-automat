@@ -1,0 +1,777 @@
+{
+ "sweep": "2026-12-09T22:45Z",
+ "environment": {
+  "node": "v24.23.0",
+  "python3": true,
+  "cargo": "absent in sandbox"
+ },
+ "results": {
+  "node_attempts": [
+   {
+    "repo": "svobodny-dom",
+    "claim_ids": [
+     199
+    ],
+    "claim_text": "юнит-свидетель логики 46/46 PASS (Node 24, node tools/tests.mjs)",
+    "command": "node tools/tests.mjs",
+    "cwd": "/tmp/verify/node/svobodny-dom",
+    "observed": "PASS 46 · FAIL 0",
+    "verdict": "PASS",
+    "evidence": "ИТОГ: PASS 46 · FAIL 0; 8 секций (лимиты, id-диапазоны, многоликость, DNR-приоритеты, экспорты, домен, источники); node v24.23.0"
+   },
+   {
+    "repo": "svobodny-dom",
+    "claim_ids": [
+     200
+    ],
+    "claim_text": "биекция data/domains.json <-> rules/*.json: 108 == 108",
+    "command": "node -e: count JSON entries of data/domains.json vs sum of entries in rules/{ads,trackers,widgets,cname}.json + per-tier match",
+    "cwd": "/tmp/verify/node/svobodny-dom",
+    "observed": "domains.json=108; rules entries: ads=30, trackers=48, widgets=14, cname=16; total=108; per-tier counts identical on both sides",
+    "verdict": "PASS",
+    "evidence": "108 == 108, биекция по tier сходится (ads 30/30, trackers 48/48, widgets 14/14, cname 16/16)"
+   },
+   {
+    "repo": "svobodny-dom",
+    "claim_ids": [
+     201
+    ],
+    "claim_text": "node tools/probe_sources.mjs 4/4 PASS",
+    "command": "node tools/probe_sources.mjs",
+    "cwd": "/tmp/verify/node/svobodny-dom",
+    "observed": "ЖИВОЙ ПРОБОЙ ИСТОЧНИКОВ: PASS 4 · FAIL 0",
+    "verdict": "PASS",
+    "evidence": "StevenBlack 80608 доменов, Peter Lowe 3579, anudeepND 42358, AdAway 6540 — все 4 источника живые, лицензии названы"
+   },
+   {
+    "repo": "karaoke-dream",
+    "claim_ids": [
+     187
+    ],
+    "claim_text": "tests/ node:test — 21 тест чистой логики",
+    "command": "npm test (= node --test)",
+    "cwd": "/tmp/verify/node/karaoke-dream",
+    "observed": "27 tests, 27 pass, 0 fail",
+    "verdict": "FAIL",
+    "evidence": "npm test exit 0, все зелёные, но количество 27 != 21 из README (suite вырос: corridor, corridor-profile, demo, judge, lrc)"
+   },
+   {
+    "repo": "karaoke-dream",
+    "claim_ids": [
+     188
+    ],
+    "claim_text": "npm test — unit-тесты чистой логики (Node >= 18, без зависимостей)",
+    "command": "npm test",
+    "cwd": "/tmp/verify/node/karaoke-dream",
+    "observed": "exit 0; pass 27 / fail 0 / duration 253ms",
+    "verdict": "PASS",
+    "evidence": "zero-dep запуск подтверждён на Node 24.23.0 без npm install"
+   },
+   {
+    "repo": "karaoke-dream",
+    "claim_ids": [
+     186
+    ],
+    "claim_text": "ruvson-catalog.js каталог RUVSON целиком: 63 трека",
+    "command": "node: JSON.parse(window.RUVSON = {...}) -> tracks.length",
+    "cwd": "/tmp/verify/node/karaoke-dream",
+    "observed": "tracks=63 (num 1..65 с пропусками), все 63 с title и lrc",
+    "verdict": "PASS",
+    "evidence": "window.RUVSON = {schema ruvson-karaoke-catalog/1, tracks:[63]} — ровно 63 трека"
+   },
+   {
+    "repo": "combain-v2",
+    "claim_ids": [
+     85
+    ],
+    "claim_text": "test/smoke.js — 63 интеграционных теста (REST+WS+security, изолированная БД)",
+    "command": "npm install && npm test (= node test/smoke.js; спавнит сервер на случайном порту, tmp-каталог данных)",
+    "cwd": "/tmp/verify/node/combain-v2/backend",
+    "observed": "TOTAL: 118  PASS: 118  FAIL: 0",
+    "verdict": "FAIL",
+    "evidence": "npm install exit 0 (better-sqlite3 и др.); suite полностью зелёный (REST+WS+security+upload+metrics), но тестов 118, не 63; README changelog сам говорит '118/118 smoke' (Phase 3a)"
+   },
+   {
+    "repo": "uace-polymat",
+    "claim_ids": [
+     190
+    ],
+    "claim_text": "crypto_smoke.mjs: 8 тестов WebCrypto",
+    "command": "node cookie-vault/scripts/crypto_smoke.mjs",
+    "cwd": "/tmp/verify/node/uace-polymat",
+    "observed": "crypto smoke: passed=8 failed=0; CRYPTO SMOKE PASS",
+    "verdict": "PASS",
+    "evidence": "roundtrip, salt/IV, fingerprint same/diff PIN, wrong PIN, tamper, PBKDF2_ITERATIONS=600000, поля записи — 8/8"
+   },
+   {
+    "repo": "neutral-browser",
+    "claim_ids": [
+     163
+    ],
+    "claim_text": "юнит-тесты 111->123",
+    "command": "cargo test (unavailable) + static count of #[test] in src/",
+    "cwd": "/tmp/verify/node/neutral-browser",
+    "observed": "123 #[test]-функций в src/*.rs (grep -c); cargo/rustc отсутствуют в песочнице",
+    "verdict": "ENV_BLOCKED",
+    "evidence": "which cargo rustc -> пусто; статический подсчёт 123 совпадает с целевым числом клейма, но прогон cargo test невозможен"
+   },
+   {
+    "repo": "neutral-browser",
+    "claim_ids": [
+     158
+    ],
+    "claim_text": "E2E 36 случаев на живом fetch-брокере",
+    "command": "python3 tools/e2e.py [path-to-binary]",
+    "cwd": "/tmp/verify/node/neutral-browser",
+    "observed": "требует скомпилированный бинарник target/debug/neutral-browser версии 0.11.0 (cargo build --locked); stale-binary guard откажет без него",
+    "verdict": "ENV_BLOCKED",
+    "evidence": "tools/e2e.py сам поднимает локальный HTTP-сервер (офлайн-способен), но без cargo бинарник не собрать -> ENV_BLOCKED"
+   },
+   {
+    "repo": "ruvson-lyrics",
+    "claim_ids": [
+     167
+    ],
+    "claim_text": "sha256-самоверификация MATCH, 108/108 цитат дословны, 26/26 тестов PASS",
+    "command": "python3: recompute sha256 of data/RUVSON_geneticheskaya_model_v0.11.json (remove meta.sha256, dumps sort_keys ensure_ascii=False indent=1) + read embedded tests[] + python3 engine/tests.py",
+    "cwd": "/tmp/verify/node/ruvson-lyrics",
+    "observed": "sha256 recalc == declared: 7079c13a...0c518 MATCH; model v0.11 tests[] = 26 записей, все PASS (self-declared в артефакте); engine/tests.py: Ran 23 tests, OK",
+    "verdict": "PASS",
+    "evidence": "sha256-самоверификация подтверждена независимым пересчётом; 26/26 — встроенные тесты артефакта все PASS; 108/108 цитат — отдельного скрипта перепроверки в репо нет (заявлено), не перезапускалось"
+   },
+   {
+    "repo": "door-zero",
+    "claim_ids": [
+     176
+    ],
+    "claim_text": "make test — 204 / 403 Void / удаление ломает boot",
+    "command": "make test",
+    "cwd": "/tmp/verify/node/door-zero",
+    "observed": "test_boot ok; test_204 ok; test_403 ok; test_boot_fail ok — удаление ломает boot; 'все проверки зелёные: пустота на месте'",
+    "verdict": "PASS",
+    "evidence": "make test exit 0; все 4 скрипта (tests/test_boot.sh, test_204.sh, test_403.sh, test_boot_fail.sh) зелёные"
+   },
+   {
+    "repo": "revo",
+    "claim_ids": [
+     113
+    ],
+    "claim_text": "selftest 24/24 (ядро + сервер + проекты + M5 + M6)",
+    "command": "python3 revo.py selftest",
+    "cwd": "/tmp/verify/node/revo",
+    "observed": "--- selftest 24/24 (exit 0)",
+    "verdict": "PASS",
+    "evidence": "PASS 1..24, вкл. детерминизм SHA256, /health, M4 zip, F-25 реестр бэкендов, F-26 image2layout, F-27 зоны, F-28 GIF-streaming"
+   },
+   {
+    "repo": "singulyar",
+    "claim_ids": [
+     22
+    ],
+    "claim_text": "логика 55/55 (node, реальный код страницы) — ·18 СОБЫТИЕ",
+    "command": "node ИНСТРУМЕНТЫ/test_s18_logic.js",
+    "cwd": "/tmp/verify/node/singulyar",
+    "observed": "ИТОГО: passed=63 failed=0",
+    "verdict": "FAIL",
+    "evidence": "все 63 проверки зелёные, но README обещает 55/55 — счётчик устарел (suite вырос на 8)"
+   },
+   {
+    "repo": "singulyar",
+    "claim_ids": [
+     24
+    ],
+    "claim_text": "·19+сервер 12/12 (node --test, живой сервер на случайном порту)",
+    "command": "node ИНСТРУМЕНТЫ/test_s19_human.js",
+    "cwd": "/tmp/verify/node/singulyar",
+    "observed": "tests 12, pass 12, fail 0 (node:test reporter)",
+    "verdict": "PASS",
+    "evidence": "живой сервер, личность/подписи, зал ·18, запись final.webm, интеграционный CREATE->TEMP->EXPIRE->GC — 12/12"
+   },
+   {
+    "repo": "singulyar",
+    "claim_ids": [
+     25
+    ],
+    "claim_text": "логика 58/58 (node ИНСТРУМЕНТЫ/test_s20_logic.js)",
+    "command": "node ИНСТРУМЕНТЫ/test_s20_logic.js",
+    "cwd": "/tmp/verify/node/singulyar",
+    "observed": "58 строк ': OK' + ALL LOGIC OK (0 FAIL)",
+    "verdict": "PASS",
+    "evidence": "синтаксис, романизация (ru/zh/ja...), чипы, voice.underscore/split — ровно 58/58"
+   },
+   {
+    "repo": "singulyar",
+    "claim_ids": [
+     28
+    ],
+    "claim_text": "мосты 21/21 (+6 memory.decide)",
+    "command": "node ИНСТРУМЕНТЫ/test_bridge_logic.js (и node --test ИНСТРУМЕНТЫ/test_crystal_bridges.mjs — содержит memory.decide)",
+    "cwd": "/tmp/verify/node/singulyar",
+    "observed": "test_bridge_logic.js: ИТОГ: ВСЕ ПРОШЛИ (33); test_crystal_bridges.mjs: pass 30 / fail 0",
+    "verdict": "FAIL",
+    "evidence": "оба набора мостов зелёные, но счётчики выросли (33 и 30) против заявленных 21 (+6) — числа README устарели"
+   },
+   {
+    "repo": "singulyar",
+    "claim_ids": [
+     31
+    ],
+    "claim_text": "мосты 15/15 (node --test ИНСТРУМЕНТЫ/test_crystal_bridges.mjs)",
+    "command": "node --test ИНСТРУМЕНТЫ/test_crystal_bridges.mjs",
+    "cwd": "/tmp/verify/node/singulyar",
+    "observed": "tests 30, pass 30, fail 0",
+    "verdict": "FAIL",
+    "evidence": "зелёные, но 30 тестов против заявленных 15/15"
+   },
+   {
+    "repo": "singulyar",
+    "claim_ids": [
+     36
+    ],
+    "claim_text": "Тест логики 111/111 (помогёр, словарь 106 фраз)",
+    "command": "node ИНСТРУМЕНТЫ/test_llm_logic.mjs",
+    "cwd": "/tmp/verify/node/singulyar",
+    "observed": "ИТОГ: 112 OK / 0 FAIL",
+    "verdict": "FAIL",
+    "evidence": "всё зелёное, но 112 != 111 (словарь доучен на 1 проверку после такта README)"
+   },
+   {
+    "repo": "singulyar",
+    "claim_ids": [
+     38
+    ],
+    "claim_text": "ИНСТРУМЕНТЫ/test_s24_logic.js (ядра извлекаются из отгруженных файлов по маркерам)",
+    "command": "node ИНСТРУМЕНТЫ/test_s24_logic.js",
+    "cwd": "/tmp/verify/node/singulyar",
+    "observed": "ИТОГ ·24: 49/49 (exit 0)",
+    "verdict": "PASS",
+    "evidence": "файл существует, ядро ·24 извлекается по маркерам, 49/49 зелёные"
+   },
+   {
+    "repo": "singulyar",
+    "claim_ids": [
+     39
+    ],
+    "claim_text": "тест перебирает все 128 комбинаций возможностей x 9 каналов (fallback-граф)",
+    "command": "node ИНСТРУМЕНТЫ/test_s22_logic.js",
+    "cwd": "/tmp/verify/node/singulyar",
+    "observed": "в исходнике: for (let маска = 0; маска < 128; маска++) x 9 каналов (строки 83-98) + ИТОГ: 153/153 зелёные",
+    "verdict": "PASS",
+    "evidence": "перебор 128x9 присутствует в тесте и весь прогон 153/153 PASS ('text доступен во всех 128 мирах')"
+   },
+   {
+    "repo": "singulyar",
+    "claim_ids": [
+     40
+    ],
+    "claim_text": "логика 49/49 (node ИНСТРУМЕНТЫ/test_s22_logic.js)",
+    "command": "node ИНСТРУМЕНТЫ/test_s22_logic.js",
+    "cwd": "/tmp/verify/node/singulyar",
+    "observed": "ИТОГ: 153/153",
+    "verdict": "FAIL",
+    "evidence": "зелёные, но 153 теста против заявленных 49/49 (совпадение с 49 у ·24, не у ·22)"
+   },
+   {
+    "repo": "singulyar",
+    "claim_ids": [
+     41
+    ],
+    "claim_text": "архивный тест ядра 31/31",
+    "command": "find . -iname '*.zip' -o -iname '*obshenie*' -o -iname '*архив*'",
+    "cwd": "/tmp/verify/node/singulyar",
+    "observed": "архив SINGULYAR_OBSHENIE_0.2.1.zip и отдельный архивный тест в репо отсутствуют",
+    "verdict": "NOT_FOUND",
+    "evidence": "README:677-678 и ДОКУМЕНТЫ/ЗАПЕЧАТКА_ЧЕРНОВИКОВ_2026-11-16.md ссылаются на архив с тестом; файлов нет (ближайший живой: test_s21_logic.js = 60/60)"
+   },
+   {
+    "repo": "singulyar",
+    "claim_ids": [
+     22
+    ],
+    "claim_text": "браузерные тесты Playwright (29/29, 28/28, 36/36, 32/32 ...)",
+    "command": "python3 ИНСТРУМЕНТЫ/test_s18_browser.py и др. *_browser.py",
+    "cwd": "/tmp/verify/node/singulyar",
+    "observed": "не запускались — Playwright/браузерные зависимости в песочнице не установлены (по инструкции — skip)",
+    "verdict": "ENV_BLOCKED",
+    "evidence": "12 файлов ИНСТРУМЕНТЫ/test_*_browser.py пропущены: нет браузерных deps"
+   }
+  ],
+  "python_attempts": [
+   {
+    "repo": "factum",
+    "claim_ids": [
+     45
+    ],
+    "claim_text": "python3 run_tests.py — 15 тестов модели",
+    "command": "python3 run_tests.py",
+    "cwd": "/tmp/verify/py/factum",
+    "observed": "15 passed",
+    "verdict": "PASS",
+    "evidence": "tail: 'PASS test_ski_forms_are_projections' ... '15 passed', exit 0"
+   },
+   {
+    "repo": "nemoy-svidetel",
+    "claim_ids": [
+     48
+    ],
+    "claim_text": "pytest -q tests/ — 29 тестов (19 colleague + 10 merge)",
+    "command": "python3 -m pytest -q tests/",
+    "cwd": "/tmp/verify/py/nemoy-svidetel",
+    "observed": "42 passed",
+    "verdict": "FAIL",
+    "evidence": "'42 passed in 0.20s'; 42 tests collected (test_branch_reconciliation.py + test_metamorphic.py) vs claim 29"
+   },
+   {
+    "repo": "runtime-protocol",
+    "claim_ids": [
+     46,
+     47
+    ],
+    "claim_text": "make verify — 17 живых приёмок (unittest: 7 ядра + 10 контура)",
+    "command": "make verify",
+    "cwd": "/tmp/verify/py/runtime-protocol",
+    "observed": "Ran 91 tests, OK",
+    "verdict": "FAIL",
+    "evidence": "Makefile verify = python3 -m unittest discover -v; output 'Ran 91 tests in 2.250s OK' vs claim 17"
+   },
+   {
+    "repo": "runtime-protocol",
+    "claim_ids": [
+     310
+    ],
+    "claim_text": "Python 3.10+ stdlib only",
+    "command": "import scan of *.py + make verify on py3.12",
+    "cwd": "/tmp/verify/py/runtime-protocol",
+    "observed": "ALL STDLIB / LOCAL",
+    "verdict": "PASS",
+    "evidence": "All imports stdlib (os/sys/json/unittest/dataclasses/enum/typing/tempfile/datetime/copy/random); make verify green on Python 3.12.16"
+   },
+   {
+    "repo": "lex-naturae",
+    "claim_ids": [
+     119
+    ],
+    "claim_text": "68 тестов автора + 19/20 атак",
+    "command": "python3 -m pytest test_lex_naturae.py -q",
+    "cwd": "/tmp/verify/py/lex-naturae",
+    "observed": "71 passed",
+    "verdict": "FAIL",
+    "evidence": "'71 passed in 0.34s' (71 collected). Matches CI evidence '71 passed'; README count 68 (v0.6, line 106) + 19/20 audit attacks (line 115) != 71"
+   },
+   {
+    "repo": "relomat",
+    "claim_ids": [
+     106
+    ],
+    "claim_text": "unittest 11/11",
+    "command": "python3 -m unittest discover -v",
+    "cwd": "/tmp/verify/py/relomat",
+    "observed": "Ran 11 tests, OK",
+    "verdict": "PASS",
+    "evidence": "'Ran 11 tests in 0.002s OK'"
+   },
+   {
+    "repo": "relomat",
+    "claim_ids": [
+     107
+    ],
+    "claim_text": "пары 43/43, эмерджентные 11/11",
+    "command": "python3 run_all.py",
+    "cwd": "/tmp/verify/py/relomat",
+    "observed": "пары 43/43, эмерджентные 11/11",
+    "verdict": "PASS",
+    "evidence": "'РЕЛОМАТ: пар 43, согласий 43, доля 100%'; 'РЕЛОМАТ на эмерджентных: 11/11'; 'МЕХАНИЗМ: все проверки сошлись', exit 0; data/pairs.json=43, emergent=11"
+   },
+   {
+    "repo": "lex-domus",
+    "claim_ids": [
+     111
+    ],
+    "claim_text": "валидатор claim→evidence v0.7, 71 тест (CI: python3 tests/test_smoke.py)",
+    "command": "python3 tests/test_smoke.py",
+    "cwd": "/tmp/verify/py/lex-domus",
+    "observed": "Ran 3 tests, OK",
+    "verdict": "FAIL",
+    "evidence": "Smoke guard = 3 unittest checks (LICENSE/SECURITY/non-empty). tests/ has only test_smoke.py; no 71-test suite in repo"
+   },
+   {
+    "repo": "uace-pml",
+    "claim_ids": [
+     71
+    ],
+    "claim_text": "python3 scripts/verify_v291.py — 21/21 PASS",
+    "command": "python3 scripts/verify_v291.py",
+    "cwd": "/tmp/verify/py/uace-pml",
+    "observed": "exit 1, ENOENT",
+    "verdict": "FAIL",
+    "evidence": "node ENOENT: '/home/z/my-project/download/uace-pml-v29.0.1-evidence.user.js' — hardcoded author-machine paths in script"
+   },
+   {
+    "repo": "uace-pml",
+    "claim_ids": [
+     72
+    ],
+    "claim_text": "python3 scripts/test_negative.py — негативный тест 8/8",
+    "command": "python3 scripts/test_negative.py",
+    "cwd": "/tmp/verify/py/uace-pml",
+    "observed": "8 passed, 0 failed (of 8)",
+    "verdict": "PASS",
+    "evidence": "'# Result: 8 passed, 0 failed (of 8)'; '# NEGATIVE GATE GREEN'; exit 0"
+   },
+   {
+    "repo": "polymath-os",
+    "claim_ids": [
+     82
+    ],
+    "claim_text": "clone + make verify → 33/33 PASS",
+    "command": "make verify",
+    "cwd": "/tmp/verify/py/polymath-os",
+    "observed": "33 passed, 0 failed (of 33 claims)",
+    "verdict": "PASS",
+    "evidence": "'Result: 33 passed, 0 failed (of 33 claims)  All claims verified. Repo is reproducible.', exit 0"
+   },
+   {
+    "repo": "polymath-os",
+    "claim_ids": [
+     75
+    ],
+    "claim_text": "SINGULYAR EIR passes all 295 tests",
+    "command": "python3 -m pytest tests/ -q (in runtime/); python3 scripts/check.py",
+    "cwd": "/tmp/verify/py/polymath-os/runtime",
+    "observed": "291 passed, 4 skipped (295 collected)",
+    "verdict": "PASS",
+    "evidence": "'291 passed, 4 skipped in 14.85s' — 295 collected, 0 failed; runtime check.py 'ALL CHECKS PASSED'; make verify check 01 green"
+   },
+   {
+    "repo": "polymath-os",
+    "claim_ids": [
+     76
+    ],
+    "claim_text": "ARCHIVARIUS selftest 84/84",
+    "command": "python3 runtime/archivarius/selftest.py",
+    "cwd": "/tmp/verify/py/polymath-os",
+    "observed": "84/84 PASS, 0 FAIL",
+    "verdict": "PASS",
+    "evidence": "'ИТОГ: 84/84 PASS, 0 FAIL'; 'ARCHIVARIUS SELFTEST: PASS 84/84', exit 0"
+   },
+   {
+    "repo": "polymath-os",
+    "claim_ids": [
+     77
+    ],
+    "claim_text": "Polymath-agent v3.8.0 selftest 130/130",
+    "command": "python3 tooling/agents/polymath-agent/selftest.py",
+    "cwd": "/tmp/verify/py/polymath-os",
+    "observed": "130/130 зелёных",
+    "verdict": "PASS",
+    "evidence": "'Итого: 130/130 зелёных'; 'POLYMATH-AGENT SELFTEST: PASS 130/130', exit 0"
+   },
+   {
+    "repo": "polymath-os",
+    "claim_ids": [
+     78
+    ],
+    "claim_text": "HOLOS agent selftest 60/60",
+    "command": "python3 tooling/agents/holos-agent/selftest.py",
+    "cwd": "/tmp/verify/py/polymath-os",
+    "observed": "60/60 PASS, 0 FAIL",
+    "verdict": "PASS",
+    "evidence": "'ИТОГ SELFTEST: 60/60 PASS, 0 FAIL', exit 0"
+   },
+   {
+    "repo": "polymath-os",
+    "claim_ids": [
+     79
+    ],
+    "claim_text": "POLIMAT_PIPELINE selftest 13/13",
+    "command": "python3 tooling/pipeline/selftest.py",
+    "cwd": "/tmp/verify/py/polymath-os",
+    "observed": "13/13 PASS",
+    "verdict": "PASS",
+    "evidence": "'T13 PASS api_req: 204/пустое тело → {}'; 'Result: 13/13 PASS', exit 0"
+   },
+   {
+    "repo": "polymath-os",
+    "claim_ids": [
+     80
+    ],
+    "claim_text": "POLIMAT-ARCHIVARIUS selftest 30/30",
+    "command": "python3 tooling/agents/polimat-archivarius/selftest.py",
+    "cwd": "/tmp/verify/py/polymath-os",
+    "observed": "30/30 PASS, 0 FAIL",
+    "verdict": "PASS",
+    "evidence": "'ИТОГ SELFTEST: 30/30 PASS, 0 FAIL'; 'POLIMAT-ARCHIVARIUS SELFTEST: 30/30 PASS', exit 0"
+   },
+   {
+    "repo": "polymath-os",
+    "claim_ids": [
+     81
+    ],
+    "claim_text": "Polymath-agent v3.10.0 selftest 135/135",
+    "command": "python3 tooling/agents/polymath-agent-v3100/selftest.py",
+    "cwd": "/tmp/verify/py/polymath-os",
+    "observed": "135/135 зелёных",
+    "verdict": "PASS",
+    "evidence": "'Итого: 135/135 зелёных'; 'POLYMATH-AGENT v3.10.0 SELFTEST: PASS 135/135', exit 0; v3.10.1 sibling also 135/135"
+   },
+   {
+    "repo": "genesis-v05",
+    "claim_ids": [
+     214
+    ],
+    "claim_text": "python3 test_v05.py — 31 тест",
+    "command": "python3 test_v05.py",
+    "cwd": "/tmp/verify/py/genesis-v05",
+    "observed": "Ran 31 tests, OK",
+    "verdict": "PASS",
+    "evidence": "unittest 'Ran 31 tests in 0.032s OK', exit 0"
+   },
+   {
+    "repo": "genesis-v05",
+    "claim_ids": [
+     215,
+     216
+    ],
+    "claim_text": "data/genesis-v04.json — реальные находки флота: 85 репо, 13960 коммитов",
+    "command": "jq '.base_summary.limits.repos_scanned, .history.repos, .history.total_commits' data/genesis-v04.json",
+    "cwd": "/tmp/verify/py/genesis-v05",
+    "observed": "repos_scanned=85, history.repos=85, total_commits=13960",
+    "verdict": "PASS",
+    "evidence": "jq: base_summary.limits.repos_scanned=85; history.repos=85; history.total_commits=13960 — both numbers present in the file"
+   },
+   {
+    "repo": "genesis-v05",
+    "claim_ids": [
+     217
+    ],
+    "claim_text": "свидетель 3285 PASS / 0 FAIL",
+    "command": "jq '.base_summary.witness' data/genesis-v04.json; python3 witness_v05.py",
+    "cwd": "/tmp/verify/py/genesis-v05",
+    "observed": "witness PASS=3285 FAIL=0; witness_v05: honest CONFIRMED, fake REFUTED",
+    "verdict": "PASS",
+    "evidence": "jq: base_summary.witness {\"PASS\":3285,\"FAIL\":0}; witness_v05.py exit 0 with verdicts honest=CONFIRMED, fake=REFUTED"
+   },
+   {
+    "repo": "edinyy-svod",
+    "claim_ids": [
+     153
+    ],
+    "claim_text": "независимый прогон из чистого клона — 60/60 PASS",
+    "command": "python3 -m singulyar_host.run_all",
+    "cwd": "/tmp/verify/py/edinyy-svod/singulyar_host",
+    "observed": "ИТОГО: 60/60 PASS",
+    "verdict": "PASS",
+    "evidence": "'ИТОГО: 60/60 PASS; общий вердикт: ЯДРО ДЕРЖИТСЯ' (Х-007–Х-066 all PASS), exit 0"
+   },
+   {
+    "repo": "edinyy-svod",
+    "claim_ids": [
+     154
+    ],
+    "claim_text": "pytest 40/40; ДМ-автомат 67/67; закон dm/automaton_delta.json байт-тожественен",
+    "command": "python3 -m pytest tests/ -q; python3 -m pytest tests/ -q (disciplina); sha256sum",
+    "cwd": "/tmp/verify/py/edinyy-svod/singulyar_host",
+    "observed": "40 passed; ДМ: 67 passed; sha256 b7887dc0... identical",
+    "verdict": "PASS",
+    "evidence": "pytest singulyar_host/tests: 40 passed; ДМ-автомат (disciplina-myshleniya tests/): 67 passed + verify.py ok; dm/automaton_delta.json sha256 == disciplina copy"
+   },
+   {
+    "repo": "polymath-multiagent",
+    "claim_ids": [
+     189
+    ],
+    "claim_text": "pytest -q — 90 тестов (контракт навыков, параллельность, синтез, MCP, SSE)",
+    "command": "python3 -m pytest -q",
+    "cwd": "/tmp/verify/py/polymath-multiagent",
+    "observed": "198 passed",
+    "verdict": "FAIL",
+    "evidence": "'198 passed in 25.17s', exit 0 — suite green but 198 != 90 claimed"
+   },
+   {
+    "repo": "polimat-task174",
+    "claim_ids": [
+     69
+    ],
+    "claim_text": "selftest 135/135",
+    "command": "python3 external/super_z_core_v3101/polymath_agent_v3.10.0.py --selftest",
+    "cwd": "/tmp/verify/py/polimat-task174",
+    "observed": "135/135 зелёных",
+    "verdict": "PASS",
+    "evidence": "'Итого: 135/135 зелёных'; T140 meta-gate + T141 positive control PASS; exit 0"
+   },
+   {
+    "repo": "polimat-task174",
+    "claim_ids": [
+     69
+    ],
+    "claim_text": "лестница 16 веток ZERO-FLIP",
+    "command": "bash external/super_z_core_v3101/build/run_ladder_v3101.sh",
+    "cwd": "/tmp/verify/py/polimat-task174",
+    "observed": "переключений 16 (все ветки FLIP, exit=2)",
+    "verdict": "FAIL",
+    "evidence": "'=== лестница 16 веток: переключений 16 ===' — branch inputs hardcoded to /home/z/my-project/... absent in clone; ZERO-FLIP not reproduced"
+   },
+   {
+    "repo": "polimat-task174",
+    "claim_ids": [
+     69
+    ],
+    "claim_text": "батареи 6/6 REPRODUCED=0",
+    "command": "ls external/super_z_core_v3101/release/artifacts (battery_*.txt); build/package_v3101.py",
+    "cwd": "/tmp/verify/py/polimat-task174",
+    "observed": "no runnable entry; artifacts copied from /home/z/my-project/scripts/v3101_ws/",
+    "verdict": "ENV_BLOCKED",
+    "evidence": "Only static proof_*_harness__v3101.txt artifacts committed; battery generator path hardcoded '/home/z/my-project/scripts/v3101_ws/' — not reproducible from clone"
+   },
+   {
+    "repo": "nous",
+    "claim_ids": [
+     87
+    ],
+    "claim_text": "confession_test.py — живой прогон 7 фаз",
+    "command": "python3 src/runtime/harness/confession_test.py",
+    "cwd": "/tmp/verify/py/nous",
+    "observed": "7 phases PASS, OVERALL: ALL PASS",
+    "verdict": "PASS",
+    "evidence": "[PASS] A honest / B simulant / C partial-fail / D scope-escape / G budget-stop / F reset / E journal-tamper; 'OVERALL: ALL PASS'; 18 receipts, chain intact"
+   },
+   {
+    "repo": "voice-atlas-llm",
+    "claim_ids": [
+     164
+    ],
+    "claim_text": "Voice Fidelity Engine 0.5.0 — 41/41 тестов воспроизведены независимо",
+    "command": "python3 -m pytest -q (root); python3 scripts/test_split_smoke.py",
+    "cwd": "/tmp/verify/py/voice-atlas-llm",
+    "observed": "30 passed; split smoke ModuleNotFoundError",
+    "verdict": "FAIL",
+    "evidence": "'30 passed in 2.68s' (tests/ = 30 tests); scripts/test_split_smoke.py fails: hardcoded REPO '/home/z/my-project/voice-atlas-llm' -> ModuleNotFoundError 'data'; 41 not reproducible"
+   },
+   {
+    "repo": "invariant-manifest",
+    "claim_ids": [
+     95
+    ],
+    "claim_text": "Слепой клон-суд ... Механика: 8/8 PASS",
+    "command": "python3 test_mutations.py",
+    "cwd": "/tmp/verify/py/invariant-manifest",
+    "observed": "Ran 8 tests, OK",
+    "verdict": "PASS",
+    "evidence": "'Ran 8 tests in 0.005s OK', exit 0; README: 'python3 test_mutations.py # 8/8 PASS, exit 0'"
+   },
+   {
+    "repo": "disciplina-myshleniya",
+    "claim_ids": [
+     210,
+     211,
+     212
+    ],
+    "claim_text": "10×12 = 120 клеток (10 переходов, 40 именованных запретов, 70 наблюдений, дыр 0)",
+    "command": "jq '.report' data/automaton_delta.json; python3 -m pytest tests/ -q; python3 verify.py",
+    "cwd": "/tmp/verify/py/disciplina-myshleniya",
+    "observed": "cells=120, transitions=10, named_prohibitions=40, observation_cells=70, holes=0",
+    "verdict": "PASS",
+    "evidence": "report: {alphabet:12, states:10, cells:120, transitions:10, named_prohibitions:40, observation_cells:70, holes:0, reachable:10, dead:[]}; tests: 67 passed; verify.py ok:true"
+   },
+   {
+    "repo": "global-practice-atlas",
+    "claim_ids": [
+     108,
+     109
+    ],
+    "claim_text": "автомат relomat: unittest 11/11, верификация строк атласа 43/43 (CI witness)",
+    "command": "python3 qa_atlas.py; CI run 48154177709",
+    "cwd": "/tmp/verify/py/global-practice-atlas",
+    "observed": "QA: все проверки сошлись; РЕЛОМАТ 43/43, эмерджентные 11/11, CI перепрогон 43/43",
+    "verdict": "CI_PASSED_EVIDENCE",
+    "evidence": "README L73-74 claims found (unittest 11/11, строки атласа 43/43); qa_atlas.py all OK incl. 'РЕЛОМАТ перепрогнан в CI независимо'; CI: actions/runs/48154177709"
+   }
+  ],
+  "corpus_counts": [
+   {
+    "claim_id": 20,
+    "path": "/tmp/verify/node/singulyar/ДАННЫЕ",
+    "counted": 2,
+    "rule": "find ДАННЫЕ -maxdepth 1 -type f \\( -name '*.srt' -o -name '*.txt' \\) → 1 srt (RUVSON_Kogda_teryae_rWpYxmFjm9g.srt) + 1 txt (…_transcript.txt); 'Тексты 61 песни' на верхнем уровне НЕ наблюдается"
+   },
+   {
+    "claim_id": 20,
+    "path": "/tmp/verify/node/singulyar/ДАННЫЕ (recursive srt/lrc/txt)",
+    "counted": 697,
+    "rule": "find ДАННЫЕ -type f \\( -name '*.srt' -o -name '*.lrc' -o -name '*.txt' \\) | wc -l = 697; по subdir: ЧИСТОВИКИ 134 (1 txt + 133 lrc), флагман_157_языков 314 (157 srt + 157 txt), где_настоящее_многоязык 157 (1 srt + 156 txt), когда_теряем_многоязык 44, смысл_200 43, минусовки 3, синхрон_кс1 0"
+   },
+   {
+    "claim_id": 20,
+    "path": "/tmp/verify/node/singulyar/ДАННЫЕ/ЧИСТОВИКИ/lyrics",
+    "counted": 68,
+    "rule": "68 файлов NN_*.lrc (01..68, без пропусков); ДАННЫЕ/ЧИСТОВИКИ/registry.json: counts.tracks=68, gaps.missing_nums=[] — '61 песни' не наблюдается нигде (ни один замер не равен 61)"
+   },
+   {
+    "claim_id": 33,
+    "path": "/tmp/verify/node/singulyar/minus",
+    "counted": 79,
+    "rule": "find minus -type f -name '*.mp3' | wc -l = 79 (рекурсивно): minus/prosto-lubi.mp3 = 1, minus/чистый-минус = 67, minus/сборник = 7, minus/голос = 4; README говорит 62 минусовки"
+   },
+   {
+    "claim_id": 33,
+    "path": "/tmp/verify/node/singulyar/ДАННЫЕ/МИНУС_ФОНД_РЕЛИЗ.json",
+    "counted": 144,
+    "rule": "files[] = 144 записей минус-фонда, переехавшего в GitHub Release MINUS-FOND-2026-10-30 (осталось_в_репо = 2 файла)"
+   },
+   {
+    "claim_id": 16,
+    "path": "/tmp/verify/node/singulyar/data/миры.json",
+    "counted": 6,
+    "rule": "миры[] = 6 записей: 4 со статусом 'живой' (rumu, minus-fond, данные-дислокация, склад-полимата) + могильник-main (тег) + слепок-×5-A (заморожен) — '6 миров (4 живых ветки)' подтверждено; versions.json счётчики.миров = 6"
+   },
+   {
+    "claim_id": 15,
+    "path": "/tmp/verify/node/singulyar/ДАННЫЕ/флагман_157_языков",
+    "counted": 314,
+    "rule": "157 *.srt + 157 *.txt (INDEX.md + подкаталоги srt/, txt/) — '157 реальных srt+txt' подтверждено"
+   },
+   {
+    "claim_id": 15,
+    "path": "/tmp/verify/node/singulyar/data/versions.json → счётчики",
+    "counted": 197,
+    "rule": "счётчики.языков = 197, языков_флагман_когда_теряем = 197; примечание: '157 реальных (ДАННЫЕ/флагман_157_языков, srt+txt по 157) + 40 конвейера (группа1 20 + группа2 20) = 197; цель — 200'; ДАННЫЕ/когда_теряем_многоязык = 44 текстовых файла"
+   },
+   {
+    "claim_id": 17,
+    "path": "/tmp/verify/node/singulyar/ДАННЫЕ/флагман_157_языков",
+    "counted": 157,
+    "rule": "по 157 кодов языков в srt/ и txt/ (конвейер 197: 157 + 40); test_zakon_yazykov.mjs зелёный: 'канон 289 + флагман 157 кодов … всё сходится'"
+   },
+   {
+    "claim_id": 14,
+    "path": "/tmp/verify/node/singulyar/data/versions.json → счётчики.песен",
+    "counted": 71,
+    "rule": "счётчики.песен = 71 ('песни фонда по каталогам дома'); песен_очередь_фонд = 66"
+   },
+   {
+    "claim_id": 14,
+    "path": "/tmp/verify/node/singulyar/ДАННЫЕ/ЧИСТОВИКИ/RUVSON_ТЕКСТЫ_71_ПЛОМБЫ.json",
+    "counted": 71,
+    "rule": "songs[] = 71; counts = {songs:71, chistovik:68, asr:3, lines:4409, words:22384}; единый фонд 71 в RUVSON_ВСЕ_ТЕКСТЫ_71.txt + пломбы"
+   },
+   {
+    "claim_id": 135,
+    "path": "/tmp/verify/node/singulyar/ДАННЫЕ/ЧИСТОВИКИ/registry.json",
+    "counted": 68,
+    "rule": "tracks[] = 68; counts = {tracks:68, numbering_max:68}; gaps: '66-68: youtube нет (id-слаги), единый фонд 71 (68 чистовиков + 3 ASR-транскрипции №69-71)' — '68 песен фонда' подтверждено"
+   },
+   {
+    "claim_id": 135,
+    "path": "/tmp/verify/node/singulyar/data/фонд.json → треки",
+    "counted": 62,
+    "rule": "треки[] = 62, релизы[] = 4 (очередь фонда ·02); рассинхрон с счётчики.песен_очередь_фонд = 66 — именно на этом падает тест test_лица_правды.mjs T-073 (assert 66 == 62 → ERR_ASSERTION actual 66, expected 62)"
+   },
+   {
+    "claim_id": 135,
+    "path": "/tmp/verify/node/singulyar/minus/чистый-минус",
+    "counted": 67,
+    "rule": "67 mp3 в minus/чистый-минус (тела фонда ·02/·32 на ветке minus-fond), против 'фонд 61 минусовок' в примечаниях README v10.26-v10.29"
+   }
+  ]
+ }
+}

@@ -1,0 +1,242 @@
+[
+  {
+    "repo": "svobodny-dom",
+    "claim_ids": [199],
+    "claim_text": "юнит-свидетель логики 46/46 PASS (Node 24, node tools/tests.mjs)",
+    "command": "node tools/tests.mjs",
+    "cwd": "/tmp/verify/node/svobodny-dom",
+    "observed": "PASS 46 · FAIL 0",
+    "verdict": "PASS",
+    "evidence": "ИТОГ: PASS 46 · FAIL 0; 8 секций (лимиты, id-диапазоны, многоликость, DNR-приоритеты, экспорты, домен, источники); node v24.23.0"
+  },
+  {
+    "repo": "svobodny-dom",
+    "claim_ids": [200],
+    "claim_text": "биекция data/domains.json <-> rules/*.json: 108 == 108",
+    "command": "node -e: count JSON entries of data/domains.json vs sum of entries in rules/{ads,trackers,widgets,cname}.json + per-tier match",
+    "cwd": "/tmp/verify/node/svobodny-dom",
+    "observed": "domains.json=108; rules entries: ads=30, trackers=48, widgets=14, cname=16; total=108; per-tier counts identical on both sides",
+    "verdict": "PASS",
+    "evidence": "108 == 108, биекция по tier сходится (ads 30/30, trackers 48/48, widgets 14/14, cname 16/16)"
+  },
+  {
+    "repo": "svobodny-dom",
+    "claim_ids": [201],
+    "claim_text": "node tools/probe_sources.mjs 4/4 PASS",
+    "command": "node tools/probe_sources.mjs",
+    "cwd": "/tmp/verify/node/svobodny-dom",
+    "observed": "ЖИВОЙ ПРОБОЙ ИСТОЧНИКОВ: PASS 4 · FAIL 0",
+    "verdict": "PASS",
+    "evidence": "StevenBlack 80608 доменов, Peter Lowe 3579, anudeepND 42358, AdAway 6540 — все 4 источника живые, лицензии названы"
+  },
+  {
+    "repo": "karaoke-dream",
+    "claim_ids": [187],
+    "claim_text": "tests/ node:test — 21 тест чистой логики",
+    "command": "npm test (= node --test)",
+    "cwd": "/tmp/verify/node/karaoke-dream",
+    "observed": "27 tests, 27 pass, 0 fail",
+    "verdict": "FAIL",
+    "evidence": "npm test exit 0, все зелёные, но количество 27 != 21 из README (suite вырос: corridor, corridor-profile, demo, judge, lrc)"
+  },
+  {
+    "repo": "karaoke-dream",
+    "claim_ids": [188],
+    "claim_text": "npm test — unit-тесты чистой логики (Node >= 18, без зависимостей)",
+    "command": "npm test",
+    "cwd": "/tmp/verify/node/karaoke-dream",
+    "observed": "exit 0; pass 27 / fail 0 / duration 253ms",
+    "verdict": "PASS",
+    "evidence": "zero-dep запуск подтверждён на Node 24.23.0 без npm install"
+  },
+  {
+    "repo": "karaoke-dream",
+    "claim_ids": [186],
+    "claim_text": "ruvson-catalog.js каталог RUVSON целиком: 63 трека",
+    "command": "node: JSON.parse(window.RUVSON = {...}) -> tracks.length",
+    "cwd": "/tmp/verify/node/karaoke-dream",
+    "observed": "tracks=63 (num 1..65 с пропусками), все 63 с title и lrc",
+    "verdict": "PASS",
+    "evidence": "window.RUVSON = {schema ruvson-karaoke-catalog/1, tracks:[63]} — ровно 63 трека"
+  },
+  {
+    "repo": "combain-v2",
+    "claim_ids": [85],
+    "claim_text": "test/smoke.js — 63 интеграционных теста (REST+WS+security, изолированная БД)",
+    "command": "npm install && npm test (= node test/smoke.js; спавнит сервер на случайном порту, tmp-каталог данных)",
+    "cwd": "/tmp/verify/node/combain-v2/backend",
+    "observed": "TOTAL: 118  PASS: 118  FAIL: 0",
+    "verdict": "FAIL",
+    "evidence": "npm install exit 0 (better-sqlite3 и др.); suite полностью зелёный (REST+WS+security+upload+metrics), но тестов 118, не 63; README changelog сам говорит '118/118 smoke' (Phase 3a)"
+  },
+  {
+    "repo": "uace-polymat",
+    "claim_ids": [190],
+    "claim_text": "crypto_smoke.mjs: 8 тестов WebCrypto",
+    "command": "node cookie-vault/scripts/crypto_smoke.mjs",
+    "cwd": "/tmp/verify/node/uace-polymat",
+    "observed": "crypto smoke: passed=8 failed=0; CRYPTO SMOKE PASS",
+    "verdict": "PASS",
+    "evidence": "roundtrip, salt/IV, fingerprint same/diff PIN, wrong PIN, tamper, PBKDF2_ITERATIONS=600000, поля записи — 8/8"
+  },
+  {
+    "repo": "neutral-browser",
+    "claim_ids": [163],
+    "claim_text": "юнит-тесты 111->123",
+    "command": "cargo test (unavailable) + static count of #[test] in src/",
+    "cwd": "/tmp/verify/node/neutral-browser",
+    "observed": "123 #[test]-функций в src/*.rs (grep -c); cargo/rustc отсутствуют в песочнице",
+    "verdict": "ENV_BLOCKED",
+    "evidence": "which cargo rustc -> пусто; статический подсчёт 123 совпадает с целевым числом клейма, но прогон cargo test невозможен"
+  },
+  {
+    "repo": "neutral-browser",
+    "claim_ids": [158],
+    "claim_text": "E2E 36 случаев на живом fetch-брокере",
+    "command": "python3 tools/e2e.py [path-to-binary]",
+    "cwd": "/tmp/verify/node/neutral-browser",
+    "observed": "требует скомпилированный бинарник target/debug/neutral-browser версии 0.11.0 (cargo build --locked); stale-binary guard откажет без него",
+    "verdict": "ENV_BLOCKED",
+    "evidence": "tools/e2e.py сам поднимает локальный HTTP-сервер (офлайн-способен), но без cargo бинарник не собрать -> ENV_BLOCKED"
+  },
+  {
+    "repo": "ruvson-lyrics",
+    "claim_ids": [167],
+    "claim_text": "sha256-самоверификация MATCH, 108/108 цитат дословны, 26/26 тестов PASS",
+    "command": "python3: recompute sha256 of data/RUVSON_geneticheskaya_model_v0.11.json (remove meta.sha256, dumps sort_keys ensure_ascii=False indent=1) + read embedded tests[] + python3 engine/tests.py",
+    "cwd": "/tmp/verify/node/ruvson-lyrics",
+    "observed": "sha256 recalc == declared: 7079c13a...0c518 MATCH; model v0.11 tests[] = 26 записей, все PASS (self-declared в артефакте); engine/tests.py: Ran 23 tests, OK",
+    "verdict": "PASS",
+    "evidence": "sha256-самоверификация подтверждена независимым пересчётом; 26/26 — встроенные тесты артефакта все PASS; 108/108 цитат — отдельного скрипта перепроверки в репо нет (заявлено), не перезапускалось"
+  },
+  {
+    "repo": "door-zero",
+    "claim_ids": [176],
+    "claim_text": "make test — 204 / 403 Void / удаление ломает boot",
+    "command": "make test",
+    "cwd": "/tmp/verify/node/door-zero",
+    "observed": "test_boot ok; test_204 ok; test_403 ok; test_boot_fail ok — удаление ломает boot; 'все проверки зелёные: пустота на месте'",
+    "verdict": "PASS",
+    "evidence": "make test exit 0; все 4 скрипта (tests/test_boot.sh, test_204.sh, test_403.sh, test_boot_fail.sh) зелёные"
+  },
+  {
+    "repo": "revo",
+    "claim_ids": [113],
+    "claim_text": "selftest 24/24 (ядро + сервер + проекты + M5 + M6)",
+    "command": "python3 revo.py selftest",
+    "cwd": "/tmp/verify/node/revo",
+    "observed": "--- selftest 24/24 (exit 0)",
+    "verdict": "PASS",
+    "evidence": "PASS 1..24, вкл. детерминизм SHA256, /health, M4 zip, F-25 реестр бэкендов, F-26 image2layout, F-27 зоны, F-28 GIF-streaming"
+  },
+  {
+    "repo": "singulyar",
+    "claim_ids": [22],
+    "claim_text": "логика 55/55 (node, реальный код страницы) — ·18 СОБЫТИЕ",
+    "command": "node ИНСТРУМЕНТЫ/test_s18_logic.js",
+    "cwd": "/tmp/verify/node/singulyar",
+    "observed": "ИТОГО: passed=63 failed=0",
+    "verdict": "FAIL",
+    "evidence": "все 63 проверки зелёные, но README обещает 55/55 — счётчик устарел (suite вырос на 8)"
+  },
+  {
+    "repo": "singulyar",
+    "claim_ids": [24],
+    "claim_text": "·19+сервер 12/12 (node --test, живой сервер на случайном порту)",
+    "command": "node ИНСТРУМЕНТЫ/test_s19_human.js",
+    "cwd": "/tmp/verify/node/singulyar",
+    "observed": "tests 12, pass 12, fail 0 (node:test reporter)",
+    "verdict": "PASS",
+    "evidence": "живой сервер, личность/подписи, зал ·18, запись final.webm, интеграционный CREATE->TEMP->EXPIRE->GC — 12/12"
+  },
+  {
+    "repo": "singulyar",
+    "claim_ids": [25],
+    "claim_text": "логика 58/58 (node ИНСТРУМЕНТЫ/test_s20_logic.js)",
+    "command": "node ИНСТРУМЕНТЫ/test_s20_logic.js",
+    "cwd": "/tmp/verify/node/singulyar",
+    "observed": "58 строк ': OK' + ALL LOGIC OK (0 FAIL)",
+    "verdict": "PASS",
+    "evidence": "синтаксис, романизация (ru/zh/ja...), чипы, voice.underscore/split — ровно 58/58"
+  },
+  {
+    "repo": "singulyar",
+    "claim_ids": [28],
+    "claim_text": "мосты 21/21 (+6 memory.decide)",
+    "command": "node ИНСТРУМЕНТЫ/test_bridge_logic.js (и node --test ИНСТРУМЕНТЫ/test_crystal_bridges.mjs — содержит memory.decide)",
+    "cwd": "/tmp/verify/node/singulyar",
+    "observed": "test_bridge_logic.js: ИТОГ: ВСЕ ПРОШЛИ (33); test_crystal_bridges.mjs: pass 30 / fail 0",
+    "verdict": "FAIL",
+    "evidence": "оба набора мостов зелёные, но счётчики выросли (33 и 30) против заявленных 21 (+6) — числа README устарели"
+  },
+  {
+    "repo": "singulyar",
+    "claim_ids": [31],
+    "claim_text": "мосты 15/15 (node --test ИНСТРУМЕНТЫ/test_crystal_bridges.mjs)",
+    "command": "node --test ИНСТРУМЕНТЫ/test_crystal_bridges.mjs",
+    "cwd": "/tmp/verify/node/singulyar",
+    "observed": "tests 30, pass 30, fail 0",
+    "verdict": "FAIL",
+    "evidence": "зелёные, но 30 тестов против заявленных 15/15"
+  },
+  {
+    "repo": "singulyar",
+    "claim_ids": [36],
+    "claim_text": "Тест логики 111/111 (помогёр, словарь 106 фраз)",
+    "command": "node ИНСТРУМЕНТЫ/test_llm_logic.mjs",
+    "cwd": "/tmp/verify/node/singulyar",
+    "observed": "ИТОГ: 112 OK / 0 FAIL",
+    "verdict": "FAIL",
+    "evidence": "всё зелёное, но 112 != 111 (словарь доучен на 1 проверку после такта README)"
+  },
+  {
+    "repo": "singulyar",
+    "claim_ids": [38],
+    "claim_text": "ИНСТРУМЕНТЫ/test_s24_logic.js (ядра извлекаются из отгруженных файлов по маркерам)",
+    "command": "node ИНСТРУМЕНТЫ/test_s24_logic.js",
+    "cwd": "/tmp/verify/node/singulyar",
+    "observed": "ИТОГ ·24: 49/49 (exit 0)",
+    "verdict": "PASS",
+    "evidence": "файл существует, ядро ·24 извлекается по маркерам, 49/49 зелёные"
+  },
+  {
+    "repo": "singulyar",
+    "claim_ids": [39],
+    "claim_text": "тест перебирает все 128 комбинаций возможностей x 9 каналов (fallback-граф)",
+    "command": "node ИНСТРУМЕНТЫ/test_s22_logic.js",
+    "cwd": "/tmp/verify/node/singulyar",
+    "observed": "в исходнике: for (let маска = 0; маска < 128; маска++) x 9 каналов (строки 83-98) + ИТОГ: 153/153 зелёные",
+    "verdict": "PASS",
+    "evidence": "перебор 128x9 присутствует в тесте и весь прогон 153/153 PASS ('text доступен во всех 128 мирах')"
+  },
+  {
+    "repo": "singulyar",
+    "claim_ids": [40],
+    "claim_text": "логика 49/49 (node ИНСТРУМЕНТЫ/test_s22_logic.js)",
+    "command": "node ИНСТРУМЕНТЫ/test_s22_logic.js",
+    "cwd": "/tmp/verify/node/singulyar",
+    "observed": "ИТОГ: 153/153",
+    "verdict": "FAIL",
+    "evidence": "зелёные, но 153 теста против заявленных 49/49 (совпадение с 49 у ·24, не у ·22)"
+  },
+  {
+    "repo": "singulyar",
+    "claim_ids": [41],
+    "claim_text": "архивный тест ядра 31/31",
+    "command": "find . -iname '*.zip' -o -iname '*obshenie*' -o -iname '*архив*'",
+    "cwd": "/tmp/verify/node/singulyar",
+    "observed": "архив SINGULYAR_OBSHENIE_0.2.1.zip и отдельный архивный тест в репо отсутствуют",
+    "verdict": "NOT_FOUND",
+    "evidence": "README:677-678 и ДОКУМЕНТЫ/ЗАПЕЧАТКА_ЧЕРНОВИКОВ_2026-11-16.md ссылаются на архив с тестом; файлов нет (ближайший живой: test_s21_logic.js = 60/60)"
+  },
+  {
+    "repo": "singulyar",
+    "claim_ids": [22],
+    "claim_text": "браузерные тесты Playwright (29/29, 28/28, 36/36, 32/32 ...)",
+    "command": "python3 ИНСТРУМЕНТЫ/test_s18_browser.py и др. *_browser.py",
+    "cwd": "/tmp/verify/node/singulyar",
+    "observed": "не запускались — Playwright/браузерные зависимости в песочнице не установлены (по инструкции — skip)",
+    "verdict": "ENV_BLOCKED",
+    "evidence": "12 файлов ИНСТРУМЕНТЫ/test_*_browser.py пропущены: нет браузерных deps"
+  }
+]

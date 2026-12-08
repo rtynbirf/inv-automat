@@ -1,0 +1,86 @@
+[
+  {
+    "claim_id": 20,
+    "path": "/tmp/verify/node/singulyar/ДАННЫЕ",
+    "counted": 2,
+    "rule": "find ДАННЫЕ -maxdepth 1 -type f \\( -name '*.srt' -o -name '*.txt' \\) → 1 srt (RUVSON_Kogda_teryae_rWpYxmFjm9g.srt) + 1 txt (…_transcript.txt); 'Тексты 61 песни' на верхнем уровне НЕ наблюдается"
+  },
+  {
+    "claim_id": 20,
+    "path": "/tmp/verify/node/singulyar/ДАННЫЕ (recursive srt/lrc/txt)",
+    "counted": 697,
+    "rule": "find ДАННЫЕ -type f \\( -name '*.srt' -o -name '*.lrc' -o -name '*.txt' \\) | wc -l = 697; по subdir: ЧИСТОВИКИ 134 (1 txt + 133 lrc), флагман_157_языков 314 (157 srt + 157 txt), где_настоящее_многоязык 157 (1 srt + 156 txt), когда_теряем_многоязык 44, смысл_200 43, минусовки 3, синхрон_кс1 0"
+  },
+  {
+    "claim_id": 20,
+    "path": "/tmp/verify/node/singulyar/ДАННЫЕ/ЧИСТОВИКИ/lyrics",
+    "counted": 68,
+    "rule": "68 файлов NN_*.lrc (01..68, без пропусков); ДАННЫЕ/ЧИСТОВИКИ/registry.json: counts.tracks=68, gaps.missing_nums=[] — '61 песни' не наблюдается нигде (ни один замер не равен 61)"
+  },
+  {
+    "claim_id": 33,
+    "path": "/tmp/verify/node/singulyar/minus",
+    "counted": 79,
+    "rule": "find minus -type f -name '*.mp3' | wc -l = 79 (рекурсивно): minus/prosto-lubi.mp3 = 1, minus/чистый-минус = 67, minus/сборник = 7, minus/голос = 4; README говорит 62 минусовки"
+  },
+  {
+    "claim_id": 33,
+    "path": "/tmp/verify/node/singulyar/ДАННЫЕ/МИНУС_ФОНД_РЕЛИЗ.json",
+    "counted": 144,
+    "rule": "files[] = 144 записей минус-фонда, переехавшего в GitHub Release MINUS-FOND-2026-10-30 (осталось_в_репо = 2 файла)"
+  },
+  {
+    "claim_id": 16,
+    "path": "/tmp/verify/node/singulyar/data/миры.json",
+    "counted": 6,
+    "rule": "миры[] = 6 записей: 4 со статусом 'живой' (rumu, minus-fond, данные-дислокация, склад-полимата) + могильник-main (тег) + слепок-×5-A (заморожен) — '6 миров (4 живых ветки)' подтверждено; versions.json счётчики.миров = 6"
+  },
+  {
+    "claim_id": 15,
+    "path": "/tmp/verify/node/singulyar/ДАННЫЕ/флагман_157_языков",
+    "counted": 314,
+    "rule": "157 *.srt + 157 *.txt (INDEX.md + подкаталоги srt/, txt/) — '157 реальных srt+txt' подтверждено"
+  },
+  {
+    "claim_id": 15,
+    "path": "/tmp/verify/node/singulyar/data/versions.json → счётчики",
+    "counted": 197,
+    "rule": "счётчики.языков = 197, языков_флагман_когда_теряем = 197; примечание: '157 реальных (ДАННЫЕ/флагман_157_языков, srt+txt по 157) + 40 конвейера (группа1 20 + группа2 20) = 197; цель — 200'; ДАННЫЕ/когда_теряем_многоязык = 44 текстовых файла"
+  },
+  {
+    "claim_id": 17,
+    "path": "/tmp/verify/node/singulyar/ДАННЫЕ/флагман_157_языков",
+    "counted": 157,
+    "rule": "по 157 кодов языков в srt/ и txt/ (конвейер 197: 157 + 40); test_zakon_yazykov.mjs зелёный: 'канон 289 + флагман 157 кодов … всё сходится'"
+  },
+  {
+    "claim_id": 14,
+    "path": "/tmp/verify/node/singulyar/data/versions.json → счётчики.песен",
+    "counted": 71,
+    "rule": "счётчики.песен = 71 ('песни фонда по каталогам дома'); песен_очередь_фонд = 66"
+  },
+  {
+    "claim_id": 14,
+    "path": "/tmp/verify/node/singulyar/ДАННЫЕ/ЧИСТОВИКИ/RUVSON_ТЕКСТЫ_71_ПЛОМБЫ.json",
+    "counted": 71,
+    "rule": "songs[] = 71; counts = {songs:71, chistovik:68, asr:3, lines:4409, words:22384}; единый фонд 71 в RUVSON_ВСЕ_ТЕКСТЫ_71.txt + пломбы"
+  },
+  {
+    "claim_id": 135,
+    "path": "/tmp/verify/node/singulyar/ДАННЫЕ/ЧИСТОВИКИ/registry.json",
+    "counted": 68,
+    "rule": "tracks[] = 68; counts = {tracks:68, numbering_max:68}; gaps: '66-68: youtube нет (id-слаги), единый фонд 71 (68 чистовиков + 3 ASR-транскрипции №69-71)' — '68 песен фонда' подтверждено"
+  },
+  {
+    "claim_id": 135,
+    "path": "/tmp/verify/node/singulyar/data/фонд.json → треки",
+    "counted": 62,
+    "rule": "треки[] = 62, релизы[] = 4 (очередь фонда ·02); рассинхрон с счётчики.песен_очередь_фонд = 66 — именно на этом падает тест test_лица_правды.mjs T-073 (assert 66 == 62 → ERR_ASSERTION actual 66, expected 62)"
+  },
+  {
+    "claim_id": 135,
+    "path": "/tmp/verify/node/singulyar/minus/чистый-минус",
+    "counted": 67,
+    "rule": "67 mp3 в minus/чистый-минус (тела фонда ·02/·32 на ветке minus-fond), против 'фонд 61 минусовок' в примечаниях README v10.26-v10.29"
+  }
+]

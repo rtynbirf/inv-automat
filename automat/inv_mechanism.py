@@ -796,37 +796,30 @@ def verify_claim(claim, facts, deep_map):
                        "git rev-list --count (blob-less клон); расхождение "
                        f"{per - value:+d}", method="git")
             return out
-        cands = []
-        a = facts.get("commits_author_search")
-        s = facts.get("commits_sum_clones")
-        if a is not None:
-            cands.append(("search /commits (автор)", a))
-        if s is not None:
-            cands.append(("сумма git rev-list по клонам (все авторы)", s))
-        if not cands:
-            finish("UNVERIFIABLE", None, "нет источника")
+        # A repository-wide commit total counts commits by every author.
+        # GitHub Search /commits is author-search scoped and must never win
+        # merely because its number is numerically closer to the README.
+        total = facts.get("commits_sum_clones")
+        author = facts.get("commits_author_search")
+        if total is None:
+            finish("UNVERIFIABLE", None,
+                   "нет all-author git clone total; author-search is not comparable"
+                   + (f" (search /commits={author})" if author is not None else ""))
             return out
+        note = "сумма git rev-list по клонам (все авторы)"
+        if author is not None:
+            note += f" | отдельный search /commits (автор)={author}, не используется для total"
         if plus:
-            best = max(cands, key=lambda x: x[1])
-            extra = ("; прочие: " + "; ".join(f"{n}={v}" for n, v in cands
-                    if (n, v) != best)) if len(cands) > 1 else ""
-            finish("PASS" if best[1] >= value else "FAIL", best[1],
-                   best[0] + f"; требовалось ≥{value}" + extra)
-            return out
-        best = min(cands, key=lambda x: abs(x[1] - value))
-        note = best[0]
-        if len(cands) > 1:
-            note += " | прочие источники: " + "; ".join(
-                f"{n}={v}" for n, v in cands if (n, v) != best)
-        if best[1] >= value:
-            finish("PASS", best[1], note +
-                   f"; вырос на +{best[1] - value} с даты утверждения",
-                   delta=best[1] - value)
+            finish("PASS" if total >= value else "FAIL", total,
+                   note + f"; требовалось ≥{value}")
+        elif total >= value:
+            finish("PASS", total, note +
+                   f"; вырос на +{total - value} с даты утверждения",
+                   delta=total - value)
         else:
-            drift = abs(best[1] - value) / max(1, value)
-            finish("DRIFT" if drift <= 0.05 else "FAIL", best[1],
-                   note + f"; расхождение {best[1] - value:+d} "
-                   f"({drift:.1%})")
+            drift = abs(total - value) / max(1, value)
+            finish("DRIFT" if drift <= 0.05 else "FAIL", total,
+                   note + f"; расхождение {total - value:+d} ({drift:.1%})")
         return out
 
     if qty == "contributions":

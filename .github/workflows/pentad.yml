@@ -1,6 +1,8 @@
 name: pentad
 on:
   push:
+    branches:
+      - fix/dom-avtomat-workflow-2026-12-08
     paths-ignore:
       - 'dm/**'
   schedule:
@@ -8,30 +10,41 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: automaton-state-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
   pentad:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # был v4 — канон М-28
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
       - name: испытание автомата (selftest)
         run: python3 pentad/pentad.py --selftest
       - name: тик автомата (наблюдение -> переход -> состояние)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          python3 pentad/pentad.py --tick dm/ledger.jsonl --observe "https://api.github.com/repos/rtynbirf/inv-automat" --emit dm/state.json || echo "наблюдение не состоялось (сеть/лимиты) — автомат переждал"
+          set -euo pipefail
+          set +e
+          python3 pentad/pentad.py --tick dm/ledger.jsonl --observe "https://api.github.com/repos/rtynbirf/inv-automat" --emit dm/state.json
+          rc=$?
+          set -e
+          if [ "$rc" -ne 0 ] && [ "$rc" -ne 2 ]; then
+            exit "$rc"
+          fi
+          python3 -c 'import json; s=json.load(open("dm/state.json", encoding="utf-8")); assert s["chain"]["ok"], s["chain"]; assert "TAMPERED" not in s["flags"], s["flags"]; print("PENTAD_CHAIN_OK", s["chain"], "STATE", s["state"])'
       - name: запись (ЗАПИСАТЬ)
         run: |
+          set -euo pipefail
           if [ -n "$(git status --porcelain dm/)" ]; then
             git config user.name "pentad-bot"
             git config user.email "pentad-bot@users.noreply.github.com"
             git add dm/
-            git commit -m "[pentad] тик: свидетельство записано, состояние пересчитано" || echo "нечего коммитить"
-            for i in 1 2 3; do
-              git pull --rebase origin "$GITHUB_REF_NAME" || true
-              git push origin HEAD:"$GITHUB_REF_NAME" && break
-              echo "push отклонён (гонка), попытка $i" && sleep 3
-            done
+            git commit -m "[pentad] тик: свидетельство записано, состояние пересчитано"
+            git pull --rebase origin "$GITHUB_REF_NAME"
+            git push origin HEAD:"$GITHUB_REF_NAME"
           else
             echo "мир не изменился — автомат стоит"
           fi

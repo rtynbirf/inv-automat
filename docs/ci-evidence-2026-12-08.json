@@ -134,18 +134,458 @@
         88
       ],
       "assessment": "Takt workflow passed; does not establish external judge 8/8 verdict."
+    },
+    {
+      "repo": "polymath-os",
+      "run_id": 48154386429,
+      "sha": "0bc0548f143a98c60bff44f95d2c3be9e76cf9cb",
+      "job": "protocol / verify",
+      "result": "success",
+      "log_fact": "protocol vectors and FSM: 15/15; illegal transitions caught 6/6; mechanism failures 0",
+      "claim_ids": [],
+      "assessment": "Directly verified protocol/FSM suite. This is not the README's separate 295 runtime tests or make verify 33/33; those remain unproven by this run."
+    },
+    {
+      "repo": "revo",
+      "claim_id": 17,
+      "claim": "selftest 24/24",
+      "workflow_run": 48138360536,
+      "job_id": 147732879576,
+      "tested_sha": "f793444d998daa5a0c69cd51966d1338ef346249",
+      "result": "success",
+      "primary_source": "GitHub Actions job log",
+      "log_facts": [
+        "python3 revo.py selftest executed",
+        "PASS 1 through PASS 24 enumerated",
+        "--- selftest 24/24",
+        "workflow autonomous-run completed success"
+      ],
+      "scope": "Exact README selftest claim; evidence proves the 24-case selftest on this SHA, not other test suites or later commits.",
+      "caveat": "Pillow Image.getdata DeprecationWarning observed; no test failure."
+    },
+    {
+      "repo": "lex-naturae",
+      "claim_id": 27,
+      "claim": "68 author tests",
+      "workflow_run": 47949019504,
+      "job_id": 147081875794,
+      "tested_sha": "bbb4c81aaf585fc111e1dbe449cfc28ecaf08d68",
+      "result": "success",
+      "primary_source": "GitHub Actions job log",
+      "log_facts": [
+        "python3 -m pytest test_lex_naturae.py -q",
+        "71 passed in 0.70s"
+      ],
+      "assessment": "Runtime evidence proves 71 tests in the executed file on this SHA. README says 68 author tests; count mismatch and suite provenance are unresolved. Do not mark PASS."
+    },
+    {
+      "repo": "runtime-protocol",
+      "claim_id": 31,
+      "claim": "17 live acceptance tests",
+      "workflow_run": 47948901534,
+      "job_id": 147081481893,
+      "tested_sha": "6ef74ae99540af3ad94da9d63a479a8a59eb1cd7",
+      "result": "success",
+      "primary_source": "GitHub Actions job log",
+      "log_facts": [
+        "protocol vectors and FSM: 15/15",
+        "illegal transitions caught 6/6"
+      ],
+      "assessment": "Primary CI evidence proves the protocol vector/FSM suite at 15/15 plus 6 illegal transitions. README says 17 live acceptances; the 15/17 scope/count mismatch remains unresolved. Do not mark PASS."
+    },
+    {
+      "repo": "inv-automat",
+      "claim_id": null,
+      "claim": "CI smoke suite and pentad selftest on inv-automat",
+      "workflow_run": 48160011222,
+      "job_id": 147809711586,
+      "tested_sha": "8c551fb1de88abca55ffc06fa5b6eed6fb539cab",
+      "result": "success",
+      "primary_source": "GitHub Actions job log",
+      "log_facts": [
+        "python3 -m unittest discover -s tests -v",
+        "Ran 33 tests in 0.013s",
+        "OK"
+      ],
+      "scope": "Exact test suite under tests/ on this SHA; not a claim about all 91 repositories."
+    },
+    {
+      "repo": "inv-automat",
+      "claim_id": null,
+      "claim": "Pentad selftest and live observation tick",
+      "workflow_run": 48160011199,
+      "job_id": 147809711210,
+      "tested_sha": "8c551fb1de88abca55ffc06fa5b6eed6fb539cab",
+      "result": "workflow-success-with-observation-failure-swallowed",
+      "primary_source": "GitHub Actions job log",
+      "log_facts": [
+        "Pentad selftest assertions printed PASS",
+        "live --observe command failed and was converted to a warning via || echo",
+        "push/rebase conflict occurred; rebase failure was ignored and subsequent push returned Everything up-to-date"
+      ],
+      "scope": "Not valid proof of a successful live observation or persisted tick. Triggered workflow hardening in commit 9fac4505."
+    },
+    {
+      "repo": "factum",
+      "claim_id": 21,
+      "claim": "README says python3 run_tests.py runs 15 model tests",
+      "workflow_run": 48115111583,
+      "job_id": 147650295241,
+      "tested_sha": "cb34fed624769ba8553562f51045ee63e959b1a1",
+      "result": "NOT_PROVEN_BY_THIS_RUN",
+      "primary_source": "GitHub Actions witness log",
+      "log_facts": [
+        "python3 witness.py --verify -> witness chain 22 lines",
+        "python3 factum.py --verify -> journal 108 data lines, chain intact",
+        "run_tests.py not invoked in this workflow"
+      ],
+      "assessment": "This run proves witness/journal integrity only. It does not execute the README's 15-test command; claim remains open."
+    },
+    {
+      "repo": "nemoy-svidetel",
+      "claim_id": 33,
+      "claim": "README says pytest tests/ runs 29 tests (19 colleague + 10 merge)",
+      "workflow_run": 48117989871,
+      "job_id": 147660517287,
+      "tested_sha": "70e764ef65e3bbfce183dc4af6d23ae497b6a740",
+      "result": "NOT_PROVEN_BY_THIS_RUN",
+      "primary_source": "GitHub Actions witness log",
+      "log_facts": [
+        "WITNESS_LEDGER chain intact (13 records)",
+        "five synthesis gates PASS",
+        "factum pulse LIVE chain_ok=True beats=36",
+        "pytest -q tests/ not invoked in this workflow"
+      ],
+      "assessment": "This run proves witness ledger and gate status, not the exact 29-test pytest suite. Claim remains open."
+    },
+    {
+      "repo": "factum",
+      "claim_id": 21,
+      "claim": "python3 run_tests.py — 15 model tests",
+      "workflow_run": 48166501419,
+      "job_id": 147832701066,
+      "tested_sha": "e2aa7b2a6bfc1961b8a1104b7bf04fbe695e92bd",
+      "result": "success",
+      "primary_source": "GitHub Actions exact-command log",
+      "log_facts": [
+        "checkout SHA exactly matches tested_sha",
+        "python3 run_tests.py executed",
+        "15 named PASS lines; final '15 passed'"
+      ],
+      "assessment": "Exact README command and count reproduced. Proves 15 model tests on this audit SHA."
+    },
+    {
+      "repo": "nemoy-svidetel",
+      "claim_id": 33,
+      "claim": "python3 -m pytest -q tests/ — README says 29 tests",
+      "workflow_run": 48166739004,
+      "job_id": 147833545615,
+      "tested_sha": "1536fe9326616012a24b9b916e6deb52297ce3a0",
+      "result": "success_with_count_mismatch",
+      "primary_source": "GitHub Actions exact-command log",
+      "log_facts": [
+        "pytest 9.2.0 installed in isolated CI environment",
+        "checkout SHA exactly matches tested_sha",
+        "python3 -m pytest -q tests/ executed",
+        "42 passed in 0.18s"
+      ],
+      "assessment": "Exact README command executes successfully, but actual count is 42, not 29. Claim remains open until documented expected scope/count is reconciled."
+    },
+    {
+      "repo": "runtime-protocol",
+      "claim_id": 31,
+      "claim": "make verify — README says 17 live acceptances",
+      "workflow_run": 48166530772,
+      "job_id": 147832805746,
+      "tested_sha": "1814733c383b75d476930be25742475d6e24eb8f",
+      "result": "success_with_scope_mismatch",
+      "primary_source": "GitHub Actions exact-command log",
+      "log_facts": [
+        "checkout SHA exactly matches tested_sha",
+        "make verify executed",
+        "Ran 91 tests in 1.216s; OK",
+        "fold selftest: 200 journals and replay/inverse/purity checks"
+      ],
+      "assessment": "Exact README command succeeded. Actual unittest suite count is 91, not 17; README phrase '17 live acceptances' appears to denote a narrower category and cannot be equated to all 91 tests without mapping."
+    },
+    {
+      "repo": "nemoy-svidetel",
+      "claim_id": 33,
+      "claim": "pytest tests/ expected count 29",
+      "workflow_run": 48167442386,
+      "tested_sha": "077955d2fd91a1887b3fe89051a867f979200fd4",
+      "result": "success_42_total_explained",
+      "primary_source": "GitHub Actions exact-command log and source test collection",
+      "log_facts": [
+        "python3 -m pytest -q tests/ -> 42 passed in 0.19s",
+        "tests/test_branch_reconciliation.py contains 29 unittest test methods",
+        "tests/test_metamorphic.py contains 13 additional metamorphic test methods",
+        "29 + 13 = 42"
+      ],
+      "assessment": "The mismatch is explained: README described only the 29 DGF-NCG/merge tests, while pytest tests/ also collects 13 metamorphic tests. README corrected on audit branch to 42 total."
+    },
+    {
+      "repo": "runtime-protocol",
+      "claim_id": 31,
+      "claim": "17 live acceptance tests",
+      "workflow_run": 48167525146,
+      "tested_sha": "85596150ce43114cedc597fed519335d8f317d9b",
+      "result": "running_exact_17_scope",
+      "primary_source": "Dedicated GitHub Actions acceptance-scope job",
+      "log_facts": [
+        "scope explicitly selects 7 test_runtime_protocol methods + 10 reconciliation methods, including TestSwarmEmergence"
+      ],
+      "assessment": "The previous make verify result of 91 tests is the full repository suite, not a 17-test-only run. A dedicated workflow now selects the documented acceptance subset; awaiting final log."
+    },
+    {
+      "repo": "runtime-protocol",
+      "claim_id": 31,
+      "claim": "17 live acceptance tests (7 core + 10 contour)",
+      "workflow_run": 48167525146,
+      "job_id": 147836302649,
+      "tested_sha": "85596150ce43114cedc597fed519335d8f317d9b",
+      "result": "success",
+      "primary_source": "GitHub Actions acceptance-scope job log",
+      "log_facts": [
+        "tested_sha=85596150ce43114cedc597fed519335d8f317d9b",
+        "Ran 17 tests in 0.194s",
+        "OK",
+        "explicit selector includes 7 test_runtime_protocol methods + 10 reconciliation methods"
+      ],
+      "assessment": "The documented 17-test acceptance subset reproduced exactly. The broader make verify command separately runs 91 tests; README now distinguishes the two scopes on the audit branch."
+    },
+    {
+      "repo": "inv-automat",
+      "claim": "Pentad can replay primary evidence, compare competing hypotheses, and close a bounded evidence gap",
+      "workflow_run": 48171388333,
+      "job_id": 147850013528,
+      "tested_sha": "d194733f223e8e2f35c633a13a1c878138cda36c",
+      "result": "success",
+      "primary_source": "GitHub Actions Pentad job log plus dm/ledger.jsonl and dm/state.json",
+      "log_facts": [
+        "Pentad selftest passed all 32 checks",
+        "production ledger chain verified: ok=true, 40 events",
+        "three EXECUTED tests cite separate GitHub Actions jobs in factum, nemoy-svidetel, runtime-protocol",
+        "review event n38 reached ZAMKНУТО with three independent source groups",
+        "subsequent real repository observations n39 and n40 restarted the cycle to РАЗЛИЧИТЬ"
+      ],
+      "assessment": "First real production Pentad cycle is recorded; the cycle closed only for the narrow question of exact-command reproducibility across these three repositories. New observations correctly reopened the cycle. This does not prove unrelated claims or complete the 91-repository dependency graph."
+    },
+    {
+      "repo": "inv-automat",
+      "claim": "Full inventory run cloned all 91 repositories, read all 91 READMEs, and produced a complete report artifact",
+      "workflow_run": 48172576376,
+      "job_id": 147854228653,
+      "tested_sha": "022e0b1d209f9e9bc0cb011b2b98e0a5f4604b29",
+      "result": "success",
+      "counts": {
+        "repositories_cloned": 91,
+        "readmes": 91,
+        "claims": 217,
+        "pass": 15,
+        "fail": 0,
+        "unverifiable": 202
+      },
+      "artifact_id": 16223880757,
+      "artifact_sha256": "1dda273d1bdb1fbb9ddffa4fc34df090873ec3c5c1ca983029126b2f9c332c72",
+      "primary_source": "GitHub Actions job log and uploaded artifact",
+      "assessment": "Valid complete inventory for this run SHA; not a fresh run on subsequent branch commits."
+    },
+    {
+      "repo": "inv-automat",
+      "claim": "GitHub Pages built and deployed the inv-automat report site",
+      "workflow_run": 48172926894,
+      "job_id": 147855653140,
+      "tested_sha": "3fdb995e9d128f1896781e0960e99a1df51e6436",
+      "result": "success",
+      "environment_url": "https://rtynbirf.github.io/inv-automat/",
+      "primary_source": "GitHub Pages deploy job log",
+      "assessment": "GitHub deployment confirmed; independent HTTP fetch of the deployed content not confirmed."
+    },
+    {
+      "repo": "inv-automat",
+      "claim": "Fresh full inventory after the audit report updates",
+      "workflow_run": 48175870129,
+      "job_id": 147866086770,
+      "tested_sha": "1b53af83550d1140b8d52009ac13d4a03c0c096c",
+      "result": "success",
+      "run_id": "R20261208T222429Z",
+      "counts": {
+        "repositories_cloned": 91,
+        "readmes": 91,
+        "claims": 217,
+        "pass": 15,
+        "fail": 0,
+        "unverifiable": 202
+      },
+      "artifact_id": 16224412095,
+      "artifact_sha256": "27a1c2dd10bf671fb176d76f1d953c1fc7a0ca5d89b5b141c67bebab9fea5ba8",
+      "primary_source": "GitHub Actions inventory job log and artifact upload",
+      "assessment": "New full inventory after prior audit changes; exact SHA is recorded. Does not reduce UNVERIFIABLE by itself."
+    },
+    {
+      "repo": "inv-automat",
+      "claim": "Latest complete inventory after dependency-audit updates",
+      "workflow_run": 48176631086,
+      "job_id": 147868387076,
+      "tested_sha": "3064db18e346ee37222bcc554fd2711f60d947a7",
+      "result": "success",
+      "run_id": "R20261208T222809Z",
+      "counts": {
+        "repositories_cloned": 91,
+        "readmes": 91,
+        "claims": 217,
+        "pass": 15,
+        "fail": 0,
+        "unverifiable": 202
+      },
+      "artifact_id": 16224866948,
+      "artifact_sha256": "137c472f8aa2af83a720096ee91a806b4f8c3a861d5ce29775e61a47fbc578f5",
+      "primary_source": "GitHub Actions inventory job log and artifact upload",
+      "assessment": "Latest completed inventory on this audit branch before this evidence-ledger update. No verdicts were changed."
+    },
+    {
+      "repo": "singulyar",
+      "claim": "GitHub Pages deployed the current SINGULYAR site",
+      "workflow_run": 48175432706,
+      "job_id": 147865095762,
+      "tested_sha": "249ead26ebb9ed847302977621712c7a53e92625",
+      "result": "success",
+      "environment_url": "https://rtynbirf.github.io/singulyar/",
+      "primary_source": "GitHub Pages deployment job log",
+      "assessment": "Deployment succeeded and emitted the expected environment URL. External HTTP response could not be independently retrieved in this session."
     }
   ],
   "pages_deployment": {
-    "run_id": 48154171793,
-    "sha": "af1c54a06ecce783b198a92232b61b8b002e425d",
+    "run_id": 48156054664,
+    "sha": "e098dcb41a71f6a0ba25c08f91ce7c974c746070",
     "result": "success",
     "jobs": [
       "build",
       "report-build-status",
       "deploy"
     ],
-    "assessment": "GitHub Pages build and deploy workflow succeeded on main; external HTTP fetch of site content was not confirmed."
+    "artifact": {
+      "name": "github-pages",
+      "id": 16212229419,
+      "size": 203704
+    },
+    "assessment": "GitHub Pages workflow completed successfully. External HTTP fetch of the deployed page was not independently confirmed.",
+    "artifact_inspection": {
+      "artifact_downloaded": true,
+      "artifact_id": 16212229419,
+      "contents": [
+        "index.html",
+        "inventory.json",
+        "ci-evidence-2026-12-08.json",
+        "claims-triage.json",
+        "CLAIMS_TRIAGE.html",
+        "CI_EVIDENCE_2026-12-08.html"
+      ],
+      "published_inventory_run": "R20261208T203259Z",
+      "published_claims": 220,
+      "published_pass": 15,
+      "published_unverifiable": 205,
+      "index_html_bytes": 447690,
+      "inventory_json_bytes": 276286,
+      "sha256_index_html": "975ca4c86caa399702b00b15547506277e33b1e15ef5891340b433a71fd67ecd",
+      "comparison": "Pages artifact is from main SHA e098dcb; latest completed PR-branch inventory artifact is run R20261208T203731Z on SHA eeba704. They are different branch snapshots, so Pages has not yet published the newer PR-branch inventory. PR remains open; no merge performed."
+    }
   },
-  "caution": "These CI observations are evidence records, not blanket verdict upgrades. No UNVERIFIABLE verdict is changed in this file."
+  "caution": "These CI observations are evidence records, not blanket verdict upgrades. No UNVERIFIABLE verdict is changed in this file.",
+  "inventory_artifact": {
+    "run_id": "48155878174",
+    "sha": "eeba70434300fe5c29ddae79979657dbf172b922",
+    "artifact_id": 16214600075,
+    "artifact_name": "inventory-evidence-48155878174-1",
+    "files": [
+      "docs/inventory.json",
+      "docs/index.html",
+      "automat/ledger/runs.jsonl",
+      "automat/state.json"
+    ],
+    "sha256_inventory": "28e5c1d0d4293912b9b99881c79fe88b23bfa54052cb588bd4525c0f8a733cea",
+    "run_summary": {
+      "inventory_run": "R20261208T203731Z",
+      "finished": "2026-12-08T20:38:22Z",
+      "repositories": 91,
+      "clone_ok": 91,
+      "clone_fail": 0,
+      "claims": 220,
+      "pass": 15,
+      "unverifiable": 205,
+      "contradictions": 32,
+      "errors": []
+    },
+    "artifact_verified": "Downloaded ZIP; parsed JSON; state=DONE; ledger contains 9 entries for this run; HTML present (514184 bytes)."
+  },
+  "latest_inventory": {
+    "run_id": "R20261208T204309Z",
+    "workflow_run": 48156790565,
+    "sha": "153f71a4c5f6646c194f49671a4b64519ff21aa2",
+    "result": "success",
+    "artifact_id": 16213705975,
+    "artifact_name": "inventory-evidence-48156790565-1",
+    "summary": {
+      "repositories": 91,
+      "clone_ok": 91,
+      "clone_fail": 0,
+      "claims": 219,
+      "pass": 15,
+      "fail": 0,
+      "unverifiable": 204,
+      "contradictions": 32,
+      "errors": []
+    },
+    "state": "DONE",
+    "ledger_entries": 136,
+    "ledger_entries_for_run": 9,
+    "inventory_sha256": "bf16bfbe67dd4970c465430e588b7ab0cc747d5b33a46643bf69379150cb6bb9",
+    "artifact_downloaded_and_parsed": true,
+    "note": "FAIL=0 after global commit total verifier fix. Claim count is 219 (previous snapshot 220); do not infer a resolved claim without explaining the source/scope change."
+  },
+  "regression_test": {
+    "run_id": 48156790584,
+    "sha": "153f71a4c5f6646c194f49671a4b64519ff21aa2",
+    "result": "passed",
+    "job_id": 147798241375,
+    "tests": 33,
+    "output": "Ran 33 tests in 0.044s; OK",
+    "test": "test_global_commit_total_uses_all_authors_not_author_search"
+  },
+  "runtime_dependency_audit": {
+    "scope_repositories": 91,
+    "repository_list_source": "GitHub list_repositories(owner=rtynbirf), page 1, page_size 100",
+    "repository_list_result": 91,
+    "exhaustive_file_scan": "not completed",
+    "code_search_index": "GitHub code search returned zero indexed matches for workflow reference queries; cannot treat as absence of dependencies",
+    "confirmed_edges": [
+      {
+        "from": "runtime-protocol",
+        "to": "assembly-protocol",
+        "mechanism": "reusable workflow .github/workflows/protocol-verify.yml uses rtynbirf/assembly-protocol/.github/workflows/protocol.yml@main"
+      },
+      {
+        "from": "runtime-protocol",
+        "to": "cell-swarm",
+        "mechanism": "previously captured repository_dispatch evidence; requires revalidation on current default branch"
+      },
+      {
+        "from": "singulyar",
+        "to": "GitHub Pages",
+        "mechanism": "ort-wasm artifact consumption; prior pinned SHA evidence"
+      }
+    ],
+    "status": "PARTIAL_NOT_COMPLETE",
+    "next_required": "Enumerate all 91 default-branch trees and inspect every workflow, manifest, action ref, API endpoint, dispatch, clone/download and runtime import; validate edges at pinned commits."
+  },
+  "dependency_audit": {
+    "report": "docs/dependency-audit-2026-12-09.json",
+    "tree_inventory": "91/91 recursive trees, no truncation/errors",
+    "content_inspected": {
+      "witness_swarms": "91 checked; 78 present; all 78 fetched",
+      "protocol_verify": "20 repositories inspected; 11 reusable-workflow callers found"
+    },
+    "status": "PARTIAL_GRAPH_NOT_COMPLETE"
+  }
 }
