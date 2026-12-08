@@ -172,9 +172,18 @@ def fetch_text(http, url, timeout=30):
 
 # ---------------------------------------------------------------- git-слой
 def git_clone_bare(url, dest, timeout=150):
-    if os.path.exists(dest):
-        return True, "cached"
+    """Ensure a bare clone exists and refresh cached refs before measuring it."""
     try:
+        if os.path.exists(dest):
+            # A cached bare clone is not evidence of the current remote state.
+            # Refresh refs on every inventory run; otherwise commit counts and
+            # file trees silently remain frozen at the first clone.
+            p = subprocess.run(
+                ["git", "-C", dest, "remote", "update", "--prune"],
+                timeout=timeout, capture_output=True, env=CLONE_ENV)
+            detail = (p.stderr or p.stdout or b"").decode(
+                "utf-8", "replace")[-200:]
+            return p.returncode == 0, detail or ("updated" if p.returncode == 0 else "fetch failed")
         p = subprocess.run(
             ["git", "clone", "-q", "--bare", "--single-branch",
              "--filter=blob:none", url, dest],
