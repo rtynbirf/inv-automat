@@ -69,6 +69,14 @@ class ClaimVerificationSemantics(unittest.TestCase):
         self.assertEqual(result["verdict"], "UNVERIFIABLE")
         self.assertIn("устарел", result["note"])
 
+    def test_global_commit_total_uses_all_authors_not_author_search(self):
+        result = self.verify(
+            "commits", 16040, "global", "коммитов всего 16040",
+            {"commits_author_search": 10633, "commits_sum_clones": 21498})
+        self.assertEqual(result["verdict"], "PASS")
+        self.assertEqual(result["fact"], 21498)
+        self.assertIn("не используется для total", result["note"])
+
     def test_current_repo_commit_claim_still_verifies(self):
         result = self.verify(
             "commits", 4, "singulyar", "4 коммита в этом репозитории",
