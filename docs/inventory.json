@@ -1,7 +1,7 @@
 {
  "meta": {
   "mechanism": "inv-automat FSM",
-  "run_started": "R20261208T225128Z",
+  "run_started": "R20261208T225906Z",
   "user": "rtynbirf",
   "errors": [],
   "calls": {
@@ -12,7 +12,7 @@
   },
   "git_clones": 91,
   "profile_source": "core /users (живой)",
-  "run_finished": "2026-12-08T22:52:07Z"
+  "run_finished": "2026-12-08T22:59:32Z"
  },
  "profile": {
   "login": "rtynbirf",
@@ -175,7 +175,7 @@
    "size_kb": 4517,
    "created_at": "2026-11-20T18:22:48Z",
    "updated_at": "2026-12-02T11:56:21Z",
-   "pushed_at": "2026-12-08T22:51:21Z",
+   "pushed_at": "2026-12-08T22:54:57Z",
    "days_since_push": 0,
    "archived": false,
    "fork": false,
@@ -3798,7 +3798,7 @@
   ],
   "newest_push": [
    "inv-automat",
-   "2026-12-08T22:51:21Z"
+   "2026-12-08T22:54:57Z"
   ],
   "oldest_created": [
    "cell65-host",
@@ -4183,16 +4183,16 @@
   "events": {
    "count": 300,
    "types": {
+    "IssueCommentEvent": 41,
     "PullRequestEvent": 10,
     "PushEvent": 189,
-    "IssueCommentEvent": 40,
     "CreateEvent": 15,
-    "DeleteEvent": 46
+    "DeleteEvent": 45
    },
    "push_commits": 0,
    "window": [
-    "2026-12-08T22:51:12Z",
-    "2026-12-07T09:02:55Z"
+    "2026-12-08T22:56:49Z",
+    "2026-12-07T12:10:58Z"
    ]
   }
  },
@@ -4319,11 +4319,11 @@
    "source_type": "raw:витрина",
    "source_ref": "rtynbirf.github.io",
    "quote": "RTYNBIRF LΛBS — 91 Worlds. One Organism.",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 91,
+   "verdict": "PASS",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: api /users/rtynbirf/repos",
+   "method": "deep"
   },
   {
    "id": 9,
@@ -4418,8 +4418,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: №102 — номер пункта changelog domovoy-tweaker, не счёт зависимостей",
+   "method": "deep"
   },
   {
    "id": 15,
@@ -4431,11 +4431,11 @@
    "source_type": "raw:README",
    "source_ref": "README karta",
    "quote": "| репо всего | **91** |",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 91,
+   "verdict": "PASS",
    "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
+   "note": "deep: api /users/rtynbirf/repos",
+   "method": "deep"
   },
   {
    "id": 16,
@@ -4466,8 +4466,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
+   "note": "deep: сумма коммитов по 91 репо считается полным прогоном inv-automat (живой счёт 2026-12-08: 21381)",
+   "method": "deep"
   },
   {
    "id": 18,
@@ -4498,8 +4498,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: 290 в строке таблицы karta — деск polymath-os, другой знаменатель",
+   "method": "deep"
   },
   {
    "id": 20,
@@ -4511,11 +4511,11 @@
    "source_type": "raw:README",
    "source_ref": "README karta",
    "quote": "| [singulyar](singulyar) | SINGULYAR | 395 | 819311 KB | СИНГУЛЯР — офлайн-вселенная караоке RUVSON: 68 песен · 197 языков (цель 200) · ОРКЕСТРАТОР ·15 · хаб + ",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 68,
+   "verdict": "PASS",
    "delta": null,
-   "note": "в этом репо нет deep-источника; глубокий счёт сделан для: singulyar: songs=61, singulyar: languages=12, polymath-tools-atlas: tools=665",
-   "method": "api"
+   "note": "deep: ДАННЫЕ/ЧИСТОВИКИ/registry.json counts.tracks = 68",
+   "method": "deep"
   },
   {
    "id": 21,
@@ -4527,11 +4527,11 @@
    "source_type": "raw:README",
    "source_ref": "README karta",
    "quote": "| [singulyar](singulyar) | SINGULYAR | 395 | 819311 KB | СИНГУЛЯР — офлайн-вселенная караоке RUVSON: 68 песен · 197 языков (цель 200) · ОРКЕСТРАТОР ·15 · хаб + ",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 197,
+   "verdict": "PASS",
    "delta": null,
-   "note": "в этом репо нет deep-источника; глубокий счёт сделан для: singulyar: songs=61, singulyar: languages=12, polymath-tools-atlas: tools=665",
-   "method": "api"
+   "note": "deep: data/versions.json счётчики.языков = 197",
+   "method": "deep"
   },
   {
    "id": 22,
@@ -4546,8 +4546,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "в этом репо нет deep-источника; глубокий счёт сделан для: singulyar: songs=61, singulyar: languages=12, polymath-tools-atlas: tools=665",
-   "method": "api"
+   "note": "deep: CHECK_ERROR: cannot access local variable 'exts' where it is not associated with a value",
+   "method": "deep"
   },
   {
    "id": 23,
@@ -4559,11 +4559,11 @@
    "source_type": "raw:README",
    "source_ref": "README karta",
    "quote": "| [hologram](hologram) | РОЙ·ЯЧЕЙКИ | 284 | 3528 KB | осколок знает целое: Merkle-осколки + Рид-Соломон (Целое из любых k из n), 87 репо вселенной (сверка 30.11",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 87,
+   "verdict": "PASS",
    "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
+   "note": "deep: описание hologram: «осколок знает целое: Merkle-осколки + Рид-Соломон (Целое из любых k из n), 87 репо вселенн»",
+   "method": "deep"
   },
   {
    "id": 24,
@@ -4578,8 +4578,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: seed 7170 — не счёт тестов",
+   "method": "deep"
   },
   {
    "id": 25,
@@ -4591,11 +4591,11 @@
    "source_type": "raw:README",
    "source_ref": "README karta",
    "quote": "| [relomat](relomat) | НЕРАЗДЕКОДИРОВАН | 144 | 2066 KB | РЕЛОМАТ — канон типизированных отношений как конечный детерминированный автомат: SAME, IS-A, PART-OF, ",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 11,
+   "verdict": "PASS",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: unittest: Ran 11 tests; $ python3 test_relomat.py → rc=0; TestCanon.test_roles_are_sets_from_dual_codes) ... ok | test_same_requires_role_intersection (__main__.TestCanon.test_same_requires_role_intersection) ... ok | --------------------------------------------------------",
+   "method": "deep"
   },
   {
    "id": 26,
@@ -4607,11 +4607,11 @@
    "source_type": "raw:README",
    "source_ref": "README karta",
    "quote": "| [genesis-v05](genesis-v05) | НЕРАЗДЕКОДИРОВАН | 46 | 1130 KB | GENESIS v0.5: Operator Genesis + неподвижная точка x*=T(x*) — метаоператор M, Ψ-эмерджентность,",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 31,
+   "verdict": "PASS",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: unittest: Ran 31 tests; $ python3 test_v05.py → rc=0; tness.test_24_fixed_point_trajectory_verified) ... ok | test_25_tampered_trajectory_refuted (__main__.TestWitness.test_25_tampered_trajectory_refuted) ... ok | ------------------------------------------------------------",
+   "method": "deep"
   },
   {
    "id": 27,
@@ -4623,11 +4623,11 @@
    "source_type": "raw:README",
    "source_ref": "README karta",
    "quote": "| репо всего | 88 | 91 | **RASSINHRON** | расхождение +3; перепись организма 2026-12-01 (такт «ФОНД 71 ЕДИНЫЙ»: API /user/repos, 88 тел) — замена аудита 16.11 (",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 91,
+   "verdict": "DRIFT",
    "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
+   "note": "deep: снимок: заявлено 88, живой факт 91",
+   "method": "deep"
   },
   {
    "id": 28,
@@ -4658,8 +4658,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: строка РАССИНХРОН: числа 16040/21251 — коммиты, не страницы",
+   "method": "deep"
   },
   {
    "id": 30,
@@ -4674,8 +4674,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "статистика за период, не совокупный тотал",
-   "method": "api"
+   "note": "deep: 2308 коммитов за ноябрь — нужен помесячный срез по 91 репо (полный прогон)",
+   "method": "deep"
   },
   {
    "id": 31,
@@ -4690,8 +4690,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: «42 полотна» — нет канона счёта полотен; нужна договорённость о знаменателе",
+   "method": "deep"
   },
   {
    "id": 32,
@@ -4706,8 +4706,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
+   "note": "deep: 115 — ветки (полная история), не репо",
+   "method": "deep"
   },
   {
    "id": 33,
@@ -4722,8 +4722,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: «21 комнату» — внутреннее отставание зеркала на дату",
+   "method": "deep"
   },
   {
    "id": 34,
@@ -4738,8 +4738,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
+   "note": "deep: исторический аудит зеркала v1 (68 записей при 69 репо)",
+   "method": "deep"
   },
   {
    "id": 35,
@@ -4783,11 +4783,11 @@
    "source_type": "raw:README",
    "source_ref": "README singulyar",
    "quote": "| Миры | **6 миров** (4 живых ветки: rumu, minus-fond, данные-дислокация, склад-полимата · могильник main в теге MAIN-2026-11-11 · слепок ×5-A; дрейф исчерпан A",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 6,
+   "verdict": "PASS",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: data/versions.json счётчики.миров = 6",
+   "method": "deep"
   },
   {
    "id": 38,
@@ -4799,11 +4799,11 @@
    "source_type": "raw:README",
    "source_ref": "README singulyar",
    "quote": "| Языки флагмана | **197** (цель 200) | versions.json → `счётчики.языков` (157 реальных srt+txt — `ДАННЫЕ/флагман_157_языков/` + 40 конвейера группа1/группа2 = ",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 197,
+   "verdict": "PASS",
    "delta": null,
-   "note": "число относится к отдельному языковому подмножеству/этапу, а не к языкам всего корпуса",
-   "method": "api"
+   "note": "deep: data/versions.json счётчики.языков = 197",
+   "method": "deep"
   },
   {
    "id": 39,
@@ -4818,8 +4818,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: канон-страница «ФУНДАМЕНТ» не несёт машинных меток страниц; нужен рендер",
+   "method": "deep"
   },
   {
    "id": 40,
@@ -4850,8 +4850,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "deep-источник устарел: сборка 2026-10-12; нужен свежий замер",
-   "method": "api"
+   "note": "deep: CHECK_ERROR: cannot access local variable 'exts' where it is not associated with a value",
+   "method": "deep"
   },
   {
    "id": 42,
@@ -4866,8 +4866,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: «·16/·17/…·21» — номера модулей, не счёт тестов",
+   "method": "deep"
   },
   {
    "id": 43,
@@ -4879,11 +4879,11 @@
    "source_type": "raw:README",
    "source_ref": "README singulyar",
    "quote": "- Тесты: логика 55/55 (node, реальный код страницы), браузер 29/29 (Playwright: полный цикл события + реле).",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 63,
+   "verdict": "DRIFT",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: заявка с даты: 55; сейчас проб-скрипт выполняется (rc=0) с другим счётом: 63; $ node ИНСТРУМЕНТЫ/test_s18_logic.js → rc=0; гнор |   ✓ COUNTDOWN у обоих |   ✓ startAt в будущем |   ✓ повторный отсчёт запрещён |   ✓ SINGING у обоих |   ✓ один DN не завершает |   ✓ все finishe",
+   "method": "deep"
   },
   {
    "id": 44,
@@ -4898,8 +4898,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: браузерные Playwright-пробы — в среде нет браузера",
+   "method": "deep"
   },
   {
    "id": 45,
@@ -4914,8 +4914,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: «·19» — номер модуля; серверная проба «12/12» подтверждена живым прогоном (12 зелёных)",
+   "method": "deep"
   },
   {
    "id": 46,
@@ -4962,8 +4962,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: «·18/·20 переведены» — история инфраструктуры тестов",
+   "method": "deep"
   },
   {
    "id": 49,
@@ -4975,11 +4975,11 @@
    "source_type": "raw:README",
    "source_ref": "README singulyar",
    "quote": "- Тесты: мосты 21/21 (+6 memory.decide), ·21 логика расширена (след), новый",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 11,
+   "verdict": "DRIFT",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: заявка с даты: 21; сейчас проб-скрипт выполняется (rc=0) с другим счётом: 11; $ node ИНСТРУМЕНТЫ/test_nit_s55_mosty.mjs → rc=0; а в SG65 (СИНГУЛЯР_26_ЛИНИЯ.html) (0.687784ms) | ✔ обратная нить: ·55 помнит все девять дверей (сг47-помеченные мосты с их стороны) (0.442639ms) |",
+   "method": "deep"
   },
   {
    "id": 50,
@@ -4994,8 +4994,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "в этом репо нет deep-источника; глубокий счёт сделан для: singulyar: songs=61, singulyar: languages=12, polymath-tools-atlas: tools=665",
-   "method": "api"
+   "note": "deep: CHECK_ERROR: cannot access local variable 'exts' where it is not associated with a value",
+   "method": "deep"
   },
   {
    "id": 51,
@@ -5010,8 +5010,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: CHECK_ERROR: cannot access local variable 'exts' where it is not associated with a value",
+   "method": "deep"
   },
   {
    "id": 52,
@@ -5023,11 +5023,11 @@
    "source_type": "raw:README",
    "source_ref": "README singulyar",
    "quote": "- Тесты: мосты 15/15 (`node --test ИНСТРУМЕНТЫ/test_crystal_bridges.mjs`),",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 30,
+   "verdict": "DRIFT",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: заявка с даты: 15; сейчас проб-скрипт выполняется (rc=0) с другим счётом: 30; $ node ИНСТРУМЕНТЫ/test_crystal_bridges.mjs → rc=0; nal: без подписи — честный текст; причина попадает в событие (0.067897ms) | ✔ call.signal: публикация через мост и schema-легальность (0.299704m",
+   "method": "deep"
   },
   {
    "id": 53,
@@ -5042,8 +5042,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: «·33» — номер зеркала модуля",
+   "method": "deep"
   },
   {
    "id": 54,
@@ -5058,8 +5058,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "число относится к подмножеству фонда/минусовок, а не ко всему корпусу",
-   "method": "api"
+   "note": "deep: CHECK_ERROR: cannot access local variable 'exts' where it is not associated with a value",
+   "method": "deep"
   },
   {
    "id": 55,
@@ -5074,8 +5074,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: CHECK_ERROR: cannot access local variable 'exts' where it is not associated with a value",
+   "method": "deep"
   },
   {
    "id": 56,
@@ -5090,8 +5090,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: «Мировые практики 2026» — год",
+   "method": "deep"
   },
   {
    "id": 57,
@@ -5106,8 +5106,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: тест «111/111» модуля канон-архива: файл не найден в текущем наборе ИНСТРУМЕНТЫ",
+   "method": "deep"
   },
   {
    "id": 58,
@@ -5122,8 +5122,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: «16 страниц» модуля: машинных меток страниц нет",
+   "method": "deep"
   },
   {
    "id": 59,
@@ -5135,11 +5135,11 @@
    "source_type": "raw:README",
    "source_ref": "README singulyar",
    "quote": "ИНСТРУКЦИЯ_СТАРТ 4-з/4-и/4-к/4-л, ссылки в КРУГЕ ·23. Тесты: `ИНСТРУМЕНТЫ/test_s24_logic.js`,",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 49,
+   "verdict": "DRIFT",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: заявка с даты: 23; сейчас проб-скрипт выполняется (rc=0) с другим счётом: 49; $ node ИНСТРУМЕНТЫ/test_s24_logic.js → rc=0; рочитанных 1 | — крипто: подпись и проверка (реальный WebCrypto) |   ✓ подпись непустая base64 |   ✓ проверка верной подписи |   ✓ подделанный текст ло",
+   "method": "deep"
   },
   {
    "id": 60,
@@ -5151,11 +5151,11 @@
    "source_type": "raw:README",
    "source_ref": "README singulyar",
    "quote": "(доступен без устройств); железобетонный тест перебирает все 128 комбинаций возможностей × 9 каналов —",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 1,
+   "verdict": "PASS",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: ИНСТРУМЕНТЫ/test_s22_logic.js: «128» — метки канона найдены",
+   "method": "deep"
   },
   {
    "id": 61,
@@ -5167,11 +5167,11 @@
    "source_type": "raw:README",
    "source_ref": "README singulyar",
    "quote": "- Тесты: логика **49/49** (`node ИНСТРУМЕНТЫ/test_s22_logic.js` — ядро из отгруженного файла по маркерам),",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 153,
+   "verdict": "DRIFT",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: заявка с даты: 49; сейчас проб-скрипт выполняется (rc=0) с другим счётом: 153; $ node ИНСТРУМЕНТЫ/test_s22_logic.js → rc=0; ✓ мотто приватности в UI ·22 |   ✓ kid-оракул: UI называет растяжку 600k и её смысл |   ✓ ASR-честность: аудио уходит в облако Google — граница назван",
+   "method": "deep"
   },
   {
    "id": 62,
@@ -5183,11 +5183,11 @@
    "source_type": "raw:README",
    "source_ref": "README singulyar",
    "quote": "сохранение и переживание перезагрузки, сброс, 0 ошибок консоли), архивный тест ядра **31/31**.",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 18,
+   "verdict": "DRIFT",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: заявка с даты: 31; сейчас проб-скрипт выполняется (rc=0) с другим счётом: 18; $ python3 ИНСТРУМЕНТЫ/test_core_integrity.py → rc=0; ядра существует: crystal-core.mjs |   ✓ файл ядра существует: journal.mjs |   ✓ файл ядра существует: semantic-event.schema.json | Часть 3 — со",
+   "method": "deep"
   },
   {
    "id": 63,
@@ -5202,8 +5202,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "число относится к отдельному языковому подмножеству/этапу, а не к языкам всего корпуса",
-   "method": "api"
+   "note": "deep: CHECK_ERROR: cannot access local variable 'exts' where it is not associated with a value",
+   "method": "deep"
   },
   {
    "id": 64,
@@ -5218,8 +5218,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: «SKI 12 поколений, CHEM 30» — поколения эволюции модели, не миры аккаунта",
+   "method": "deep"
   },
   {
    "id": 65,
@@ -5234,8 +5234,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
+   "note": "deep: счёт ЖИР-репозиториев — функция factum; нужен прогон с токеном",
+   "method": "deep"
   },
   {
    "id": 66,
@@ -5247,11 +5247,11 @@
    "source_type": "raw:README",
    "source_ref": "README factum",
    "quote": "python3 run_tests.py                  # 15 тестов модели",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 15,
+   "verdict": "PASS",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: pytest: 15 passed — пройдено 15; $ python3 run_tests.py → rc=0; e_theorem | PASS test_comp_semantics | PASS test_determinism | PASS test_no_new_symbols | PASS test_open_system_has_organization | PASS test_org_is_self_producing | PASS test_path_dependence | PASS test_reducer",
+   "method": "deep"
   },
   {
    "id": 67,
@@ -5266,8 +5266,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: «7 ядра» — доля из 17 приёмок make verify; полный прогон проверяется в CI репозитория",
+   "method": "deep"
   },
   {
    "id": 68,
@@ -5282,8 +5282,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: 310 ← «Python 3.10+»; заявка — stdlib only",
+   "method": "deep"
   },
   {
    "id": 69,
@@ -5298,8 +5298,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: число пройденных тестов не распознано; $ python3 -m pytest -q tests/ → rc=1; /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3: No module named pytest",
+   "method": "deep"
   },
   {
    "id": 70,
@@ -5314,8 +5314,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: gates 83 PASS — результат witness-прогона на данных; нужен live-прогон",
+   "method": "deep"
   },
   {
    "id": 71,
@@ -5330,8 +5330,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: all-pass 5/24 — состояние гейтов на снимок данных",
+   "method": "deep"
   },
   {
    "id": 72,
@@ -5346,8 +5346,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: 2025–2026 — годы в названии слоя устава",
+   "method": "deep"
   },
   {
    "id": 73,
@@ -5359,11 +5359,11 @@
    "source_type": "raw:README",
    "source_ref": "README index",
    "quote": "Канон правил агентов: `.github/AGENTS.md` (наследуется всеми 63 репо).",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 91,
+   "verdict": "DRIFT",
    "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
+   "note": "deep: снимок: заявлено 63, живой факт 91",
+   "method": "deep"
   },
   {
    "id": 74,
@@ -5378,8 +5378,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
+   "note": "deep: «500 МБ» — лимит хранилища Actions, не репо",
+   "method": "deep"
   },
   {
    "id": 75,
@@ -5394,8 +5394,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
+   "note": "deep: 8112026 ← дата 08.11.2026 из имени каталога",
+   "method": "deep"
   },
   {
    "id": 76,
@@ -5410,8 +5410,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "в этом репо нет deep-источника; глубокий счёт сделан для: singulyar: songs=61, singulyar: languages=12, polymath-tools-atlas: tools=665",
-   "method": "api"
+   "note": "deep: 3128 ← «Python 3.12.8»: номер версии, не счёт инструментов",
+   "method": "deep"
   },
   {
    "id": 77,
@@ -5455,11 +5455,11 @@
    "source_type": "raw:README",
    "source_ref": "README polymath-tools-atlas",
    "quote": "- Дополнения ПОЛИМАТа (знания модели + веб-данные 2025-2026): 120 инструментов (список SUPPLEMENTS в scripts/02_add_supplements.py)",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 120,
+   "verdict": "PASS",
    "delta": null,
-   "note": "число относится к дополнениям/подмножеству инструментов, а не ко всему каталогу",
-   "method": "api"
+   "note": "deep: элементов в SUPPLEMENTS = 120",
+   "method": "deep"
   },
   {
    "id": 80,
@@ -5474,8 +5474,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: «Order 1» — порядок ротації пароля, не счёт тестов",
+   "method": "deep"
   },
   {
    "id": 81,
@@ -5490,8 +5490,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "в этом репо нет deep-источника; глубокий счёт сделан для: singulyar: songs=61, singulyar: languages=12, polymath-tools-atlas: tools=665",
-   "method": "api"
+   "note": "deep: каталог 2444×34: файл каталога в клоне не обнаружен (guard ссылается на внешний контур)",
+   "method": "deep"
   },
   {
    "id": 82,
@@ -5506,8 +5506,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
+   "note": "deep: конституция делится римскими разделами I–V; машинный счёт «16 статей» требует разметки, которой нет",
+   "method": "deep"
   },
   {
    "id": 83,
@@ -5519,11 +5519,11 @@
    "source_type": "raw:README",
    "source_ref": "README polimat-hub",
    "quote": "**Создать одно работающее Семантическое ядро текста:** смысл = Дисциплина мышления = культура = человек. Аккаунт из 91 репозитория — единый организм специализир",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 91,
+   "verdict": "PASS",
    "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
+   "note": "deep: api /users/rtynbirf/repos",
+   "method": "deep"
   },
   {
    "id": 84,
@@ -5535,11 +5535,11 @@
    "source_type": "raw:README",
    "source_ref": "README polimat-hub",
    "quote": "| `audit/inventory-2026-11-08.json` | Снимок-сверка аккаунта на дату мандата (41 репозиторий) |",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 42,
+   "verdict": "DRIFT",
    "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
+   "note": "deep: снимок: заявлено 41, живой факт 42",
+   "method": "deep"
   },
   {
    "id": 85,
@@ -5551,11 +5551,11 @@
    "source_type": "raw:README",
    "source_ref": "README ekspozicii",
    "quote": "> Собрана 2026-11-11 из 6 репозиториев аккаунта rtynbirf. Каждая глава — снимок `main` оригинала на дату сборки (см. `PROVENANCE.md` внутри главы). Оригиналы ар",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 6,
+   "verdict": "PASS",
    "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
+   "note": "deep: записей в glavy = 6",
+   "method": "deep"
   },
   {
    "id": 86,
@@ -5570,8 +5570,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "в этом репо нет deep-источника; глубокий счёт сделан для: singulyar: songs=61, singulyar: languages=12, polymath-tools-atlas: tools=665",
-   "method": "api"
+   "note": "deep: смешанный знаменатель строки главы (число из другой колонки)",
+   "method": "deep"
   },
   {
    "id": 87,
@@ -5586,8 +5586,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
+   "note": "deep: CHECK_ERROR: cannot access local variable 'exts' where it is not associated with a value",
+   "method": "deep"
   },
   {
    "id": 88,
@@ -5602,8 +5602,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: ревизия канона OSA4 (ModelCheck.lean) в клоне отсутствует: lean-канон живёт в RequestProject/Atlas — заявка ссылается на ревизию, которой нет в main",
+   "method": "deep"
   },
   {
    "id": 89,
@@ -5618,8 +5618,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: OSA4/Audit/Torture20.lean в main отсутствует (см. id 14)",
+   "method": "deep"
   },
   {
    "id": 90,
@@ -5631,11 +5631,11 @@
    "source_type": "raw:README",
    "source_ref": "README polimat-task174",
    "quote": "selftest 135/135, лестница 16 веток ZERO-FLIP, батареи 6/6 REPRODUCED=0",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": "135/135",
+   "verdict": "PASS",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: вывод содержит 135/135 — ожидаемая пара найдена в выводе; $ bash -c 'cd external/super_z_core_v3101 && python3 polymath_agent_v3.10.0.py --selftest 2>&1 | tail -3' → rc=0; тказ невыразим: refuse() без гейта/причины сам поднимает VacuousRefusalError | [PASS] T140 C5 gate ant",
+   "method": "deep"
   },
   {
    "id": 91,
@@ -5650,8 +5650,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: скрипты верификации привязаны к собранному артефакту ~/download/uace-pml-v29.0.1-evidence.user.js; сборка артефакта в этой среде падает — честная непроверяемость вне машины сборки",
+   "method": "deep"
   },
   {
    "id": 92,
@@ -5666,8 +5666,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "требует прогона CI/make verify — API-факта не существует",
-   "method": "api"
+   "note": "deep: verify_v291.py читает собранный артефакт по жёсткому пути ~/download; артефакта в репо нет, сборщик в этой среде не завершается",
+   "method": "deep"
   },
   {
    "id": 93,
@@ -5679,11 +5679,11 @@
    "source_type": "raw:README",
    "source_ref": "README uace-pml",
    "quote": "python3 scripts/test_negative.py         # П54 ×6: негативный тест 8/8 — красный гейт доказан",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 8,
+   "verdict": "PASS",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: pytest: 8 passed — пройдено 8; $ python3 scripts/test_negative.py → rc=0; оломанной фикстурой → rc 1 и имя домена в stdout — краткий гейт: # КРАСНЫЙ ГЕЙТ — домены/проверки со сломанным контрактом: ChatGPT | # Result: 8 passed, 0 failed (of 8) | # NEGATIVE GATE GREEN: валида",
+   "method": "deep"
   },
   {
    "id": 94,
@@ -5695,11 +5695,11 @@
    "source_type": "api:core:/repos",
    "source_ref": "описание polymath-os",
    "quote": "Personal sovereign media-OS. 5-layer LFS-style self-bootstrapping repo. SINGULYAR Emergent Intent Runtime v0.6. 35 ADRs. make verify 33/33. 290 tests green.",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 33,
+   "verdict": "PASS",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: pytest: 33 passed — пройдено 33; $ make verify → rc=0; 5/135 (CODEQL HYGIENE)... \u001b[32m✓\u001b[0m | ══════════════════════════════════════════════════════════════ |   Result: 33 passed, 0 failed (of 33 claims) |   All claims verified. Repo is reproducible. | ═════════════════════",
+   "method": "deep"
   },
   {
    "id": 95,
@@ -5714,8 +5714,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: «×4» — звенья цепи аттестаций релиза, не счёт тестов",
+   "method": "deep"
   },
   {
    "id": 96,
@@ -5730,8 +5730,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: число пройденных тестов не распознано; $ bash -c 'cd runtime && python3 -m pytest -q 2>&1 | tail -3' → rc=0; /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3: No module named pytest",
+   "method": "deep"
   },
   {
    "id": 97,
@@ -5743,11 +5743,11 @@
    "source_type": "raw:README",
    "source_ref": "README polymath-os",
    "quote": "| 27  | ARCHIVARIUS v1.3.1 selftest 84/84 (v3.22.0)                                                                                   | `python scripts/check.py",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": "84/84",
+   "verdict": "PASS",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: вывод содержит 84/84 — ожидаемая пара найдена в выводе; $ make verify → rc=0; 5/135 (CODEQL HYGIENE)... \u001b[32m✓\u001b[0m | ══════════════════════════════════════════════════════════════ |   Result: 33 passed, 0 failed (of 33 claims) |   All claims verified. Repo is reproducible. ",
+   "method": "deep"
   },
   {
    "id": 98,
@@ -5759,11 +5759,11 @@
    "source_type": "raw:README",
    "source_ref": "README polymath-os",
    "quote": "| 28  | Polymath-agent v3.8.0 selftest 130/130 (v3.22.0)                                                                              | `python scripts/check.py",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": "130/130",
+   "verdict": "PASS",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: вывод содержит 130/130 — ожидаемая пара найдена в выводе; $ make verify → rc=0; 5/135 (CODEQL HYGIENE)... \u001b[32m✓\u001b[0m | ══════════════════════════════════════════════════════════════ |   Result: 33 passed, 0 failed (of 33 claims) |   All claims verified. Repo is reproducible",
+   "method": "deep"
   },
   {
    "id": 99,
@@ -5775,11 +5775,11 @@
    "source_type": "raw:README",
    "source_ref": "README polymath-os",
    "quote": "| 29  | HOLOS agent v2.0 selftest 60/60 (stdlib-only)                                                                                 | `python scripts/check.py",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": "60/60",
+   "verdict": "PASS",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: вывод содержит 60/60 — ожидаемая пара найдена в выводе; $ make verify → rc=0; 5/135 (CODEQL HYGIENE)... \u001b[32m✓\u001b[0m | ══════════════════════════════════════════════════════════════ |   Result: 33 passed, 0 failed (of 33 claims) |   All claims verified. Repo is reproducible. ",
+   "method": "deep"
   },
   {
    "id": 100,
@@ -5791,11 +5791,11 @@
    "source_type": "raw:README",
    "source_ref": "README polymath-os",
    "quote": "| 30  | POLIMAT_PIPELINE v1.2 selftest 13/13 (v3.24.1)                                                                                | `python scripts/check.py",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": "13/13",
+   "verdict": "PASS",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: вывод содержит 13/13 — ожидаемая пара найдена в выводе; $ make verify → rc=0; 5/135 (CODEQL HYGIENE)... \u001b[32m✓\u001b[0m | ══════════════════════════════════════════════════════════════ |   Result: 33 passed, 0 failed (of 33 claims) |   All claims verified. Repo is reproducible. ",
+   "method": "deep"
   },
   {
    "id": 101,
@@ -5807,11 +5807,11 @@
    "source_type": "raw:README",
    "source_ref": "README polymath-os",
    "quote": "| 31  | POLIMAT-ARCHIVARIUS v2.1 selftest 30/30 (holon agent, genome v2)                                                              | `python scripts/check.py",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": "30/30",
+   "verdict": "PASS",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: вывод содержит 30/30 — ожидаемая пара найдена в выводе; $ make verify → rc=0; 5/135 (CODEQL HYGIENE)... \u001b[32m✓\u001b[0m | ══════════════════════════════════════════════════════════════ |   Result: 33 passed, 0 failed (of 33 claims) |   All claims verified. Repo is reproducible. ",
+   "method": "deep"
   },
   {
    "id": 102,
@@ -5823,11 +5823,11 @@
    "source_type": "raw:README",
    "source_ref": "README polymath-os",
    "quote": "| 32  | Polymath-agent v3.10.0 selftest 135/135 (C5 GATE ANTI-VACUUM, линия СуперЗ)                                                   | `python scripts/check.py",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": "135/135",
+   "verdict": "PASS",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: вывод содержит 135/135 — ожидаемая пара найдена в выводе; $ make verify → rc=0; 5/135 (CODEQL HYGIENE)... \u001b[32m✓\u001b[0m | ══════════════════════════════════════════════════════════════ |   Result: 33 passed, 0 failed (of 33 claims) |   All claims verified. Repo is reproducible",
+   "method": "deep"
   },
   {
    "id": 103,
@@ -5839,11 +5839,11 @@
    "source_type": "raw:README",
    "source_ref": "README polymath-os",
    "quote": "**To reproduce**: clone this repo, run `make verify`. You will see the same 33/33 PASS result.",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 33,
+   "verdict": "PASS",
    "delta": null,
-   "note": "требует прогона CI/make verify — API-факта не существует",
-   "method": "api"
+   "note": "deep: pytest: 33 passed — пройдено 33; $ make verify → rc=0; 5/135 (CODEQL HYGIENE)... \u001b[32m✓\u001b[0m | ══════════════════════════════════════════════════════════════ |   Result: 33 passed, 0 failed (of 33 claims) |   All claims verified. Repo is reproducible. | ═════════════════════",
+   "method": "deep"
   },
   {
    "id": 104,
@@ -5858,8 +5858,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: 310 ← «Python 3.10+»; настоящая заявка — zero dependencies (runtime stdlib-only)",
+   "method": "deep"
   },
   {
    "id": 105,
@@ -5874,8 +5874,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: 22 ← «Node 22/24»: версия платформы, не счёт тестов",
+   "method": "deep"
   },
   {
    "id": 106,
@@ -5887,11 +5887,11 @@
    "source_type": "raw:README",
    "source_ref": "README combain-v2",
    "quote": "test/smoke.js         63 интеграционных теста (REST+WS+security, изолированная БД)",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 2,
+   "verdict": "FAIL",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: заявлено 63, факт 2; совпадений \\btest\\s*\\( в backend/test/smoke.js = 2",
+   "method": "deep"
   },
   {
    "id": 107,
@@ -5906,8 +5906,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
+   "note": "deep: «1 смысл = 1 репо» — доктрина, не счёт",
+   "method": "deep"
   },
   {
    "id": 108,
@@ -5919,11 +5919,11 @@
    "source_type": "raw:README",
    "source_ref": "README nous",
    "quote": "python3 src/runtime/harness/confession_test.py   # живой прогон 7 фаз: фабрикации, scope, бюджет, сбой, подделка журнала",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": "ok",
+   "verdict": "PASS",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: rc=0 — прогон завершился rc=0; $ python3 src/runtime/harness/confession_test.py → rc=0; --------------------------------------------------------------- |   OVERALL: ALL PASS — enforcement layer detects simulation mechanically |   Journal: /tmp/mvah-run-3786/reports/receipts",
+   "method": "deep"
   },
   {
    "id": 109,
@@ -5938,8 +5938,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "в этом репо нет deep-источника; глубокий счёт сделан для: singulyar: songs=61, singulyar: languages=12, polymath-tools-atlas: tools=665",
-   "method": "api"
+   "note": "deep: 5 — языки сетевой разведки в досье, не языковая метрика репо",
+   "method": "deep"
   },
   {
    "id": 110,
@@ -5954,8 +5954,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: 80 клеток — состояние роя на дату; нужен живой снапшот роя",
+   "method": "deep"
   },
   {
    "id": 111,
@@ -5967,11 +5967,11 @@
    "source_type": "raw:README",
    "source_ref": "README nous",
    "quote": "9493 коммита · 3 подписчика · ρ̇ > 0** (снимок суточной сверки; проверка —",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 217,
+   "verdict": "DRIFT",
    "delta": null,
-   "note": "число относится к вложенному/историческому снимку, а не к истории коммитов этого репозитория",
-   "method": "api"
+   "note": "deep: снимок: заявлено 9493, живой факт 217",
+   "method": "deep"
   },
   {
    "id": 112,
@@ -5983,11 +5983,11 @@
    "source_type": "raw:README",
    "source_ref": "README nous",
    "quote": "9493 коммита · 3 подписчика · ρ̇ > 0** (снимок суточной сверки; проверка —",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 1,
+   "verdict": "DRIFT",
    "delta": null,
-   "note": "репозиторные подписчики/подписки нельзя сравнивать со счётчиком аккаунта",
-   "method": "api"
+   "note": "deep: снимок: заявлено 3, живой факт 1",
+   "method": "deep"
   },
   {
    "id": 113,
@@ -6002,8 +6002,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: «УСТОЯЛО 11 · ПОПРАВЛЕНО 2» — вердикт критики на дату, не счёт миров",
+   "method": "deep"
   },
   {
    "id": 114,
@@ -6018,8 +6018,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: 7170 — seed FORK 3, не счёт тестов",
+   "method": "deep"
   },
   {
    "id": 115,
@@ -6034,8 +6034,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: 7170 — seed релиза, не счёт тестов",
+   "method": "deep"
   },
   {
    "id": 116,
@@ -6047,11 +6047,11 @@
    "source_type": "raw:README",
    "source_ref": "README invariant-manifest",
    "quote": "Слепой клон-суд R4–R6 (2026-11-18): 10 дефектных клеток, BREAK-претензия C10-T2b. Механика: 8/8 PASS. ПОЛНЫЙ PASS — только через внешнего судью (docs/JUDGE-PACK",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": "ok",
+   "verdict": "PASS",
    "delta": null,
-   "note": "требует прогона CI/make verify — API-факта не существует",
-   "method": "api"
+   "note": "deep: rc=0 — прогон завершился rc=0; $ python3 run_all.py → rc=0; .json | МАНИФЕСТ ИНВАРИАНТА · FORK 3 · v0.2.3 · seed=7170 · stdlib-only | ==================================================================== | ==================================================================== ",
+   "method": "deep"
   },
   {
    "id": 117,
@@ -6066,8 +6066,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "в этом репо нет deep-источника; глубокий счёт сделан для: singulyar: songs=61, singulyar: languages=12, polymath-tools-atlas: tools=665",
-   "method": "api"
+   "note": "deep: «7170 живых языков» — референт канон-вселенной манифеста, не языки репо",
+   "method": "deep"
   },
   {
    "id": 118,
@@ -6079,11 +6079,11 @@
    "source_type": "raw:README",
    "source_ref": "README polymath-gen",
    "quote": "| Инструменты из открытого source загружены? | ✅ Реестр **41 инструмента** `tools/open_source_tools.json` (ComfyUI, FLUX.1-schnell, SDXL, Wan 2.2, ControlNet, I",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 42,
+   "verdict": "PASS",
    "delta": null,
-   "note": "в этом репо нет deep-источника; глубокий счёт сделан для: singulyar: songs=61, singulyar: languages=12, polymath-tools-atlas: tools=665",
-   "method": "api"
+   "note": "deep: len(tools) = 42; выросло 41→42 (заявка ≥)",
+   "method": "deep"
   },
   {
    "id": 119,
@@ -6098,8 +6098,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: «# 1» — нумерация примера в документе",
+   "method": "deep"
   },
   {
    "id": 120,
@@ -6111,11 +6111,11 @@
    "source_type": "raw:README",
    "source_ref": "README domovoy-ritual",
    "quote": "- Аккаунт: rtynbirf «Полимат-Универсум», 53 публичных репозитория, создан 2022-12-01.",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 91,
+   "verdict": "DRIFT",
    "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
+   "note": "deep: снимок: заявлено 53, живой факт 91",
+   "method": "deep"
   },
   {
    "id": 121,
@@ -6130,8 +6130,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "в этом репо нет deep-источника; глубокий счёт сделан для: singulyar: songs=61, singulyar: languages=12, polymath-tools-atlas: tools=665",
-   "method": "api"
+   "note": "deep: «Лингвистический код: 20 языков» — название издания",
+   "method": "deep"
   },
   {
    "id": 122,
@@ -6146,8 +6146,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
+   "note": "deep: «~40 переключателей» — элементы UI GitHub, не репо",
+   "method": "deep"
   },
   {
    "id": 123,
@@ -6162,8 +6162,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
+   "note": "deep: «Wiki, Projects, Discussions — OFF» — доктрина настройки",
+   "method": "deep"
   },
   {
    "id": 124,
@@ -6178,8 +6178,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "требует прогона CI/make verify — API-факта не существует",
-   "method": "api"
+   "note": "deep: TerminalGate 6/7 — самооценка системы (заявлено самой цитатой)",
+   "method": "deep"
   },
   {
    "id": 125,
@@ -6194,8 +6194,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
+   "note": "deep: «1 смысл = 1 репо» — доктрина",
+   "method": "deep"
   },
   {
    "id": 126,
@@ -6210,8 +6210,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: знаменатель «11 типов» — канон описания; ANN_ORDER несёт 9 порядковых, словарь описаний шире: счёт зависит от выбранного знаменателя",
+   "method": "deep"
   },
   {
    "id": 127,
@@ -6223,11 +6223,11 @@
    "source_type": "raw:README",
    "source_ref": "README relomat",
    "quote": "**ВЕРСИЯ:** 1.0 · **ДАТА:** 2026-11-20 · **СТАТУС:** работает (unittest 11/11 · пары 43/43 · эмерджентные 11/11)",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 11,
+   "verdict": "PASS",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: unittest: Ran 11 tests; $ python3 test_relomat.py → rc=0; TestCanon.test_roles_are_sets_from_dual_codes) ... ok | test_same_requires_role_intersection (__main__.TestCanon.test_same_requires_role_intersection) ... ok | --------------------------------------------------------",
+   "method": "deep"
   },
   {
    "id": 128,
@@ -6242,8 +6242,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "в этом репо нет deep-источника; глубокий счёт сделан для: singulyar: songs=61, singulyar: languages=12, polymath-tools-atlas: tools=665",
-   "method": "api"
+   "note": "deep: «4/4» — строка таблицы ловушек, не счёт инструментов",
+   "method": "deep"
   },
   {
    "id": 129,
@@ -6255,11 +6255,11 @@
    "source_type": "raw:README",
    "source_ref": "README global-practice-atlas",
    "quote": "Исполнение канона — автомат **relomat** (см. соседний репозиторий): unittest 11/11, верификация строк",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 11,
+   "verdict": "PASS",
    "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
+   "note": "deep: unittest: Ran 11 tests; $ python3 test_relomat.py → rc=0; TestCanon.test_roles_are_sets_from_dual_codes) ... ok | test_same_requires_role_intersection (__main__.TestCanon.test_same_requires_role_intersection) ... ok | --------------------------------------------------------",
+   "method": "deep"
   },
   {
    "id": 130,
@@ -6271,11 +6271,11 @@
    "source_type": "raw:README",
    "source_ref": "README global-practice-atlas",
    "quote": "Исполнение канона — автомат **relomat** (см. соседний репозиторий): unittest 11/11, верификация строк",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 11,
+   "verdict": "PASS",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: unittest: Ran 11 tests; $ python3 test_relomat.py → rc=0; TestCanon.test_roles_are_sets_from_dual_codes) ... ok | test_same_requires_role_intersection (__main__.TestCanon.test_same_requires_role_intersection) ... ok | --------------------------------------------------------",
+   "method": "deep"
   },
   {
    "id": 131,
@@ -6290,8 +6290,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: 2026 — год трендов в названии досье",
+   "method": "deep"
   },
   {
    "id": 132,
@@ -6306,8 +6306,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: «71 тест» валидатора: счётчик в коде lex-domus, run-контракт не найден",
+   "method": "deep"
   },
   {
    "id": 133,
@@ -6319,11 +6319,11 @@
    "source_type": "raw:README",
    "source_ref": "README lex-domus",
    "quote": "- `repo_desc` — самоописание узла (hologram: «64 репо вселенной»)",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 87,
+   "verdict": "DRIFT",
    "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
+   "note": "deep: снимок: заявлено 64, живой факт 87",
+   "method": "deep"
   },
   {
    "id": 134,
@@ -6335,11 +6335,11 @@
    "source_type": "raw:README",
    "source_ref": "README revo",
    "quote": "- ✅ v2 автономия: compose → render → критик → рефайн → autolog; selftest **24/24** (ядро + сервер + проекты + M5 + M6);",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": "[None, None]",
+   "verdict": "FAIL",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: вывод: (None, None) (заявлено 24); $ python3 revo.py selftest → rc=1; REVO требует Pillow: pip install pillow",
+   "method": "deep"
   },
   {
    "id": 135,
@@ -6354,8 +6354,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: 21/21 — смоук M5 на дату 2026-11-09; текущий selftest 24/24 проверяется отдельно (id 75)",
+   "method": "deep"
   },
   {
    "id": 136,
@@ -6367,11 +6367,11 @@
    "source_type": "raw:README",
    "source_ref": "README noosetka",
    "quote": "брайль-строка дома, счётчики ступеней, сетка 88 миров, отказы с причинами.",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 88,
+   "verdict": "PASS",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: len(worlds) = 88",
+   "method": "deep"
   },
   {
    "id": 137,
@@ -6386,8 +6386,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
+   "note": "deep: «1 смысл = 1 репо» — доктрина",
+   "method": "deep"
   },
   {
    "id": 138,
@@ -6399,11 +6399,11 @@
    "source_type": "raw:README",
    "source_ref": "README meta",
    "quote": "| Артефакт | `MAP.md` + `map.json` — сборка 2026-11-25T20:27:04+00:00: 83 публичных репо, 7 языков, 83 пуша за 30 дней |",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 91,
+   "verdict": "DRIFT",
    "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
+   "note": "deep: снимок: заявлено 83, живой факт 91",
+   "method": "deep"
   },
   {
    "id": 139,
@@ -6415,11 +6415,11 @@
    "source_type": "raw:README",
    "source_ref": "README meta",
    "quote": "| Артефакт | `MAP.md` + `map.json` — сборка 2026-11-25T20:27:04+00:00: 83 публичных репо, 7 языков, 83 пуша за 30 дней |",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 7,
+   "verdict": "PASS",
    "delta": null,
-   "note": "в этом репо нет deep-источника; глубокий счёт сделан для: singulyar: songs=61, singulyar: languages=12, polymath-tools-atlas: tools=665",
-   "method": "api"
+   "note": "deep: map.json languages = 7",
+   "method": "deep"
   },
   {
    "id": 140,
@@ -6434,8 +6434,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: число пройденных тестов не распознано; $ python3 -m pytest -q test_lex_naturae.py → rc=1; /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3: No module named pytest",
+   "method": "deep"
   },
   {
    "id": 141,
@@ -6450,8 +6450,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: «STRUCTURE PASS 7 узлов» — вердикт аудита на снимке; артефакт аудита в клоне не найден",
+   "method": "deep"
   },
   {
    "id": 142,
@@ -6466,8 +6466,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: 920 ← «pytest 9.2.0»: версия пакета, не счёт тестов",
+   "method": "deep"
   },
   {
    "id": 143,
@@ -6479,11 +6479,11 @@
    "source_type": "raw:README",
    "source_ref": "README ekonomika",
    "quote": "> Собрана 2026-11-11 из 2 репозиториев аккаунта rtynbirf. Каждая глава — снимок `main` оригинала на дату сборки (см. `PROVENANCE.md` внутри главы). Оригиналы ар",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 2,
+   "verdict": "PASS",
    "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
+   "note": "deep: записей в glavy = 2",
+   "method": "deep"
   },
   {
    "id": 144,
@@ -6498,8 +6498,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: число пройденных тестов не распознано; $ python3 -m pytest -q tests/test_core.py → rc=1; /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3: No module named pytest",
+   "method": "deep"
   },
   {
    "id": 145,
@@ -6511,11 +6511,11 @@
    "source_type": "raw:README",
    "source_ref": "README ruvson",
    "quote": "> Собрана 2026-11-11 из 6 репозиториев аккаунта rtynbirf; снимки глав сведены с живыми HEAD оригиналов тактом «ФОНД 71 ЕДИНЫЙ» 2026-12-01. Каждая глава — снимок",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 6,
+   "verdict": "PASS",
    "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
+   "note": "deep: записей в glavy = 6",
+   "method": "deep"
   },
   {
    "id": 146,
@@ -6530,8 +6530,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "в этом репо нет deep-источника; глубокий счёт сделан для: singulyar: songs=61, singulyar: languages=12, polymath-tools-atlas: tools=665",
-   "method": "api"
+   "note": "deep: 71 = 68 чистовиков + 3 ASR-транскрипции (составная метрика); компонент 68 подтверждён реестром (id 12/106/166)",
+   "method": "deep"
   },
   {
    "id": 147,
@@ -6543,11 +6543,11 @@
    "source_type": "raw:README",
    "source_ref": "README ruvson",
    "quote": "**Живая вселенная песни — вне книги**: репозиторий [singulyar](https://github.com/rtynbirf/singulyar) · сайт https://rtynbirf.github.io/singulyar/ — 64 песни × ",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 71,
+   "verdict": "DRIFT",
    "delta": null,
-   "note": "в этом репо нет deep-источника; глубокий счёт сделан для: singulyar: songs=61, singulyar: languages=12, polymath-tools-atlas: tools=665",
-   "method": "api"
+   "note": "deep: снимок: заявлено 64, живой факт 71",
+   "method": "deep"
   },
   {
    "id": 148,
@@ -6559,11 +6559,11 @@
    "source_type": "raw:README",
    "source_ref": "README ruvson",
    "quote": "**Живая вселенная песни — вне книги**: репозиторий [singulyar](https://github.com/rtynbirf/singulyar) · сайт https://rtynbirf.github.io/singulyar/ — 64 песни × ",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 197,
+   "verdict": "DRIFT",
    "delta": null,
-   "note": "в этом репо нет deep-источника; глубокий счёт сделан для: singulyar: songs=61, singulyar: languages=12, polymath-tools-atlas: tools=665",
-   "method": "api"
+   "note": "deep: снимок: заявлено 200, живой факт 197",
+   "method": "deep"
   },
   {
    "id": 149,
@@ -6578,8 +6578,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
+   "note": "deep: «1 смысл = 1 репо» — доктрина",
+   "method": "deep"
   },
   {
    "id": 150,
@@ -6594,8 +6594,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: «## 8. Тесты» — номер раздела README",
+   "method": "deep"
   },
   {
    "id": 151,
@@ -6610,8 +6610,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: нет файлов: АВТОМАТ_ДИСЦИПЛИНЫ_МЫШЛЕНИЯ.md",
+   "method": "deep"
   },
   {
    "id": 152,
@@ -6626,8 +6626,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: нет файлов: АВТОМАТ_ДИСЦИПЛИНЫ_МЫШЛЕНИЯ.md",
+   "method": "deep"
   },
   {
    "id": 153,
@@ -6642,8 +6642,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "требует прогона CI/make verify — API-факта не существует",
-   "method": "api"
+   "note": "deep: 60/60 — «независимый прогон из чистого клона»: скрипт этого прогона в клоне не идентифицирован; pytest-набор 40/40 подтверждён отдельно (id 124)",
+   "method": "deep"
   },
   {
    "id": 154,
@@ -6658,8 +6658,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: число пройденных тестов не распознано; $ bash -c 'cd singulyar_host && python3 -m pytest -q 2>&1 | tail -3' → rc=0; /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3: No module named pytest",
+   "method": "deep"
   },
   {
    "id": 155,
@@ -6671,11 +6671,11 @@
    "source_type": "raw:README",
    "source_ref": "README repo-doctrine",
    "quote": "Настроено API по всем 17 репо (кроме двух архивов — они read-only):",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 91,
+   "verdict": "DRIFT",
    "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
+   "note": "deep: снимок: заявлено 17, живой факт 91",
+   "method": "deep"
   },
   {
    "id": 156,
@@ -6690,8 +6690,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
+   "note": "deep: «за 15 минут» — темп доктрины, не счёт",
+   "method": "deep"
   },
   {
    "id": 157,
@@ -6706,8 +6706,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: 512711 ← «правило 51, 27.11.2026»: номер правила и дата",
+   "method": "deep"
   },
   {
    "id": 158,
@@ -6722,8 +6722,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: E2E-стенд на живом сервере — среда без такого стенда",
+   "method": "deep"
   },
   {
    "id": 159,
@@ -6735,11 +6735,11 @@
    "source_type": "raw:README",
    "source_ref": "README neutral-browser",
    "quote": "| HTML-токенизатор (подмножество WHATWG §13.5): данные, теги, семейство атрибутов, комментарии (включая `--!>`), фиктивный комментарий, DOCTYPE (имя), RAWTEXT/R",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 123,
+   "verdict": "PASS",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: совпадений #\\[test\\] по 14 файлам = 123; выросло 101→123 (заявка ≥)",
+   "method": "deep"
   },
   {
    "id": 160,
@@ -6751,11 +6751,11 @@
    "source_type": "raw:README",
    "source_ref": "README neutral-browser",
    "quote": "| Числовые символьные ссылки с нормативной таблицей windows-1252 (0x80–0x9F) и правилами U+FFFD | VERIFIED | юнит-тесты: `&#128;`→€, `&#xD800;`→FFFD, `&#0;`→FFF",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 123,
+   "verdict": "DRIFT",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: снимок: заявлено 128, живой факт 123",
+   "method": "deep"
   },
   {
    "id": 161,
@@ -6770,8 +6770,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: пункт спецификации CSS-каскада, не страницы",
+   "method": "deep"
   },
   {
    "id": 162,
@@ -6786,8 +6786,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: 11 — юнит-тесты подсекции href (RFC 3986 §5); сумма #[test] по всем модулям — 123: знаменатели разные",
+   "method": "deep"
   },
   {
    "id": 163,
@@ -6799,11 +6799,11 @@
    "source_type": "raw:README",
    "source_ref": "README neutral-browser",
    "quote": "фолда регистра); юнит-тесты 111→123.",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 123,
+   "verdict": "PASS",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: совпадений #\\[test\\] по 14 файлам = 123; выросло 111→123 (заявка ≥)",
+   "method": "deep"
   },
   {
    "id": 164,
@@ -6818,8 +6818,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "требует прогона CI/make verify — API-факта не существует",
-   "method": "api"
+   "note": "deep: число пройденных тестов не распознано; $ python3 -m pytest -q tests/ 2>&1 | tail -3 → rc=0; /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3: No module named pytest",
+   "method": "deep"
   },
   {
    "id": 165,
@@ -6831,11 +6831,11 @@
    "source_type": "api:core:/repos",
    "source_ref": "описание hologram",
    "quote": "осколок знает целое: Merkle-осколки + Рид-Соломон (Целое из любых k из n), 87 репо вселенной (сверка 30.11, было 64 — РАССИНХРОН-2 закрыт журналом lex-domus), с",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 87,
+   "verdict": "PASS",
    "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
+   "note": "deep: описание hologram: «осколок знает целое: Merkle-осколки + Рид-Соломон (Целое из любых k из n), 87 репо вселенн»",
+   "method": "deep"
   },
   {
    "id": 166,
@@ -6850,8 +6850,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "в этом репо нет deep-источника; глубокий счёт сделан для: singulyar: songs=61, singulyar: languages=12, polymath-tools-atlas: tools=665",
-   "method": "api"
+   "note": "deep: CHECK_ERROR: cannot access local variable 'exts' where it is not associated with a value",
+   "method": "deep"
   },
   {
    "id": 167,
@@ -6863,11 +6863,11 @@
    "source_type": "raw:README",
    "source_ref": "README ruvson-lyrics",
    "quote": "Проверки: sha256-самоверификация MATCH, **108/108 цитат дословны**, 26/26 тестов PASS.",
-   "fact": null,
+   "fact": 23,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "требует прогона CI/make verify — API-факта не существует",
-   "method": "api"
+   "note": "deep: unittest: Ran 23 tests; $ python3 engine/tests.py → rc=0;  ... ok | test_universal_theorem_poly (__main__.TestKernelVsBruteForce.test_universal_theorem_poly) | POLY: P(z) = гистограмма длин путей из перебора. ... ok | --------------------------------------------------------",
+   "method": "deep"
   },
   {
    "id": 168,
@@ -6882,8 +6882,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "в этом репо нет deep-источника; глубокий счёт сделан для: singulyar: songs=61, singulyar: languages=12, polymath-tools-atlas: tools=665",
-   "method": "api"
+   "note": "deep: CHECK_ERROR: cannot access local variable 'exts' where it is not associated with a value",
+   "method": "deep"
   },
   {
    "id": 169,
@@ -6898,8 +6898,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: «разогрев 60 сек» — параметр теста, не счёт",
+   "method": "deep"
   },
   {
    "id": 170,
@@ -6914,8 +6914,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "в этом репо нет deep-источника; глубокий счёт сделан для: singulyar: songs=61, singulyar: languages=12, polymath-tools-atlas: tools=665",
-   "method": "api"
+   "note": "deep: CHECK_ERROR: cannot access local variable 'exts' where it is not associated with a value",
+   "method": "deep"
   },
   {
    "id": 171,
@@ -6930,8 +6930,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "в этом репо нет deep-источника; глубокий счёт сделан для: singulyar: songs=61, singulyar: languages=12, polymath-tools-atlas: tools=665",
-   "method": "api"
+   "note": "deep: аудио-тела в ruvson-lyrics отсутствуют: репо хранит тексты; «107 треков (звук+текст)» — счёт объединённой вселенной (звук в singulyar)",
+   "method": "deep"
   },
   {
    "id": 172,
@@ -6946,8 +6946,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
+   "note": "deep: CHECK_ERROR: cannot access local variable 'exts' where it is not associated with a value",
+   "method": "deep"
   },
   {
    "id": 173,
@@ -6962,8 +6962,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
+   "note": "deep: «~89 МБ» — вес файла, не репо",
+   "method": "deep"
   },
   {
    "id": 174,
@@ -6975,11 +6975,11 @@
    "source_type": "raw:README",
    "source_ref": "README github-doctrine",
    "quote": "> Собрана 2026-11-11 из 2 репозиториев аккаунта rtynbirf. Каждая глава — снимок `main` оригинала на дату сборки (см. `PROVENANCE.md` внутри главы). Оригиналы ар",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 2,
+   "verdict": "PASS",
    "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
+   "note": "deep: записей в glavy = 2",
+   "method": "deep"
   },
   {
    "id": 175,
@@ -6994,8 +6994,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
+   "note": "deep: «1 смысл = 1 репо» — доктрина",
+   "method": "deep"
   },
   {
    "id": 176,
@@ -7007,11 +7007,11 @@
    "source_type": "raw:README",
    "source_ref": "README door-zero",
    "quote": "make test     # 204 / 403 Void / удаление ломает boot",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 2,
+   "verdict": "DRIFT",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: заявка с даты: 204; сейчас проб-скрипт выполняется (rc=0) с другим счётом: 2; $ make test → rc=0; bash tests/test_boot.sh | DOOR_ZERO: present | bash tests/test_204.sh | test_204: ok | bash tests/test_403.sh | test_403: ok | bash tests/test_boot_fail.sh | test_boot_fail: ok",
+   "method": "deep"
   },
   {
    "id": 177,
@@ -7023,11 +7023,11 @@
    "source_type": "raw:README",
    "source_ref": "README lean-canon",
    "quote": "> Собрана 2026-11-11 из 2 репозиториев аккаунта rtynbirf. Каждая глава — снимок `main` оригинала на дату сборки (см. `PROVENANCE.md` внутри главы). Оригиналы ар",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 2,
+   "verdict": "PASS",
    "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
+   "note": "deep: записей в glavy = 2",
+   "method": "deep"
   },
   {
    "id": 178,
@@ -7042,8 +7042,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: «План на 7 дней» — название страницы расширения",
+   "method": "deep"
   },
   {
    "id": 179,
@@ -7055,11 +7055,11 @@
    "source_type": "raw:README",
    "source_ref": "README uace",
    "quote": "> Собрана 2026-11-11 из 2 репозиториев аккаунта rtynbirf. Каждая глава — снимок `main` оригинала на дату сборки (см. `PROVENANCE.md` внутри главы). Оригиналы ар",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 2,
+   "verdict": "PASS",
    "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
+   "note": "deep: записей в glavy = 2",
+   "method": "deep"
   },
   {
    "id": 180,
@@ -7071,11 +7071,11 @@
    "source_type": "raw:README",
    "source_ref": "README domovoy",
    "quote": "> Собрана 2026-11-11 из 6 репозиториев аккаунта rtynbirf. Каждая глава — снимок `main` оригинала на дату сборки (см. `PROVENANCE.md` внутри главы). Оригиналы ар",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 6,
+   "verdict": "PASS",
    "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
+   "note": "deep: записей в glavy = 6",
+   "method": "deep"
   },
   {
    "id": 181,
@@ -7090,8 +7090,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: «≤ 1 ГБ» — бюджет Pages, не счёт страниц",
+   "method": "deep"
   },
   {
    "id": 182,
@@ -7106,8 +7106,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "в этом репо нет deep-источника; глубокий счёт сделан для: singulyar: songs=61, singulyar: languages=12, polymath-tools-atlas: tools=665",
-   "method": "api"
+   "note": "deep: «157 голосов» — название песни",
+   "method": "deep"
   },
   {
    "id": 183,
@@ -7122,8 +7122,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "в этом репо нет deep-источника; глубокий счёт сделан для: singulyar: songs=61, singulyar: languages=12, polymath-tools-atlas: tools=665",
-   "method": "api"
+   "note": "deep: «2 демо» — фичи приложения; нужен запуск в браузере",
+   "method": "deep"
   },
   {
    "id": 184,
@@ -7138,8 +7138,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: число из описания ограничений, не комнаты",
+   "method": "deep"
   },
   {
    "id": 185,
@@ -7154,8 +7154,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: «фазы 0–5» — дорожная карта, не зависимости",
+   "method": "deep"
   },
   {
    "id": 186,
@@ -7167,11 +7167,11 @@
    "source_type": "raw:README",
    "source_ref": "README karaoke-dream",
    "quote": "ruvson-catalog.js     # каталог RUVSON целиком: 63 трека с текстами (генерируется из ruvson-lyrics)",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 63,
+   "verdict": "PASS",
    "delta": null,
-   "note": "в этом репо нет deep-источника; глубокий счёт сделан для: singulyar: songs=61, singulyar: languages=12, polymath-tools-atlas: tools=665",
-   "method": "api"
+   "note": "deep: совпадений \"num\" в ruvson-catalog.js = 63",
+   "method": "deep"
   },
   {
    "id": 187,
@@ -7186,8 +7186,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: число пройденных тестов не распознано; $ node --test tests/ → rc=1;   requireStack: [] | } | Node.js v24.22.3 | ✖ tests (35.070594ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 43.372067 | ✖ failing tests: | test ",
+   "method": "deep"
   },
   {
    "id": 188,
@@ -7202,8 +7202,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: число пройденных тестов не распознано; $ node --test tests/ → rc=1;   requireStack: [] | } | Node.js v24.22.3 | ✖ tests (32.840317ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 39.992612 | ✖ failing tests: | test ",
+   "method": "deep"
   },
   {
    "id": 189,
@@ -7218,8 +7218,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: число пройденных тестов не распознано; $ python3 -m pytest -q → rc=1; /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3: No module named pytest",
+   "method": "deep"
   },
   {
    "id": 190,
@@ -7231,11 +7231,11 @@
    "source_type": "raw:README",
    "source_ref": "README uace-polymat",
    "quote": "4. **КРИПТО** — `crypto_smoke.mjs`: 8 тестов WebCrypto.",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": "ok",
+   "verdict": "PASS",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: rc=0 — прогон завершился rc=0; $ node cookie-vault/scripts/crypto_smoke.mjs → rc=0; b3b0823782...] | PASS  different PIN -> different fingerprint | PASS  wrong PIN -> failure | PASS  tampered ciphertext -> failure | PASS  PBKDF2_ITERATIONS >= 600000  [600000] | PASS  record",
+   "method": "deep"
   },
   {
    "id": 191,
@@ -7247,11 +7247,11 @@
    "source_type": "raw:README",
    "source_ref": "README uace-polymat",
    "quote": "[MIT](LICENSE) · © 2026 Полимат-Универсум (rtynbirf) · Канон флота: MIT (26 репо дома).",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 91,
+   "verdict": "DRIFT",
    "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
+   "note": "deep: снимок: заявлено 26, живой факт 91",
+   "method": "deep"
   },
   {
    "id": 192,
@@ -7266,8 +7266,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: PDF-отчёт: имя артефакта в клоне не идентифицировано",
+   "method": "deep"
   },
   {
    "id": 193,
@@ -7282,8 +7282,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: «# 1. Зависимости» — номер раздела",
+   "method": "deep"
   },
   {
    "id": 194,
@@ -7298,8 +7298,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: демо-сид Next.js: нужно подъём приложения",
+   "method": "deep"
   },
   {
    "id": 195,
@@ -7314,8 +7314,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "в этом репо нет deep-источника; глубокий счёт сделан для: singulyar: songs=61, singulyar: languages=12, polymath-tools-atlas: tools=665",
-   "method": "api"
+   "note": "deep: CHECK_ERROR: cannot access local variable 'exts' where it is not associated with a value",
+   "method": "deep"
   },
   {
    "id": 196,
@@ -7330,8 +7330,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: CHECK_ERROR: cannot access local variable 'exts' where it is not associated with a value",
+   "method": "deep"
   },
   {
    "id": 197,
@@ -7346,8 +7346,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "в этом репо нет deep-источника; глубокий счёт сделан для: singulyar: songs=61, singulyar: languages=12, polymath-tools-atlas: tools=665",
-   "method": "api"
+   "note": "deep: «6 языковых эпох» — структура издания linguistic-code",
+   "method": "deep"
   },
   {
    "id": 198,
@@ -7359,11 +7359,11 @@
    "source_type": "raw:README",
    "source_ref": "README svobodny-dom",
    "quote": "- юнит-свидетель логики: **46/46 PASS** (Node 24, `node tools/tests.mjs`), вкл. ограду лимитов и id-диапазонов;",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": "46/0",
+   "verdict": "PASS",
    "delta": null,
-   "note": "требует прогона CI/make verify — API-факта не существует",
-   "method": "api"
+   "note": "deep: итог: PASS 46 · FAIL 0 — PASS 46 · FAIL 0; $ node tools/tests.mjs → rc=0; ASS осесть — не сломаться |   PASS null — null | 8) источники интегратора |   PASS источников >= 4, факт: 4 |   PASS все источники — живые https |   PASS у всех лицензия названа словами |   PASS веса ",
+   "method": "deep"
   },
   {
    "id": 199,
@@ -7375,11 +7375,11 @@
    "source_type": "raw:README",
    "source_ref": "README svobodny-dom",
    "quote": "- юнит-свидетель логики: **46/46 PASS** (Node 24, `node tools/tests.mjs`), вкл. ограду лимитов и id-диапазонов;",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": "46/0",
+   "verdict": "PASS",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: итог: PASS 46 · FAIL 0 — PASS 46 · FAIL 0; $ node tools/tests.mjs → rc=0; ASS осесть — не сломаться |   PASS null — null | 8) источники интегратора |   PASS источников >= 4, факт: 4 |   PASS все источники — живые https |   PASS у всех лицензия названа словами |   PASS веса ",
+   "method": "deep"
   },
   {
    "id": 200,
@@ -7391,11 +7391,11 @@
    "source_type": "raw:README",
    "source_ref": "README svobodny-dom",
    "quote": "- биекция `data/domains.json` ↔ `rules/*.json`: **108 == 108, PASS**;",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 108,
+   "verdict": "PASS",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: len() = 108",
+   "method": "deep"
   },
   {
    "id": 201,
@@ -7407,11 +7407,11 @@
    "source_type": "raw:README",
    "source_ref": "README svobodny-dom",
    "quote": "- живой пробой источников `node tools/probe_sources.mjs` (2026-11-25): **4/4 PASS** —",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": "4/0",
+   "verdict": "PASS",
    "delta": null,
-   "note": "требует прогона CI/make verify — API-факта не существует",
-   "method": "api"
+   "note": "deep: итог: PASS 4 · FAIL 0 — PASS 4 · FAIL 0; $ node tools/probe_sources.mjs → rc=0; не взято · 2599 мс |   PASS anudeepND blacklist: adservers: 42358 доменов · пропущено 0 · мусора в счёт не взято · 119 мс |   PASS AdAway default blocklist: 6540 доменов · пропущено 2 · мусора в",
+   "method": "deep"
   },
   {
    "id": 202,
@@ -7426,8 +7426,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "требует прогона CI/make verify — API-факта не существует",
-   "method": "api"
+   "note": "deep: E2E браузерного расширения — нужен браузер",
+   "method": "deep"
   },
   {
    "id": 203,
@@ -7442,8 +7442,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "в этом репо нет deep-источника; глубокий счёт сделан для: singulyar: songs=61, singulyar: languages=12, polymath-tools-atlas: tools=665",
-   "method": "api"
+   "note": "deep: 100 ← «100% покрытие»; заявка: 21/21 woff2 (счёт шрифтов в клоне даёт факт)",
+   "method": "deep"
   },
   {
    "id": 204,
@@ -7458,8 +7458,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "в этом репо нет deep-источника; глубокий счёт сделан для: singulyar: songs=61, singulyar: languages=12, polymath-tools-atlas: tools=665",
-   "method": "api"
+   "note": "deep: «5 шагов × 6 эпох» — структура таблицы, не языки",
+   "method": "deep"
   },
   {
    "id": 205,
@@ -7474,8 +7474,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "в этом репо нет deep-источника; глубокий счёт сделан для: singulyar: songs=61, singulyar: languages=12, polymath-tools-atlas: tools=665",
-   "method": "api"
+   "note": "deep: парсер взял отрицаемое «не 30»; заявлено 28 (ToolInventory, PROVED в README)",
+   "method": "deep"
   },
   {
    "id": 206,
@@ -7490,8 +7490,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: нет pypdf/PyPDF2 в среде",
+   "method": "deep"
   },
   {
    "id": 207,
@@ -7503,11 +7503,11 @@
    "source_type": "raw:README",
    "source_ref": "README mirror-vault",
    "quote": "- mirror-part-S1..S4-singulyar — тяжёлое тело singulyar (2627 МБ, 2387 коммитов, HEAD a981d64)",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 397,
+   "verdict": "DRIFT",
    "delta": null,
-   "note": "число относится к вложенному/историческому снимку, а не к истории коммитов этого репозитория",
-   "method": "api"
+   "note": "deep: снимок: заявлено 2387, живой факт 397",
+   "method": "deep"
   },
   {
    "id": 208,
@@ -7522,8 +7522,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: «тренды 2023–2026» — годы",
+   "method": "deep"
   },
   {
    "id": 209,
@@ -7538,8 +7538,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: «≥ 4.5:1» — порог контраста WCAG",
+   "method": "deep"
   },
   {
    "id": 210,
@@ -7554,8 +7554,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "требует прогона CI/make verify — API-факта не существует",
-   "method": "api"
+   "note": "deep: ни одна метка не найдена",
+   "method": "deep"
   },
   {
    "id": 211,
@@ -7567,11 +7567,11 @@
    "source_type": "api:core:/repos",
    "source_ref": "описание disciplina-myshleniya",
    "quote": "ДИСЦИПЛИНА МЫШЛЕНИЯ = МЕХАНИЗМ УСТРОЙСТВО: конечный автомат устройства. Q=10 состояний, Σ=12 символов, δ=120 клеток (10 переходов, 40 именованных запретов, дыр ",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 1,
+   "verdict": "PASS",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: README.md: «120 клеток» — метки канона найдены",
+   "method": "deep"
   },
   {
    "id": 212,
@@ -7583,11 +7583,11 @@
    "source_type": "raw:README",
    "source_ref": "README disciplina-myshleniya",
    "quote": "10×12 = 120 клеток (10 переходов, 40 именованных запретов, 70 наблюдений, дыр 0);",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 1,
+   "verdict": "PASS",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: README.md: «120 клеток» — метки канона найдены",
+   "method": "deep"
   },
   {
    "id": 213,
@@ -7599,11 +7599,11 @@
    "source_type": "api:core:/repos",
    "source_ref": "описание genesis-v05",
    "quote": "GENESIS v0.5: Operator Genesis + неподвижная точка x*=T(x*) — метаоператор M, Ψ-эмерджентность, Reconcile, свидетель W; 31 тест; CI eженедельно",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 31,
+   "verdict": "PASS",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: unittest: Ran 31 tests; $ python3 test_v05.py → rc=0; tness.test_24_fixed_point_trajectory_verified) ... ok | test_25_tampered_trajectory_refuted (__main__.TestWitness.test_25_tampered_trajectory_refuted) ... ok | ------------------------------------------------------------",
+   "method": "deep"
   },
   {
    "id": 214,
@@ -7615,11 +7615,11 @@
    "source_type": "raw:README",
    "source_ref": "README genesis-v05",
    "quote": "python3 test_v05.py            # 31 тест",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 31,
+   "verdict": "PASS",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: unittest: Ran 31 tests; $ python3 test_v05.py → rc=0; tness.test_24_fixed_point_trajectory_verified) ... ok | test_25_tampered_trajectory_refuted (__main__.TestWitness.test_25_tampered_trajectory_refuted) ... ok | ------------------------------------------------------------",
+   "method": "deep"
   },
   {
    "id": 215,
@@ -7631,11 +7631,11 @@
    "source_type": "raw:README",
    "source_ref": "README genesis-v05",
    "quote": "- `data/genesis-v04.json` — реальные находки флота rtynbirf: 85 репо, 13960 коммитов,",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 85,
+   "verdict": "PASS",
    "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
+   "note": "deep: data/genesis-v04.json history.repos = 85",
+   "method": "deep"
   },
   {
    "id": 216,
@@ -7647,11 +7647,11 @@
    "source_type": "raw:README",
    "source_ref": "README genesis-v05",
    "quote": "- `data/genesis-v04.json` — реальные находки флота rtynbirf: 85 репо, 13960 коммитов,",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 13960,
+   "verdict": "PASS",
    "delta": null,
-   "note": "число относится к вложенному/историческому снимку, а не к истории коммитов этого репозитория",
-   "method": "api"
+   "note": "deep: data/genesis-v04.json history.total_commits = 13960",
+   "method": "deep"
   },
   {
    "id": 217,
@@ -7666,8 +7666,8 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: паттерн «N PASS / N FAIL» не найден; $ python3 witness_v05.py → rc=0; контрольные случаи родителям и ребёнку независимо\" |  }, |  \"fake\": { |   \"verdict\": \"REFUTED\", |   \"why\": \"заявленная новизна уже достижима родителем\", |   \"claimed\": [ |    \"observations\" |   ], |   \"tr",
+   "method": "deep"
   }
  ],
  "contradictions": [
@@ -8579,23 +8579,23 @@
   }
  ],
  "fsm": {
-  "run_id": "R20261208T225128Z",
+  "run_id": "R20261208T225906Z",
   "summary": {
-   "run_id": "R20261208T225128Z",
-   "ts": "2026-12-08T22:52:07Z",
+   "run_id": "R20261208T225906Z",
+   "ts": "2026-12-08T22:59:32Z",
    "repos": 91,
    "commits_sum_clones": 21536,
    "commits_author_search": 10647,
    "claims": 217,
-   "claims_pass": 15,
-   "claims_fail": 0,
+   "claims_pass": 68,
+   "claims_fail": 2,
    "contradictions": 32,
    "degraded_from": null,
    "delta_vs_prev": {
     "repos": 0,
     "commits_sum_clones": 0,
     "claims": 0,
-    "claims_fail": 0,
+    "claims_fail": 2,
     "contradictions": 0
    }
   },
