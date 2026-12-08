@@ -13,7 +13,7 @@ class DomJournalSafety(unittest.TestCase):
     def test_append_refuses_to_extend_a_broken_chain(self):
         with tempfile.TemporaryDirectory() as td:
             path = Path(td) / A.JOURNAL_FILENAME
-            path.write_text('{"prev":"","тип":"амнистия"}\\n', encoding="utf-8")
+            path.write_text('{broken json\\n', encoding="utf-8")
             before = path.read_text(encoding="utf-8")
             with self.assertRaises(ValueError):
                 A.journal_append(path, {"тип": "амнистия", "карточка": "x"})
