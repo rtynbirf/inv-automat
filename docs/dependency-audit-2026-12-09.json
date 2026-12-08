@@ -676,7 +676,8 @@
     "other_workflows": "not yet content-inspected exhaustively",
     "code_search": "GitHub code search produced no indexed results for tested cross-repo queries; absence of results is not evidence of no dependency",
     "status": "PARTIAL_GRAPH_NOT_COMPLETE",
-    "workflow_files": "Not complete: only witness-swarm.yml and protocol-verify.yml families were exhaustively checked across all repositories. Other workflow files remain to be inspected."
+    "workflow_files": "Not complete: only witness-swarm.yml and protocol-verify.yml families were exhaustively checked across all repositories. Other workflow files remain to be inspected.",
+    "workflow_content_audit": "Exhaustive across all 91 repositories for witness-swarm.yml and protocol-verify.yml only. No claim of complete inspection of every other workflow file or all source-code runtime imports."
   },
   "next_audit": "Fetch and parse every workflow file, manifests, scripts, API calls, dispatch targets, git clone/download operations, and runtime imports for all 91 repositories; resolve mutable refs to current target commit SHAs and inspect all transitive reusable workflows.",
   "pages_publication": {
@@ -720,5 +721,44 @@
     "artifact_sha256": "1dda273d1bdb1fbb9ddffa4fc34df090873ec3c5c1ca983029126b2f9c332c72",
     "result": "success"
   },
-  "status": "PARTIAL_GRAPH_NOT_COMPLETE"
+  "status": "PARTIAL_GRAPH_NOT_COMPLETE",
+  "transitive_runtime_findings": [
+    {
+      "target": "rtynbirf/khozyain",
+      "workflow": ".github/workflows/witness.yml",
+      "blob_sha": "f44aa2fbc0d75b38d83a103d9aee6394692a9e59",
+      "finding": "Although 2 caller workflows pin the reusable workflow file by commit, the reusable workflow's second checkout explicitly uses repository rtynbirf/khozyain ref main, then executes witness-src/witness/witness_fsm.py. Therefore runtime implementation remains mutable for all callers.",
+      "evidence_lines": [
+        "with.repository: rtynbirf/khozyain",
+        "with.ref: main",
+        "run: python3 witness-src/witness/witness_fsm.py"
+      ]
+    },
+    {
+      "target": "rtynbirf/assembly-protocol",
+      "workflow": ".github/workflows/protocol.yml",
+      "blob_sha": "300e014d4142cec53297172e507f0d01d6724f0e",
+      "finding": "The reusable workflow performs a second checkout of rtynbirf/assembly-protocol at ref main into protocol/ and runs compendium_run.py and protocol_fsm.py. A caller pin therefore does not pin these runtime scripts.",
+      "evidence_lines": [
+        "with.repository: rtynbirf/assembly-protocol",
+        "with.ref: main",
+        "run: python3 protocol/compendium_run.py",
+        "run: python3 protocol/protocol_fsm.py"
+      ]
+    }
+  ],
+  "cross_repository_api_findings": [
+    {
+      "source_repo": "singulyar",
+      "source_workflow": ".github/workflows/inv-witness.yml",
+      "blob_sha": "f33bbfab1be9ec67346bbe1bcc957d9b67411ce6",
+      "finding": "Workflow contains a curl POST to GitHub API repository dispatch. It is a self-dispatch to rtynbirf/singulyar; no cross-repository dispatch target established in this file."
+    },
+    {
+      "source_repo": "rtynbirf.github.io",
+      "source_workflow": ".github/workflows/pages.yml",
+      "blob_sha": "d3bc52fcc9db1d02c72d948cb1ec0d086e2135cb",
+      "finding": "Pages workflow downloads two ORT runtime assets from SRC into vendor/ort via curl; downloaded bytes are not a GitHub repository checkout."
+    }
+  ]
 }
