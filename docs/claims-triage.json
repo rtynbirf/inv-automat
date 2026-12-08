@@ -1,21 +1,21 @@
 {
   "schema": "inv-automat.claims-triage.v1",
   "generated_from": {
-    "run_id": "R20261208T204537Z",
-    "run_finished": "2026-12-08T20:46:03Z",
-    "inventory_blob_sha": "cae4c4c3688957c7e82e47f5854b4d424a92cd1e",
-    "source_commit": "411a6e11fd993cbed77ec9e0a3a9aacbb1002bf6"
+    "run_id": "R20261208T204907Z",
+    "run_finished": "2026-12-08T20:49:36Z",
+    "inventory_blob_sha": "6b6e08e9938736b6222b773eba2fdc20f1a50a35",
+    "source_commit": "0f1182a07e48feec5ebe62f56b43406e6b78fbcb"
   },
   "summary": {
-    "total_claims": 219,
-    "unverifiable": 204,
+    "total_claims": 217,
+    "unverifiable": 202,
     "by_triage": {
-      "INTERNAL_RUNTIME_EVIDENCE": 146,
-      "STALE_EVIDENCE": 6,
+      "INTERNAL_RUNTIME_EVIDENCE": 148,
+      "STALE_EVIDENCE": 9,
       "NO_DEEP_HANDLER": 28,
-      "UNCLASSIFIED": 2,
+      "UNCLASSIFIED": 1,
       "CI_REQUIRED": 11,
-      "SEMANTIC_SCOPE": 11
+      "SEMANTIC_SCOPE": 10
     }
   },
   "rule": "UNVERIFIABLE is not PASS. Triage categories prioritize evidence acquisition; they do not alter verdicts. This file is synchronized to the latest inventory; removed claims are not carried forward.",
@@ -2445,28 +2445,68 @@
       "triage": "INTERNAL_RUNTIME_EVIDENCE"
     },
     {
-      "id": 218,
-      "quantity": "commits",
-      "value": 9493,
-      "ratio": null,
-      "scope": "nous",
-      "source_type": "raw:README",
-      "source_ref": "README nous",
-      "quote": "9493 коммита · 3 подписчика · ρ̇ > 0** (снимок суточной сверки; проверка —",
-      "reason": "число относится к вложенному/историческому снимку, а не к истории коммитов этого репозитория",
-      "triage": "SEMANTIC_SCOPE"
+      "id": 50,
+      "scope": "polymath-tools-atlas",
+      "quantity": "tools",
+      "claim": "- Дополнения ПОЛИМАТа (знания модели + веб-данные 2025-2026): 120 инструментов (список SUPPLEMENTS в scripts/02_add_supplements.py)",
+      "triage": "STALE_EVIDENCE",
+      "status": "OPEN",
+      "reason": "Newly present in latest inventory; category is heuristic routing only, verdict remains UNVERIFIABLE.",
+      "evidence_required": "Primary source plus reproducible run on the relevant commit SHA"
     },
     {
-      "id": 219,
-      "quantity": "followers",
-      "value": 3,
-      "ratio": null,
-      "scope": "nous",
-      "source_type": "raw:README",
-      "source_ref": "README nous",
-      "quote": "9493 коммита · 3 подписчика · ρ̇ > 0** (снимок суточной сверки; проверка —",
-      "reason": "репозиторные подписчики/подписки нельзя сравнивать со счётчиком аккаунта",
-      "triage": "UNCLASSIFIED"
+      "id": 52,
+      "scope": "agryp",
+      "quantity": "tools",
+      "claim": "санитайзеры ASan+UBSan; каталог инструментов 2444 позиции × 34 категории;",
+      "triage": "STALE_EVIDENCE",
+      "status": "OPEN",
+      "reason": "Newly present in latest inventory; category is heuristic routing only, verdict remains UNVERIFIABLE.",
+      "evidence_required": "Primary source plus reproducible run on the relevant commit SHA"
+    },
+    {
+      "id": 62,
+      "scope": "uace-pml",
+      "quantity": "tests",
+      "claim": "| **v29.0.1-evidence** (HOTFIX H1–H13) | `download/uace-pml-v29.0.1-evidence.user.js` | `8e267bf454c08cdaabf183aa24d0d7ad` | node --check PASS · core 195/195 · ",
+      "triage": "INTERNAL_RUNTIME_EVIDENCE",
+      "status": "OPEN",
+      "reason": "Newly present in latest inventory; category is heuristic routing only, verdict remains UNVERIFIABLE.",
+      "evidence_required": "Primary source plus reproducible run on the relevant commit SHA"
+    },
+    {
+      "id": 197,
+      "scope": "linguistic-code",
+      "quantity": "languages",
+      "claim": "6 языковых эпох — каждая своим словарем, без анахронизмов.",
+      "triage": "STALE_EVIDENCE",
+      "status": "OPEN",
+      "reason": "Newly present in latest inventory; category is heuristic routing only, verdict remains UNVERIFIABLE.",
+      "evidence_required": "Primary source plus reproducible run on the relevant commit SHA"
+    },
+    {
+      "id": 198,
+      "scope": "svobodny-dom",
+      "quantity": "tests_ratio",
+      "claim": "- юнит-свидетель логики: **46/46 PASS** (Node 24, `node tools/tests.mjs`), вкл. ограду лимитов и id-диапазонов;",
+      "triage": "INTERNAL_RUNTIME_EVIDENCE",
+      "status": "OPEN",
+      "reason": "Newly present in latest inventory; category is heuristic routing only, verdict remains UNVERIFIABLE.",
+      "evidence_required": "Primary source plus reproducible run on the relevant commit SHA"
     }
-  ]
+  ],
+  "synchronization": {
+    "removed_ids": [
+      218,
+      219
+    ],
+    "newly_triaged_ids": [
+      50,
+      52,
+      62,
+      197,
+      198
+    ],
+    "note": "Categories are routing heuristics, not evidence and do not alter verdicts."
+  }
 }
