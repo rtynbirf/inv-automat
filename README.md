@@ -89,8 +89,8 @@ append-only `INV_LEDGER.jsonl`), разнесённый cron-такт по хэ�
 - центральный автомат: этот репо, `automat/inv_automat.py` + `automat/inv_mechanism.py`
 - свидетель в каждой клетке: `.github/workflows/inv-witness.yml` — коммиты,
   файлы, claims README → `INV_LEDGER.jsonl` в самом репо
-- отчёт: `report/index.html` → GitHub Pages этого репо
-- расписание: центр — пн 03:23 UTC; свидетели — пн 02:MM UTC (MM = md5(name) % 60)
+- отчёт: `docs/index.html` → статический отчёт в каталоге публикации Pages (факт внешнего деплоя проверяется отдельно)
+- расписание в этом репозитории: центральный inventory — пн 05:37 UTC; inv-witness — пн 05:43 UTC. Расписания периферийных репозиториев независимы и сверяются по их workflow
 
 ## Honesty
 
