@@ -224,6 +224,39 @@
         "push/rebase conflict occurred; rebase failure was ignored and subsequent push returned Everything up-to-date"
       ],
       "scope": "Not valid proof of a successful live observation or persisted tick. Triggered workflow hardening in commit 9fac4505."
+    },
+    {
+      "repo": "factum",
+      "claim_id": 21,
+      "claim": "README says python3 run_tests.py runs 15 model tests",
+      "workflow_run": 48115111583,
+      "job_id": 147650295241,
+      "tested_sha": "cb34fed624769ba8553562f51045ee63e959b1a1",
+      "result": "NOT_PROVEN_BY_THIS_RUN",
+      "primary_source": "GitHub Actions witness log",
+      "log_facts": [
+        "python3 witness.py --verify -> witness chain 22 lines",
+        "python3 factum.py --verify -> journal 108 data lines, chain intact",
+        "run_tests.py not invoked in this workflow"
+      ],
+      "assessment": "This run proves witness/journal integrity only. It does not execute the README's 15-test command; claim remains open."
+    },
+    {
+      "repo": "nemoy-svidetel",
+      "claim_id": 33,
+      "claim": "README says pytest tests/ runs 29 tests (19 colleague + 10 merge)",
+      "workflow_run": 48117989871,
+      "job_id": 147660517287,
+      "tested_sha": "70e764ef65e3bbfce183dc4af6d23ae497b6a740",
+      "result": "NOT_PROVEN_BY_THIS_RUN",
+      "primary_source": "GitHub Actions witness log",
+      "log_facts": [
+        "WITNESS_LEDGER chain intact (13 records)",
+        "five synthesis gates PASS",
+        "factum pulse LIVE chain_ok=True beats=36",
+        "pytest -q tests/ not invoked in this workflow"
+      ],
+      "assessment": "This run proves witness ledger and gate status, not the exact 29-test pytest suite. Claim remains open."
     }
   ],
   "pages_deployment": {
