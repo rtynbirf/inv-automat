@@ -144,6 +144,24 @@
       "log_fact": "protocol vectors and FSM: 15/15; illegal transitions caught 6/6; mechanism failures 0",
       "claim_ids": [],
       "assessment": "Directly verified protocol/FSM suite. This is not the README's separate 295 runtime tests or make verify 33/33; those remain unproven by this run."
+    },
+    {
+      "repo": "revo",
+      "claim_id": 17,
+      "claim": "selftest 24/24",
+      "workflow_run": 48138360536,
+      "job_id": 147732879576,
+      "tested_sha": "f793444d998daa5a0c69cd51966d1338ef346249",
+      "result": "success",
+      "primary_source": "GitHub Actions job log",
+      "log_facts": [
+        "python3 revo.py selftest executed",
+        "PASS 1 through PASS 24 enumerated",
+        "--- selftest 24/24",
+        "workflow autonomous-run completed success"
+      ],
+      "scope": "Exact README selftest claim; evidence proves the 24-case selftest on this SHA, not other test suites or later commits.",
+      "caveat": "Pillow Image.getdata DeprecationWarning observed; no test failure."
     }
   ],
   "pages_deployment": {
