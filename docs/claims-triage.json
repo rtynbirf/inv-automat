@@ -155,7 +155,10 @@
       "source_ref": "README factum",
       "quote": "python3 run_tests.py                  # 15 тестов модели",
       "reason": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-      "triage": "INTERNAL_RUNTIME_EVIDENCE"
+      "triage": "INTERNAL_RUNTIME_EVIDENCE",
+      "evidence_status": "RELATED_RUNTIME_ACTIVITY_NOT_EXACT_TEST",
+      "evidence_ref": "https://github.com/rtynbirf/factum/actions/runs/48115111583",
+      "evidence_note": "Witness job validates witness and journal chains; README run_tests.py 15-test command was not run."
     },
     {
       "id": 22,
@@ -307,7 +310,10 @@
       "source_ref": "README nemoy-svidetel",
       "quote": "python3 -m pytest -q tests/             # 29 тестов (19 colleague + 10 merge)",
       "reason": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-      "triage": "INTERNAL_RUNTIME_EVIDENCE"
+      "triage": "INTERNAL_RUNTIME_EVIDENCE",
+      "evidence_status": "RELATED_RUNTIME_ACTIVITY_NOT_EXACT_TEST",
+      "evidence_ref": "https://github.com/rtynbirf/nemoy-svidetel/actions/runs/48117989871",
+      "evidence_note": "Witness job validates 13-record ledger and five gates; README pytest tests/ 29-test command was not run."
     },
     {
       "id": 34,
