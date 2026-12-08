@@ -1,7 +1,7 @@
 {
  "meta": {
   "mechanism": "inv-automat FSM",
-  "run_started": "R20261208T220018Z",
+  "run_started": "R20261208T220010Z",
   "user": "rtynbirf",
   "errors": [],
   "calls": {
@@ -12,7 +12,7 @@
   },
   "git_clones": 91,
   "profile_source": "core /users (живой)",
-  "run_finished": "2026-12-08T22:00:40Z"
+  "run_finished": "2026-12-08T22:00:44Z"
  },
  "profile": {
   "login": "rtynbirf",
@@ -8579,10 +8579,10 @@
   }
  ],
  "fsm": {
-  "run_id": "R20261208T220018Z",
+  "run_id": "R20261208T220010Z",
   "summary": {
-   "run_id": "R20261208T220018Z",
-   "ts": "2026-12-08T22:00:40Z",
+   "run_id": "R20261208T220010Z",
+   "ts": "2026-12-08T22:00:44Z",
    "repos": 91,
    "commits_sum_clones": 21525,
    "commits_author_search": 10644,
