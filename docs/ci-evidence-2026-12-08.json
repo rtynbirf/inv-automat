@@ -422,6 +422,38 @@
       "artifact_sha256": "27a1c2dd10bf671fb176d76f1d953c1fc7a0ca5d89b5b141c67bebab9fea5ba8",
       "primary_source": "GitHub Actions inventory job log and artifact upload",
       "assessment": "New full inventory after prior audit changes; exact SHA is recorded. Does not reduce UNVERIFIABLE by itself."
+    },
+    {
+      "repo": "inv-automat",
+      "claim": "Latest complete inventory after dependency-audit updates",
+      "workflow_run": 48176631086,
+      "job_id": 147868387076,
+      "tested_sha": "3064db18e346ee37222bcc554fd2711f60d947a7",
+      "result": "success",
+      "run_id": "R20261208T222809Z",
+      "counts": {
+        "repositories_cloned": 91,
+        "readmes": 91,
+        "claims": 217,
+        "pass": 15,
+        "fail": 0,
+        "unverifiable": 202
+      },
+      "artifact_id": 16224866948,
+      "artifact_sha256": "137c472f8aa2af83a720096ee91a806b4f8c3a861d5ce29775e61a47fbc578f5",
+      "primary_source": "GitHub Actions inventory job log and artifact upload",
+      "assessment": "Latest completed inventory on this audit branch before this evidence-ledger update. No verdicts were changed."
+    },
+    {
+      "repo": "singulyar",
+      "claim": "GitHub Pages deployed the current SINGULYAR site",
+      "workflow_run": 48175432706,
+      "job_id": 147865095762,
+      "tested_sha": "249ead26ebb9ed847302977621712c7a53e92625",
+      "result": "success",
+      "environment_url": "https://rtynbirf.github.io/singulyar/",
+      "primary_source": "GitHub Pages deployment job log",
+      "assessment": "Deployment succeeded and emitted the expected environment URL. External HTTP response could not be independently retrieved in this session."
     }
   ],
   "pages_deployment": {
