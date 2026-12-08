@@ -657,7 +657,7 @@ def _claim_is_contextual_not_comparable(claim):
         return "число относится к подмножеству фонда/минусовок, а не ко всему корпусу"
 
     if qty == "languages" and re.search(
-            r"(?:конвейер|pipeline|override|флагман|перевод|группа\s*[12]|"
+            r"(?:конвейер|pipeline|override|флагман|перевод|группа\s*[12]|фильтр\s+моста|"
             r"ручн\w*\s+override)",
             quote, re.IGNORECASE):
         return "число относится к отдельному языковому подмножеству/этапу, а не к языкам всего корпуса"
