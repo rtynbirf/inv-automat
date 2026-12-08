@@ -479,17 +479,187 @@
           "repo": "neutral-browser",
           "ref": "main",
           "mutable": true
+        },
+        {
+          "repo": "cell-swarm",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": ".github",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "agryp",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "runtime-protocol",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "edinyy-svod",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "release-vault",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "cell-rs",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "markitdown",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "rtynbirf",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "revo",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "combain-v2",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "polymat-hive",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "khozyain",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "github-doctrine",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "ekonomika",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "uace",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "lean-canon",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "domovoy",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "ekspozicii",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "ruvson",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "polymath-core",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "index",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "free-man",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "hologram",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "door-zero",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "singulyar-a0-audit",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "fond-host",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "lex-naturae",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "karta",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "kb",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "code",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "invariant-manifest",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "lfs-core",
+          "ref": "main",
+          "mutable": true
+        },
+        {
+          "repo": "repo-seed",
+          "ref": "main",
+          "mutable": true
         }
       ],
-      "source_repo_count": 11,
-      "unpinned_main_refs": 10,
+      "source_repo_count": 45,
+      "unpinned_main_refs": 44,
       "pinned_refs": [
         {
           "repo": "singulyar",
           "sha": "2ff1255b801c188fc11f39da378516f6d50fbb73"
         }
       ],
-      "finding": "11 confirmed callers in the first 20 repositories whose protocol-verify workflow was content-inspected. Reusable target then checks out assembly-protocol/main again for its compendium and FSM scripts."
+      "finding": "A complete fetch of protocol-verify.yml across all 91 repositories found 45 callers. 44 follow assembly-protocol/main; singulyar pins one SHA. The reusable target checks out assembly-protocol/main again for scripts and compendium, so the caller pin does not freeze all runtime inputs."
     }
   ],
   "additional_observations": [
@@ -501,11 +671,12 @@
   ],
   "coverage": {
     "recursive_tree_inventory": "complete for 91/91",
-    "witness_swarms": "all 91 checked; 78 present and content-fetched; 13 absent",
-    "protocol_verify": "content-fetched for first 20 repositories only; 11 caller edges found",
+    "witness_swarms": "All 91 repositories checked for .github/workflows/witness-swarm.yml; 78 present and content-fetched, 13 absent. Two callers pin immutable SHA; 76 use main.",
+    "protocol_verify": "All 91 repositories checked for .github/workflows/protocol-verify.yml; 45 present and content-fetched, 46 absent.",
     "other_workflows": "not yet content-inspected exhaustively",
     "code_search": "GitHub code search produced no indexed results for tested cross-repo queries; absence of results is not evidence of no dependency",
-    "status": "PARTIAL_GRAPH_NOT_COMPLETE"
+    "status": "PARTIAL_GRAPH_NOT_COMPLETE",
+    "workflow_files": "Not complete: only witness-swarm.yml and protocol-verify.yml families were exhaustively checked across all repositories. Other workflow files remain to be inspected."
   },
   "next_audit": "Fetch and parse every workflow file, manifests, scripts, API calls, dispatch targets, git clone/download operations, and runtime imports for all 91 repositories; resolve mutable refs to current target commit SHAs and inspect all transitive reusable workflows.",
   "pages_publication": {
@@ -548,5 +719,6 @@
     "artifact_id": 16223880757,
     "artifact_sha256": "1dda273d1bdb1fbb9ddffa4fc34df090873ec3c5c1ca983029126b2f9c332c72",
     "result": "success"
-  }
+  },
+  "status": "PARTIAL_GRAPH_NOT_COMPLETE"
 }
