@@ -264,6 +264,30 @@ def search_repos(http, user):
     return items, total
 
 
+def merge_repo_names(core_rows, search_rows):
+    """Union Core/Search repo names, de-duplicated case-insensitively."""
+    names = {}
+    for row in list(core_rows or []) + list(search_rows or []):
+        name = row.get("name")
+        if name:
+            names.setdefault(name.casefold(), name)
+    return sorted(names.values(), key=str.casefold)
+
+
+def repo_name_diff(core_rows, search_rows):
+    """Return exact name-set differences between canonical Core and Search."""
+    core = {r["name"].casefold(): r["name"] for r in (core_rows or [])
+            if r.get("name")}
+    search = {r["name"].casefold(): r["name"] for r in (search_rows or [])
+              if r.get("name")}
+    return {
+        "core_only": sorted((core[k] for k in core.keys() - search.keys()),
+                            key=str.casefold),
+        "search_only": sorted((search[k] for k in search.keys() - core.keys()),
+                              key=str.casefold),
+    }
+
+
 def core_repos(http, user, max_pages=5):
     """Канонический инвентарь через core REST (полный набор полей)."""
     out = []
