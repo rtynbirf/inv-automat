@@ -139,21 +139,6 @@ class Automat:
         except Exception as e:
             srepos, stotal = [], 0
             ev["search_error"] = str(e)[:120]
-        names = [r.get("name") for r in srepos if r.get("name")]
-        gitdata = {}
-        if names and not os.environ.get("INV_SKIP_CLONES"):
-            os.makedirs(self.clones_dir, exist_ok=True)
-            from concurrent.futures import ThreadPoolExecutor
-
-            def work(name):
-                dest = os.path.join(self.clones_dir, name + ".git")
-                ok, err = M.git_clone_bare(
-                    f"https://github.com/{self.user}/{name}.git", dest)
-                return name, (M.git_info(dest) if ok else {"error": err})
-
-            with ThreadPoolExecutor(max_workers=self.workers) as ex:
-                for name, info in ex.map(work, names):
-                    gitdata[name] = info
         try:
             commits_author = M.search_commits_author(http, self.user)
         except Exception:
@@ -181,16 +166,38 @@ class Automat:
             except Exception:
                 pass
         self.c["core_live"] = bool(user_core) and "profile_source" not in ev
-        repos = crepos if crepos else srepos
+
+        # Clone every name visible to either source. Core remains canonical for
+        # report rows; Search is retained as an independent cross-check.
+        names = M.merge_repo_names(crepos, srepos)
+        name_diff = M.repo_name_diff(crepos, srepos)
+        ev["core_only_repos"] = name_diff["core_only"]
+        ev["search_only_repos"] = name_diff["search_only"]
+        ev["clone_targets"] = len(names)
+        gitdata = {}
+        if names and not os.environ.get("INV_SKIP_CLONES"):
+            os.makedirs(self.clones_dir, exist_ok=True)
+            from concurrent.futures import ThreadPoolExecutor
+
+            def work(name):
+                dest = os.path.join(self.clones_dir, name + ".git")
+                ok, err = M.git_clone_bare(
+                    f"https://github.com/{self.user}/{name}.git", dest)
+                return name, (M.git_info(dest) if ok else {"error": err})
+
+            with ThreadPoolExecutor(max_workers=self.workers) as ex:
+                for name, info in ex.map(work, names):
+                    gitdata[name] = info
+        repos = crepos if crepos is not None else srepos
         ev["repos"] = len(repos)
         ev["search_total"] = stotal
-        ev["core_repos"] = bool(crepos)
+        ev["core_repos"] = crepos is not None
         ev["clones_ok"] = sum(1 for g in gitdata.values()
                               if g.get("commits") is not None)
         self.c.update(srepos=srepos, stotal=stotal, gitdata=gitdata,
                       commits_author=commits_author, user_core=user_core,
                       crepos=crepos, events=events, repos=repos,
-                      names=names)
+                      names=names, repo_name_diff=name_diff)
         guard = "ok" if repos else "degraded"
         if guard == "degraded":
             self.degraded_from = "INVENTORY"
