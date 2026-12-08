@@ -11,7 +11,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: pentad-${{ github.ref }}
+  group: automaton-state-${{ github.ref }}
   cancel-in-progress: false
 jobs:
   pentad:
