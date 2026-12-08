@@ -3,17 +3,25 @@
   "state": "РАЗЛИЧИТЬ",
   "chain": {
     "ok": true,
-    "n": 31,
-    "head": "7253c496ac505600"
+    "n": 39,
+    "head": "93f4df3c4c9d3639"
   },
   "flags": [],
-  "open_gaps": [],
-  "hypothesis_versions": {},
-  "weights": {},
+  "open_gaps": [
+    "exact-ci-command-reproduction"
+  ],
+  "hypothesis_versions": {
+    "H-ci-reproducible": 1,
+    "H-ci-not-reproducible": 1
+  },
+  "weights": {
+    "H-ci-reproducible": 0.999854,
+    "H-ci-not-reproducible": 0.000146
+  },
   "entropy": {
-    "h0_bits": 0.0,
-    "h_bits": 0.0,
-    "delta_h_bits": 0.0
+    "h0_bits": 1.0,
+    "h_bits": 0.0021,
+    "delta_h_bits": 0.9979
   },
   "scalars": {
     "прослеживаемость": {
@@ -22,73 +30,106 @@
       "procedure": "доля событий, чья печать h и связь prev сошлись при verify_chain"
     },
     "проверяемость": {
-      "value": null,
+      "value": 1.0,
       "unit": "доля",
       "procedure": "испытания со статусом EXECUTED и исходом да/нет / все испытания"
     },
     "информативность": {
-      "value": null,
+      "value": 0.9979,
       "unit": "доля сниженной энтропии",
       "procedure": "ΔH = log2(k) − H(веса); экстремальность уверенности не считается"
     },
     "независимость": {
-      "value": null,
+      "value": 1.0,
       "unit": "доля групп",
       "procedure": "группы зависимых источников с голосом / все группы"
     },
     "согласованность": {
-      "value": null,
+      "value": 1.0,
       "unit": "доля групп",
       "procedure": "группы без внутреннего КОНФЛИКТА / все группы"
     }
   },
   "next_test": [],
-  "sources": [],
+  "sources": [
+    {
+      "srcs": [
+        "https://github.com/rtynbirf/factum/actions/runs/48166501419"
+      ],
+      "tests": {
+        "factum_exact_command": "да"
+      },
+      "deps": []
+    },
+    {
+      "srcs": [
+        "https://github.com/rtynbirf/nemoy-svidetel/actions/runs/48167442386"
+      ],
+      "tests": {
+        "nemoy_exact_command": "да"
+      },
+      "deps": []
+    },
+    {
+      "srcs": [
+        "https://github.com/rtynbirf/runtime-protocol/actions/runs/48167525146"
+      ],
+      "tests": {
+        "runtime_acceptance_17": "да"
+      },
+      "deps": []
+    }
+  ],
   "graph_counts": {
-    "цепь": 30
+    "цепь": 38,
+    "проверяет-версию": 6,
+    "закрывает": 1
   },
   "history_tail": [
     {
-      "n": 24,
-      "state": "РАЗЛИЧИТЬ",
-      "event": "наблюдение"
+      "n": 32,
+      "state": "ПРЕДПОЛОЖИТЬ",
+      "event": "различение"
     },
     {
-      "n": 25,
-      "state": "РАЗЛИЧИТЬ",
-      "event": "наблюдение"
+      "n": 33,
+      "state": "ПРЕДПОЛОЖИТЬ",
+      "event": "гипотеза"
     },
     {
-      "n": 26,
-      "state": "РАЗЛИЧИТЬ",
-      "event": "наблюдение"
+      "n": 34,
+      "state": "ИСПЫТАТЬ",
+      "event": "гипотеза"
     },
     {
-      "n": 27,
-      "state": "РАЗЛИЧИТЬ",
-      "event": "наблюдение"
+      "n": 35,
+      "state": "ЗАПИСАТЬ",
+      "event": "испытание"
     },
     {
-      "n": 28,
-      "state": "РАЗЛИЧИТЬ",
-      "event": "наблюдение"
+      "n": 36,
+      "state": "ЗАПИСАТЬ",
+      "event": "испытание"
     },
     {
-      "n": 29,
-      "state": "РАЗЛИЧИТЬ",
-      "event": "наблюдение"
+      "n": 37,
+      "state": "ЗАПИСАТЬ",
+      "event": "испытание"
     },
     {
-      "n": 30,
-      "state": "РАЗЛИЧИТЬ",
-      "event": "наблюдение"
+      "n": 38,
+      "state": "ЗАМКНУТО",
+      "event": "пересмотр"
     },
     {
-      "n": 31,
+      "n": 39,
       "state": "РАЗЛИЧИТЬ",
       "event": "наблюдение"
     }
   ],
-  "notes": [],
-  "ts": "2026-12-08T20:59:26Z"
+  "notes": [
+    "#38: достаточное замыкание (3 независимых групп, вороты ['factum', 'nemoy', 'runtime'])",
+    "#39: мир изменился — цикл перезапущен"
+  ],
+  "ts": "2026-12-08T21:58:36Z"
 }
