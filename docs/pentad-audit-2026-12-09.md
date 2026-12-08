@@ -18,3 +18,7 @@ Each source is a distinct repository and a separate GitHub Actions job. The even
 
 ## Workflow correction
 The workflow now treats exit code 2 from `--tick` as the documented 'observation changed' signal, not a job failure. It then asserts `dm/state.json` has an intact chain and no `TAMPERED` flag. This change is covered by the workflow run triggered by this commit.
+
+
+## Writer serialization
+Pentad and the inventory workflow now use the same GitHub Actions concurrency group per branch. This prevents their state/ledger commits from racing and producing a rebase conflict on `dm/state.json`.
