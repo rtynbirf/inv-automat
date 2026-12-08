@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "graph_status": "partial_confirmed_edges_only",
+  "verified_at": "2026-12-08",
+  "scope": {
+    "repositories_in_workflow_catalog_audit": 91,
+    "full_workflow_security_review_complete": false
+  },
+  "edges": [
+    {
+      "source_repo": "rtynbirf/singulyar",
+      "source_workflow": ".github/workflows/inv-witness.yml",
+      "trigger": "workflow job notify-genome sends repository_dispatch event cell-pushed",
+      "target_repo": "rtynbirf/singulyar",
+      "target_ref_or_sha": null,
+      "secret_dependency": ["ACCOUNT_TOKEN"],
+      "permission_scope": "token scope not verified; do not infer from secret name",
+      "evidence": "Workflow dispatch payload includes source repository and SHA",
+      "confidence": "confirmed"
+    },
+    {
+      "source_repo": "rtynbirf.github.io",
+      "source_workflow": "Pages workflow (exact path not captured in this audit)",
+      "trigger": "Pages build downloads ort-wasm",
+      "target_repo": "rtynbirf/singulyar",
+      "target_ref_or_sha": "d95ad5a42d0053fafa3fcf2202d885ded0500476",
+      "secret_dependency": [],
+      "permission_scope": "not established by captured evidence",
+      "evidence": "Pinned SHA-256 and size checks follow download",
+      "confidence": "confirmed"
+    },
+    {
+      "source_repo": "rtynbirf/singulyar",
+      "source_workflow": ".github/workflows/pages.yml",
+      "trigger": "Pages build materializes site assets",
+      "target_repo": "rtynbirf/singulyar",
+      "target_ref_or_sha": "branch:rumu; branch:minus-fond; releases:GOLOS-FOND-2026-11-15,MINUS-FOND-V2-R2,MINUS-PREMIER-V1",
+      "secret_dependency": [],
+      "permission_scope": "not established by captured evidence",
+      "evidence": "Workflow reads branch and release assets; hash checks/fallback exist for some assets",
+      "confidence": "confirmed"
+    }
+  ],
+  "limitations": [
+    "This file records only edges directly observed in the reviewed workflows.",
+    "Null means the target ref, exact workflow path, secret scope, or permission scope was not captured; it is not an inferred default.",
+    "No claim is made that the graph is complete or that cycles have been ruled out."
+  ]
+}
