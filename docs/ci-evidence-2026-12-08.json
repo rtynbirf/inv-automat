@@ -401,6 +401,27 @@
       "environment_url": "https://rtynbirf.github.io/inv-automat/",
       "primary_source": "GitHub Pages deploy job log",
       "assessment": "GitHub deployment confirmed; independent HTTP fetch of the deployed content not confirmed."
+    },
+    {
+      "repo": "inv-automat",
+      "claim": "Fresh full inventory after the audit report updates",
+      "workflow_run": 48175870129,
+      "job_id": 147866086770,
+      "tested_sha": "1b53af83550d1140b8d52009ac13d4a03c0c096c",
+      "result": "success",
+      "run_id": "R20261208T222429Z",
+      "counts": {
+        "repositories_cloned": 91,
+        "readmes": 91,
+        "claims": 217,
+        "pass": 15,
+        "fail": 0,
+        "unverifiable": 202
+      },
+      "artifact_id": 16224412095,
+      "artifact_sha256": "27a1c2dd10bf671fb176d76f1d953c1fc7a0ca5d89b5b141c67bebab9fea5ba8",
+      "primary_source": "GitHub Actions inventory job log and artifact upload",
+      "assessment": "New full inventory after prior audit changes; exact SHA is recorded. Does not reduce UNVERIFIABLE by itself."
     }
   ],
   "pages_deployment": {
