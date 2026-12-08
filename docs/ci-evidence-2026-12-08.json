@@ -257,6 +257,56 @@
         "pytest -q tests/ not invoked in this workflow"
       ],
       "assessment": "This run proves witness ledger and gate status, not the exact 29-test pytest suite. Claim remains open."
+    },
+    {
+      "repo": "factum",
+      "claim_id": 21,
+      "claim": "python3 run_tests.py — 15 model tests",
+      "workflow_run": 48166501419,
+      "job_id": 147832701066,
+      "tested_sha": "e2aa7b2a6bfc1961b8a1104b7bf04fbe695e92bd",
+      "result": "success",
+      "primary_source": "GitHub Actions exact-command log",
+      "log_facts": [
+        "checkout SHA exactly matches tested_sha",
+        "python3 run_tests.py executed",
+        "15 named PASS lines; final '15 passed'"
+      ],
+      "assessment": "Exact README command and count reproduced. Proves 15 model tests on this audit SHA."
+    },
+    {
+      "repo": "nemoy-svidetel",
+      "claim_id": 33,
+      "claim": "python3 -m pytest -q tests/ — README says 29 tests",
+      "workflow_run": 48166739004,
+      "job_id": 147833545615,
+      "tested_sha": "1536fe9326616012a24b9b916e6deb52297ce3a0",
+      "result": "success_with_count_mismatch",
+      "primary_source": "GitHub Actions exact-command log",
+      "log_facts": [
+        "pytest 9.2.0 installed in isolated CI environment",
+        "checkout SHA exactly matches tested_sha",
+        "python3 -m pytest -q tests/ executed",
+        "42 passed in 0.18s"
+      ],
+      "assessment": "Exact README command executes successfully, but actual count is 42, not 29. Claim remains open until documented expected scope/count is reconciled."
+    },
+    {
+      "repo": "runtime-protocol",
+      "claim_id": 31,
+      "claim": "make verify — README says 17 live acceptances",
+      "workflow_run": 48166530772,
+      "job_id": 147832805746,
+      "tested_sha": "1814733c383b75d476930be25742475d6e24eb8f",
+      "result": "success_with_scope_mismatch",
+      "primary_source": "GitHub Actions exact-command log",
+      "log_facts": [
+        "checkout SHA exactly matches tested_sha",
+        "make verify executed",
+        "Ran 91 tests in 1.216s; OK",
+        "fold selftest: 200 journals and replay/inverse/purity checks"
+      ],
+      "assessment": "Exact README command succeeded. Actual unittest suite count is 91, not 17; README phrase '17 live acceptances' appears to denote a narrower category and cannot be equated to all 91 tests without mapping."
     }
   ],
   "pages_deployment": {
