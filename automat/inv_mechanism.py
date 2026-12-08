@@ -274,6 +274,12 @@ def merge_repo_names(core_rows, search_rows):
     return sorted(names.values(), key=str.casefold)
 
 
+def sum_commits(gitdata, names=None):
+    """Sum successful clone counts; optionally restrict to canonical repo names."""
+    rows = (gitdata.get(name) or {} for name in names) if names is not None else gitdata.values()
+    return sum((row.get("commits") or 0) for row in rows)
+
+
 def repo_name_diff(core_rows, search_rows):
     """Return exact name-set differences; unavailable Core is not a mismatch."""
     if core_rows is None:
