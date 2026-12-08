@@ -275,12 +275,15 @@ def merge_repo_names(core_rows, search_rows):
 
 
 def repo_name_diff(core_rows, search_rows):
-    """Return exact name-set differences between canonical Core and Search."""
-    core = {r["name"].casefold(): r["name"] for r in (core_rows or [])
+    """Return exact name-set differences; unavailable Core is not a mismatch."""
+    if core_rows is None:
+        return {"comparable": False, "core_only": [], "search_only": []}
+    core = {r["name"].casefold(): r["name"] for r in core_rows
             if r.get("name")}
     search = {r["name"].casefold(): r["name"] for r in (search_rows or [])
               if r.get("name")}
     return {
+        "comparable": True,
         "core_only": sorted((core[k] for k in core.keys() - search.keys()),
                             key=str.casefold),
         "search_only": sorted((search[k] for k in search.keys() - core.keys()),
