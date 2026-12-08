@@ -2,86 +2,86 @@
  "state": "DONE",
  "history": [
   {
-   "ts": "2026-12-08T20:17:05Z",
+   "ts": "2026-12-08T20:33:25Z",
    "from": "VERIFY",
    "guard": "ok",
    "to": "LEDGER"
   },
   {
-   "ts": "2026-12-08T20:17:05Z",
+   "ts": "2026-12-08T20:33:25Z",
    "from": "LEDGER",
    "guard": "ok",
    "to": "REPORT"
   },
   {
-   "ts": "2026-12-08T20:17:05Z",
+   "ts": "2026-12-08T20:33:25Z",
    "from": "REPORT",
    "guard": "ok",
    "to": "PUBLISH"
   },
   {
-   "ts": "2026-12-08T20:17:05Z",
+   "ts": "2026-12-08T20:33:25Z",
    "from": "PUBLISH",
    "guard": "ok",
    "to": "DONE"
   },
   {
-   "ts": "2026-12-08T20:32:59Z",
+   "ts": "2026-12-08T20:37:31Z",
    "from": "IDLE",
    "guard": "start",
    "to": "BOOT"
   },
   {
-   "ts": "2026-12-08T20:32:59Z",
+   "ts": "2026-12-08T20:37:32Z",
    "from": "BOOT",
    "guard": "ok",
    "to": "INVENTORY"
   },
   {
-   "ts": "2026-12-08T20:33:14Z",
+   "ts": "2026-12-08T20:37:57Z",
    "from": "INVENTORY",
    "guard": "ok",
    "to": "CLAIMS"
   },
   {
-   "ts": "2026-12-08T20:33:24Z",
+   "ts": "2026-12-08T20:38:20Z",
    "from": "CLAIMS",
    "guard": "ok",
    "to": "VERIFY"
   },
   {
-   "ts": "2026-12-08T20:33:25Z",
+   "ts": "2026-12-08T20:38:22Z",
    "from": "VERIFY",
    "guard": "ok",
    "to": "LEDGER"
   },
   {
-   "ts": "2026-12-08T20:33:25Z",
+   "ts": "2026-12-08T20:38:22Z",
    "from": "LEDGER",
    "guard": "ok",
    "to": "REPORT"
   },
   {
-   "ts": "2026-12-08T20:33:25Z",
+   "ts": "2026-12-08T20:38:22Z",
    "from": "REPORT",
    "guard": "ok",
    "to": "PUBLISH"
   },
   {
-   "ts": "2026-12-08T20:33:25Z",
+   "ts": "2026-12-08T20:38:22Z",
    "from": "PUBLISH",
    "guard": "ok",
    "to": "DONE"
   }
  ],
- "run_id": "R20261208T203259Z",
- "updated": "2026-12-08T20:33:25Z",
+ "run_id": "R20261208T203731Z",
+ "updated": "2026-12-08T20:38:22Z",
  "last_summary": {
-  "run_id": "R20261208T203259Z",
-  "ts": "2026-12-08T20:33:25Z",
+  "run_id": "R20261208T203731Z",
+  "ts": "2026-12-08T20:38:22Z",
   "repos": 91,
-  "commits_sum_clones": 21381,
-  "commits_author_search": 10573,
+  "commits_sum_clones": 21390,
+  "commits_author_search": 10574,
   "claims": 220,
   "claims_pass": 15,
   "claims_fail": 0,
@@ -89,7 +89,7 @@
   "degraded_from": null,
   "delta_vs_prev": {
    "repos": 0,
-   "commits_sum_clones": 94,
+   "commits_sum_clones": 9,
    "claims": 0,
    "claims_fail": 0,
    "contradictions": 0
