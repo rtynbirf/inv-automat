@@ -284,10 +284,10 @@
       "quote": "make verify    # 17 живых приёмок (unittest: 7 ядра + 10 контура)",
       "reason": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
       "triage": "INTERNAL_RUNTIME_EVIDENCE",
-      "evidence_status": "EXACT_COMMAND_REPRODUCED_COUNT_OR_SCOPE_MISMATCH",
-      "evidence_ref": "https://github.com/rtynbirf/runtime-protocol/actions/runs/48166530772",
+      "evidence_status": "DEDICATED_SCOPE_RUN_PENDING",
+      "evidence_ref": "https://github.com/rtynbirf/runtime-protocol/actions/runs/48167525146",
       "tested_sha": "1814733c383b75d476930be25742475d6e24eb8f",
-      "evidence_note": "Exact README command succeeded. Actual unittest suite count is 91, not 17; README phrase '17 live acceptances' appears to denote a narrower category and cannot be equated to all 91 tests without mapping."
+      "evidence_note": "The 91-test make verify suite is broader than the documented 17 acceptance tests. Dedicated 17-test selector workflow is running."
     },
     {
       "id": 32,
@@ -312,9 +312,9 @@
       "quote": "python3 -m pytest -q tests/             # 29 тестов (19 colleague + 10 merge)",
       "reason": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
       "triage": "INTERNAL_RUNTIME_EVIDENCE",
-      "evidence_status": "EXACT_COMMAND_REPRODUCED_COUNT_OR_SCOPE_MISMATCH",
-      "evidence_ref": "https://github.com/rtynbirf/nemoy-svidetel/actions/runs/48166739004",
-      "evidence_note": "Exact README command executes successfully, but actual count is 42, not 29. Claim remains open until documented expected scope/count is reconciled.",
+      "evidence_status": "COUNT_RECONCILED_29_PLUS_13",
+      "evidence_ref": "https://github.com/rtynbirf/nemoy-svidetel/actions/runs/48167442386",
+      "evidence_note": "42 collected = 29 DGF-NCG/merge tests + 13 metamorphic tests; README corrected on audit branch.",
       "tested_sha": "1536fe9326616012a24b9b916e6deb52297ce3a0"
     },
     {
