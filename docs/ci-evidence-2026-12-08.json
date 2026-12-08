@@ -162,6 +162,36 @@
       ],
       "scope": "Exact README selftest claim; evidence proves the 24-case selftest on this SHA, not other test suites or later commits.",
       "caveat": "Pillow Image.getdata DeprecationWarning observed; no test failure."
+    },
+    {
+      "repo": "lex-naturae",
+      "claim_id": 27,
+      "claim": "68 author tests",
+      "workflow_run": 47949019504,
+      "job_id": 147081875794,
+      "tested_sha": "bbb4c81aaf585fc111e1dbe449cfc28ecaf08d68",
+      "result": "success",
+      "primary_source": "GitHub Actions job log",
+      "log_facts": [
+        "python3 -m pytest test_lex_naturae.py -q",
+        "71 passed in 0.70s"
+      ],
+      "assessment": "Runtime evidence proves 71 tests in the executed file on this SHA. README says 68 author tests; count mismatch and suite provenance are unresolved. Do not mark PASS."
+    },
+    {
+      "repo": "runtime-protocol",
+      "claim_id": 31,
+      "claim": "17 live acceptance tests",
+      "workflow_run": 47948901534,
+      "job_id": 147081481893,
+      "tested_sha": "6ef74ae99540af3ad94da9d63a479a8a59eb1cd7",
+      "result": "success",
+      "primary_source": "GitHub Actions job log",
+      "log_facts": [
+        "protocol vectors and FSM: 15/15",
+        "illegal transitions caught 6/6"
+      ],
+      "assessment": "Primary CI evidence proves the protocol vector/FSM suite at 15/15 plus 6 illegal transitions. README says 17 live acceptances; the 15/17 scope/count mismatch remains unresolved. Do not mark PASS."
     }
   ],
   "pages_deployment": {
