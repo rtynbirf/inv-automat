@@ -247,8 +247,11 @@ class Automat:
                     if q == qty and r != "*" and d.get("value") is not None]
             if len(hits) == 1:
                 deep_map[("*", qty)] = hits[0]
-        commits_sum = sum((g.get("commits") or 0)
-                          for g in gitdata.values())
+        canonical_names = [r.get("name") for r in repos if r.get("name")]
+        commits_sum = sum((gitdata.get(n) or {}).get("commits") or 0
+                          for n in canonical_names)
+        commits_sum_union = sum((g.get("commits") or 0)
+                                for g in gitdata.values())
         facts = {
             "public_repos": (self.c["user_core"] or {}).get("public_repos"),
             "search_repos_total": self.c["stotal"],
@@ -257,6 +260,7 @@ class Automat:
             "repos_tab_count": None,
             "commits_author_search": self.c["commits_author"],
             "commits_sum_clones": commits_sum if gitdata else None,
+            "commits_sum_clones_union": commits_sum_union if gitdata else None,
             "per_repo": {n: g.get("commits") for n, g in gitdata.items()
                          if g.get("commits") is not None},
             "followers": (self.c["user_core"] or {}).get("followers"),
