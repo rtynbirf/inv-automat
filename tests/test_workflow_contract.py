@@ -24,8 +24,8 @@ class DomAvtomatWorkflowContract(unittest.TestCase):
 
     def test_only_declared_non_push_triggers_remain(self):
         trigger_block = self.text.split("\npermissions:", 1)[0]
-        self.assertIn("\n  schedule:\n", trigger_block)
-        self.assertIn("\n  workflow_dispatch:\n", trigger_block)
+        self.assertRegex(trigger_block, r"(?m)^  schedule:$")
+        self.assertRegex(trigger_block, r"(?m)^  workflow_dispatch:$")
         self.assertNotRegex(trigger_block, r"(?m)^  push:")
 
     def test_github_expressions_are_not_corrupted(self):
