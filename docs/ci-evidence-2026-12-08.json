@@ -134,18 +134,59 @@
         88
       ],
       "assessment": "Takt workflow passed; does not establish external judge 8/8 verdict."
+    },
+    {
+      "repo": "polymath-os",
+      "run_id": 48154386429,
+      "sha": "0bc0548f143a98c60bff44f95d2c3be9e76cf9cb",
+      "job": "protocol / verify",
+      "result": "success",
+      "log_fact": "protocol vectors and FSM: 15/15; illegal transitions caught 6/6; mechanism failures 0",
+      "claim_ids": [],
+      "assessment": "Directly verified protocol/FSM suite. This is not the README's separate 295 runtime tests or make verify 33/33; those remain unproven by this run."
     }
   ],
   "pages_deployment": {
-    "run_id": 48154171793,
-    "sha": "af1c54a06ecce783b198a92232b61b8b002e425d",
+    "run_id": 48156054664,
+    "sha": "e098dcb41a71f6a0ba25c08f91ce7c974c746070",
     "result": "success",
     "jobs": [
       "build",
       "report-build-status",
       "deploy"
     ],
-    "assessment": "GitHub Pages build and deploy workflow succeeded on main; external HTTP fetch of site content was not confirmed."
+    "artifact": {
+      "name": "github-pages",
+      "id": 16212229419,
+      "size": 203704
+    },
+    "assessment": "GitHub Pages workflow completed successfully. External HTTP fetch of the deployed page was not independently confirmed."
   },
-  "caution": "These CI observations are evidence records, not blanket verdict upgrades. No UNVERIFIABLE verdict is changed in this file."
+  "caution": "These CI observations are evidence records, not blanket verdict upgrades. No UNVERIFIABLE verdict is changed in this file.",
+  "inventory_artifact": {
+    "run_id": "48155878174",
+    "sha": "eeba70434300fe5c29ddae79979657dbf172b922",
+    "artifact_id": 16214600075,
+    "artifact_name": "inventory-evidence-48155878174-1",
+    "files": [
+      "docs/inventory.json",
+      "docs/index.html",
+      "automat/ledger/runs.jsonl",
+      "automat/state.json"
+    ],
+    "sha256_inventory": "28e5c1d0d4293912b9b99881c79fe88b23bfa54052cb588bd4525c0f8a733cea",
+    "run_summary": {
+      "inventory_run": "R20261208T203731Z",
+      "finished": "2026-12-08T20:38:22Z",
+      "repositories": 91,
+      "clone_ok": 91,
+      "clone_fail": 0,
+      "claims": 220,
+      "pass": 15,
+      "unverifiable": 205,
+      "contradictions": 32,
+      "errors": []
+    },
+    "artifact_verified": "Downloaded ZIP; parsed JSON; state=DONE; ledger contains 9 entries for this run; HTML present (514184 bytes)."
+  }
 }
