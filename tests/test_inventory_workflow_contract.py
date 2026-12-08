@@ -12,11 +12,11 @@ class InventoryWorkflowContract(unittest.TestCase):
     def setUpClass(cls):
         cls.text = WORKFLOW.read_text(encoding="utf-8")
 
-    def test_inventory_runs_only_by_schedule_or_explicit_dispatch(self):
+    def test_inventory_push_trigger_is_scoped_to_work_branch(self):
         trigger_block = self.text.split("\npermissions:", 1)[0]
         self.assertIn("workflow_dispatch:", trigger_block)
         self.assertIn("schedule:", trigger_block)
-        self.assertNotIn("\n  push:", trigger_block)
+        self.assertIn("  push:\n    branches:\n      - fix/dom-avtomat-workflow-2026-12-08", trigger_block)
 
     def test_generated_json_html_and_ledger_are_uploaded(self):
         self.assertIn("actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02", self.text)
