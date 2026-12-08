@@ -307,6 +307,35 @@
         "fold selftest: 200 journals and replay/inverse/purity checks"
       ],
       "assessment": "Exact README command succeeded. Actual unittest suite count is 91, not 17; README phrase '17 live acceptances' appears to denote a narrower category and cannot be equated to all 91 tests without mapping."
+    },
+    {
+      "repo": "nemoy-svidetel",
+      "claim_id": 33,
+      "claim": "pytest tests/ expected count 29",
+      "workflow_run": 48167442386,
+      "tested_sha": "077955d2fd91a1887b3fe89051a867f979200fd4",
+      "result": "success_42_total_explained",
+      "primary_source": "GitHub Actions exact-command log and source test collection",
+      "log_facts": [
+        "python3 -m pytest -q tests/ -> 42 passed in 0.19s",
+        "tests/test_branch_reconciliation.py contains 29 unittest test methods",
+        "tests/test_metamorphic.py contains 13 additional metamorphic test methods",
+        "29 + 13 = 42"
+      ],
+      "assessment": "The mismatch is explained: README described only the 29 DGF-NCG/merge tests, while pytest tests/ also collects 13 metamorphic tests. README corrected on audit branch to 42 total."
+    },
+    {
+      "repo": "runtime-protocol",
+      "claim_id": 31,
+      "claim": "17 live acceptance tests",
+      "workflow_run": 48167525146,
+      "tested_sha": "85596150ce43114cedc597fed519335d8f317d9b",
+      "result": "running_exact_17_scope",
+      "primary_source": "Dedicated GitHub Actions acceptance-scope job",
+      "log_facts": [
+        "scope explicitly selects 7 test_runtime_protocol methods + 10 reconciliation methods, including TestSwarmEmergence"
+      ],
+      "assessment": "The previous make verify result of 91 tests is the full repository suite, not a 17-test-only run. A dedicated workflow now selects the documented acceptance subset; awaiting final log."
     }
   ],
   "pages_deployment": {
@@ -407,15 +436,29 @@
     "test": "test_global_commit_total_uses_all_authors_not_author_search"
   },
   "runtime_dependency_audit": {
-    "graph_file": "docs/dependency-graph.partial.json",
-    "graph_status": "partial",
-    "captured_edges": 3,
-    "coverage": "not a complete cross-repository dependency graph",
-    "findings": [
-      "ACCOUNT_TOKEN appears in singulyar workflow dispatch; effective token permissions are not established by evidence",
-      "Pages build downloads ort-wasm from singulyar at pinned SHA; checksum and size checks reported",
-      "Pages workflow consumes named branches and releases from singulyar; graph records same-repository flow"
+    "scope_repositories": 91,
+    "repository_list_source": "GitHub list_repositories(owner=rtynbirf), page 1, page_size 100",
+    "repository_list_result": 91,
+    "exhaustive_file_scan": "not completed",
+    "code_search_index": "GitHub code search returned zero indexed matches for workflow reference queries; cannot treat as absence of dependencies",
+    "confirmed_edges": [
+      {
+        "from": "runtime-protocol",
+        "to": "assembly-protocol",
+        "mechanism": "reusable workflow .github/workflows/protocol-verify.yml uses rtynbirf/assembly-protocol/.github/workflows/protocol.yml@main"
+      },
+      {
+        "from": "runtime-protocol",
+        "to": "cell-swarm",
+        "mechanism": "previously captured repository_dispatch evidence; requires revalidation on current default branch"
+      },
+      {
+        "from": "singulyar",
+        "to": "GitHub Pages",
+        "mechanism": "ort-wasm artifact consumption; prior pinned SHA evidence"
+      }
     ],
-    "missing": "No exhaustive workflow/service/action/secret dependency scan across all 91 repositories yet."
+    "status": "PARTIAL_NOT_COMPLETE",
+    "next_required": "Enumerate all 91 default-branch trees and inspect every workflow, manifest, action ref, API endpoint, dispatch, clone/download and runtime import; validate edges at pinned commits."
   }
 }
