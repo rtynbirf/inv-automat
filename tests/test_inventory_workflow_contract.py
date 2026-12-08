@@ -33,9 +33,10 @@ class InventoryWorkflowContract(unittest.TestCase):
         self.assertIn("name: Сохранить артефакты инвентаризации\n        if: always()", self.text)
         self.assertIn("if-no-files-found: warn", self.text)
 
-    def test_evidence_push_rebases_without_force(self):
-        self.assertIn('git rebase "origin/${GITHUB_REF_NAME}"', self.text)
-        self.assertIn('git push origin "HEAD:${GITHUB_REF_NAME}"', self.text)
+    def test_evidence_publication_merges_append_only_without_force(self):
+        self.assertIn('git reset --hard "origin/$BRANCH"', self.text)
+        self.assertIn('seen = set(remote)', self.text)
+        self.assertIn('git push origin "HEAD:$BRANCH"', self.text)
         self.assertNotIn("git push --force", self.text)
 
     def test_inventory_runs_are_serialized_per_ref(self):
