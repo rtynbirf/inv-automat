@@ -156,9 +156,10 @@
       "quote": "python3 run_tests.py                  # 15 тестов модели",
       "reason": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
       "triage": "INTERNAL_RUNTIME_EVIDENCE",
-      "evidence_status": "RELATED_RUNTIME_ACTIVITY_NOT_EXACT_TEST",
-      "evidence_ref": "https://github.com/rtynbirf/factum/actions/runs/48115111583",
-      "evidence_note": "Witness job validates witness and journal chains; README run_tests.py 15-test command was not run."
+      "evidence_status": "EXACT_COMMAND_REPRODUCED",
+      "evidence_ref": "https://github.com/rtynbirf/factum/actions/runs/48166501419",
+      "evidence_note": "Exact README command and count reproduced. Proves 15 model tests on this audit SHA.",
+      "tested_sha": "e2aa7b2a6bfc1961b8a1104b7bf04fbe695e92bd"
     },
     {
       "id": 22,
@@ -283,10 +284,10 @@
       "quote": "make verify    # 17 живых приёмок (unittest: 7 ядра + 10 контура)",
       "reason": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
       "triage": "INTERNAL_RUNTIME_EVIDENCE",
-      "evidence_status": "PRIMARY_EVIDENCE_CAPTURED_MISMATCH_REMAINS",
-      "evidence_ref": "https://github.com/rtynbirf/runtime-protocol/actions/runs/47948901534",
-      "tested_sha": "6ef74ae99540af3ad94da9d63a479a8a59eb1cd7",
-      "evidence_note": "Primary CI evidence proves the protocol vector/FSM suite at 15/15 plus 6 illegal transitions. README says 17 live acceptances; the 15/17 scope/count mismatch remains unresolved. Do not mark PASS."
+      "evidence_status": "EXACT_COMMAND_REPRODUCED_COUNT_OR_SCOPE_MISMATCH",
+      "evidence_ref": "https://github.com/rtynbirf/runtime-protocol/actions/runs/48166530772",
+      "tested_sha": "1814733c383b75d476930be25742475d6e24eb8f",
+      "evidence_note": "Exact README command succeeded. Actual unittest suite count is 91, not 17; README phrase '17 live acceptances' appears to denote a narrower category and cannot be equated to all 91 tests without mapping."
     },
     {
       "id": 32,
@@ -311,9 +312,10 @@
       "quote": "python3 -m pytest -q tests/             # 29 тестов (19 colleague + 10 merge)",
       "reason": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
       "triage": "INTERNAL_RUNTIME_EVIDENCE",
-      "evidence_status": "RELATED_RUNTIME_ACTIVITY_NOT_EXACT_TEST",
-      "evidence_ref": "https://github.com/rtynbirf/nemoy-svidetel/actions/runs/48117989871",
-      "evidence_note": "Witness job validates 13-record ledger and five gates; README pytest tests/ 29-test command was not run."
+      "evidence_status": "EXACT_COMMAND_REPRODUCED_COUNT_OR_SCOPE_MISMATCH",
+      "evidence_ref": "https://github.com/rtynbirf/nemoy-svidetel/actions/runs/48166739004",
+      "evidence_note": "Exact README command executes successfully, but actual count is 42, not 29. Claim remains open until documented expected scope/count is reconciled.",
+      "tested_sha": "1536fe9326616012a24b9b916e6deb52297ce3a0"
     },
     {
       "id": 34,
