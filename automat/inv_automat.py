@@ -294,6 +294,12 @@ class Automat:
                                            scope=nm, user=self.user)
         for c in claims:
             c.update(M.verify_claim(c, facts, deep_map))
+        try:
+            import deep_verify as DV  # слой предметных доказательств (если прогон сделан)
+            n_deep = DV.apply_deep_results(claims)
+        except Exception as _dv_err:  # noqa: BLE001 — слой не обязателен, честный пропуск
+            n_deep = 0
+            print(f"[deep] слой предметных проверок пропущен: {_dv_err}")
         flags = M.consistency_flags(claims)
         agg = M.build_aggregates(repos, gitdata, facts)
         self.c.update(claims=claims, flags=flags, agg=agg, facts=facts,

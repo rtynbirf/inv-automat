@@ -1,0 +1,122 @@
+# -*- coding: utf-8 -*-
+"""Контрактные тесты слоя предметных проверок (deep_verify)."""
+import json
+import os
+import sys
+import unittest
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+sys.path.insert(0, os.path.join(ROOT, "automat"))
+
+import deep_verify  # noqa: E402
+
+
+class TestDeepVerifyContract(unittest.TestCase):
+    def setUp(self):
+        self.path = os.path.join(ROOT, "docs", "deep-verification.json")
+        self.has_artifact = os.path.isfile(self.path)
+
+    def test_result_schema(self):
+        """Каждый результат несёт схемные поля и допустимый вердикт."""
+        self.assertTrue(self.has_artifact, "docs/deep-verification.json должен существовать")
+        doc = json.load(open(self.path, encoding="utf-8"))
+        self.assertEqual(doc["schema"], "inv-automat.deep-verification.v1")
+        allowed = {"PASS", "FAIL", "STALE", "SEMANTIC_SCOPE", "STILL_UNVERIFIABLE"}
+        for r in doc["results"]:
+            self.assertIn(r["verdict"], allowed)
+            self.assertIn("note", r)
+            self.assertIn("fact", r)
+            self.assertIn("qty", r)
+            self.assertIn("scope", r)
+
+    def test_every_deep_result_has_a_check_spec(self):
+        """Каждое заявление среза deep-проверки имеет запись в таблице проверок.
+
+        Инвентаризация перечитывает живые источники каждый прогон — номера и
+        значения заявлений дрейфуют, поэтому инвариант держится на срезе
+        deep-verification.json (тот же срез, против которого строилась таблица)."""
+        sys.path.insert(0, os.path.join(ROOT, "automat"))
+        from deep_checks import CHECKS  # noqa: PLC0415
+        dv = json.load(open(os.path.join(ROOT, "docs", "deep-verification.json"), encoding="utf-8"))
+        keys = {tuple(ch["key"]) for ch in CHECKS}
+        missing = []
+        for r in dv["results"]:
+            k = (r.get("qty"), r.get("scope") or "global", str(r.get("value")),
+                 (r.get("quote") or "").strip()[:48])
+            if k not in keys:
+                missing.append(r.get("claim_id"))
+        self.assertEqual(missing, [], f"в таблице нет проверок для: {missing}")
+
+    def test_no_verdict_without_evidence(self):
+        """PASS/FAIL обязаны нести фактический счёт или вывод прогона."""
+        if not self.has_artifact:
+            self.skipTest("нет артефакта")
+        doc = json.load(open(self.path, encoding="utf-8"))
+        for r in doc["results"]:
+            if r["verdict"] in ("PASS", "FAIL"):
+                self.assertTrue(
+                    r["fact"] is not None or "rc=0" in r["note"],
+                    f"id {r['claim_id']}: вердикт {r['verdict']} без факта")
+
+
+class TestApplyDeepResults(unittest.TestCase):
+    def test_merge_results_keeps_prior_evidence(self):
+        """Кумулятивный реестр: прошлые доказательства живут, новые обновляют по ключу."""
+        prev = [{"qty": "tests", "scope": "repa", "value": 10, "verdict": "PASS",
+                 "fact": 10, "quote": "selftest 10/10"}]
+        new = [{"qty": "tests", "scope": "repa", "value": 10, "verdict": "FAIL",
+                "fact": 3, "quote": "selftest 10/10"},
+               {"qty": "songs", "scope": "repa", "value": 5, "verdict": "PASS",
+                "fact": 5, "quote": "песен 5"}]
+        out, summary = deep_verify.merge_results(prev, new)
+        keys = {(x["qty"], x["scope"]) for x in out}
+        self.assertEqual(keys, {("tests", "repa"), ("songs", "repa")})
+        byk = {(x["qty"], x["scope"]): x for x in out}
+        self.assertEqual(byk[("tests", "repa")]["verdict"], "FAIL", "новое свидетельство обязано обновить старое")
+        self.assertEqual(byk[("songs", "repa")]["verdict"], "PASS")
+        self.assertEqual(summary["FAIL"], 1)
+
+    def test_apply_maps_verdicts(self):
+        """PASS→PASS, FAIL→FAIL, STALE→DRIFT, остальные остаются UNVERIFIABLE с причиной."""
+        import tempfile
+        doc = {"results": [
+            {"qty": "tests", "scope": "repa", "value": 10, "quote": "selftest 10/10",
+             "fact": 10, "verdict": "PASS", "note": "совпало"},
+            {"qty": "tests", "scope": "repa", "value": 7, "quote": "было 7/7",
+             "fact": 5, "verdict": "FAIL", "note": "не совпало"},
+            {"qty": "repositories", "scope": "repa", "value": 53, "quote": "53 публичных",
+             "fact": 91, "verdict": "STALE", "note": "снимок"},
+            {"qty": "worlds", "scope": "repa", "value": 2025, "quote": "год 2025",
+             "fact": None, "verdict": "SEMANTIC_SCOPE", "note": "год"},
+            {"qty": "cells", "scope": "repa", "value": 80, "quote": "80 клеток",
+             "fact": None, "verdict": "STILL_UNVERIFIABLE", "note": "нет снапшота"},
+        ]}
+        tmp = tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8")
+        json.dump(doc, tmp, ensure_ascii=False)
+        tmp.close()
+        claims = [
+            {"id": 1, "qty": "tests", "scope": "repa", "value": 10, "quote": "selftest 10/10", "verdict": "UNVERIFIABLE"},
+            {"id": 2, "qty": "tests", "scope": "repa", "value": 7, "quote": "было 7/7", "verdict": "UNVERIFIABLE"},
+            {"id": 3, "qty": "repositories", "scope": "repa", "value": 53, "quote": "53 публичных", "verdict": "UNVERIFIABLE"},
+            {"id": 4, "qty": "worlds", "scope": "repa", "value": 2025, "quote": "год 2025", "verdict": "UNVERIFIABLE"},
+            {"id": 5, "qty": "cells", "scope": "repa", "value": 80, "quote": "80 клеток", "verdict": "UNVERIFIABLE"},
+        ]
+        doc["results"][0]["fact"] = [55, 55]  # составной факт из парсера «N/N»
+        json.dump(doc, open(tmp.name, "w", encoding="utf-8"), ensure_ascii=False)
+        n = deep_verify.apply_deep_results(claims, path=tmp.name)
+        os.unlink(tmp.name)
+        self.assertEqual(n, 5)
+        self.assertEqual(claims[0]["verdict"], "PASS")
+        self.assertIsInstance(claims[0]["fact"], str, "составной факт обязан стать строкой (REPORT форматирует fact численно)")
+        self.assertEqual(claims[0]["fact"], "55/55")
+        self.assertEqual(claims[1]["verdict"], "FAIL")
+        self.assertEqual(claims[2]["verdict"], "DRIFT")
+        self.assertEqual(claims[3]["verdict"], "UNVERIFIABLE")
+        self.assertEqual(claims[4]["verdict"], "UNVERIFIABLE")
+        for c in claims:
+            self.assertEqual(c["method"], "deep")
+
+
+if __name__ == "__main__":
+    unittest.main()

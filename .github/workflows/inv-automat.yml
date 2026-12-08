@@ -27,7 +27,10 @@ jobs:
       - name: "ПРОВОДКА АВТОМАТА (FSM: IDLE→BOOT→INVENTORY→CLAIMS→VERIFY→LEDGER→REPORT→PUBLISH)"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 automat/inv_automat.py --user rtynbirf --repo-dir .
+        run: |
+          python3 automat/deep_verify.py --user rtynbirf \
+            --inventory docs/inventory.json --out docs || echo "[deep] прогон не удался — слой пропускается честно"
+          python3 automat/inv_automat.py --user rtynbirf --repo-dir .
       - name: Сохранить артефакты инвентаризации
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
