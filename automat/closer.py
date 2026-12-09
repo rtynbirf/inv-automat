@@ -164,12 +164,17 @@ def detect_runner(repo_dir):
     for cand in ("tests", "test", "."):
         d = os.path.join(repo_dir, cand)
         if os.path.isdir(d) and any(f.startswith("test_") for f in os.listdir(d) if f.endswith(".py")):
-            deps = None
+            # The runner itself is a dependency too. A repository may have no
+            # requirements file, or may omit pytest from its runtime requirements.
+            # Install declared requirements and pytest in one deterministic pip call.
+            deps = ["python3", "-m", "pip", "install", "--quiet", "--disable-pip-version-check"]
+            req_found = False
             for req in ("requirements.txt", "requirements-dev.txt"):
                 if os.path.isfile(os.path.join(repo_dir, req)):
-                    deps = ["python3", "-m", "pip", "install", "--quiet", "--disable-pip-version-check",
-                            "-r", req]
+                    deps.extend(["-r", req])
+                    req_found = True
                     break
+            deps.append("pytest")
             target = "tests/" if cand == "tests" else "."
             return "python", ["python3", "-m", "pytest", "-q", target], deps
     # unittest-файл
