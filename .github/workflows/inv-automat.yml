@@ -16,7 +16,7 @@ permissions:
 # commits cannot race through clone/ledger/report publication concurrently.
 concurrency:
   group: automaton-state-${{ github.ref }}
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   automat:
     runs-on: ubuntu-latest
