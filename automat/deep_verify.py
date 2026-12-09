@@ -570,7 +570,7 @@ def _summary(results):
     return summary
 
 
-def main():
+def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--user", default="rtynbirf")
     ap.add_argument("--inventory", default=os.path.join(HERE, "..", "docs", "inventory.json"))
@@ -580,7 +580,7 @@ def main():
     ap.add_argument("--offline", action="store_true")
     ap.add_argument("--token", default=os.environ.get("GH_TOKEN"))
     ap.add_argument("--timeout", type=int, default=120)
-    args = ap.parse_args()
+    args = ap.parse_args(argv)
 
     sys.path.insert(0, HERE)
     from deep_checks import CHECKS  # noqa: PLC0415 — таблица предметных проверок
@@ -678,7 +678,7 @@ def main():
                       "summary": current_summary, "out": out_json}, ensure_ascii=False))
 
 
-def apply_deep_results(claims, path=None):
+def apply_deep_results(claims, path=None, expected_run_id=None):
     """Перенести предметные вердикты в claims инвентаризации (method='deep')."""
     path = path or os.path.join(HERE, "..", "docs", "deep-verification.json")
     if not os.path.isfile(path):
@@ -687,8 +687,10 @@ def apply_deep_results(claims, path=None):
         doc = json.load(open(path, encoding="utf-8"))
     except Exception:  # noqa: BLE001
         return 0
-    # Только текущий запуск может менять claims. Для v1 fallback нужен
-    # для старых артефактов; после первой записи v2 история не применяется.
+    # Только текущий запуск может менять claims. При вызове из FSM требуем
+    # совпадения run_id: устаревший файл доказательств не должен применяться.
+    if expected_run_id and doc.get("run") != expected_run_id:
+        return 0
     current_results = doc.get("current_results")
     if current_results is None:
         current_results = doc.get("results", [])
