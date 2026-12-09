@@ -1,7 +1,7 @@
 {
  "meta": {
   "mechanism": "inv-automat FSM",
-  "run_started": "R20261209T081330Z",
+  "run_started": "R20261209T081440Z",
   "user": "rtynbirf",
   "errors": [],
   "calls": {
@@ -12,7 +12,7 @@
   },
   "git_clones": 91,
   "profile_source": "core /users (живой)",
-  "run_finished": "2026-12-09T08:14:27Z"
+  "run_finished": "2026-12-09T08:15:28Z"
  },
  "profile": {
   "login": "rtynbirf",
@@ -61,9 +61,9 @@
    "search_only": []
   },
   "repos_tab_count": null,
-  "commits_author_search": 10713,
-  "commits_sum_clones": 21716,
-  "commits_sum_clones_union": 21716,
+  "commits_author_search": 10714,
+  "commits_sum_clones": 21720,
+  "commits_sum_clones_union": 21720,
   "per_repo": {
    ".github": 822,
    "agryp": 301,
@@ -83,7 +83,7 @@
    "door-zero": 195,
    "edinyy-svod": 273,
    "ekonomika": 237,
-   "ekspozicii": 251,
+   "ekspozicii": 254,
    "factum": 188,
    "fond-host": 189,
    "free-man": 241,
@@ -95,7 +95,7 @@
    "H-PE11-PHOENIX": 540,
    "hologram": 284,
    "index": 651,
-   "inv-automat": 405,
+   "inv-automat": 406,
    "invariant-manifest": 239,
    "karaoke-dream": 232,
    "karta": 342,
@@ -163,6 +163,37 @@
  },
  "repos": [
   {
+   "name": "ekspozicii",
+   "full_name": "rtynbirf/ekspozicii",
+   "html_url": "https://github.com/rtynbirf/ekspozicii",
+   "description": "КНИГА ЭКСПОЗИЦИЙ",
+   "language": "HTML",
+   "license": "MIT",
+   "stars": 0,
+   "forks": 0,
+   "open_issues": 2,
+   "size_kb": 15766,
+   "created_at": "2026-11-10T22:11:05Z",
+   "updated_at": "2026-11-19T15:07:07Z",
+   "pushed_at": "2026-12-09T08:14:32Z",
+   "days_since_push": 0,
+   "archived": false,
+   "fork": false,
+   "default_branch": "main",
+   "topics": [
+    "book",
+    "doctrine",
+    "exposition",
+    "pid1"
+   ],
+   "homepage": null,
+   "has_issues": true,
+   "git_commits": 254,
+   "git_last_commit_at": "2026-12-09T08:14:30Z",
+   "git_file_count": 352,
+   "git_error": null
+  },
+  {
    "name": "inv-automat",
    "full_name": "rtynbirf/inv-automat",
    "html_url": "https://github.com/rtynbirf/inv-automat",
@@ -175,7 +206,7 @@
    "size_kb": 3822,
    "created_at": "2026-11-20T18:22:48Z",
    "updated_at": "2026-12-02T11:56:21Z",
-   "pushed_at": "2026-12-09T08:12:19Z",
+   "pushed_at": "2026-12-09T08:14:30Z",
    "days_since_push": 0,
    "archived": false,
    "fork": false,
@@ -189,40 +220,9 @@
    ],
    "homepage": "https://rtynbirf.github.io/inv-automat/",
    "has_issues": true,
-   "git_commits": 405,
-   "git_last_commit_at": "2026-12-09T08:12:18Z",
+   "git_commits": 406,
+   "git_last_commit_at": "2026-12-09T08:14:29Z",
    "git_file_count": 87,
-   "git_error": null
-  },
-  {
-   "name": "ekspozicii",
-   "full_name": "rtynbirf/ekspozicii",
-   "html_url": "https://github.com/rtynbirf/ekspozicii",
-   "description": "КНИГА ЭКСПОЗИЦИЙ",
-   "language": "HTML",
-   "license": "MIT",
-   "stars": 0,
-   "forks": 0,
-   "open_issues": 3,
-   "size_kb": 15766,
-   "created_at": "2026-11-10T22:11:05Z",
-   "updated_at": "2026-11-19T15:07:07Z",
-   "pushed_at": "2026-12-09T08:11:13Z",
-   "days_since_push": 0,
-   "archived": false,
-   "fork": false,
-   "default_branch": "main",
-   "topics": [
-    "book",
-    "doctrine",
-    "exposition",
-    "pid1"
-   ],
-   "homepage": null,
-   "has_issues": true,
-   "git_commits": 251,
-   "git_last_commit_at": "2026-12-08T20:33:11Z",
-   "git_file_count": 351,
    "git_error": null
   },
   {
@@ -3286,9 +3286,9 @@
    "file_count": 349
   },
   "ekspozicii": {
-   "commits": 251,
-   "last_commit_at": "2026-12-08T20:33:11Z",
-   "file_count": 351
+   "commits": 254,
+   "last_commit_at": "2026-12-09T08:14:30Z",
+   "file_count": 352
   },
   "factum": {
    "commits": 188,
@@ -3346,8 +3346,8 @@
    "file_count": 82
   },
   "inv-automat": {
-   "commits": 405,
-   "last_commit_at": "2026-12-09T08:12:18Z",
+   "commits": 406,
+   "last_commit_at": "2026-12-09T08:14:29Z",
    "file_count": 87
   },
   "invariant-manifest": {
@@ -3657,7 +3657,7 @@
   "forks_total": 1,
   "size_kb_total": 1727978,
   "size_gb_total": 1.65,
-  "open_issues_total": 334,
+  "open_issues_total": 333,
   "languages": {
    "Python": 68,
    "HTML": 9,
@@ -3705,8 +3705,8 @@
   ],
   "stale_30d": [],
   "fresh_7d": [
-   "inv-automat",
    "ekspozicii",
+   "inv-automat",
    "combain-v2",
    "karaoke-dream",
    "rtynbirf",
@@ -3797,14 +3797,14 @@
    "genesis-v05"
   ],
   "newest_push": [
-   "inv-automat",
-   "2026-12-09T08:12:19Z"
+   "ekspozicii",
+   "2026-12-09T08:14:32Z"
   ],
   "oldest_created": [
    "cell65-host",
    "2026-09-30T06:34:33Z"
   ],
-  "commits_sum_clones": 21716,
+  "commits_sum_clones": 21720,
   "clone_ok": 91,
   "clone_fail": 0
  },
@@ -4184,16 +4184,16 @@
   "events": {
    "count": 300,
    "types": {
+    "PullRequestEvent": 14,
     "PushEvent": 190,
-    "PullRequestEvent": 13,
     "IssueCommentEvent": 8,
     "CreateEvent": 32,
-    "DeleteEvent": 57
+    "DeleteEvent": 56
    },
    "push_commits": 0,
    "window": [
-    "2026-12-08T08:15:54Z",
-    "2026-12-07T23:57:50Z"
+    "2026-12-09T08:14:03Z",
+    "2026-12-07T23:58:16Z"
    ]
   }
  },
@@ -4224,10 +4224,10 @@
    "source_type": "raw:README",
    "source_ref": "README профиля @ rtynbirf",
    "quote": "| Коммитов всего | **21240** |",
-   "fact": 21716,
+   "fact": 21720,
    "verdict": "PASS",
-   "delta": 476,
-   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10713, не используется для total; вырос на +476 с даты утверждения",
+   "delta": 480,
+   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10714, не используется для total; вырос на +480 с даты утверждения",
    "method": "api"
   },
   {
@@ -4352,10 +4352,10 @@
    "source_type": "raw:витрина",
    "source_ref": "rtynbirf.github.io",
    "quote": "91 public repositories, 17000+ commits since 2022.",
-   "fact": 21716,
+   "fact": 21720,
    "verdict": "PASS",
    "delta": null,
-   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10713, не используется для total; требовалось ≥17000",
+   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10714, не используется для total; требовалось ≥17000",
    "method": "api"
   },
   {
@@ -4579,7 +4579,7 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "deep: число пройденных тестов не распознано; $ node --test tests/ → rc=1;   requireStack: [] | } | Node.js v24.22.3 | ✖ tests (36.094908ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 48.001299 | ✖ failing tests: | test ",
+   "note": "deep: число пройденных тестов не распознано; $ node --test tests/ → rc=1;   requireStack: [] | } | Node.js v24.22.3 | ✖ tests (45.641842ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 74.789098 | ✖ failing tests: | test ",
    "method": "deep"
   },
   {
@@ -4595,7 +4595,7 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "deep: число пройденных тестов не распознано; $ node --test tests/ → rc=1; |   requireStack: [] | } | Node.js v24.22.3 | ✖ tests (31.46976ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 38.755141 | ✖ failing tests: | test",
+   "note": "deep: число пройденных тестов не распознано; $ node --test tests/ → rc=1;   requireStack: [] | } | Node.js v24.22.3 | ✖ tests (33.046973ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 41.089706 | ✖ failing tests: | test ",
    "method": "deep"
   },
   {
@@ -5504,10 +5504,10 @@
    "source_type": "raw:README",
    "source_ref": "README karta",
    "quote": "| коммитов всего | **21251** |",
-   "fact": 21716,
+   "fact": 21720,
    "verdict": "PASS",
-   "delta": 465,
-   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10713, не используется для total; вырос на +465 с даты утверждения",
+   "delta": 469,
+   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10714, не используется для total; вырос на +469 с даты утверждения",
    "method": "api"
   },
   {
@@ -5536,10 +5536,10 @@
    "source_type": "raw:README",
    "source_ref": "README karta",
    "quote": "| коммитов в живых репо | 21172 |",
-   "fact": 21716,
+   "fact": 21720,
    "verdict": "PASS",
-   "delta": 544,
-   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10713, не используется для total; вырос на +544 с даты утверждения",
+   "delta": 548,
+   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10714, не используется для total; вырос на +548 с даты утверждения",
    "method": "api"
   },
   {
@@ -5696,10 +5696,10 @@
    "source_type": "raw:README",
    "source_ref": "README karta",
    "quote": "| коммитов всего | 16040 | 21251 | **RASSINHRON** | расхождение +5211; перепись организма 2026-12-01, живой счёт через API /commits per_page=100&page=N |",
-   "fact": 21716,
+   "fact": 21720,
    "verdict": "PASS",
-   "delta": 5676,
-   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10713, не используется для total; вырос на +5676 с даты утверждения",
+   "delta": 5680,
+   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10714, не используется для total; вырос на +5680 с даты утверждения",
    "method": "api"
   },
   {
@@ -8580,13 +8580,13 @@
   }
  ],
  "fsm": {
-  "run_id": "R20261209T081330Z",
+  "run_id": "R20261209T081440Z",
   "summary": {
-   "run_id": "R20261209T081330Z",
-   "ts": "2026-12-09T08:14:27Z",
+   "run_id": "R20261209T081440Z",
+   "ts": "2026-12-09T08:15:28Z",
    "repos": 91,
-   "commits_sum_clones": 21716,
-   "commits_author_search": 10713,
+   "commits_sum_clones": 21720,
+   "commits_author_search": 10714,
    "claims": 217,
    "claims_pass": 15,
    "claims_fail": 0,
@@ -8594,7 +8594,7 @@
    "degraded_from": null,
    "delta_vs_prev": {
     "repos": 0,
-    "commits_sum_clones": 26,
+    "commits_sum_clones": 30,
     "claims": 0,
     "claims_fail": -2,
     "contradictions": 0
