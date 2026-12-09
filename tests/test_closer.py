@@ -129,6 +129,25 @@ def test_detect_runner_installs_requirements_and_pytest(tmp_path):
     assert deps[-3:] == ["-r", "requirements.txt", "pytest"]
     assert deps.count("pytest") == 1
 
+
+def test_detect_runner_ignores_attestation_module(tmp_path):
+    (tmp_path / "attestation.py").write_text(
+        "def main():\n    return 0\nif __name__ == '__main__': main()\n",
+        encoding="utf-8",
+    )
+    kind, cmd, deps = closer.detect_runner(str(tmp_path))
+    assert kind is None and cmd is None and deps is None
+
+
+def test_detect_runner_accepts_real_test_module(tmp_path):
+    (tmp_path / "test_runner.py").write_text(
+        "import unittest\nif __name__ == '__main__': unittest.main()\n",
+        encoding="utf-8",
+    )
+    kind, cmd, deps = closer.detect_runner(str(tmp_path))
+    assert kind == "python"
+    assert cmd == ["python3", "test_runner.py"]
+
 # ---------------------------------------------------------------- runtime-вердикты
 class _Fake:
     pass
