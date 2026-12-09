@@ -181,9 +181,21 @@ def detect_runner(repo_dir):
     for root, _dirs, files in os.walk(repo_dir):
         if ".git" in root:
             continue
-        for f in files:
-            if "test" in f.lower() and f.endswith(".py"):
-                return "python", ["python3", os.path.relpath(os.path.join(root, f), repo_dir)], None
+        for f in sorted(files):
+            # Avoid false positives such as attestation.py: it contains the
+            # substring "test" but is not a test module.
+            is_test_module = bool(re.match(r"^test(?:_|[A-Z])", f)) or bool(
+                re.match(r"^tests?[-_].+\.py$", f, re.I)
+            )
+            if is_test_module and f.endswith(".py"):
+                p = os.path.join(root, f)
+                try:
+                    source = open(p, encoding="utf-8", errors="replace").read()
+                except OSError:
+                    continue
+                if "unittest.main(" not in source and "__main__" not in source:
+                    continue
+                return "python", ["python3", os.path.relpath(p, repo_dir)], None
     return None, None, None
 
 
