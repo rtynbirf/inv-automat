@@ -617,7 +617,7 @@ def main():
         summary[r["verdict"]] = summary.get(r["verdict"], 0) + 1
     doc = {
         "schema": "inv-automat.deep-verification.v1",
-        "run": datetime.now(timezone.utc).strftime("R%Y%m%dT%H%M%SZ"),
+        "run": os.environ.get("INV_RUN_ID") or datetime.now(timezone.utc).strftime("R%Y%m%dT%H%M%SZ"),
         "user": args.user,
         "claims_total": len(claims),
         "unverifiable_total": sum(1 for c in claims if c.get("verdict") == "UNVERIFIABLE"),
