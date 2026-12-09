@@ -1,7 +1,7 @@
 {
  "meta": {
   "mechanism": "inv-automat FSM",
-  "run_started": "R20261209T065758Z",
+  "run_started": "R20261209T065912Z",
   "user": "rtynbirf",
   "errors": [],
   "calls": {
@@ -12,7 +12,7 @@
   },
   "git_clones": 91,
   "profile_source": "core /users (живой)",
-  "run_finished": "2026-12-09T06:58:30Z"
+  "run_finished": "2026-12-09T07:00:09Z"
  },
  "profile": {
   "login": "rtynbirf",
@@ -175,7 +175,7 @@
    "size_kb": 5639,
    "created_at": "2026-11-20T18:22:48Z",
    "updated_at": "2026-12-02T11:56:21Z",
-   "pushed_at": "2026-12-09T06:57:27Z",
+   "pushed_at": "2026-12-09T06:58:33Z",
    "days_since_push": 0,
    "archived": false,
    "fork": false,
@@ -3798,7 +3798,7 @@
   ],
   "newest_push": [
    "inv-automat",
-   "2026-12-09T06:57:27Z"
+   "2026-12-09T06:58:33Z"
   ],
   "oldest_created": [
    "cell65-host",
@@ -4184,16 +4184,16 @@
   "events": {
    "count": 300,
    "types": {
+    "PushEvent": 189,
     "PullRequestEvent": 9,
     "CreateEvent": 31,
-    "PushEvent": 188,
-    "DeleteEvent": 65,
+    "DeleteEvent": 64,
     "IssueCommentEvent": 7
    },
    "push_commits": 0,
    "window": [
-    "2026-12-09T06:57:52Z",
-    "2026-12-07T23:56:41Z"
+    "2026-12-08T00:12:23Z",
+    "2026-12-07T23:56:51Z"
    ]
   }
  },
@@ -4736,10 +4736,10 @@
    "source_type": "raw:README",
    "source_ref": "README singulyar",
    "quote": "- **СИНГУЛЯР·КОРД** (`БИБЛИОТЕКИ/корд/корд.js`, вшит первым скриптом во все 26 страниц):",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 0,
+   "verdict": "DRIFT",
    "delta": null,
-   "note": "deep: CHECK_ERROR: cannot access local variable 'exts' where it is not associated with a value",
+   "note": "deep: снимок: заявлено 26, живой факт 0",
    "method": "deep"
   },
   {
@@ -7187,7 +7187,7 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "deep: число пройденных тестов не распознано; $ node --test tests/ → rc=1;   requireStack: [] | } | Node.js v24.22.3 | ✖ tests (43.474641ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 55.509372 | ✖ failing tests: | test ",
+   "note": "deep: число пройденных тестов не распознано; $ node --test tests/ → rc=1;   requireStack: [] | } | Node.js v24.22.3 | ✖ tests (31.133544ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 40.465417 | ✖ failing tests: | test ",
    "method": "deep"
   },
   {
@@ -7203,7 +7203,7 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "deep: число пройденных тестов не распознано; $ node --test tests/ → rc=1;   requireStack: [] | } | Node.js v24.22.3 | ✖ tests (30.448663ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 38.484711 | ✖ failing tests: | test ",
+   "note": "deep: число пройденных тестов не распознано; $ node --test tests/ → rc=1;   requireStack: [] | } | Node.js v24.22.3 | ✖ tests (27.844087ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 33.537913 | ✖ failing tests: | test ",
    "method": "deep"
   },
   {
@@ -7328,10 +7328,10 @@
    "source_type": "raw:README",
    "source_ref": "README singulyar-llm",
    "quote": "open («открой зал» — голосовая навигация по 12 страницам платформы),",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 0,
+   "verdict": "DRIFT",
    "delta": null,
-   "note": "deep: CHECK_ERROR: cannot access local variable 'exts' where it is not associated with a value",
+   "note": "deep: снимок: заявлено 12, живой факт 0",
    "method": "deep"
   },
   {
@@ -8580,10 +8580,10 @@
   }
  ],
  "fsm": {
-  "run_id": "R20261209T065758Z",
+  "run_id": "R20261209T065912Z",
   "summary": {
-   "run_id": "R20261209T065758Z",
-   "ts": "2026-12-09T06:58:30Z",
+   "run_id": "R20261209T065912Z",
+   "ts": "2026-12-09T07:00:09Z",
    "repos": 91,
    "commits_sum_clones": 21667,
    "commits_author_search": 10698,
