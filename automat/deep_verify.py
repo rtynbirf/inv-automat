@@ -236,7 +236,7 @@ def _count_files(root, spec):
     sub = os.path.join(root, spec.get("sub", ""))
     if not os.path.isdir(sub):
         return None, f"нет пути {spec.get('sub')}"
-    exts = tuple(exts) if exts else None
+    exts = tuple(spec.get("exts") or ()) or None
     n = 0
     for dirpath, _dirs, files in os.walk(sub):
         if spec.get("depth") is not None:
