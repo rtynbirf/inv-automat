@@ -160,6 +160,13 @@ def ch_run(spec, repo, clones, api, ctx):
     root = clones.path(repo)
     if not root:
         return None, "нет клона"
+    pre = spec.get("pre")
+    pre_rc = None
+    if pre:
+        # подготовка среды перед прогоном (например, зависимости из requirements.txt);
+        # неудача pre не прерывает проверку — основной cmd покажет честный rc
+        pre_rc, pre_out = run(pre, root, timeout=spec.get("pre_timeout", 300))
+        ctx["evidence"] = f"$ {pre} → rc={pre_rc}"
     cand = spec.get("candidates") or [spec.get("cmd")]
     outs = []
     for cmd in cand:
@@ -175,8 +182,11 @@ def ch_run(spec, repo, clones, api, ctx):
         if rc == 124:
             break
     cmd, rc, out = outs[-1]
-    ctx["evidence"] = f"$ {cmd} → rc={rc}; " + " | ".join(
+    evidence = f"$ {cmd} → rc={rc}; " + " | ".join(
         l for l in out.splitlines() if l.strip())[-260:]
+    if pre is not None:
+        evidence = f"$ {pre} → rc={pre_rc}; " + evidence
+    ctx["evidence"] = evidence
     if spec.get("parse") == "nn":
         pairs = parse_nn(out)
         if spec.get("expect"):
@@ -333,6 +343,25 @@ def _count_source_glob(root, spec):
     return n, f"совпадений {spec.get('regex')} по {len(files)} файлам = {n}"
 
 
+def _count_units(root, spec):
+    """Счёт именованных единиц: каждая единица — список путей-кандидатов;
+    единица засчитана, если существует хотя бы один путь из списка.
+    Для заявок вида «N экспозиций/разделов одним томом», где перечень
+    именован и каждая единица — отдельная страница."""
+    root = root or ""
+    units = spec.get("units") or []
+    satisfied, missing = 0, []
+    for unit in units:
+        if any(os.path.isfile(os.path.join(root, p)) for p in unit):
+            satisfied += 1
+        else:
+            missing.append(unit[0])
+    note = f"единиц {satisfied}/{len(units)}"
+    if missing:
+        note += "; нет: " + ", ".join(missing)
+    return satisfied, note
+
+
 def _count_files_with(root, spec):
     sub = os.path.join(root, spec.get("sub", ""))
     if not os.path.isdir(sub):
@@ -433,6 +462,7 @@ CHECKERS = {
     "pdf_pages": lambda s, r, c, a, ctx: _pdf_pages(c.path(r) or "", s),
     "audio_count": lambda s, r, c, a, ctx: _count_files(c.path(r) or "", {**s, "exts": AUDIO_EXT}),
     "count_files_with": lambda s, r, c, a, ctx: _count_files_with(c.path(r) or "", s),
+    "count_units": lambda s, r, c, a, ctx: _count_units(c.path(r) or "", s),
     "count_source_glob": lambda s, r, c, a, ctx: _count_source_glob(c.path(r) or "", s),
     "api_repo_repo_count": lambda s, r, c, a, ctx: _api_repo_repo_count(a, s["repo"]),
     "semantic": lambda s, r, c, a, ctx: ("SEMANTIC", s.get("note", "")),

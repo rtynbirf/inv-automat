@@ -184,5 +184,53 @@ class TestApplyDeepResults(unittest.TestCase):
             self.assertEqual(c["method"], "deep")
 
 
+class TestCountUnitsAndPre(unittest.TestCase):
+    def test_count_units_counts_named_exposition_pages(self):
+        """Единица засчитана, когда существует хотя бы один путь-кандидат."""
+        import tempfile
+        with tempfile.TemporaryDirectory() as root:
+            for p in ("glavy/a/index.html", "glavy/b/page.html"):
+                os.makedirs(os.path.join(root, os.path.dirname(p)), exist_ok=True)
+                open(os.path.join(root, p), "w").close()
+            spec = {"units": [["glavy/a/index.html"],
+                              ["glavy/b/page.html", "glavy/b/alt.html"],
+                              ["glavy/c/missing.html"]]}
+            fact, note = deep_verify._count_units(root, spec)
+            self.assertEqual(fact, 2)
+            self.assertIn("единиц 2/3", note)
+            self.assertIn("glavy/c/missing.html", note)
+        # пустой корень: ни одна единица не засчитана
+        fact, note = deep_verify._count_units("", {"units": [["x.html"]]})
+        self.assertEqual(fact, 0)
+
+    def test_exposition_spec_has_seven_units(self):
+        """Заявка «7 автономных HTML-экспозиций» проверяется семью именованными единицами."""
+        sys.path.insert(0, os.path.join(ROOT, "automat"))
+        from deep_checks import CHECKS  # noqa: PLC0415
+        spec = [ch for ch in CHECKS if ch.get("id") == 62][0]
+        self.assertEqual(spec["type"], "count_units")
+        self.assertEqual(len(spec["units"]), 7)
+
+    def test_run_spec_pre_installs_deps_before_cmd(self):
+        """pre-шаг исполняется перед основным cmd: файл, созданный pre, виден cmd."""
+        import tempfile
+        with tempfile.TemporaryDirectory() as root:
+            spec = {"pre": "touch pre_ran.marker", "cmd": "test -f pre_ran.marker",
+                    "parse": "ok", "repo": "x"}
+            ctx = {}
+            fact, note = deep_verify.ch_run(spec, "x", _FakeClones(root), None, ctx)
+            self.assertEqual(fact, "ok")
+            self.assertIn("pre_ran.marker", ctx["evidence"])
+            self.assertIn("rc=0", ctx["evidence"])
+
+
+class _FakeClones:
+    def __init__(self, root):
+        self.root = root
+
+    def path(self, repo):
+        return self.root
+
+
 if __name__ == "__main__":
     unittest.main()
