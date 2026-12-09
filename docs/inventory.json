@@ -1,7 +1,7 @@
 {
  "meta": {
   "mechanism": "inv-automat FSM",
-  "run_started": "R20261209T070428Z",
+  "run_started": "R20261209T070528Z",
   "user": "rtynbirf",
   "errors": [],
   "calls": {
@@ -12,7 +12,7 @@
   },
   "git_clones": 91,
   "profile_source": "core /users (живой)",
-  "run_finished": "2026-12-09T07:05:15Z"
+  "run_finished": "2026-12-09T07:06:13Z"
  },
  "profile": {
   "login": "rtynbirf",
@@ -175,7 +175,7 @@
    "size_kb": 5639,
    "created_at": "2026-11-20T18:22:48Z",
    "updated_at": "2026-12-02T11:56:21Z",
-   "pushed_at": "2026-12-09T07:04:14Z",
+   "pushed_at": "2026-12-09T07:05:19Z",
    "days_since_push": 0,
    "archived": false,
    "fork": false,
@@ -3798,7 +3798,7 @@
   ],
   "newest_push": [
    "inv-automat",
-   "2026-12-09T07:04:14Z"
+   "2026-12-09T07:05:19Z"
   ],
   "oldest_created": [
    "cell65-host",
@@ -4184,16 +4184,16 @@
   "events": {
    "count": 300,
    "types": {
-    "PushEvent": 189,
-    "DeleteEvent": 64,
+    "PushEvent": 188,
+    "DeleteEvent": 65,
     "PullRequestEvent": 9,
     "CreateEvent": 31,
     "IssueCommentEvent": 7
    },
    "push_commits": 0,
    "window": [
-    "2026-12-07T23:56:55Z",
-    "2026-12-07T23:58:13Z"
+    "2026-12-07T23:58:18Z",
+    "2026-12-07T23:47:44Z"
    ]
   }
  },
@@ -7187,7 +7187,7 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "deep: число пройденных тестов не распознано; $ node --test tests/ → rc=1;   requireStack: [] | } | Node.js v24.22.3 | ✖ tests (30.065496ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 38.404464 | ✖ failing tests: | test ",
+   "note": "deep: число пройденных тестов не распознано; $ node --test tests/ → rc=1;   requireStack: [] | } | Node.js v24.22.3 | ✖ tests (60.500105ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 186.46559 | ✖ failing tests: | test ",
    "method": "deep"
   },
   {
@@ -7203,7 +7203,7 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "deep: число пройденных тестов не распознано; $ node --test tests/ → rc=1;   requireStack: [] | } | Node.js v24.22.3 | ✖ tests (24.398337ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 29.743233 | ✖ failing tests: | test ",
+   "note": "deep: число пройденных тестов не распознано; $ node --test tests/ → rc=1;   requireStack: [] | } | Node.js v24.22.3 | ✖ tests (27.763979ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 33.524852 | ✖ failing tests: | test ",
    "method": "deep"
   },
   {
@@ -8580,10 +8580,10 @@
   }
  ],
  "fsm": {
-  "run_id": "R20261209T070428Z",
+  "run_id": "R20261209T070528Z",
   "summary": {
-   "run_id": "R20261209T070428Z",
-   "ts": "2026-12-09T07:05:15Z",
+   "run_id": "R20261209T070528Z",
+   "ts": "2026-12-09T07:06:13Z",
    "repos": 91,
    "commits_sum_clones": 21667,
    "commits_author_search": 10698,

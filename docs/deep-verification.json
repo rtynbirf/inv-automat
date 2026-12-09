@@ -1,6 +1,6 @@
 {
  "schema": "inv-automat.deep-verification.v1",
- "run": "R20261209T070428Z",
+ "run": "R20261209T070528Z",
  "user": "rtynbirf",
  "claims_total": 217,
  "unverifiable_total": 112,
@@ -1511,7 +1511,7 @@
    "spec_note": "заявлено 26/26; живой прогон Ran 23 tests OK",
    "fact": 23,
    "verdict": "STILL_UNVERIFIABLE",
-   "note": "unittest: Ran 23 tests; $ python3 engine/tests.py → rc=0;  ... ok | test_universal_theorem_poly (__main__.TestKernelVsBruteForce.test_universal_theorem_poly) | POLY: P(z) = гистограмма длин путей из перебора. ... ok | ---------------------------------------------------------------------- | Ran 23 tests in 0.036s | OK",
+   "note": "unittest: Ran 23 tests; $ python3 engine/tests.py → rc=0;  ... ok | test_universal_theorem_poly (__main__.TestKernelVsBruteForce.test_universal_theorem_poly) | POLY: P(z) = гистограмма длин путей из перебора. ... ok | ---------------------------------------------------------------------- | Ran 23 tests in 0.056s | OK",
    "quote": "Проверки: sha256-самоверификация MATCH, **108/108 цитат дословны**, 26/26 тестов PASS."
   },
   {
@@ -1751,7 +1751,7 @@
    "spec_note": "",
    "fact": null,
    "verdict": "STILL_UNVERIFIABLE",
-   "note": "число пройденных тестов не распознано; $ node --test tests/ → rc=1;   requireStack: [] | } | Node.js v24.22.3 | ✖ tests (30.065496ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 38.404464 | ✖ failing tests: | test at tests:1:1 | ✖ tests (30.065496ms) |   'test failed'",
+   "note": "число пройденных тестов не распознано; $ node --test tests/ → rc=1;   requireStack: [] | } | Node.js v24.22.3 | ✖ tests (60.500105ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 186.46559 | ✖ failing tests: | test at tests:1:1 | ✖ tests (60.500105ms) |   'test failed'",
    "quote": "tests/                # node:test — 21 тест чистой логики"
   },
   {
@@ -1763,7 +1763,7 @@
    "spec_note": "",
    "fact": null,
    "verdict": "STILL_UNVERIFIABLE",
-   "note": "число пройденных тестов не распознано; $ node --test tests/ → rc=1;   requireStack: [] | } | Node.js v24.22.3 | ✖ tests (24.398337ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 29.743233 | ✖ failing tests: | test at tests:1:1 | ✖ tests (24.398337ms) |   'test failed'",
+   "note": "число пройденных тестов не распознано; $ node --test tests/ → rc=1;   requireStack: [] | } | Node.js v24.22.3 | ✖ tests (27.763979ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 33.524852 | ✖ failing tests: | test at tests:1:1 | ✖ tests (27.763979ms) |   'test failed'",
    "quote": "npm test        # unit-тесты чистой логики (Node ≥ 18, без зависимостей)"
   },
   {
