@@ -1,11 +1,11 @@
 {
  "schema": "inv-automat.deep-verification.v1",
- "run": "R20261209T065912Z",
+ "run": "R20261209T070033Z",
  "user": "rtynbirf",
  "claims_total": 217,
- "unverifiable_total": 126,
- "checked": 205,
- "matched_specs": 119,
+ "unverifiable_total": 112,
+ "checked": 105,
+ "matched_specs": 105,
  "summary": {
   "PASS": 61,
   "STILL_UNVERIFIABLE": 45,
@@ -51,7 +51,7 @@
    "quote": "Offline karaoke universe RUVSON: 68 songs × 197 languages (goal 200). PWA — download it, open it, sing."
   },
   {
-   "claim_id": 88,
+   "claim_id": 104,
    "qty": "worlds",
    "scope": "POLYMATH-ATLAS-GESTALT-CANON",
    "value": 25,
@@ -63,7 +63,7 @@
    "quote": "| `OSA4/ModelCheck.lean` | MODEL CHECK ядра: исчерпывающий перебор законов на конечных областях (алгебры `PT`, `EffectLevel`, `Belief`; 25 м"
   },
   {
-   "claim_id": 89,
+   "claim_id": 105,
    "qty": "tests",
    "scope": "POLYMATH-ATLAS-GESTALT-CANON",
    "value": 20,
@@ -90,7 +90,7 @@
    "quote": "selftest 135/135, лестница 16 веток ZERO-FLIP, батареи 6/6 REPRODUCED=0"
   },
   {
-   "claim_id": 91,
+   "claim_id": 107,
    "qty": "tests",
    "scope": "uace-pml",
    "value": 195,
@@ -102,7 +102,7 @@
    "quote": "| **v29.0.1-evidence** (HOTFIX H1–H13) | `download/uace-pml-v29.0.1-evidence.user.js` | `8e267bf454c08cdaabf183aa24d0d7ad` | node --check PA"
   },
   {
-   "claim_id": 92,
+   "claim_id": 108,
    "qty": "tests_ratio",
    "scope": "uace-pml",
    "value": null,
@@ -126,7 +126,7 @@
    "quote": "python3 scripts/test_negative.py         # П54 ×6: негативный тест 8/8 — красный гейт доказан"
   },
   {
-   "claim_id": 76,
+   "claim_id": 92,
    "qty": "tools",
    "scope": "H-PE11-PHOENIX",
    "value": 3128,
@@ -150,7 +150,7 @@
    "quote": "Personal sovereign media-OS. 5-layer LFS-style self-bootstrapping repo. SINGULYAR Emergent Intent Runtime v0.6. 35 ADRs. make verify 33/33. "
   },
   {
-   "claim_id": 95,
+   "claim_id": 111,
    "qty": "tests",
    "scope": "polymath-os",
    "value": 4,
@@ -162,7 +162,7 @@
    "quote": "| Последний релиз | **v3.25.0** (2026-11-06) · 8 артефактов · цепь аттестаций ×4 (cosign + SLSA) |"
   },
   {
-   "claim_id": 96,
+   "claim_id": 112,
    "qty": "tests",
    "scope": "polymath-os",
    "value": 295,
@@ -276,7 +276,7 @@
    "quote": "**To reproduce**: clone this repo, run `make verify`. You will see the same 33/33 PASS result."
   },
   {
-   "claim_id": 104,
+   "claim_id": 120,
    "qty": "dependencies",
    "scope": "polymath-os",
    "value": 310,
@@ -300,7 +300,7 @@
    "quote": "- Дополнения ПОЛИМАТа (знания модели + веб-данные 2025-2026): 120 инструментов (список SUPPLEMENTS в scripts/02_add_supplements.py)"
   },
   {
-   "claim_id": 105,
+   "claim_id": 121,
    "qty": "tests",
    "scope": "combain-v2",
    "value": 22,
@@ -324,7 +324,7 @@
    "quote": "test/smoke.js         63 интеграционных теста (REST+WS+security, изолированная БД)"
   },
   {
-   "claim_id": 107,
+   "claim_id": 48,
    "qty": "repositories",
    "scope": "repo-seed",
    "value": 1,
@@ -348,7 +348,7 @@
    "quote": "python3 src/runtime/harness/confession_test.py   # живой прогон 7 фаз: фабрикации, scope, бюджет, сбой, подделка журнала"
   },
   {
-   "claim_id": 109,
+   "claim_id": 53,
    "qty": "languages",
    "scope": "nous",
    "value": 5,
@@ -360,7 +360,7 @@
    "quote": "| `docs/razbor/` | Досье РАЗБОР 9 | аудит монолога исполнителя, сетевая разведка вопроса в 5 языках, КОСТЬ 0 (тикет 0018) |"
   },
   {
-   "claim_id": 110,
+   "claim_id": 54,
    "qty": "cells",
    "scope": "nous",
    "value": 80,
@@ -396,7 +396,7 @@
    "quote": "9493 коммита · 3 подписчика · ρ̇ > 0** (снимок суточной сверки; проверка —"
   },
   {
-   "claim_id": 113,
+   "claim_id": 57,
    "qty": "worlds",
    "scope": "nous",
    "value": 11,
@@ -432,7 +432,7 @@
    "quote": "| `audit/inventory-2026-11-08.json` | Снимок-сверка аккаунта на дату мандата (41 репозиторий) |"
   },
   {
-   "claim_id": 114,
+   "claim_id": 123,
    "qty": "tests",
    "scope": "invariant-manifest",
    "value": 7170,
@@ -444,7 +444,7 @@
    "quote": "МАНИФЕСТ ИНВАРИАНТА · FORK 3 · v0.2.3 · CONDITIONAL PASS · seed 7170 · stdlib-only · порождение должно мочь быть опровергнутым"
   },
   {
-   "claim_id": 115,
+   "claim_id": 124,
    "qty": "tests",
    "scope": "invariant-manifest",
    "value": 7170,
@@ -468,7 +468,7 @@
    "quote": "Слепой клон-суд R4–R6 (2026-11-18): 10 дефектных клеток, BREAK-претензия C10-T2b. Механика: 8/8 PASS. ПОЛНЫЙ PASS — только через внешнего су"
   },
   {
-   "claim_id": 117,
+   "claim_id": 126,
    "qty": "languages",
    "scope": "invariant-manifest",
    "value": 7170,
@@ -492,7 +492,7 @@
    "quote": "| Инструменты из открытого source загружены? | ✅ Реестр **41 инструмента** `tools/open_source_tools.json` (ComfyUI, FLUX.1-schnell, SDXL, Wa"
   },
   {
-   "claim_id": 119,
+   "claim_id": 128,
    "qty": "paintings",
    "scope": "polymath-gen",
    "value": 1,
@@ -516,7 +516,7 @@
    "quote": "- Аккаунт: rtynbirf «Полимат-Универсум», 53 публичных репозитория, создан 2022-12-01."
   },
   {
-   "claim_id": 121,
+   "claim_id": 130,
    "qty": "languages",
    "scope": "domovoy-ritual",
    "value": 20,
@@ -528,7 +528,7 @@
    "quote": "- Вселено: `linguistic-code` — издание «Лингвистический код: 20 языков»; `domovoy-ritual` — настоящий Закон и Домовой."
   },
   {
-   "claim_id": 122,
+   "claim_id": 131,
    "qty": "repositories",
    "scope": "github-runbook",
    "value": 40,
@@ -540,7 +540,7 @@
    "quote": "GitHub после создания репозитория предлагает ~40 переключателей. Документация объясняет"
   },
   {
-   "claim_id": 123,
+   "claim_id": 132,
    "qty": "repositories",
    "scope": "github-runbook",
    "value": 2,
@@ -552,7 +552,7 @@
    "quote": "3. **Выключи шум**: Wiki, Projects, Discussions — OFF, если работаешь через файлы в репо (`02`)."
   },
   {
-   "claim_id": 81,
+   "claim_id": 97,
    "qty": "tools",
    "scope": "agryp",
    "value": 2444,
@@ -564,7 +564,7 @@
    "quote": "санитайзеры ASan+UBSan; каталог инструментов 2444 позиции × 34 категории;"
   },
   {
-   "claim_id": 82,
+   "claim_id": 98,
    "qty": "repositories",
    "scope": "agryp",
    "value": 16,
@@ -576,7 +576,7 @@
    "quote": "- [CONSTITUTION.md](CONSTITUTION.md) — конституция репо: 16 статей,"
   },
   {
-   "claim_id": 124,
+   "claim_id": 133,
    "qty": "tests_ratio",
    "scope": "polymath-atlas-v107",
    "value": null,
@@ -588,7 +588,7 @@
    "quote": "4. **TerminalGate 6/7 PASS (85.7%)** — метрика, определённая самой системой. Самооценка, не внешний суд."
   },
   {
-   "claim_id": 125,
+   "claim_id": 134,
    "qty": "repositories",
    "scope": "code",
    "value": 1,
@@ -612,7 +612,7 @@
    "quote": "> Собрана 2026-11-11 из 6 репозиториев аккаунта rtynbirf. Каждая глава — снимок `main` оригинала на дату сборки (см. `PROVENANCE.md` внутри "
   },
   {
-   "claim_id": 86,
+   "claim_id": 102,
    "qty": "tools",
    "scope": "ekspozicii",
    "value": 55,
@@ -636,7 +636,7 @@
    "quote": "Книга: 7 автономных HTML-экспозиций одним томом — Эволюция Веба, Хроника Windows, Язык сквозь эпохи (2 редакции), философия языка, TOOLS-ATL"
   },
   {
-   "claim_id": 80,
+   "claim_id": 96,
    "qty": "tests",
    "scope": "os-forge",
    "value": 1,
@@ -648,7 +648,7 @@
    "quote": "первого входа (`OSFORGE:rotate-pass`, Order 1) заменяет его на новый"
   },
   {
-   "claim_id": 126,
+   "claim_id": 135,
    "qty": "tests",
    "scope": "relomat",
    "value": 11,
@@ -672,7 +672,7 @@
    "quote": "**ВЕРСИЯ:** 1.0 · **ДАТА:** 2026-11-20 · **СТАТУС:** работает (unittest 11/11 · пары 43/43 · эмерджентные 11/11)"
   },
   {
-   "claim_id": 128,
+   "claim_id": 137,
    "qty": "tools",
    "scope": "relomat",
    "value": 4,
@@ -684,7 +684,7 @@
    "quote": "| Категориальные ловушки (категория×метод, свойство×инструмент, экземпляр×класс) | 4/4 |"
   },
   {
-   "claim_id": 74,
+   "claim_id": 90,
    "qty": "repositories",
    "scope": "release-vault",
    "value": 500,
@@ -696,7 +696,7 @@
    "quote": "Actions-storage квоты приватных репо (лимит 500 МБ был переполнен ×50)."
   },
   {
-   "claim_id": 75,
+   "claim_id": 91,
    "qty": "repositories",
    "scope": "release-vault",
    "value": 8112026,
@@ -732,7 +732,7 @@
    "quote": "Исполнение канона — автомат **relomat** (см. соседний репозиторий): unittest 11/11, верификация строк"
   },
   {
-   "claim_id": 131,
+   "claim_id": 140,
    "qty": "worlds",
    "scope": "global-practice-atlas",
    "value": 2026,
@@ -744,7 +744,7 @@
    "quote": "| `dossier/trends-2026-emergent.md` | Мировые тренды практик 2026 → эмерджентные кандидаты 1146–1151 (РЕЛОМАТ 7/7) |"
   },
   {
-   "claim_id": 72,
+   "claim_id": 46,
    "qty": "worlds",
    "scope": ".github",
    "value": 2025,
@@ -756,7 +756,7 @@
    "quote": "- `УСТАВ-ЭМЕРДЖЕНТНЫЙ.md` — эмерджентный слой: 8 сходящихся принципов П1–П8 + 7 уставов У-1–У-7 (синтез мировых практик 2025–2026)."
   },
   {
-   "claim_id": 132,
+   "claim_id": 141,
    "qty": "tests",
    "scope": "lex-domus",
    "value": 71,
@@ -795,7 +795,7 @@
    "quote": "- ✅ v2 автономия: compose → render → критик → рефайн → autolog; selftest **24/24** (ядро + сервер + проекты + M5 + M6);"
   },
   {
-   "claim_id": 135,
+   "claim_id": 144,
    "qty": "tests",
    "scope": "revo",
    "value": 21,
@@ -807,7 +807,7 @@
    "quote": "- ✅ реестр рендер-бэкендов (F-25: `backend_registry.py` + плагин `poster`, новый бэкенд = файл в backends/ без правки ядра) и image2layout ("
   },
   {
-   "claim_id": 64,
+   "claim_id": 43,
    "qty": "worlds",
    "scope": "factum",
    "value": 12,
@@ -819,7 +819,7 @@
    "quote": "за 336 сеянцев в двух мирах (SKI 12 поколений, CHEM 30 поколений)."
   },
   {
-   "claim_id": 65,
+   "claim_id": 44,
    "qty": "repositories",
    "scope": "factum",
    "value": 10,
@@ -867,7 +867,7 @@
    "quote": "Канон правил агентов: `.github/AGENTS.md` (наследуется всеми 63 репо)."
   },
   {
-   "claim_id": 137,
+   "claim_id": 146,
    "qty": "repositories",
    "scope": "meta",
    "value": 1,
@@ -903,7 +903,7 @@
    "quote": "| Артефакт | `MAP.md` + `map.json` — сборка 2026-11-25T20:27:04+00:00: 83 публичных репо, 7 языков, 83 пуша за 30 дней |"
   },
   {
-   "claim_id": 140,
+   "claim_id": 149,
    "qty": "tests",
    "scope": "lex-naturae",
    "value": 68,
@@ -915,7 +915,7 @@
    "quote": "Независимый аудит v0.6→v0.7 выполнен Z.ai (не автором v0.6). 20 атак, не входящих в 68 тестов автора. 19 отбиты v0.6; 1 gap (BOM) исправлен "
   },
   {
-   "claim_id": 141,
+   "claim_id": 150,
    "qty": "tests",
    "scope": "singulyar-a0-audit",
    "value": 7,
@@ -927,7 +927,7 @@
    "quote": "STRUCTURE PASS 7 узлов + lex-naturae valid=true 8/8; границы в PROVENANCE.md)"
   },
   {
-   "claim_id": 142,
+   "claim_id": 151,
    "qty": "tests",
    "scope": "singulyar-a0-audit",
    "value": 920,
@@ -951,7 +951,7 @@
    "quote": "> Собрана 2026-11-11 из 2 репозиториев аккаунта rtynbirf. Каждая глава — снимок `main` оригинала на дату сборки (см. `PROVENANCE.md` внутри "
   },
   {
-   "claim_id": 67,
+   "claim_id": 85,
    "qty": "tests",
    "scope": "runtime-protocol",
    "value": 7,
@@ -963,7 +963,7 @@
    "quote": "make verify    # 17 живых приёмок (unittest: 7 ядра + 10 контура)"
   },
   {
-   "claim_id": 68,
+   "claim_id": 86,
    "qty": "dependencies",
    "scope": "runtime-protocol",
    "value": 310,
@@ -975,7 +975,7 @@
    "quote": "Зависимости: Python 3.10+ (stdlib only). Ничего скачивать не нужно."
   },
   {
-   "claim_id": 69,
+   "claim_id": 87,
    "qty": "tests",
    "scope": "nemoy-svidetel",
    "value": 29,
@@ -987,7 +987,7 @@
    "quote": "python3 -m pytest -q tests/             # 29 тестов (19 colleague + 10 merge)"
   },
   {
-   "claim_id": 70,
+   "claim_id": 88,
    "qty": "tests",
    "scope": "nemoy-svidetel",
    "value": 83,
@@ -999,7 +999,7 @@
    "quote": "gates:            83 PASS / 1 FAIL / 36 UNKNOWN"
   },
   {
-   "claim_id": 71,
+   "claim_id": 89,
    "qty": "tests",
    "scope": "nemoy-svidetel",
    "value": 5,
@@ -1011,7 +1011,7 @@
    "quote": "all-pass:         5/24"
   },
   {
-   "claim_id": 144,
+   "claim_id": 153,
    "qty": "tests",
    "scope": "lfs-core",
    "value": 15,
@@ -1035,7 +1035,7 @@
    "quote": "> Собрана 2026-11-11 из 6 репозиториев аккаунта rtynbirf; снимки глав сведены с живыми HEAD оригиналов тактом «ФОНД 71 ЕДИНЫЙ» 2026-12-01. К"
   },
   {
-   "claim_id": 146,
+   "claim_id": 155,
    "qty": "songs",
    "scope": "ruvson",
    "value": 71,
@@ -1071,7 +1071,7 @@
    "quote": "**Живая вселенная песни — вне книги**: репозиторий [singulyar](https://github.com/rtynbirf/singulyar) · сайт https://rtynbirf.github.io/sing"
   },
   {
-   "claim_id": 14,
+   "claim_id": 64,
    "qty": "dependencies",
    "scope": "domovoy-tweaker",
    "value": 102,
@@ -1083,7 +1083,7 @@
    "quote": "группы функций с зависимостями поверх профилей (№102); явная миграция журнала"
   },
   {
-   "claim_id": 149,
+   "claim_id": 158,
    "qty": "repositories",
    "scope": "kb",
    "value": 1,
@@ -1107,7 +1107,7 @@
    "quote": "| репо всего | **91** |"
   },
   {
-   "claim_id": 17,
+   "claim_id": 67,
    "qty": "repositories",
    "scope": "karta",
    "value": 21172,
@@ -1119,7 +1119,7 @@
    "quote": "| коммитов в живых репо | 21172 |"
   },
   {
-   "claim_id": 19,
+   "claim_id": 69,
    "qty": "tests",
    "scope": "karta",
    "value": 290,
@@ -1179,7 +1179,7 @@
    "quote": "| [hologram](hologram) | РОЙ·ЯЧЕЙКИ | 284 | 3528 KB | осколок знает целое: Merkle-осколки + Рид-Соломон (Целое из любых k из n), 87 репо все"
   },
   {
-   "claim_id": 24,
+   "claim_id": 74,
    "qty": "tests",
    "scope": "karta",
    "value": 7170,
@@ -1227,7 +1227,7 @@
    "quote": "| репо всего | 88 | 91 | **RASSINHRON** | расхождение +3; перепись организма 2026-12-01 (такт «ФОНД 71 ЕДИНЫЙ»: API /user/repos, 88 тел) — з"
   },
   {
-   "claim_id": 29,
+   "claim_id": 79,
    "qty": "pages",
    "scope": "karta",
    "value": 100,
@@ -1239,7 +1239,7 @@
    "quote": "| коммитов всего | 16040 | 21251 | **RASSINHRON** | расхождение +5211; перепись организма 2026-12-01, живой счёт через API /commits per_page"
   },
   {
-   "claim_id": 30,
+   "claim_id": 80,
    "qty": "commits",
    "scope": "karta",
    "value": 2308,
@@ -1251,7 +1251,7 @@
    "quote": "| 2308 коммитов за ноябрь 2026 | — | не перепроверено этим прогоном | **UNVERIFIED_SUBMITTER_ASSERTION** | заявка 15.11 — нужна выборка по д"
   },
   {
-   "claim_id": 31,
+   "claim_id": 81,
    "qty": "paintings",
    "scope": "karta",
    "value": 42,
@@ -1263,7 +1263,7 @@
    "quote": "| 42 полотна | — | не перепроверено этим прогоном | **UNVERIFIED_SUBMITTER_ASSERTION** | заявка 15.11 — счёт по репо-экспозициям |"
   },
   {
-   "claim_id": 32,
+   "claim_id": 82,
    "qty": "repositories",
    "scope": "karta",
    "value": 115,
@@ -1275,7 +1275,7 @@
    "quote": "- вынесено из монокультуры вендора: **70/91 репо**, полная история: 115 веток, 293 тегов"
   },
   {
-   "claim_id": 33,
+   "claim_id": 83,
    "qty": "rooms",
    "scope": "karta",
    "value": 21,
@@ -1287,7 +1287,7 @@
    "quote": "- зеркало отстаёт от территории на 21 комнат(у): они родились после зеркала; перезеркалить по приказу Хозяина"
   },
   {
-   "claim_id": 34,
+   "claim_id": 84,
    "qty": "repositories",
    "scope": "karta",
    "value": 69,
@@ -1299,7 +1299,7 @@
    "quote": "- дыра первой зеркалировки (`.github`, 68 записей манифеста при 69 репо; dot-слепой глоб `*.git` генератора v1) лечится `gen_manifest.py` (o"
   },
   {
-   "claim_id": 151,
+   "claim_id": 160,
    "qty": "cells",
    "scope": "edinyy-svod",
    "value": 96,
@@ -1311,7 +1311,7 @@
    "quote": "канона. Дом — конечный автомат: автомат статуса (8 состояний × 12 событий = 96 клеток) и"
   },
   {
-   "claim_id": 152,
+   "claim_id": 161,
    "qty": "cells",
    "scope": "edinyy-svod",
    "value": 120,
@@ -1323,7 +1323,7 @@
    "quote": "автомат дисциплины мышления (10 состояний × 12 событий = 120 клеток), грамматика одна —"
   },
   {
-   "claim_id": 153,
+   "claim_id": 162,
    "qty": "tests_ratio",
    "scope": "edinyy-svod",
    "value": null,
@@ -1335,7 +1335,7 @@
    "quote": "| Проверки | независимый прогон из чистого клона GitHub — **60/60 PASS** · pytest **40/40** · ДМ-автомат **67/67** · закон `dm/automaton_del"
   },
   {
-   "claim_id": 154,
+   "claim_id": 163,
    "qty": "tests",
    "scope": "edinyy-svod",
    "value": 40,
@@ -1347,7 +1347,7 @@
    "quote": "| Проверки | независимый прогон из чистого клона GitHub — **60/60 PASS** · pytest **40/40** · ДМ-автомат **67/67** · закон `dm/automaton_del"
   },
   {
-   "claim_id": 150,
+   "claim_id": 159,
    "qty": "tests",
    "scope": "cell65-host",
    "value": 8,
@@ -1371,7 +1371,7 @@
    "quote": "Настроено API по всем 17 репо (кроме двух архивов — они read-only):"
   },
   {
-   "claim_id": 156,
+   "claim_id": 50,
    "qty": "repositories",
    "scope": "repo-doctrine",
    "value": 15,
@@ -1383,7 +1383,7 @@
    "quote": "## БЫСТРЫЙ СТАРТ: НОВОЕ РЕПО ЗА 15 МИНУТ"
   },
   {
-   "claim_id": 157,
+   "claim_id": 51,
    "qty": "pages",
    "scope": "repo-doctrine",
    "value": 512711,
@@ -1395,7 +1395,7 @@
    "quote": "### Соц-превью · правило страниц (правило 51, 27.11.2026)"
   },
   {
-   "claim_id": 158,
+   "claim_id": 58,
    "qty": "tests",
    "scope": "neutral-browser",
    "value": 36,
@@ -1431,7 +1431,7 @@
    "quote": "| Числовые символьные ссылки с нормативной таблицей windows-1252 (0x80–0x9F) и правилами U+FFFD | VERIFIED | юнит-тесты: `&#128;`→€, `&#xD80"
   },
   {
-   "claim_id": 161,
+   "claim_id": 61,
    "qty": "pages",
    "scope": "neutral-browser",
    "value": 6,
@@ -1443,7 +1443,7 @@
    "quote": "| Каскад (author origin): победитель = max(important, inline, специфичность, порядок источника); инлайн-стиль бьёт обычные правила листа, `!"
   },
   {
-   "claim_id": 162,
+   "claim_id": 62,
    "qty": "tests",
    "scope": "neutral-browser",
    "value": 11,
@@ -1511,7 +1511,7 @@
    "spec_note": "заявлено 26/26; живой прогон Ran 23 tests OK",
    "fact": 23,
    "verdict": "STILL_UNVERIFIABLE",
-   "note": "unittest: Ran 23 tests; $ python3 engine/tests.py → rc=0;  ... ok | test_universal_theorem_poly (__main__.TestKernelVsBruteForce.test_universal_theorem_poly) | POLY: P(z) = гистограмма длин путей из перебора. ... ok | ---------------------------------------------------------------------- | Ran 23 tests in 0.068s | OK",
+   "note": "unittest: Ran 23 tests; $ python3 engine/tests.py → rc=0;  ... ok | test_universal_theorem_poly (__main__.TestKernelVsBruteForce.test_universal_theorem_poly) | POLY: P(z) = гистограмма длин путей из перебора. ... ok | ---------------------------------------------------------------------- | Ran 23 tests in 0.049s | OK",
    "quote": "Проверки: sha256-самоверификация MATCH, **108/108 цитат дословны**, 26/26 тестов PASS."
   },
   {
@@ -1751,7 +1751,7 @@
    "spec_note": "",
    "fact": null,
    "verdict": "STILL_UNVERIFIABLE",
-   "note": "число пройденных тестов не распознано; $ node --test tests/ → rc=1;   requireStack: [] | } | Node.js v24.22.3 | ✖ tests (31.133544ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 40.465417 | ✖ failing tests: | test at tests:1:1 | ✖ tests (31.133544ms) |   'test failed'",
+   "note": "число пройденных тестов не распознано; $ node --test tests/ → rc=1; |   requireStack: [] | } | Node.js v24.22.3 | ✖ tests (31.95608ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 40.830314 | ✖ failing tests: | test at tests:1:1 | ✖ tests (31.95608ms) |   'test failed'",
    "quote": "tests/                # node:test — 21 тест чистой логики"
   },
   {
@@ -1763,7 +1763,7 @@
    "spec_note": "",
    "fact": null,
    "verdict": "STILL_UNVERIFIABLE",
-   "note": "число пройденных тестов не распознано; $ node --test tests/ → rc=1;   requireStack: [] | } | Node.js v24.22.3 | ✖ tests (27.844087ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 33.537913 | ✖ failing tests: | test at tests:1:1 | ✖ tests (27.844087ms) |   'test failed'",
+   "note": "число пройденных тестов не распознано; $ node --test tests/ → rc=1;   requireStack: [] | } | Node.js v24.22.3 | ✖ tests (27.145788ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 32.835594 | ✖ failing tests: | test at tests:1:1 | ✖ tests (27.145788ms) |   'test failed'",
    "quote": "npm test        # unit-тесты чистой логики (Node ≥ 18, без зависимостей)"
   },
   {
@@ -1863,7 +1863,7 @@
    "quote": "| Языки флагмана | **197** (цель 200) | versions.json → `счётчики.языков` (157 реальных srt+txt — `ДАННЫЕ/флагман_157_языков/` + 40 конвейер"
   },
   {
-   "claim_id": 39,
+   "claim_id": 18,
    "qty": "pages",
    "scope": "singulyar",
    "value": 15,
@@ -1887,7 +1887,7 @@
    "quote": "ДАННЫЕ/                           Тексты 61 песни (srt/lrc/txt),"
   },
   {
-   "claim_id": 42,
+   "claim_id": 21,
    "qty": "tests",
    "scope": "singulyar",
    "value": 16,
@@ -1911,7 +1911,7 @@
    "quote": "- Тесты: логика 55/55 (node, реальный код страницы), браузер 29/29 (Playwright: полный цикл события + реле)."
   },
   {
-   "claim_id": 44,
+   "claim_id": 23,
    "qty": "pages",
    "scope": "singulyar",
    "value": 29,
@@ -1923,7 +1923,7 @@
    "quote": "- Тесты: логика 55/55 (node, реальный код страницы), браузер 29/29 (Playwright: полный цикл события + реле)."
   },
   {
-   "claim_id": 45,
+   "claim_id": 24,
    "qty": "tests",
    "scope": "singulyar",
    "value": 19,
@@ -1971,7 +1971,7 @@
    "quote": "языки 18, фильтр моста 9, голос 6, сплит-регрессии), браузер **28/28** (Playwright: бандл грузится, чипы"
   },
   {
-   "claim_id": 48,
+   "claim_id": 27,
    "qty": "tests",
    "scope": "singulyar",
    "value": 18,
@@ -2031,7 +2031,7 @@
    "quote": "- Тесты: мосты 15/15 (`node --test ИНСТРУМЕНТЫ/test_crystal_bridges.mjs`),"
   },
   {
-   "claim_id": 53,
+   "claim_id": 32,
    "qty": "dependencies",
    "scope": "singulyar",
    "value": 33,
@@ -2067,7 +2067,7 @@
    "quote": "- **СИНГУЛЯР·КОРД** (`БИБЛИОТЕКИ/корд/корд.js`, вшит первым скриптом во все 26 страниц):"
   },
   {
-   "claim_id": 56,
+   "claim_id": 35,
    "qty": "worlds",
    "scope": "singulyar",
    "value": 2026,
@@ -2079,7 +2079,7 @@
    "quote": "- **Мировые практики 2026**: View Transitions (`@view-transition`) в мосту —"
   },
   {
-   "claim_id": 57,
+   "claim_id": 36,
    "qty": "tests",
    "scope": "singulyar",
    "value": 111,
@@ -2091,7 +2091,7 @@
    "quote": "фраз, 16 страниц. Тест логики 111/111."
   },
   {
-   "claim_id": 58,
+   "claim_id": 37,
    "qty": "pages",
    "scope": "singulyar",
    "value": 16,
@@ -2508,5 +2508,7 @@
    "quote": "неглубоких клонов 0, ядро 48, мостов 16, дедуп-пар 12, свидетель 3285 PASS / 0 FAIL."
   }
  ],
- "carried_from_previous": 205
+ "carried_from_previous": 205,
+ "checked_this_run": 105,
+ "cumulative_results": 205
 }
