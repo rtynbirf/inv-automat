@@ -1,7 +1,7 @@
 {
  "meta": {
   "mechanism": "inv-automat FSM",
-  "run_started": "R20261209T092738Z",
+  "run_started": "R20261209T102520Z",
   "user": "rtynbirf",
   "errors": [],
   "calls": {
@@ -12,7 +12,7 @@
   },
   "git_clones": 91,
   "profile_source": "core /users (живой)",
-  "run_finished": "2026-12-09T09:32:06Z"
+  "run_finished": "2026-12-09T10:28:59Z"
  },
  "profile": {
   "login": "rtynbirf",
@@ -61,9 +61,9 @@
    "search_only": []
   },
   "repos_tab_count": null,
-  "commits_author_search": 10741,
-  "commits_sum_clones": 21780,
-  "commits_sum_clones_union": 21780,
+  "commits_author_search": 10746,
+  "commits_sum_clones": 21790,
+  "commits_sum_clones_union": 21790,
   "per_repo": {
    ".github": 822,
    "agryp": 301,
@@ -95,7 +95,7 @@
    "H-PE11-PHOENIX": 540,
    "hologram": 284,
    "index": 656,
-   "inv-automat": 418,
+   "inv-automat": 426,
    "invariant-manifest": 239,
    "karaoke-dream": 232,
    "karta": 350,
@@ -143,7 +143,7 @@
    "ruvson": 239,
    "ruvson-lyrics": 291,
    "ruvson-rse2": 138,
-   "singulyar": 399,
+   "singulyar": 401,
    "singulyar-a0-audit": 147,
    "singulyar-llm": 143,
    "svobodny-dom": 24,
@@ -171,11 +171,11 @@
    "license": "MIT",
    "stars": 0,
    "forks": 0,
-   "open_issues": 4,
-   "size_kb": 3497,
+   "open_issues": 5,
+   "size_kb": 3356,
    "created_at": "2026-11-10T20:39:31Z",
    "updated_at": "2026-11-19T15:07:16Z",
-   "pushed_at": "2026-12-09T09:27:25Z",
+   "pushed_at": "2026-12-09T10:28:38Z",
    "days_since_push": 0,
    "archived": false,
    "fork": false,
@@ -196,6 +196,70 @@
    "git_error": null
   },
   {
+   "name": "inv-automat",
+   "full_name": "rtynbirf/inv-automat",
+   "html_url": "https://github.com/rtynbirf/inv-automat",
+   "description": "КОНЕЧНЫЙ АВТОМАТ инвентаризации: живой GitHub API → claims-сверка → append-only ledger → Pages-отчёт. клетка генома роя; свидетель — не автор",
+   "language": "Python",
+   "license": "MIT",
+   "stars": 0,
+   "forks": 0,
+   "open_issues": 2,
+   "size_kb": 4503,
+   "created_at": "2026-11-20T18:22:48Z",
+   "updated_at": "2026-12-02T11:56:21Z",
+   "pushed_at": "2026-12-09T10:17:44Z",
+   "days_since_push": 0,
+   "archived": false,
+   "fork": false,
+   "default_branch": "main",
+   "topics": [
+    "automaton",
+    "counter",
+    "pid1",
+    "polimat",
+    "state-machine"
+   ],
+   "homepage": "https://rtynbirf.github.io/inv-automat/",
+   "has_issues": true,
+   "git_commits": 426,
+   "git_last_commit_at": "2026-12-09T10:17:41Z",
+   "git_file_count": 193,
+   "git_error": null
+  },
+  {
+   "name": "singulyar",
+   "full_name": "rtynbirf/singulyar",
+   "html_url": "https://github.com/rtynbirf/singulyar",
+   "description": "СИНГУЛЯР — пространство человеческих возможностей: общение, связь, творчество и автономные инструменты · редизайн пространственной архитектуры и мобильной адаптации связи · караоке-вселенная RUVSON · хаб + 52 двери · PWA (офлайн, без слежки)",
+   "language": "HTML",
+   "license": "MIT",
+   "stars": 0,
+   "forks": 0,
+   "open_issues": 10,
+   "size_kb": 823334,
+   "created_at": "2026-10-01T16:50:34Z",
+   "updated_at": "2026-12-08T20:46:37Z",
+   "pushed_at": "2026-12-09T09:39:39Z",
+   "days_since_push": 0,
+   "archived": false,
+   "fork": false,
+   "default_branch": "main",
+   "topics": [
+    "karaoke",
+    "offline",
+    "pid1",
+    "player",
+    "ruvson"
+   ],
+   "homepage": "https://rtynbirf.github.io",
+   "has_issues": true,
+   "git_commits": 401,
+   "git_last_commit_at": "2026-12-09T12:39:36+03:00",
+   "git_file_count": 2881,
+   "git_error": null
+  },
+  {
    "name": "karta",
    "full_name": "rtynbirf/karta",
    "html_url": "https://github.com/rtynbirf/karta",
@@ -205,7 +269,7 @@
    "stars": 0,
    "forks": 0,
    "open_issues": 12,
-   "size_kb": 3351,
+   "size_kb": 3425,
    "created_at": "2026-11-16T12:22:36Z",
    "updated_at": "2026-11-19T15:07:14Z",
    "pushed_at": "2026-12-09T09:26:44Z",
@@ -238,7 +302,7 @@
    "stars": 0,
    "forks": 0,
    "open_issues": 4,
-   "size_kb": 6964,
+   "size_kb": 6980,
    "created_at": "2026-11-01T21:27:51Z",
    "updated_at": "2026-11-19T15:07:03Z",
    "pushed_at": "2026-12-09T09:26:37Z",
@@ -272,7 +336,7 @@
    "stars": 0,
    "forks": 0,
    "open_issues": 4,
-   "size_kb": 20982,
+   "size_kb": 20993,
    "created_at": "2026-11-10T22:11:16Z",
    "updated_at": "2026-11-19T15:07:29Z",
    "pushed_at": "2026-12-09T09:26:22Z",
@@ -303,7 +367,7 @@
    "stars": 0,
    "forks": 0,
    "open_issues": 2,
-   "size_kb": 2706,
+   "size_kb": 2716,
    "created_at": "2026-11-10T17:47:16Z",
    "updated_at": "2026-12-02T11:56:21Z",
    "pushed_at": "2026-12-09T09:26:05Z",
@@ -336,7 +400,7 @@
    "stars": 0,
    "forks": 0,
    "open_issues": 5,
-   "size_kb": 2805,
+   "size_kb": 2819,
    "created_at": "2026-11-13T15:13:05Z",
    "updated_at": "2026-11-19T15:07:04Z",
    "pushed_at": "2026-12-09T09:25:21Z",
@@ -372,7 +436,7 @@
    "stars": 0,
    "forks": 0,
    "open_issues": 6,
-   "size_kb": 5582,
+   "size_kb": 5593,
    "created_at": "2026-11-04T14:34:21Z",
    "updated_at": "2026-12-02T11:56:19Z",
    "pushed_at": "2026-12-09T09:25:02Z",
@@ -404,7 +468,7 @@
    "stars": 0,
    "forks": 0,
    "open_issues": 6,
-   "size_kb": 2205,
+   "size_kb": 2214,
    "created_at": "2026-11-10T07:01:34Z",
    "updated_at": "2026-12-02T11:56:19Z",
    "pushed_at": "2026-12-09T09:25:00Z",
@@ -439,7 +503,7 @@
    "stars": 0,
    "forks": 0,
    "open_issues": 4,
-   "size_kb": 136076,
+   "size_kb": 136090,
    "created_at": "2026-11-11T08:46:00Z",
    "updated_at": "2026-11-19T15:07:12Z",
    "pushed_at": "2026-12-09T09:24:57Z",
@@ -471,7 +535,7 @@
    "stars": 0,
    "forks": 0,
    "open_issues": 6,
-   "size_kb": 6268,
+   "size_kb": 6312,
    "created_at": "2026-10-31T20:04:52Z",
    "updated_at": "2026-11-19T15:07:24Z",
    "pushed_at": "2026-12-09T09:24:54Z",
@@ -499,15 +563,15 @@
    "name": "ruvson-lyrics",
    "full_name": "rtynbirf/ruvson-lyrics",
    "html_url": "https://github.com/rtynbirf/ruvson-lyrics",
-   "description": "RUVSON — тексты 65 треков: черновики, пайплайн, финальный ZIP",
+   "description": "RUVSON — тексты 68 треков: черновики, пайплайн, финальный ZIP (канон 2026-12-09)",
    "language": "JavaScript",
    "license": "MIT",
    "stars": 0,
    "forks": 0,
    "open_issues": 5,
-   "size_kb": 7392,
+   "size_kb": 7108,
    "created_at": "2026-10-27T17:29:34Z",
-   "updated_at": "2026-11-19T15:07:30Z",
+   "updated_at": "2026-12-09T09:39:29Z",
    "pushed_at": "2026-12-09T09:24:52Z",
    "days_since_push": 0,
    "archived": false,
@@ -538,7 +602,7 @@
    "stars": 0,
    "forks": 0,
    "open_issues": 1,
-   "size_kb": 1298,
+   "size_kb": 1303,
    "created_at": "2026-11-30T07:47:33Z",
    "updated_at": "2026-12-03T08:09:05Z",
    "pushed_at": "2026-12-09T09:24:39Z",
@@ -559,70 +623,6 @@
    "git_commits": 42,
    "git_last_commit_at": "2026-12-09T12:24:37+03:00",
    "git_file_count": 33,
-   "git_error": null
-  },
-  {
-   "name": "singulyar",
-   "full_name": "rtynbirf/singulyar",
-   "html_url": "https://github.com/rtynbirf/singulyar",
-   "description": "СИНГУЛЯР — пространство человеческих возможностей: общение, связь, творчество и автономные инструменты · редизайн пространственной архитектуры и мобильной адаптации связи · караоке-вселенная RUVSON · хаб + 52 двери · PWA (офлайн, без слежки)",
-   "language": "HTML",
-   "license": "MIT",
-   "stars": 0,
-   "forks": 0,
-   "open_issues": 10,
-   "size_kb": 823226,
-   "created_at": "2026-10-01T16:50:34Z",
-   "updated_at": "2026-12-08T20:46:37Z",
-   "pushed_at": "2026-12-09T09:24:14Z",
-   "days_since_push": 0,
-   "archived": false,
-   "fork": false,
-   "default_branch": "main",
-   "topics": [
-    "karaoke",
-    "offline",
-    "pid1",
-    "player",
-    "ruvson"
-   ],
-   "homepage": "https://rtynbirf.github.io",
-   "has_issues": true,
-   "git_commits": 399,
-   "git_last_commit_at": "2026-12-09T12:24:10+03:00",
-   "git_file_count": 2881,
-   "git_error": null
-  },
-  {
-   "name": "inv-automat",
-   "full_name": "rtynbirf/inv-automat",
-   "html_url": "https://github.com/rtynbirf/inv-automat",
-   "description": "КОНЕЧНЫЙ АВТОМАТ инвентаризации: живой GitHub API → claims-сверка → append-only ledger → Pages-отчёт. клетка генома роя; свидетель — не автор",
-   "language": "Python",
-   "license": "MIT",
-   "stars": 0,
-   "forks": 0,
-   "open_issues": 2,
-   "size_kb": 3965,
-   "created_at": "2026-11-20T18:22:48Z",
-   "updated_at": "2026-12-02T11:56:21Z",
-   "pushed_at": "2026-12-09T09:22:57Z",
-   "days_since_push": 0,
-   "archived": false,
-   "fork": false,
-   "default_branch": "main",
-   "topics": [
-    "automaton",
-    "counter",
-    "pid1",
-    "polimat",
-    "state-machine"
-   ],
-   "homepage": "https://rtynbirf.github.io/inv-automat/",
-   "has_issues": true,
-   "git_commits": 418,
-   "git_last_commit_at": "2026-12-09T09:22:56Z",
-   "git_file_count": 92,
    "git_error": null
   },
   {
@@ -3346,9 +3346,9 @@
    "file_count": 82
   },
   "inv-automat": {
-   "commits": 418,
-   "last_commit_at": "2026-12-09T09:22:56Z",
-   "file_count": 92
+   "commits": 426,
+   "last_commit_at": "2026-12-09T10:17:41Z",
+   "file_count": 193
   },
   "invariant-manifest": {
    "commits": 239,
@@ -3586,8 +3586,8 @@
    "file_count": 95
   },
   "singulyar": {
-   "commits": 399,
-   "last_commit_at": "2026-12-09T12:24:10+03:00",
+   "commits": 401,
+   "last_commit_at": "2026-12-09T12:39:36+03:00",
    "file_count": 2881
   },
   "singulyar-a0-audit": {
@@ -3655,9 +3655,9 @@
   "repos_count": 91,
   "stars_total": 3,
   "forks_total": 1,
-  "size_kb_total": 1728270,
+  "size_kb_total": 1728699,
   "size_gb_total": 1.65,
-  "open_issues_total": 335,
+  "open_issues_total": 336,
   "languages": {
    "Python": 68,
    "HTML": 9,
@@ -3684,7 +3684,7 @@
    "governance": 5,
    "finite-state-machine": 5,
    "polymat": 5,
-   "windows": 4
+   "polimat": 4
   },
   "archived": [
    "universal-agent"
@@ -3706,6 +3706,8 @@
   "stale_30d": [],
   "fresh_7d": [
    "khozyain",
+   "inv-automat",
+   "singulyar",
    "karta",
    "domovoy-tweaker",
    "ruvson",
@@ -3717,8 +3719,6 @@
    "repo-doctrine",
    "ruvson-lyrics",
    "lex-domus",
-   "singulyar",
-   "inv-automat",
    "ekspozicii",
    "combain-v2",
    "karaoke-dream",
@@ -3798,13 +3798,13 @@
   ],
   "newest_push": [
    "khozyain",
-   "2026-12-09T09:27:25Z"
+   "2026-12-09T10:28:38Z"
   ],
   "oldest_created": [
    "cell65-host",
    "2026-09-30T06:34:33Z"
   ],
-  "commits_sum_clones": 21780,
+  "commits_sum_clones": 21790,
   "clone_ok": 91,
   "clone_fail": 0
  },
@@ -4184,16 +4184,16 @@
   "events": {
    "count": 300,
    "types": {
-    "PullRequestEvent": 48,
+    "DeleteEvent": 43,
     "PushEvent": 167,
-    "CreateEvent": 31,
-    "IssueCommentEvent": 7,
-    "DeleteEvent": 47
+    "PullRequestEvent": 54,
+    "IssueCommentEvent": 5,
+    "CreateEvent": 31
    },
    "push_commits": 0,
    "window": [
-    "2026-12-09T09:27:27Z",
-    "2026-12-07T23:58:13Z"
+    "2026-12-09T08:14:05Z",
+    "2026-12-07T22:39:21Z"
    ]
   }
  },
@@ -4224,10 +4224,10 @@
    "source_type": "raw:README",
    "source_ref": "README профиля @ rtynbirf",
    "quote": "| Коммитов всего | **21240** |",
-   "fact": 21780,
+   "fact": 21790,
    "verdict": "PASS",
-   "delta": 540,
-   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10741, не используется для total; вырос на +540 с даты утверждения",
+   "delta": 550,
+   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10746, не используется для total; вырос на +550 с даты утверждения",
    "method": "api"
   },
   {
@@ -4352,10 +4352,10 @@
    "source_type": "raw:витрина",
    "source_ref": "rtynbirf.github.io",
    "quote": "91 public repositories, 17000+ commits since 2022.",
-   "fact": 21780,
+   "fact": 21790,
    "verdict": "PASS",
    "delta": null,
-   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10741, не используется для total; требовалось ≥17000",
+   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10746, не используется для total; требовалось ≥17000",
    "method": "api"
   },
   {
@@ -4408,678 +4408,6 @@
   },
   {
    "id": 14,
-   "qty": "repositories",
-   "value": 91,
-   "plus": false,
-   "ratio": null,
-   "scope": "karta",
-   "source_type": "raw:README",
-   "source_ref": "README karta",
-   "quote": "| репо всего | **91** |",
-   "fact": 91,
-   "verdict": "PASS",
-   "delta": null,
-   "note": "deep: api /users/rtynbirf/repos",
-   "method": "deep"
-  },
-  {
-   "id": 15,
-   "qty": "commits",
-   "value": 21251,
-   "plus": false,
-   "ratio": null,
-   "scope": "karta",
-   "source_type": "raw:README",
-   "source_ref": "README karta",
-   "quote": "| коммитов всего | **21251** |",
-   "fact": 21780,
-   "verdict": "PASS",
-   "delta": 529,
-   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10741, не используется для total; вырос на +529 с даты утверждения",
-   "method": "api"
-  },
-  {
-   "id": 16,
-   "qty": "repositories",
-   "value": 21172,
-   "plus": false,
-   "ratio": null,
-   "scope": "karta",
-   "source_type": "raw:README",
-   "source_ref": "README karta",
-   "quote": "| коммитов в живых репо | 21172 |",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
-   "delta": null,
-   "note": "deep: сумма коммитов по 91 репо считается полным прогоном inv-automat (живой счёт 2026-12-08: 21381)",
-   "method": "deep"
-  },
-  {
-   "id": 17,
-   "qty": "commits",
-   "value": 21172,
-   "plus": false,
-   "ratio": null,
-   "scope": "karta",
-   "source_type": "raw:README",
-   "source_ref": "README karta",
-   "quote": "| коммитов в живых репо | 21172 |",
-   "fact": 21780,
-   "verdict": "PASS",
-   "delta": 608,
-   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10741, не используется для total; вырос на +608 с даты утверждения",
-   "method": "api"
-  },
-  {
-   "id": 18,
-   "qty": "tests",
-   "value": 290,
-   "plus": false,
-   "ratio": null,
-   "scope": "karta",
-   "source_type": "raw:README",
-   "source_ref": "README karta",
-   "quote": "| [polymath-os](polymath-os) | ПОЛИМАТ-УЛЕЙ | 507 | 9468 KB | Personal sovereign media-OS. 5-layer LFS-style self-bootstrapping repo. SINGULYAR Emergent Intent ",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
-   "delta": null,
-   "note": "deep: 290 в строке таблицы karta — деск polymath-os, другой знаменатель",
-   "method": "deep"
-  },
-  {
-   "id": 19,
-   "qty": "songs",
-   "value": 68,
-   "plus": false,
-   "ratio": null,
-   "scope": "karta",
-   "source_type": "raw:README",
-   "source_ref": "README karta",
-   "quote": "| [singulyar](singulyar) | SINGULYAR | 395 | 819311 KB | СИНГУЛЯР — офлайн-вселенная караоке RUVSON: 68 песен · 197 языков (цель 200) · ОРКЕСТРАТОР ·15 · хаб + ",
-   "fact": 68,
-   "verdict": "PASS",
-   "delta": null,
-   "note": "deep: ДАННЫЕ/ЧИСТОВИКИ/registry.json counts.tracks = 68",
-   "method": "deep"
-  },
-  {
-   "id": 20,
-   "qty": "languages",
-   "value": 197,
-   "plus": false,
-   "ratio": null,
-   "scope": "karta",
-   "source_type": "raw:README",
-   "source_ref": "README karta",
-   "quote": "| [singulyar](singulyar) | SINGULYAR | 395 | 819311 KB | СИНГУЛЯР — офлайн-вселенная караоке RUVSON: 68 песен · 197 языков (цель 200) · ОРКЕСТРАТОР ·15 · хаб + ",
-   "fact": 197,
-   "verdict": "PASS",
-   "delta": null,
-   "note": "deep: data/versions.json счётчики.языков = 197",
-   "method": "deep"
-  },
-  {
-   "id": 21,
-   "qty": "repositories",
-   "value": 87,
-   "plus": false,
-   "ratio": null,
-   "scope": "karta",
-   "source_type": "raw:README",
-   "source_ref": "README karta",
-   "quote": "| [hologram](hologram) | РОЙ·ЯЧЕЙКИ | 284 | 3528 KB | осколок знает целое: Merkle-осколки + Рид-Соломон (Целое из любых k из n), 87 репо вселенной (сверка 30.11",
-   "fact": 87,
-   "verdict": "PASS",
-   "delta": null,
-   "note": "deep: описание hologram: «осколок знает целое: Merkle-осколки + Рид-Соломон (Целое из любых k из n), 87 репо вселенн»",
-   "method": "deep"
-  },
-  {
-   "id": 22,
-   "qty": "tests",
-   "value": 7170,
-   "plus": false,
-   "ratio": null,
-   "scope": "karta",
-   "source_type": "raw:README",
-   "source_ref": "README karta",
-   "quote": "| [invariant-manifest](invariant-manifest) | НЕРАЗДЕКОДИРОВАН | 236 | 4534 KB | МАНИФЕСТ ИНВАРИАНТА · FORK 3 · v0.2.3 · CONDITIONAL PASS · seed 7170 · stdlib-on",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
-   "delta": null,
-   "note": "deep: seed 7170 — не счёт тестов",
-   "method": "deep"
-  },
-  {
-   "id": 23,
-   "qty": "tests",
-   "value": 11,
-   "plus": false,
-   "ratio": null,
-   "scope": "karta",
-   "source_type": "raw:README",
-   "source_ref": "README karta",
-   "quote": "| [relomat](relomat) | НЕРАЗДЕКОДИРОВАН | 144 | 2066 KB | РЕЛОМАТ — канон типизированных отношений как конечный детерминированный автомат: SAME, IS-A, PART-OF, ",
-   "fact": 11,
-   "verdict": "PASS",
-   "delta": null,
-   "note": "deep: unittest: Ran 11 tests; $ python3 test_relomat.py → rc=0; TestCanon.test_roles_are_sets_from_dual_codes) ... ok | test_same_requires_role_intersection (__main__.TestCanon.test_same_requires_role_intersection) ... ok | --------------------------------------------------------",
-   "method": "deep"
-  },
-  {
-   "id": 24,
-   "qty": "tests",
-   "value": 31,
-   "plus": false,
-   "ratio": null,
-   "scope": "karta",
-   "source_type": "raw:README",
-   "source_ref": "README karta",
-   "quote": "| [genesis-v05](genesis-v05) | НЕРАЗДЕКОДИРОВАН | 46 | 1130 KB | GENESIS v0.5: Operator Genesis + неподвижная точка x*=T(x*) — метаоператор M, Ψ-эмерджентность,",
-   "fact": 31,
-   "verdict": "PASS",
-   "delta": null,
-   "note": "deep: unittest: Ran 31 tests; $ python3 test_v05.py → rc=0; tness.test_24_fixed_point_trajectory_verified) ... ok | test_25_tampered_trajectory_refuted (__main__.TestWitness.test_25_tampered_trajectory_refuted) ... ok | ------------------------------------------------------------",
-   "method": "deep"
-  },
-  {
-   "id": 25,
-   "qty": "repositories",
-   "value": 88,
-   "plus": false,
-   "ratio": null,
-   "scope": "karta",
-   "source_type": "raw:README",
-   "source_ref": "README karta",
-   "quote": "| репо всего | 88 | 91 | **RASSINHRON** | расхождение +3; перепись организма 2026-12-01 (такт «ФОНД 71 ЕДИНЫЙ»: API /user/repos, 88 тел) — замена аудита 16.11 (",
-   "fact": 91,
-   "verdict": "DRIFT",
-   "delta": null,
-   "note": "deep: снимок: заявлено 88, живой факт 91",
-   "method": "deep"
-  },
-  {
-   "id": 26,
-   "qty": "commits",
-   "value": 16040,
-   "plus": false,
-   "ratio": null,
-   "scope": "karta",
-   "source_type": "raw:README",
-   "source_ref": "README karta",
-   "quote": "| коммитов всего | 16040 | 21251 | **RASSINHRON** | расхождение +5211; перепись организма 2026-12-01, живой счёт через API /commits per_page=100&page=N |",
-   "fact": 21780,
-   "verdict": "PASS",
-   "delta": 5740,
-   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10741, не используется для total; вырос на +5740 с даты утверждения",
-   "method": "api"
-  },
-  {
-   "id": 27,
-   "qty": "pages",
-   "value": 100,
-   "plus": false,
-   "ratio": null,
-   "scope": "karta",
-   "source_type": "raw:README",
-   "source_ref": "README karta",
-   "quote": "| коммитов всего | 16040 | 21251 | **RASSINHRON** | расхождение +5211; перепись организма 2026-12-01, живой счёт через API /commits per_page=100&page=N |",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
-   "delta": null,
-   "note": "deep: строка РАССИНХРОН: числа 16040/21251 — коммиты, не страницы",
-   "method": "deep"
-  },
-  {
-   "id": 28,
-   "qty": "commits",
-   "value": 2308,
-   "plus": false,
-   "ratio": null,
-   "scope": "karta",
-   "source_type": "raw:README",
-   "source_ref": "README karta",
-   "quote": "| 2308 коммитов за ноябрь 2026 | — | не перепроверено этим прогоном | **UNVERIFIED_SUBMITTER_ASSERTION** | заявка 15.11 — нужна выборка по датам коммитов, ритуа",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
-   "delta": null,
-   "note": "deep: 2308 коммитов за ноябрь — нужен помесячный срез по 91 репо (полный прогон)",
-   "method": "deep"
-  },
-  {
-   "id": 29,
-   "qty": "paintings",
-   "value": 42,
-   "plus": false,
-   "ratio": null,
-   "scope": "karta",
-   "source_type": "raw:README",
-   "source_ref": "README karta",
-   "quote": "| 42 полотна | — | не перепроверено этим прогоном | **UNVERIFIED_SUBMITTER_ASSERTION** | заявка 15.11 — счёт по репо-экспозициям |",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
-   "delta": null,
-   "note": "deep: «42 полотна» — нет канона счёта полотен; нужна договорённость о знаменателе",
-   "method": "deep"
-  },
-  {
-   "id": 30,
-   "qty": "repositories",
-   "value": 115,
-   "plus": false,
-   "ratio": null,
-   "scope": "karta",
-   "source_type": "raw:README",
-   "source_ref": "README karta",
-   "quote": "- вынесено из монокультуры вендора: **70/91 репо**, полная история: 115 веток, 293 тегов",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
-   "delta": null,
-   "note": "deep: 115 — ветки (полная история), не репо",
-   "method": "deep"
-  },
-  {
-   "id": 31,
-   "qty": "rooms",
-   "value": 21,
-   "plus": false,
-   "ratio": null,
-   "scope": "karta",
-   "source_type": "raw:README",
-   "source_ref": "README karta",
-   "quote": "- зеркало отстаёт от территории на 21 комнат(у): они родились после зеркала; перезеркалить по приказу Хозяина",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
-   "delta": null,
-   "note": "deep: «21 комнату» — внутреннее отставание зеркала на дату",
-   "method": "deep"
-  },
-  {
-   "id": 32,
-   "qty": "repositories",
-   "value": 69,
-   "plus": false,
-   "ratio": null,
-   "scope": "karta",
-   "source_type": "raw:README",
-   "source_ref": "README karta",
-   "quote": "- дыра первой зеркалировки (`.github`, 68 записей манифеста при 69 репо; dot-слепой глоб `*.git` генератора v1) лечится `gen_manifest.py` (os.scandir) с `--fix`",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
-   "delta": null,
-   "note": "deep: исторический аудит зеркала v1 (68 записей при 69 репо)",
-   "method": "deep"
-  },
-  {
-   "id": 33,
-   "qty": "dependencies",
-   "value": 102,
-   "plus": false,
-   "ratio": null,
-   "scope": "domovoy-tweaker",
-   "source_type": "raw:README",
-   "source_ref": "README domovoy-tweaker",
-   "quote": "группы функций с зависимостями поверх профилей (№102); явная миграция журнала",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
-   "delta": null,
-   "note": "deep: №102 — номер пункта changelog domovoy-tweaker, не счёт зависимостей",
-   "method": "deep"
-  },
-  {
-   "id": 34,
-   "qty": "repositories",
-   "value": 6,
-   "plus": false,
-   "ratio": null,
-   "scope": "ruvson",
-   "source_type": "raw:README",
-   "source_ref": "README ruvson",
-   "quote": "> Собрана 2026-11-11 из 6 репозиториев аккаунта rtynbirf; снимки глав сведены с живыми HEAD оригиналов тактом «ФОНД 71 ЕДИНЫЙ» 2026-12-01. Каждая глава — снимок",
-   "fact": 6,
-   "verdict": "PASS",
-   "delta": null,
-   "note": "deep: записей в glavy = 6",
-   "method": "deep"
-  },
-  {
-   "id": 35,
-   "qty": "songs",
-   "value": 71,
-   "plus": false,
-   "ratio": null,
-   "scope": "ruvson",
-   "source_type": "raw:README",
-   "source_ref": "README ruvson",
-   "quote": "Книга: песенная вселенная RUVSON/СИНГУЛЯР одним томом — тексты 71 трека (68 чистовиков + 3 честные ASR-транскрипции), станок RSE-2, караоке-дрим, РУМУ, локальна",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
-   "delta": null,
-   "note": "deep: 71 = 68 чистовиков + 3 ASR-транскрипции (составная метрика); компонент 68 подтверждён реестром (id 12/106/166)",
-   "method": "deep"
-  },
-  {
-   "id": 36,
-   "qty": "repositories",
-   "value": 91,
-   "plus": false,
-   "ratio": null,
-   "scope": "domovoy-ritual",
-   "source_type": "raw:README",
-   "source_ref": "README domovoy-ritual",
-   "quote": "- Аккаунт: rtynbirf «Полимат-Универсум», 91 публичный репозиторий (пересчёт 2026-12-09), создан 2022-12-01.",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
-   "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
-  },
-  {
-   "id": 37,
-   "qty": "languages",
-   "value": 20,
-   "plus": false,
-   "ratio": null,
-   "scope": "domovoy-ritual",
-   "source_type": "raw:README",
-   "source_ref": "README domovoy-ritual",
-   "quote": "- Вселено: `linguistic-code` — издание «Лингвистический код: 20 языков»; `domovoy-ritual` — настоящий Закон и Домовой.",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
-   "delta": null,
-   "note": "deep: «Лингвистический код: 20 языков» — название издания",
-   "method": "deep"
-  },
-  {
-   "id": 38,
-   "qty": "tests",
-   "value": 204,
-   "plus": false,
-   "ratio": null,
-   "scope": "door-zero",
-   "source_type": "raw:README",
-   "source_ref": "README door-zero",
-   "quote": "make test     # дверь 204 · дверь 403 Void · удаление ломает boot",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
-   "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
-  },
-  {
-   "id": 39,
-   "qty": "songs",
-   "value": 68,
-   "plus": false,
-   "ratio": null,
-   "scope": "task-graph-propagator",
-   "source_type": "raw:README",
-   "source_ref": "README task-graph-propagator",
-   "quote": "- `ruvson-lyrics` (приватный дом) — корпус 68 треков RUVSON как граф задач (пересчёт 2026-12-09):",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
-   "delta": null,
-   "note": "в этом репо нет deep-источника; глубокий счёт сделан для: singulyar: songs=61, singulyar: languages=12, polymath-tools-atlas: tools=665",
-   "method": "api"
-  },
-  {
-   "id": 40,
-   "qty": "tests",
-   "value": 8,
-   "plus": false,
-   "ratio": null,
-   "scope": "uace-polymat",
-   "source_type": "raw:README",
-   "source_ref": "README uace-polymat",
-   "quote": "4. **КРИПТО** — `crypto_smoke.mjs`: 8 тестов WebCrypto.",
-   "fact": "ok",
-   "verdict": "PASS",
-   "delta": null,
-   "note": "deep: rc=0 — прогон завершился rc=0; $ node cookie-vault/scripts/crypto_smoke.mjs → rc=0; b3b0823782...] | PASS  different PIN -> different fingerprint | PASS  wrong PIN -> failure | PASS  tampered ciphertext -> failure | PASS  PBKDF2_ITERATIONS >= 600000  [600000] | PASS  record",
-   "method": "deep"
-  },
-  {
-   "id": 41,
-   "qty": "repositories",
-   "value": 91,
-   "plus": false,
-   "ratio": null,
-   "scope": "uace-polymat",
-   "source_type": "raw:README",
-   "source_ref": "README uace-polymat",
-   "quote": "[MIT](LICENSE) · © 2026 Полимат-Универсум (rtynbirf) · Канон флота: MIT (91 репо дома; пересчёт 2026-12-09).",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
-   "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
-  },
-  {
-   "id": 42,
-   "qty": "repositories",
-   "value": 91,
-   "plus": false,
-   "ratio": null,
-   "scope": "index",
-   "source_type": "raw:README",
-   "source_ref": "README index",
-   "quote": "Канон правил агентов: `.github/AGENTS.md` (наследуется всеми 91 репо; пересчёт 2026-12-09).",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
-   "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
-  },
-  {
-   "id": 43,
-   "qty": "repositories",
-   "value": 91,
-   "plus": false,
-   "ratio": null,
-   "scope": "repo-doctrine",
-   "source_type": "raw:README",
-   "source_ref": "README repo-doctrine",
-   "quote": "Настроено API по всем 91 репо (пересчёт 2026-12-09; архивы — read-only):",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
-   "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
-  },
-  {
-   "id": 44,
-   "qty": "repositories",
-   "value": 15,
-   "plus": false,
-   "ratio": null,
-   "scope": "repo-doctrine",
-   "source_type": "raw:README",
-   "source_ref": "README repo-doctrine",
-   "quote": "## БЫСТРЫЙ СТАРТ: НОВОЕ РЕПО ЗА 15 МИНУТ",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
-   "delta": null,
-   "note": "deep: «за 15 минут» — темп доктрины, не счёт",
-   "method": "deep"
-  },
-  {
-   "id": 45,
-   "qty": "pages",
-   "value": 512711,
-   "plus": false,
-   "ratio": null,
-   "scope": "repo-doctrine",
-   "source_type": "raw:README",
-   "source_ref": "README repo-doctrine",
-   "quote": "### Соц-превью · правило страниц (правило 51, 27.11.2026)",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
-   "delta": null,
-   "note": "deep: 512711 ← «правило 51, 27.11.2026»: номер правила и дата",
-   "method": "deep"
-  },
-  {
-   "id": 46,
-   "qty": "songs",
-   "value": 65,
-   "plus": false,
-   "ratio": null,
-   "scope": "ruvson-lyrics",
-   "source_type": "api:core:/repos",
-   "source_ref": "описание ruvson-lyrics",
-   "quote": "RUVSON — тексты 65 треков: черновики, пайплайн, финальный ZIP",
-   "fact": 68,
-   "verdict": "DRIFT",
-   "delta": null,
-   "note": "deep: снимок: заявлено 65, живой факт 68",
-   "method": "deep"
-  },
-  {
-   "id": 47,
-   "qty": "tests_ratio",
-   "value": null,
-   "ratio": "26/26",
-   "plus": false,
-   "scope": "ruvson-lyrics",
-   "source_type": "raw:README",
-   "source_ref": "README ruvson-lyrics",
-   "quote": "Проверки: sha256-самоверификация MATCH, **108/108 цитат дословны**, 26/26 тестов PASS.",
-   "fact": 23,
-   "verdict": "UNVERIFIABLE",
-   "delta": null,
-   "note": "deep: unittest: Ran 23 tests; $ python3 engine/tests.py → rc=0;  ... ok | test_universal_theorem_poly (__main__.TestKernelVsBruteForce.test_universal_theorem_poly) | POLY: P(z) = гистограмма длин путей из перебора. ... ok | --------------------------------------------------------",
-   "method": "deep"
-  },
-  {
-   "id": 48,
-   "qty": "songs",
-   "value": 68,
-   "plus": false,
-   "ratio": null,
-   "scope": "ruvson-lyrics",
-   "source_type": "raw:README",
-   "source_ref": "README ruvson-lyrics",
-   "quote": "Пять слоёв: контентный движок (68 песен ЧИСТОВИК — весь корпус с текстами,",
-   "fact": 68,
-   "verdict": "PASS",
-   "delta": null,
-   "note": "deep: файлов ДАННЫЕ/ЧИСТОВИКИ/lyrics = 68",
-   "method": "deep"
-  },
-  {
-   "id": 49,
-   "qty": "tests",
-   "value": 60,
-   "plus": false,
-   "ratio": null,
-   "scope": "ruvson-lyrics",
-   "source_type": "raw:README",
-   "source_ref": "README ruvson-lyrics",
-   "quote": "(тест диапазона, разогрев 60 сек, транспонирование ±12 с сохранением",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
-   "delta": null,
-   "note": "deep: «разогрев 60 сек» — параметр теста, не счёт",
-   "method": "deep"
-  },
-  {
-   "id": 50,
-   "qty": "songs",
-   "value": 107,
-   "plus": false,
-   "ratio": null,
-   "scope": "ruvson-lyrics",
-   "source_type": "raw:README",
-   "source_ref": "README ruvson-lyrics",
-   "quote": "107 треков автора (звук + текст дословно): **103 играют** (68 полных",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
-   "delta": null,
-   "note": "deep: аудио-тела в ruvson-lyrics отсутствуют: репо хранит тексты; «107 треков (звук+текст)» — счёт объединённой вселенной (звук в singulyar)",
-   "method": "deep"
-  },
-  {
-   "id": 51,
-   "qty": "repositories",
-   "value": 9,
-   "plus": false,
-   "ratio": null,
-   "scope": "ruvson-lyrics",
-   "source_type": "raw:README",
-   "source_ref": "README ruvson-lyrics",
-   "quote": "19 оживших в v5 (взяты из репозиториев дома): 9 треков из `singulyar minus/голос/`",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
-   "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
-  },
-  {
-   "id": 52,
-   "qty": "songs",
-   "value": 9,
-   "plus": false,
-   "ratio": null,
-   "scope": "ruvson-lyrics",
-   "source_type": "raw:README",
-   "source_ref": "README ruvson-lyrics",
-   "quote": "19 оживших в v5 (взяты из репозиториев дома): 9 треков из `singulyar minus/голос/`",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
-   "delta": null,
-   "note": "число относится к подмножеству фонда/минусовок, а не ко всему корпусу",
-   "method": "api"
-  },
-  {
-   "id": 53,
-   "qty": "repositories",
-   "value": 89,
-   "plus": false,
-   "ratio": null,
-   "scope": "ruvson-lyrics",
-   "source_type": "raw:README",
-   "source_ref": "README ruvson-lyrics",
-   "quote": "Файл лежит **в самом репо** пятью частями (~89 МБ, лимит git — 100 МБ",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
-   "delta": null,
-   "note": "deep: «~89 МБ» — вес файла, не репо",
-   "method": "deep"
-  },
-  {
-   "id": 54,
-   "qty": "tests",
-   "value": 71,
-   "plus": false,
-   "ratio": null,
-   "scope": "lex-domus",
-   "source_type": "raw:README",
-   "source_ref": "README lex-domus",
-   "quote": "(валидатор claim→evidence, v0.7, 71 тест). lex-domus — это *сам корпус* заявлений всего дома",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
-   "delta": null,
-   "note": "deep: «71 тест» валидатора: счётчик в коде lex-domus, run-контракт не найден",
-   "method": "deep"
-  },
-  {
-   "id": 55,
-   "qty": "repositories",
-   "value": 91,
-   "plus": false,
-   "ratio": null,
-   "scope": "lex-domus",
-   "source_type": "raw:README",
-   "source_ref": "README lex-domus",
-   "quote": "- `repo_desc` — самоописание узла (hologram: «91 репо вселенной», n=91; пересчёт 2026-12-09)",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
-   "delta": null,
-   "note": "внутрирепозиторная семантика («собран из N репо») — не сверяется с public_repos",
-   "method": "api"
-  },
-  {
-   "id": 56,
    "qty": "songs",
    "value": 71,
    "plus": false,
@@ -5095,7 +4423,7 @@
    "method": "deep"
   },
   {
-   "id": 57,
+   "id": 15,
    "qty": "languages",
    "value": 157,
    "plus": false,
@@ -5111,7 +4439,7 @@
    "method": "deep"
   },
   {
-   "id": 58,
+   "id": 16,
    "qty": "worlds",
    "value": 6,
    "plus": false,
@@ -5127,7 +4455,7 @@
    "method": "deep"
   },
   {
-   "id": 59,
+   "id": 17,
    "qty": "languages",
    "value": 197,
    "plus": false,
@@ -5143,7 +4471,7 @@
    "method": "deep"
   },
   {
-   "id": 60,
+   "id": 18,
    "qty": "pages",
    "value": 15,
    "plus": false,
@@ -5159,7 +4487,7 @@
    "method": "deep"
   },
   {
-   "id": 61,
+   "id": 19,
    "qty": "songs",
    "value": 64,
    "plus": false,
@@ -5175,7 +4503,7 @@
    "method": "deep"
   },
   {
-   "id": 62,
+   "id": 20,
    "qty": "songs",
    "value": 68,
    "plus": false,
@@ -5184,14 +4512,14 @@
    "source_type": "raw:README",
    "source_ref": "README singulyar",
    "quote": "ДАННЫЕ/                           Тексты 68 песен (srt/lrc/txt; пересчёт 2026-12-09),",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 68,
+   "verdict": "PASS",
    "delta": null,
-   "note": "deep-источник устарел: сборка 2026-10-12; нужен свежий замер",
-   "method": "api"
+   "note": "deep: файлов ДАННЫЕ/ЧИСТОВИКИ/lyrics = 68",
+   "method": "deep"
   },
   {
-   "id": 63,
+   "id": 21,
    "qty": "tests",
    "value": 16,
    "plus": false,
@@ -5207,7 +4535,7 @@
    "method": "deep"
   },
   {
-   "id": 64,
+   "id": 22,
    "qty": "tests",
    "value": 63,
    "plus": false,
@@ -5216,14 +4544,14 @@
    "source_type": "raw:README",
    "source_ref": "README singulyar",
    "quote": "- Тесты: логика 63/63 (node, реальный код страницы; пересчёт 2026-12-09), браузер 29/29 (Playwright: полный цикл события + реле).",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 63,
+   "verdict": "PASS",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: зелёных проб в выводе: 63; $ node ИНСТРУМЕНТЫ/test_s18_logic.js → rc=0; гнор |   ✓ COUNTDOWN у обоих |   ✓ startAt в будущем |   ✓ повторный отсчёт запрещён |   ✓ SINGING у обоих |   ✓ один DN не завершает |   ✓ все finished → FINISH |   ✓ манифест собран |   ✓ гость взял р",
+   "method": "deep"
   },
   {
-   "id": 65,
+   "id": 23,
    "qty": "tests",
    "value": 19,
    "plus": false,
@@ -5239,7 +4567,7 @@
    "method": "deep"
   },
   {
-   "id": 66,
+   "id": 24,
    "qty": "tests",
    "value": 58,
    "plus": false,
@@ -5255,7 +4583,7 @@
    "method": "deep"
   },
   {
-   "id": 67,
+   "id": 25,
    "qty": "languages",
    "value": 17,
    "plus": false,
@@ -5271,7 +4599,7 @@
    "method": "deep"
   },
   {
-   "id": 68,
+   "id": 26,
    "qty": "tests",
    "value": 18,
    "plus": false,
@@ -5287,7 +4615,7 @@
    "method": "deep"
   },
   {
-   "id": 69,
+   "id": 27,
    "qty": "tests",
    "value": 11,
    "plus": false,
@@ -5296,14 +4624,14 @@
    "source_type": "raw:README",
    "source_ref": "README singulyar",
    "quote": "- Тесты: мосты 11/11 (пересчёт 2026-12-09: node ИНСТРУМЕНТЫ/test_nit_s55_mosty.mjs — 11 pass / 0 fail), ·21 логика расширена (след), новый",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 11,
+   "verdict": "PASS",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: зелёных проб в выводе: 11; $ node ИНСТРУМЕНТЫ/test_nit_s55_mosty.mjs → rc=0; а в SG65 (СИНГУЛЯР_26_ЛИНИЯ.html) (0.480703ms) | ✔ обратная нить: ·55 помнит все девять дверей (сг47-помеченные мосты с их стороны) (0.294146ms) | ℹ tests 11 | ℹ suites 0 | ℹ pass 11 | ℹ fail 0 | ℹ",
+   "method": "deep"
   },
   {
-   "id": 70,
+   "id": 28,
    "qty": "tools",
    "value": 147,
    "plus": false,
@@ -5312,14 +4640,14 @@
    "source_type": "raw:README",
    "source_ref": "README singulyar",
    "quote": "мозг 30 · транспорт 9 · данные 384 · тесты/инструменты 147 · документы 14 ·",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 147,
+   "verdict": "PASS",
    "delta": null,
-   "note": "в этом репо нет deep-источника; глубокий счёт сделан для: singulyar: songs=61, singulyar: languages=12, polymath-tools-atlas: tools=665",
-   "method": "api"
+   "note": "deep: файлов ИНСТРУМЕНТЫ = 147",
+   "method": "deep"
   },
   {
-   "id": 71,
+   "id": 29,
    "qty": "tests",
    "value": 147,
    "plus": false,
@@ -5328,14 +4656,14 @@
    "source_type": "raw:README",
    "source_ref": "README singulyar",
    "quote": "мозг 30 · транспорт 9 · данные 384 · тесты/инструменты 147 · документы 14 ·",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 147,
+   "verdict": "PASS",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: файлов ИНСТРУМЕНТЫ = 147",
+   "method": "deep"
   },
   {
-   "id": 72,
+   "id": 30,
    "qty": "tests",
    "value": 30,
    "plus": false,
@@ -5344,14 +4672,14 @@
    "source_type": "raw:README",
    "source_ref": "README singulyar",
    "quote": "- Тесты: мосты 30/30 (`node --test ИНСТРУМЕНТЫ/test_crystal_bridges.mjs`; пересчёт 2026-12-09),",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 30,
+   "verdict": "PASS",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: зелёных проб в выводе: 30; $ node ИНСТРУМЕНТЫ/test_crystal_bridges.mjs → rc=0; l: без подписи — честный текст; причина попадает в событие (0.079198ms) | ✔ call.signal: публикация через мост и schema-легальность (0.257281ms) | ℹ tests 30 | ℹ suites 0 | ℹ pass 30 | ℹ fail 0 |",
+   "method": "deep"
   },
   {
-   "id": 73,
+   "id": 31,
    "qty": "dependencies",
    "value": 33,
    "plus": false,
@@ -5367,7 +4695,7 @@
    "method": "deep"
   },
   {
-   "id": 74,
+   "id": 32,
    "qty": "pages",
    "value": 26,
    "plus": false,
@@ -5383,7 +4711,7 @@
    "method": "deep"
   },
   {
-   "id": 75,
+   "id": 33,
    "qty": "worlds",
    "value": 2026,
    "plus": false,
@@ -5399,7 +4727,7 @@
    "method": "deep"
   },
   {
-   "id": 76,
+   "id": 34,
    "qty": "tests",
    "value": 111,
    "plus": false,
@@ -5415,7 +4743,7 @@
    "method": "deep"
   },
   {
-   "id": 77,
+   "id": 35,
    "qty": "pages",
    "value": 16,
    "plus": false,
@@ -5431,23 +4759,23 @@
    "method": "deep"
   },
   {
-   "id": 78,
+   "id": 36,
    "qty": "tests",
-   "value": 23,
+   "value": 49,
    "plus": false,
    "ratio": null,
    "scope": "singulyar",
    "source_type": "raw:README",
    "source_ref": "README singulyar",
-   "quote": "ИНСТРУКЦИЯ_СТАРТ 4-з/4-и/4-к/4-л, ссылки в КРУГЕ ·23. Тесты: `ИНСТРУМЕНТЫ/test_s24_logic.js` — 49/49 (пересчёт 2026-12-09),",
-   "fact": 49,
-   "verdict": "DRIFT",
+   "quote": "ИНСТРУКЦИЯ_СТАРТ 4-з/4-и/4-к/4-л, ссылки в КРУГЕ (модуль ·23). Тесты: 49/49 — `ИНСТРУМЕНТЫ/test_s24_logic.js` (пересчёт 2026-12-09),",
+   "fact": null,
+   "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "deep: заявка с даты: 23; сейчас проб-скрипт выполняется (rc=0) с другим счётом: 49; $ node ИНСТРУМЕНТЫ/test_s24_logic.js → rc=0; рочитанных 1 | — крипто: подпись и проверка (реальный WebCrypto) |   ✓ подпись непустая base64 |   ✓ проверка верной подписи |   ✓ подделанный текст ло",
-   "method": "deep"
+   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
+   "method": "api"
   },
   {
-   "id": 79,
+   "id": 37,
    "qty": "tests",
    "value": 128,
    "plus": false,
@@ -5463,7 +4791,7 @@
    "method": "deep"
   },
   {
-   "id": 80,
+   "id": 38,
    "qty": "tests",
    "value": 153,
    "plus": false,
@@ -5472,14 +4800,14 @@
    "source_type": "raw:README",
    "source_ref": "README singulyar",
    "quote": "- Тесты: логика **153/153** (`node ИНСТРУМЕНТЫ/test_s22_logic.js` — ядро из отгруженного файла по маркерам; пересчёт 2026-12-09),",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 153,
+   "verdict": "PASS",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: зелёных проб в выводе: 153; $ node ИНСТРУМЕНТЫ/test_s22_logic.js → rc=0; ✓ мотто приватности в UI ·22 |   ✓ kid-оракул: UI называет растяжку 600k и её смысл |   ✓ ASR-честность: аудио уходит в облако Google — граница названа |   ✓ тихие ошибки озвучены: сообщиОбОшибке (repo",
+   "method": "deep"
   },
   {
-   "id": 81,
+   "id": 39,
    "qty": "tests",
    "value": 54,
    "plus": false,
@@ -5488,14 +4816,14 @@
    "source_type": "raw:README",
    "source_ref": "README singulyar",
    "quote": "- Тесты: логика **54/54** (`node ИНСТРУМЕНТЫ/test_s21_logic.js` — ядро из отгруженного файла по маркерам,",
-   "fact": null,
-   "verdict": "UNVERIFIABLE",
+   "fact": 0,
+   "verdict": "FAIL",
    "delta": null,
-   "note": "структурная/внутренняя величина: в GitHub API факта нет (нужна проверка внутри репо или CI)",
-   "method": "api"
+   "note": "deep: заявлено 54, зелёных проб 0; зелёных проб в выводе: 0; $ node ИНСТРУМЕНТЫ/test_s21_logic.js → rc=0; PASS 60/60",
+   "method": "deep"
   },
   {
-   "id": 82,
+   "id": 40,
    "qty": "songs",
    "value": 61,
    "plus": false,
@@ -5507,11 +4835,11 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "deep-источник устарел: сборка 2026-10-12; нужен свежий замер",
-   "method": "api"
+   "note": "deep: 61 — знаменатель «канала RUVSON» (строка мозаики), корпус канона = 68 чистовиков + 3 ASR (ЗНАМЕНАТЕЛИ п.1)",
+   "method": "deep"
   },
   {
-   "id": 83,
+   "id": 41,
    "qty": "languages",
    "value": 158,
    "plus": false,
@@ -5524,6 +4852,678 @@
    "verdict": "PASS",
    "delta": null,
    "note": "deep: файлов ДАННЫЕ/флагман_157_языков/srt = 157 +1",
+   "method": "deep"
+  },
+  {
+   "id": 42,
+   "qty": "repositories",
+   "value": 91,
+   "plus": false,
+   "ratio": null,
+   "scope": "karta",
+   "source_type": "raw:README",
+   "source_ref": "README karta",
+   "quote": "| репо всего | **91** |",
+   "fact": 91,
+   "verdict": "PASS",
+   "delta": null,
+   "note": "deep: api /users/rtynbirf/repos",
+   "method": "deep"
+  },
+  {
+   "id": 43,
+   "qty": "commits",
+   "value": 21251,
+   "plus": false,
+   "ratio": null,
+   "scope": "karta",
+   "source_type": "raw:README",
+   "source_ref": "README karta",
+   "quote": "| коммитов всего | **21251** |",
+   "fact": 21790,
+   "verdict": "PASS",
+   "delta": 539,
+   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10746, не используется для total; вырос на +539 с даты утверждения",
+   "method": "api"
+  },
+  {
+   "id": 44,
+   "qty": "repositories",
+   "value": 21172,
+   "plus": false,
+   "ratio": null,
+   "scope": "karta",
+   "source_type": "raw:README",
+   "source_ref": "README karta",
+   "quote": "| коммитов в живых репо | 21172 |",
+   "fact": null,
+   "verdict": "UNVERIFIABLE",
+   "delta": null,
+   "note": "deep: сумма коммитов по 91 репо считается полным прогоном inv-automat (живой счёт 2026-12-08: 21381)",
+   "method": "deep"
+  },
+  {
+   "id": 45,
+   "qty": "commits",
+   "value": 21172,
+   "plus": false,
+   "ratio": null,
+   "scope": "karta",
+   "source_type": "raw:README",
+   "source_ref": "README karta",
+   "quote": "| коммитов в живых репо | 21172 |",
+   "fact": 21790,
+   "verdict": "PASS",
+   "delta": 618,
+   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10746, не используется для total; вырос на +618 с даты утверждения",
+   "method": "api"
+  },
+  {
+   "id": 46,
+   "qty": "tests",
+   "value": 290,
+   "plus": false,
+   "ratio": null,
+   "scope": "karta",
+   "source_type": "raw:README",
+   "source_ref": "README karta",
+   "quote": "| [polymath-os](polymath-os) | ПОЛИМАТ-УЛЕЙ | 507 | 9468 KB | Personal sovereign media-OS. 5-layer LFS-style self-bootstrapping repo. SINGULYAR Emergent Intent ",
+   "fact": null,
+   "verdict": "UNVERIFIABLE",
+   "delta": null,
+   "note": "deep: 290 в строке таблицы karta — деск polymath-os, другой знаменатель",
+   "method": "deep"
+  },
+  {
+   "id": 47,
+   "qty": "songs",
+   "value": 68,
+   "plus": false,
+   "ratio": null,
+   "scope": "karta",
+   "source_type": "raw:README",
+   "source_ref": "README karta",
+   "quote": "| [singulyar](singulyar) | SINGULYAR | 395 | 819311 KB | СИНГУЛЯР — офлайн-вселенная караоке RUVSON: 68 песен · 197 языков (цель 200) · ОРКЕСТРАТОР ·15 · хаб + ",
+   "fact": 68,
+   "verdict": "PASS",
+   "delta": null,
+   "note": "deep: ДАННЫЕ/ЧИСТОВИКИ/registry.json counts.tracks = 68",
+   "method": "deep"
+  },
+  {
+   "id": 48,
+   "qty": "languages",
+   "value": 197,
+   "plus": false,
+   "ratio": null,
+   "scope": "karta",
+   "source_type": "raw:README",
+   "source_ref": "README karta",
+   "quote": "| [singulyar](singulyar) | SINGULYAR | 395 | 819311 KB | СИНГУЛЯР — офлайн-вселенная караоке RUVSON: 68 песен · 197 языков (цель 200) · ОРКЕСТРАТОР ·15 · хаб + ",
+   "fact": 197,
+   "verdict": "PASS",
+   "delta": null,
+   "note": "deep: data/versions.json счётчики.языков = 197",
+   "method": "deep"
+  },
+  {
+   "id": 49,
+   "qty": "repositories",
+   "value": 87,
+   "plus": false,
+   "ratio": null,
+   "scope": "karta",
+   "source_type": "raw:README",
+   "source_ref": "README karta",
+   "quote": "| [hologram](hologram) | РОЙ·ЯЧЕЙКИ | 284 | 3528 KB | осколок знает целое: Merkle-осколки + Рид-Соломон (Целое из любых k из n), 87 репо вселенной (сверка 30.11",
+   "fact": 87,
+   "verdict": "PASS",
+   "delta": null,
+   "note": "deep: описание hologram: «осколок знает целое: Merkle-осколки + Рид-Соломон (Целое из любых k из n), 87 репо вселенн»",
+   "method": "deep"
+  },
+  {
+   "id": 50,
+   "qty": "tests",
+   "value": 7170,
+   "plus": false,
+   "ratio": null,
+   "scope": "karta",
+   "source_type": "raw:README",
+   "source_ref": "README karta",
+   "quote": "| [invariant-manifest](invariant-manifest) | НЕРАЗДЕКОДИРОВАН | 236 | 4534 KB | МАНИФЕСТ ИНВАРИАНТА · FORK 3 · v0.2.3 · CONDITIONAL PASS · seed 7170 · stdlib-on",
+   "fact": null,
+   "verdict": "UNVERIFIABLE",
+   "delta": null,
+   "note": "deep: seed 7170 — не счёт тестов",
+   "method": "deep"
+  },
+  {
+   "id": 51,
+   "qty": "tests",
+   "value": 11,
+   "plus": false,
+   "ratio": null,
+   "scope": "karta",
+   "source_type": "raw:README",
+   "source_ref": "README karta",
+   "quote": "| [relomat](relomat) | НЕРАЗДЕКОДИРОВАН | 144 | 2066 KB | РЕЛОМАТ — канон типизированных отношений как конечный детерминированный автомат: SAME, IS-A, PART-OF, ",
+   "fact": 11,
+   "verdict": "PASS",
+   "delta": null,
+   "note": "deep: unittest: Ran 11 tests; $ python3 test_relomat.py → rc=0; TestCanon.test_roles_are_sets_from_dual_codes) ... ok | test_same_requires_role_intersection (__main__.TestCanon.test_same_requires_role_intersection) ... ok | --------------------------------------------------------",
+   "method": "deep"
+  },
+  {
+   "id": 52,
+   "qty": "tests",
+   "value": 31,
+   "plus": false,
+   "ratio": null,
+   "scope": "karta",
+   "source_type": "raw:README",
+   "source_ref": "README karta",
+   "quote": "| [genesis-v05](genesis-v05) | НЕРАЗДЕКОДИРОВАН | 46 | 1130 KB | GENESIS v0.5: Operator Genesis + неподвижная точка x*=T(x*) — метаоператор M, Ψ-эмерджентность,",
+   "fact": 31,
+   "verdict": "PASS",
+   "delta": null,
+   "note": "deep: unittest: Ran 31 tests; $ python3 test_v05.py → rc=0; tness.test_24_fixed_point_trajectory_verified) ... ok | test_25_tampered_trajectory_refuted (__main__.TestWitness.test_25_tampered_trajectory_refuted) ... ok | ------------------------------------------------------------",
+   "method": "deep"
+  },
+  {
+   "id": 53,
+   "qty": "repositories",
+   "value": 88,
+   "plus": false,
+   "ratio": null,
+   "scope": "karta",
+   "source_type": "raw:README",
+   "source_ref": "README karta",
+   "quote": "| репо всего | 88 | 91 | **RASSINHRON** | расхождение +3; перепись организма 2026-12-01 (такт «ФОНД 71 ЕДИНЫЙ»: API /user/repos, 88 тел) — замена аудита 16.11 (",
+   "fact": 91,
+   "verdict": "DRIFT",
+   "delta": null,
+   "note": "deep: снимок: заявлено 88, живой факт 91",
+   "method": "deep"
+  },
+  {
+   "id": 54,
+   "qty": "commits",
+   "value": 16040,
+   "plus": false,
+   "ratio": null,
+   "scope": "karta",
+   "source_type": "raw:README",
+   "source_ref": "README karta",
+   "quote": "| коммитов всего | 16040 | 21251 | **RASSINHRON** | расхождение +5211; перепись организма 2026-12-01, живой счёт через API /commits per_page=100&page=N |",
+   "fact": 21790,
+   "verdict": "PASS",
+   "delta": 5750,
+   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10746, не используется для total; вырос на +5750 с даты утверждения",
+   "method": "api"
+  },
+  {
+   "id": 55,
+   "qty": "pages",
+   "value": 100,
+   "plus": false,
+   "ratio": null,
+   "scope": "karta",
+   "source_type": "raw:README",
+   "source_ref": "README karta",
+   "quote": "| коммитов всего | 16040 | 21251 | **RASSINHRON** | расхождение +5211; перепись организма 2026-12-01, живой счёт через API /commits per_page=100&page=N |",
+   "fact": null,
+   "verdict": "UNVERIFIABLE",
+   "delta": null,
+   "note": "deep: строка РАССИНХРОН: числа 16040/21251 — коммиты, не страницы",
+   "method": "deep"
+  },
+  {
+   "id": 56,
+   "qty": "commits",
+   "value": 2308,
+   "plus": false,
+   "ratio": null,
+   "scope": "karta",
+   "source_type": "raw:README",
+   "source_ref": "README karta",
+   "quote": "| 2308 коммитов за ноябрь 2026 | — | не перепроверено этим прогоном | **UNVERIFIED_SUBMITTER_ASSERTION** | заявка 15.11 — нужна выборка по датам коммитов, ритуа",
+   "fact": null,
+   "verdict": "UNVERIFIABLE",
+   "delta": null,
+   "note": "deep: 2308 коммитов за ноябрь — нужен помесячный срез по 91 репо (полный прогон)",
+   "method": "deep"
+  },
+  {
+   "id": 57,
+   "qty": "paintings",
+   "value": 42,
+   "plus": false,
+   "ratio": null,
+   "scope": "karta",
+   "source_type": "raw:README",
+   "source_ref": "README karta",
+   "quote": "| 42 полотна | — | не перепроверено этим прогоном | **UNVERIFIED_SUBMITTER_ASSERTION** | заявка 15.11 — счёт по репо-экспозициям |",
+   "fact": null,
+   "verdict": "UNVERIFIABLE",
+   "delta": null,
+   "note": "deep: «42 полотна» — нет канона счёта полотен; нужна договорённость о знаменателе",
+   "method": "deep"
+  },
+  {
+   "id": 58,
+   "qty": "repositories",
+   "value": 115,
+   "plus": false,
+   "ratio": null,
+   "scope": "karta",
+   "source_type": "raw:README",
+   "source_ref": "README karta",
+   "quote": "- вынесено из монокультуры вендора: **70/91 репо**, полная история: 115 веток, 293 тегов",
+   "fact": null,
+   "verdict": "UNVERIFIABLE",
+   "delta": null,
+   "note": "deep: 115 — ветки (полная история), не репо",
+   "method": "deep"
+  },
+  {
+   "id": 59,
+   "qty": "rooms",
+   "value": 21,
+   "plus": false,
+   "ratio": null,
+   "scope": "karta",
+   "source_type": "raw:README",
+   "source_ref": "README karta",
+   "quote": "- зеркало отстаёт от территории на 21 комнат(у): они родились после зеркала; перезеркалить по приказу Хозяина",
+   "fact": null,
+   "verdict": "UNVERIFIABLE",
+   "delta": null,
+   "note": "deep: «21 комнату» — внутреннее отставание зеркала на дату",
+   "method": "deep"
+  },
+  {
+   "id": 60,
+   "qty": "repositories",
+   "value": 69,
+   "plus": false,
+   "ratio": null,
+   "scope": "karta",
+   "source_type": "raw:README",
+   "source_ref": "README karta",
+   "quote": "- дыра первой зеркалировки (`.github`, 68 записей манифеста при 69 репо; dot-слепой глоб `*.git` генератора v1) лечится `gen_manifest.py` (os.scandir) с `--fix`",
+   "fact": null,
+   "verdict": "UNVERIFIABLE",
+   "delta": null,
+   "note": "deep: исторический аудит зеркала v1 (68 записей при 69 репо)",
+   "method": "deep"
+  },
+  {
+   "id": 61,
+   "qty": "dependencies",
+   "value": 102,
+   "plus": false,
+   "ratio": null,
+   "scope": "domovoy-tweaker",
+   "source_type": "raw:README",
+   "source_ref": "README domovoy-tweaker",
+   "quote": "группы функций с зависимостями поверх профилей (№102); явная миграция журнала",
+   "fact": null,
+   "verdict": "UNVERIFIABLE",
+   "delta": null,
+   "note": "deep: №102 — номер пункта changelog domovoy-tweaker, не счёт зависимостей",
+   "method": "deep"
+  },
+  {
+   "id": 62,
+   "qty": "repositories",
+   "value": 6,
+   "plus": false,
+   "ratio": null,
+   "scope": "ruvson",
+   "source_type": "raw:README",
+   "source_ref": "README ruvson",
+   "quote": "> Собрана 2026-11-11 из 6 репозиториев аккаунта rtynbirf; снимки глав сведены с живыми HEAD оригиналов тактом «ФОНД 71 ЕДИНЫЙ» 2026-12-01. Каждая глава — снимок",
+   "fact": 6,
+   "verdict": "PASS",
+   "delta": null,
+   "note": "deep: записей в glavy = 6",
+   "method": "deep"
+  },
+  {
+   "id": 63,
+   "qty": "songs",
+   "value": 71,
+   "plus": false,
+   "ratio": null,
+   "scope": "ruvson",
+   "source_type": "raw:README",
+   "source_ref": "README ruvson",
+   "quote": "Книга: песенная вселенная RUVSON/СИНГУЛЯР одним томом — тексты 71 трека (68 чистовиков + 3 честные ASR-транскрипции), станок RSE-2, караоке-дрим, РУМУ, локальна",
+   "fact": null,
+   "verdict": "UNVERIFIABLE",
+   "delta": null,
+   "note": "deep: 71 = 68 чистовиков + 3 ASR-транскрипции (составная метрика); компонент 68 подтверждён реестром (id 12/106/166)",
+   "method": "deep"
+  },
+  {
+   "id": 64,
+   "qty": "repositories",
+   "value": 91,
+   "plus": false,
+   "ratio": null,
+   "scope": "domovoy-ritual",
+   "source_type": "raw:README",
+   "source_ref": "README domovoy-ritual",
+   "quote": "- Аккаунт: rtynbirf «Полимат-Универсум», 91 публичный репозиторий (пересчёт 2026-12-09), создан 2022-12-01.",
+   "fact": 91,
+   "verdict": "PASS",
+   "delta": null,
+   "note": "deep: api /users/rtynbirf/repos",
+   "method": "deep"
+  },
+  {
+   "id": 65,
+   "qty": "languages",
+   "value": 20,
+   "plus": false,
+   "ratio": null,
+   "scope": "domovoy-ritual",
+   "source_type": "raw:README",
+   "source_ref": "README domovoy-ritual",
+   "quote": "- Вселено: `linguistic-code` — издание «Лингвистический код: 20 языков»; `domovoy-ritual` — настоящий Закон и Домовой.",
+   "fact": null,
+   "verdict": "UNVERIFIABLE",
+   "delta": null,
+   "note": "deep: «Лингвистический код: 20 языков» — название издания",
+   "method": "deep"
+  },
+  {
+   "id": 66,
+   "qty": "tests",
+   "value": 204,
+   "plus": false,
+   "ratio": null,
+   "scope": "door-zero",
+   "source_type": "raw:README",
+   "source_ref": "README door-zero",
+   "quote": "make test     # дверь 204 · дверь 403 Void · удаление ломает boot",
+   "fact": null,
+   "verdict": "UNVERIFIABLE",
+   "delta": null,
+   "note": "deep: 204 ← «дверь 204»: номер двери, не счёт тестов",
+   "method": "deep"
+  },
+  {
+   "id": 67,
+   "qty": "songs",
+   "value": 68,
+   "plus": false,
+   "ratio": null,
+   "scope": "task-graph-propagator",
+   "source_type": "raw:README",
+   "source_ref": "README task-graph-propagator",
+   "quote": "- `ruvson-lyrics` (приватный дом) — корпус 68 треков RUVSON как граф задач (пересчёт 2026-12-09):",
+   "fact": 68,
+   "verdict": "PASS",
+   "delta": null,
+   "note": "deep: ДАННЫЕ/ЧИСТОВИКИ/registry.json counts.tracks = 68",
+   "method": "deep"
+  },
+  {
+   "id": 68,
+   "qty": "tests",
+   "value": 8,
+   "plus": false,
+   "ratio": null,
+   "scope": "uace-polymat",
+   "source_type": "raw:README",
+   "source_ref": "README uace-polymat",
+   "quote": "4. **КРИПТО** — `crypto_smoke.mjs`: 8 тестов WebCrypto.",
+   "fact": "ok",
+   "verdict": "PASS",
+   "delta": null,
+   "note": "deep: rc=0 — прогон завершился rc=0; $ node cookie-vault/scripts/crypto_smoke.mjs → rc=0; b3b0823782...] | PASS  different PIN -> different fingerprint | PASS  wrong PIN -> failure | PASS  tampered ciphertext -> failure | PASS  PBKDF2_ITERATIONS >= 600000  [600000] | PASS  record",
+   "method": "deep"
+  },
+  {
+   "id": 69,
+   "qty": "repositories",
+   "value": 91,
+   "plus": false,
+   "ratio": null,
+   "scope": "uace-polymat",
+   "source_type": "raw:README",
+   "source_ref": "README uace-polymat",
+   "quote": "[MIT](LICENSE) · © 2026 Полимат-Универсум (rtynbirf) · Канон флота: MIT (91 репо дома; пересчёт 2026-12-09).",
+   "fact": 91,
+   "verdict": "PASS",
+   "delta": null,
+   "note": "deep: api /users/rtynbirf/repos",
+   "method": "deep"
+  },
+  {
+   "id": 70,
+   "qty": "repositories",
+   "value": 91,
+   "plus": false,
+   "ratio": null,
+   "scope": "index",
+   "source_type": "raw:README",
+   "source_ref": "README index",
+   "quote": "Канон правил агентов: `.github/AGENTS.md` (наследуется всеми 91 репо; пересчёт 2026-12-09).",
+   "fact": 91,
+   "verdict": "PASS",
+   "delta": null,
+   "note": "deep: api /users/rtynbirf/repos",
+   "method": "deep"
+  },
+  {
+   "id": 71,
+   "qty": "repositories",
+   "value": 91,
+   "plus": false,
+   "ratio": null,
+   "scope": "repo-doctrine",
+   "source_type": "raw:README",
+   "source_ref": "README repo-doctrine",
+   "quote": "Настроено API по всем 91 репо (пересчёт 2026-12-09; архивы — read-only):",
+   "fact": 91,
+   "verdict": "PASS",
+   "delta": null,
+   "note": "deep: api /users/rtynbirf/repos",
+   "method": "deep"
+  },
+  {
+   "id": 72,
+   "qty": "repositories",
+   "value": 15,
+   "plus": false,
+   "ratio": null,
+   "scope": "repo-doctrine",
+   "source_type": "raw:README",
+   "source_ref": "README repo-doctrine",
+   "quote": "## БЫСТРЫЙ СТАРТ: НОВОЕ РЕПО ЗА 15 МИНУТ",
+   "fact": null,
+   "verdict": "UNVERIFIABLE",
+   "delta": null,
+   "note": "deep: «за 15 минут» — темп доктрины, не счёт",
+   "method": "deep"
+  },
+  {
+   "id": 73,
+   "qty": "pages",
+   "value": 512711,
+   "plus": false,
+   "ratio": null,
+   "scope": "repo-doctrine",
+   "source_type": "raw:README",
+   "source_ref": "README repo-doctrine",
+   "quote": "### Соц-превью · правило страниц (правило 51, 27.11.2026)",
+   "fact": null,
+   "verdict": "UNVERIFIABLE",
+   "delta": null,
+   "note": "deep: 512711 ← «правило 51, 27.11.2026»: номер правила и дата",
+   "method": "deep"
+  },
+  {
+   "id": 74,
+   "qty": "songs",
+   "value": 68,
+   "plus": false,
+   "ratio": null,
+   "scope": "ruvson-lyrics",
+   "source_type": "api:core:/repos",
+   "source_ref": "описание ruvson-lyrics",
+   "quote": "RUVSON — тексты 68 треков: черновики, пайплайн, финальный ZIP (канон 2026-12-09)",
+   "fact": null,
+   "verdict": "UNVERIFIABLE",
+   "delta": null,
+   "note": "в этом репо нет deep-источника; глубокий счёт сделан для: singulyar: songs=61, singulyar: languages=12, polymath-tools-atlas: tools=665",
+   "method": "api"
+  },
+  {
+   "id": 75,
+   "qty": "tests_ratio",
+   "value": null,
+   "ratio": "26/26",
+   "plus": false,
+   "scope": "ruvson-lyrics",
+   "source_type": "raw:README",
+   "source_ref": "README ruvson-lyrics",
+   "quote": "Проверки: sha256-самоверификация MATCH, **108/108 цитат дословны**, 26/26 тестов PASS.",
+   "fact": 23,
+   "verdict": "UNVERIFIABLE",
+   "delta": null,
+   "note": "deep: unittest: Ran 23 tests; $ python3 engine/tests.py → rc=0;  ... ok | test_universal_theorem_poly (__main__.TestKernelVsBruteForce.test_universal_theorem_poly) | POLY: P(z) = гистограмма длин путей из перебора. ... ok | --------------------------------------------------------",
+   "method": "deep"
+  },
+  {
+   "id": 76,
+   "qty": "songs",
+   "value": 68,
+   "plus": false,
+   "ratio": null,
+   "scope": "ruvson-lyrics",
+   "source_type": "raw:README",
+   "source_ref": "README ruvson-lyrics",
+   "quote": "Пять слоёв: контентный движок (68 песен ЧИСТОВИК — весь корпус с текстами,",
+   "fact": 68,
+   "verdict": "PASS",
+   "delta": null,
+   "note": "deep: файлов ДАННЫЕ/ЧИСТОВИКИ/lyrics = 68",
+   "method": "deep"
+  },
+  {
+   "id": 77,
+   "qty": "tests",
+   "value": 60,
+   "plus": false,
+   "ratio": null,
+   "scope": "ruvson-lyrics",
+   "source_type": "raw:README",
+   "source_ref": "README ruvson-lyrics",
+   "quote": "(тест диапазона, разогрев 60 сек, транспонирование ±12 с сохранением",
+   "fact": null,
+   "verdict": "UNVERIFIABLE",
+   "delta": null,
+   "note": "deep: «разогрев 60 сек» — параметр теста, не счёт",
+   "method": "deep"
+  },
+  {
+   "id": 78,
+   "qty": "songs",
+   "value": 107,
+   "plus": false,
+   "ratio": null,
+   "scope": "ruvson-lyrics",
+   "source_type": "raw:README",
+   "source_ref": "README ruvson-lyrics",
+   "quote": "107 треков автора (звук + текст дословно): **103 играют** (68 полных",
+   "fact": null,
+   "verdict": "UNVERIFIABLE",
+   "delta": null,
+   "note": "deep: аудио-тела в ruvson-lyrics отсутствуют: репо хранит тексты; «107 треков (звук+текст)» — счёт объединённой вселенной (звук в singulyar)",
+   "method": "deep"
+  },
+  {
+   "id": 79,
+   "qty": "repositories",
+   "value": 9,
+   "plus": false,
+   "ratio": null,
+   "scope": "ruvson-lyrics",
+   "source_type": "raw:README",
+   "source_ref": "README ruvson-lyrics",
+   "quote": "19 оживших в v5 (взяты из репозиториев дома): 9 треков из `singulyar minus/голос/`",
+   "fact": 4,
+   "verdict": "DRIFT",
+   "delta": null,
+   "note": "deep: снимок: заявлено 9, живой факт 4",
+   "method": "deep"
+  },
+  {
+   "id": 80,
+   "qty": "songs",
+   "value": 9,
+   "plus": false,
+   "ratio": null,
+   "scope": "ruvson-lyrics",
+   "source_type": "raw:README",
+   "source_ref": "README ruvson-lyrics",
+   "quote": "19 оживших в v5 (взяты из репозиториев дома): 9 треков из `singulyar minus/голос/`",
+   "fact": 4,
+   "verdict": "DRIFT",
+   "delta": null,
+   "note": "deep: снимок: заявлено 9, живой факт 4",
+   "method": "deep"
+  },
+  {
+   "id": 81,
+   "qty": "repositories",
+   "value": 89,
+   "plus": false,
+   "ratio": null,
+   "scope": "ruvson-lyrics",
+   "source_type": "raw:README",
+   "source_ref": "README ruvson-lyrics",
+   "quote": "Файл лежит **в самом репо** пятью частями (~89 МБ, лимит git — 100 МБ",
+   "fact": null,
+   "verdict": "UNVERIFIABLE",
+   "delta": null,
+   "note": "deep: «~89 МБ» — вес файла, не репо",
+   "method": "deep"
+  },
+  {
+   "id": 82,
+   "qty": "tests",
+   "value": 71,
+   "plus": false,
+   "ratio": null,
+   "scope": "lex-domus",
+   "source_type": "raw:README",
+   "source_ref": "README lex-domus",
+   "quote": "(валидатор claim→evidence, v0.7, 71 тест). lex-domus — это *сам корпус* заявлений всего дома",
+   "fact": null,
+   "verdict": "UNVERIFIABLE",
+   "delta": null,
+   "note": "deep: «71 тест» валидатора: счётчик в коде lex-domus, run-контракт не найден",
+   "method": "deep"
+  },
+  {
+   "id": 83,
+   "qty": "repositories",
+   "value": 91,
+   "plus": false,
+   "ratio": null,
+   "scope": "lex-domus",
+   "source_type": "raw:README",
+   "source_ref": "README lex-domus",
+   "quote": "- `repo_desc` — самоописание узла (hologram: «91 репо вселенной», n=91; пересчёт 2026-12-09)",
+   "fact": 91,
+   "verdict": "PASS",
+   "delta": null,
+   "note": "deep: api /users/rtynbirf/repos",
    "method": "deep"
   },
   {
@@ -5699,7 +5699,7 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "deep: число пройденных тестов не распознано; $ node --test tests/ → rc=1;   requireStack: [] | } | Node.js v24.22.3 | ✖ tests (44.148484ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 66.946533 | ✖ failing tests: | test ",
+   "note": "deep: число пройденных тестов не распознано; $ node --test tests/ → rc=1;   requireStack: [] | } | Node.js v24.22.3 | ✖ tests (38.759641ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 58.320424 | ✖ failing tests: | test ",
    "method": "deep"
   },
   {
@@ -5715,7 +5715,7 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "deep: число пройденных тестов не распознано; $ node --test tests/ → rc=1;   requireStack: [] | } | Node.js v24.22.3 | ✖ tests (33.349047ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 41.567965 | ✖ failing tests: | test ",
+   "note": "deep: число пройденных тестов не распознано; $ node --test tests/ → rc=1;  |   requireStack: [] | } | Node.js v24.22.3 | ✖ tests (28.44082ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 34.32298 | ✖ failing tests: | test",
    "method": "deep"
   },
   {
@@ -5795,7 +5795,7 @@
    "fact": "ok",
    "verdict": "PASS",
    "delta": null,
-   "note": "deep: rc=0 — прогон завершился rc=0; $ python3 src/runtime/harness/confession_test.py → rc=0; --------------------------------------------------------------- |   OVERALL: ALL PASS — enforcement layer detects simulation mechanically |   Journal: /tmp/mvah-run-2510/reports/receipts",
+   "note": "deep: rc=0 — прогон завершился rc=0; $ python3 src/runtime/harness/confession_test.py → rc=0; --------------------------------------------------------------- |   OVERALL: ALL PASS — enforcement layer detects simulation mechanically |   Journal: /tmp/mvah-run-2487/reports/receipts",
    "method": "deep"
   },
   {
@@ -7347,7 +7347,7 @@
    "fact": "4/0",
    "verdict": "PASS",
    "delta": null,
-   "note": "deep: итог: PASS 4 · FAIL 0 — PASS 4 · FAIL 0; $ node tools/probe_sources.mjs → rc=0;  не взято · 2578 мс |   PASS anudeepND blacklist: adservers: 42358 доменов · пропущено 0 · мусора в счёт не взято · 58 мс |   PASS AdAway default blocklist: 6540 доменов · пропущено 2 · мусора в",
+   "note": "deep: итог: PASS 4 · FAIL 0 — PASS 4 · FAIL 0; $ node tools/probe_sources.mjs → rc=0; т не взято · 620 мс |   PASS anudeepND blacklist: adservers: 42358 доменов · пропущено 0 · мусора в счёт не взято · 48 мс |   PASS AdAway default blocklist: 6540 доменов · пропущено 2 · мусора в",
    "method": "deep"
   },
   {
@@ -7440,10 +7440,10 @@
    "source_type": "raw:README",
    "source_ref": "README mirror-vault",
    "quote": "- mirror-part-S1..S4-singulyar — тяжёлое тело singulyar (2627 МБ, 2387 коммитов, HEAD a981d64)",
-   "fact": 399,
+   "fact": 401,
    "verdict": "DRIFT",
    "delta": null,
-   "note": "deep: снимок: заявлено 2387, живой факт 399",
+   "note": "deep: снимок: заявлено 2387, живой факт 401",
    "method": "deep"
   },
   {
@@ -7629,6 +7629,202 @@
    ]
   },
   {
+   "qty": "songs",
+   "scope": "singulyar",
+   "values": [
+    61,
+    64,
+    68,
+    71
+   ],
+   "sources": [
+    {
+     "value": 71,
+     "source_ref": "README singulyar",
+     "quote": "Офлайн-ядро караоке-вселенной RUVSON: **71 песня · флагман «Когда теряем» на 157 языках (конвейер: 1"
+    },
+    {
+     "value": 64,
+     "source_ref": "README singulyar",
+     "quote": "СИНГУЛЯР_32_СЦЕНА.html            ·32 «СЦЕНА» — караоке фонда дома: 64 песни — играют оригинал с гол"
+    },
+    {
+     "value": 68,
+     "source_ref": "README singulyar",
+     "quote": "ДАННЫЕ/                           Тексты 68 песен (srt/lrc/txt; пересчёт 2026-12-09),"
+    },
+    {
+     "value": 61,
+     "source_ref": "README singulyar",
+     "quote": "- **61 песня** канала RUVSON, **447 дорожек**, **24 620 строк** лирики"
+    }
+   ]
+  },
+  {
+   "qty": "languages",
+   "scope": "singulyar",
+   "values": [
+    17,
+    157,
+    158,
+    197
+   ],
+   "sources": [
+    {
+     "value": 157,
+     "source_ref": "README singulyar",
+     "quote": "Офлайн-ядро караоке-вселенной RUVSON: **71 песня · флагман «Когда теряем» на 157 языках (конвейер: 1"
+    },
+    {
+     "value": 197,
+     "source_ref": "README singulyar",
+     "quote": "| Языки флагмана | **197** (цель 200) | versions.json → `счётчики.языков` (157 реальных srt+txt — `Д"
+    },
+    {
+     "value": 17,
+     "source_ref": "README singulyar",
+     "quote": "языки 17, фильтр моста 6, голос 6, сплит-регрессии 3), браузер **28/28** (Playwright: бандл грузится"
+    },
+    {
+     "value": 158,
+     "source_ref": "README singulyar",
+     "quote": "- **Флагман** «Когда теряем» (OutShadow feat RUVSON): оригинал + **157 YouTube-переводов** = 158 язы"
+    }
+   ]
+  },
+  {
+   "qty": "worlds",
+   "scope": "singulyar",
+   "values": [
+    6,
+    2026
+   ],
+   "sources": [
+    {
+     "value": 6,
+     "source_ref": "README singulyar",
+     "quote": "| Миры | **6 миров** (4 живых ветки: rumu, minus-fond, данные-дислокация, склад-полимата · могильник"
+    },
+    {
+     "value": 2026,
+     "source_ref": "README singulyar",
+     "quote": "- **Мировые практики 2026**: View Transitions (`@view-transition`) в мосту —"
+    }
+   ]
+  },
+  {
+   "qty": "pages",
+   "scope": "singulyar",
+   "values": [
+    15,
+    16,
+    26
+   ],
+   "sources": [
+    {
+     "value": 15,
+     "source_ref": "README singulyar",
+     "quote": "СИНГУЛЯР_27_ФУНДАМЕНТ.html        ·27 «ФУНДАМЕНТ» — визуальный канон v3.0 «Ambient OS»: 15 страниц"
+    },
+    {
+     "value": 26,
+     "source_ref": "README singulyar",
+     "quote": "- **СИНГУЛЯР·КОРД** (`БИБЛИОТЕКИ/корд/корд.js`, вшит первым скриптом во все 26 страниц):"
+    },
+    {
+     "value": 16,
+     "source_ref": "README singulyar",
+     "quote": "фраз, 16 страниц. Тест логики 111/111."
+    }
+   ]
+  },
+  {
+   "qty": "tests",
+   "scope": "singulyar",
+   "values": [
+    11,
+    16,
+    18,
+    19,
+    30,
+    49,
+    54,
+    58,
+    63,
+    111,
+    128,
+    147,
+    153
+   ],
+   "sources": [
+    {
+     "value": 16,
+     "source_ref": "README singulyar",
+     "quote": "ИНСТРУМЕНТЫ/                      Grabber + алгоритм + тесты ·16/·17/·18/·19/·20/·21 (Fusion, QR, за"
+    },
+    {
+     "value": 63,
+     "source_ref": "README singulyar",
+     "quote": "- Тесты: логика 63/63 (node, реальный код страницы; пересчёт 2026-12-09), браузер 29/29 (Playwright:"
+    },
+    {
+     "value": 19,
+     "source_ref": "README singulyar",
+     "quote": "- Тесты: ·19+сервер 12/12 (node --test, живой сервер на случайном порту), ·18 логика 55/55 (после па"
+    },
+    {
+     "value": 58,
+     "source_ref": "README singulyar",
+     "quote": "- Тесты: логика **58/58** (`node ИНСТРУМЕНТЫ/test_s20_logic.js` — синтаксис, романизация 11, прогоны"
+    },
+    {
+     "value": 18,
+     "source_ref": "README singulyar",
+     "quote": "0 ошибок консоли). Косяк среды: python `http.server` в песочнице виснет → тесты ·18/·20 переведены н"
+    },
+    {
+     "value": 11,
+     "source_ref": "README singulyar",
+     "quote": "- Тесты: мосты 11/11 (пересчёт 2026-12-09: node ИНСТРУМЕНТЫ/test_nit_s55_mosty.mjs — 11 pass / 0 fai"
+    },
+    {
+     "value": 147,
+     "source_ref": "README singulyar",
+     "quote": "мозг 30 · транспорт 9 · данные 384 · тесты/инструменты 147 · документы 14 ·"
+    },
+    {
+     "value": 30,
+     "source_ref": "README singulyar",
+     "quote": "- Тесты: мосты 30/30 (`node --test ИНСТРУМЕНТЫ/test_crystal_bridges.mjs`; пересчёт 2026-12-09),"
+    },
+    {
+     "value": 111,
+     "source_ref": "README singulyar",
+     "quote": "фраз, 16 страниц. Тест логики 111/111."
+    },
+    {
+     "value": 49,
+     "source_ref": "README singulyar",
+     "quote": "ИНСТРУКЦИЯ_СТАРТ 4-з/4-и/4-к/4-л, ссылки в КРУГЕ (модуль ·23). Тесты: 49/49 — `ИНСТРУМЕНТЫ/test_s24_"
+    },
+    {
+     "value": 128,
+     "source_ref": "README singulyar",
+     "quote": "(доступен без устройств); железобетонный тест перебирает все 128 комбинаций возможностей × 9 каналов"
+    },
+    {
+     "value": 153,
+     "source_ref": "README singulyar",
+     "quote": "- Тесты: логика **153/153** (`node ИНСТРУМЕНТЫ/test_s22_logic.js` — ядро из отгруженного файла по ма"
+    },
+    {
+     "value": 54,
+     "source_ref": "README singulyar",
+     "quote": "- Тесты: логика **54/54** (`node ИНСТРУМЕНТЫ/test_s21_logic.js` — ядро из отгруженного файла по марк"
+    }
+   ]
+  },
+  {
    "qty": "repositories",
    "scope": "karta",
    "values": [
@@ -7761,15 +7957,14 @@
    "scope": "ruvson-lyrics",
    "values": [
     9,
-    65,
     68,
     107
    ],
    "sources": [
     {
-     "value": 65,
+     "value": 68,
      "source_ref": "описание ruvson-lyrics",
-     "quote": "RUVSON — тексты 65 треков: черновики, пайплайн, финальный ZIP"
+     "quote": "RUVSON — тексты 68 треков: черновики, пайплайн, финальный ZIP (канон 2026-12-09)"
     },
     {
      "value": 68,
@@ -7805,202 +8000,6 @@
      "value": 89,
      "source_ref": "README ruvson-lyrics",
      "quote": "Файл лежит **в самом репо** пятью частями (~89 МБ, лимит git — 100 МБ"
-    }
-   ]
-  },
-  {
-   "qty": "songs",
-   "scope": "singulyar",
-   "values": [
-    61,
-    64,
-    68,
-    71
-   ],
-   "sources": [
-    {
-     "value": 71,
-     "source_ref": "README singulyar",
-     "quote": "Офлайн-ядро караоке-вселенной RUVSON: **71 песня · флагман «Когда теряем» на 157 языках (конвейер: 1"
-    },
-    {
-     "value": 64,
-     "source_ref": "README singulyar",
-     "quote": "СИНГУЛЯР_32_СЦЕНА.html            ·32 «СЦЕНА» — караоке фонда дома: 64 песни — играют оригинал с гол"
-    },
-    {
-     "value": 68,
-     "source_ref": "README singulyar",
-     "quote": "ДАННЫЕ/                           Тексты 68 песен (srt/lrc/txt; пересчёт 2026-12-09),"
-    },
-    {
-     "value": 61,
-     "source_ref": "README singulyar",
-     "quote": "- **61 песня** канала RUVSON, **447 дорожек**, **24 620 строк** лирики"
-    }
-   ]
-  },
-  {
-   "qty": "languages",
-   "scope": "singulyar",
-   "values": [
-    17,
-    157,
-    158,
-    197
-   ],
-   "sources": [
-    {
-     "value": 157,
-     "source_ref": "README singulyar",
-     "quote": "Офлайн-ядро караоке-вселенной RUVSON: **71 песня · флагман «Когда теряем» на 157 языках (конвейер: 1"
-    },
-    {
-     "value": 197,
-     "source_ref": "README singulyar",
-     "quote": "| Языки флагмана | **197** (цель 200) | versions.json → `счётчики.языков` (157 реальных srt+txt — `Д"
-    },
-    {
-     "value": 17,
-     "source_ref": "README singulyar",
-     "quote": "языки 17, фильтр моста 6, голос 6, сплит-регрессии 3), браузер **28/28** (Playwright: бандл грузится"
-    },
-    {
-     "value": 158,
-     "source_ref": "README singulyar",
-     "quote": "- **Флагман** «Когда теряем» (OutShadow feat RUVSON): оригинал + **157 YouTube-переводов** = 158 язы"
-    }
-   ]
-  },
-  {
-   "qty": "worlds",
-   "scope": "singulyar",
-   "values": [
-    6,
-    2026
-   ],
-   "sources": [
-    {
-     "value": 6,
-     "source_ref": "README singulyar",
-     "quote": "| Миры | **6 миров** (4 живых ветки: rumu, minus-fond, данные-дислокация, склад-полимата · могильник"
-    },
-    {
-     "value": 2026,
-     "source_ref": "README singulyar",
-     "quote": "- **Мировые практики 2026**: View Transitions (`@view-transition`) в мосту —"
-    }
-   ]
-  },
-  {
-   "qty": "pages",
-   "scope": "singulyar",
-   "values": [
-    15,
-    16,
-    26
-   ],
-   "sources": [
-    {
-     "value": 15,
-     "source_ref": "README singulyar",
-     "quote": "СИНГУЛЯР_27_ФУНДАМЕНТ.html        ·27 «ФУНДАМЕНТ» — визуальный канон v3.0 «Ambient OS»: 15 страниц"
-    },
-    {
-     "value": 26,
-     "source_ref": "README singulyar",
-     "quote": "- **СИНГУЛЯР·КОРД** (`БИБЛИОТЕКИ/корд/корд.js`, вшит первым скриптом во все 26 страниц):"
-    },
-    {
-     "value": 16,
-     "source_ref": "README singulyar",
-     "quote": "фраз, 16 страниц. Тест логики 111/111."
-    }
-   ]
-  },
-  {
-   "qty": "tests",
-   "scope": "singulyar",
-   "values": [
-    11,
-    16,
-    18,
-    19,
-    23,
-    30,
-    54,
-    58,
-    63,
-    111,
-    128,
-    147,
-    153
-   ],
-   "sources": [
-    {
-     "value": 16,
-     "source_ref": "README singulyar",
-     "quote": "ИНСТРУМЕНТЫ/                      Grabber + алгоритм + тесты ·16/·17/·18/·19/·20/·21 (Fusion, QR, за"
-    },
-    {
-     "value": 63,
-     "source_ref": "README singulyar",
-     "quote": "- Тесты: логика 63/63 (node, реальный код страницы; пересчёт 2026-12-09), браузер 29/29 (Playwright:"
-    },
-    {
-     "value": 19,
-     "source_ref": "README singulyar",
-     "quote": "- Тесты: ·19+сервер 12/12 (node --test, живой сервер на случайном порту), ·18 логика 55/55 (после па"
-    },
-    {
-     "value": 58,
-     "source_ref": "README singulyar",
-     "quote": "- Тесты: логика **58/58** (`node ИНСТРУМЕНТЫ/test_s20_logic.js` — синтаксис, романизация 11, прогоны"
-    },
-    {
-     "value": 18,
-     "source_ref": "README singulyar",
-     "quote": "0 ошибок консоли). Косяк среды: python `http.server` в песочнице виснет → тесты ·18/·20 переведены н"
-    },
-    {
-     "value": 11,
-     "source_ref": "README singulyar",
-     "quote": "- Тесты: мосты 11/11 (пересчёт 2026-12-09: node ИНСТРУМЕНТЫ/test_nit_s55_mosty.mjs — 11 pass / 0 fai"
-    },
-    {
-     "value": 147,
-     "source_ref": "README singulyar",
-     "quote": "мозг 30 · транспорт 9 · данные 384 · тесты/инструменты 147 · документы 14 ·"
-    },
-    {
-     "value": 30,
-     "source_ref": "README singulyar",
-     "quote": "- Тесты: мосты 30/30 (`node --test ИНСТРУМЕНТЫ/test_crystal_bridges.mjs`; пересчёт 2026-12-09),"
-    },
-    {
-     "value": 111,
-     "source_ref": "README singulyar",
-     "quote": "фраз, 16 страниц. Тест логики 111/111."
-    },
-    {
-     "value": 23,
-     "source_ref": "README singulyar",
-     "quote": "ИНСТРУКЦИЯ_СТАРТ 4-з/4-и/4-к/4-л, ссылки в КРУГЕ ·23. Тесты: `ИНСТРУМЕНТЫ/test_s24_logic.js` — 49/49"
-    },
-    {
-     "value": 128,
-     "source_ref": "README singulyar",
-     "quote": "(доступен без устройств); железобетонный тест перебирает все 128 комбинаций возможностей × 9 каналов"
-    },
-    {
-     "value": 153,
-     "source_ref": "README singulyar",
-     "quote": "- Тесты: логика **153/153** (`node ИНСТРУМЕНТЫ/test_s22_logic.js` — ядро из отгруженного файла по ма"
-    },
-    {
-     "value": 54,
-     "source_ref": "README singulyar",
-     "quote": "- Тесты: логика **54/54** (`node ИНСТРУМЕНТЫ/test_s21_logic.js` — ядро из отгруженного файла по марк"
     }
    ]
   },
@@ -8471,24 +8470,24 @@
   }
  ],
  "fsm": {
-  "run_id": "R20261209T092738Z",
+  "run_id": "R20261209T102520Z",
   "summary": {
-   "run_id": "R20261209T092738Z",
-   "ts": "2026-12-09T09:32:06Z",
+   "run_id": "R20261209T102520Z",
+   "ts": "2026-12-09T10:28:59Z",
    "repos": 91,
-   "commits_sum_clones": 21780,
-   "commits_author_search": 10741,
+   "commits_sum_clones": 21790,
+   "commits_author_search": 10746,
    "claims": 213,
-   "claims_pass": 78,
-   "claims_fail": 0,
+   "claims_pass": 91,
+   "claims_fail": 1,
    "contradictions": 30,
    "degraded_from": null,
    "delta_vs_prev": {
     "repos": 0,
-    "commits_sum_clones": 52,
-    "claims": -4,
-    "claims_fail": 0,
-    "contradictions": -2
+    "commits_sum_clones": 10,
+    "claims": 0,
+    "claims_fail": 1,
+    "contradictions": 0
    }
   },
   "state": "REPORT",
