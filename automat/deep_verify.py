@@ -540,13 +540,14 @@ def compare(claim, fact, spec, note):
 
 def claim_identity_key(claim):
     """Устойчивый ключ утверждения; claim_id намеренно не входит в идентичность."""
-    parts = (
+    parts = [
+        str(claim.get("source_ref") or ""),
         str(claim.get("qty") or ""),
         str(claim.get("scope") or "global"),
         str(claim.get("value")),
         (claim.get("quote") or "").strip()[:48],
-    )
-    return "|".join(parts)
+    ]
+    return json.dumps(parts, ensure_ascii=False, separators=(",", ":"))
 
 
 def _result_key(r):
@@ -619,6 +620,7 @@ def main():
         results.append({
             "claim_id": c.get("id"),
             "claim_key": claim_identity_key(c),
+            "source_ref": c.get("source_ref") or "",
             "qty": c.get("qty"),
             "scope": c.get("scope") or "global", "value": c.get("value"),
             "check": spec["type"], "spec_note": spec.get("note", ""),
