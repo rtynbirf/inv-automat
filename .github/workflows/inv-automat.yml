@@ -29,6 +29,8 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          export INV_RUN_ID="R$(date -u '+%Y%m%dT%H%M%SZ')"
+          echo "[run] shared evidence id: $INV_RUN_ID"
           python3 automat/deep_verify.py --user rtynbirf \
             --inventory docs/inventory.json --out docs || echo "[deep] прогон не удался — слой пропускается честно"
           python3 automat/inv_automat.py --user rtynbirf --repo-dir .
