@@ -160,6 +160,13 @@ def ch_run(spec, repo, clones, api, ctx):
     root = clones.path(repo)
     if not root:
         return None, "нет клона"
+    pre = spec.get("pre")
+    pre_rc = None
+    if pre:
+        # подготовка среды перед прогоном (например, зависимости из requirements.txt);
+        # неудача pre не прерывает проверку — основной cmd покажет честный rc
+        pre_rc, pre_out = run(pre, root, timeout=spec.get("pre_timeout", 300))
+        ctx["evidence"] = f"$ {pre} → rc={pre_rc}"
     cand = spec.get("candidates") or [spec.get("cmd")]
     outs = []
     for cmd in cand:
@@ -175,8 +182,11 @@ def ch_run(spec, repo, clones, api, ctx):
         if rc == 124:
             break
     cmd, rc, out = outs[-1]
-    ctx["evidence"] = f"$ {cmd} → rc={rc}; " + " | ".join(
+    evidence = f"$ {cmd} → rc={rc}; " + " | ".join(
         l for l in out.splitlines() if l.strip())[-260:]
+    if pre is not None:
+        evidence = f"$ {pre} → rc={pre_rc}; " + evidence
+    ctx["evidence"] = evidence
     if spec.get("parse") == "nn":
         pairs = parse_nn(out)
         if spec.get("expect"):
@@ -236,7 +246,7 @@ def _count_files(root, spec):
     sub = os.path.join(root, spec.get("sub", ""))
     if not os.path.isdir(sub):
         return None, f"нет пути {spec.get('sub')}"
-    exts = tuple(exts) if exts else None
+    exts = tuple(spec.get("exts") or ()) or None
     n = 0
     for dirpath, _dirs, files in os.walk(sub):
         if spec.get("depth") is not None:
@@ -333,12 +343,31 @@ def _count_source_glob(root, spec):
     return n, f"совпадений {spec.get('regex')} по {len(files)} файлам = {n}"
 
 
+def _count_units(root, spec):
+    """Счёт именованных единиц: каждая единица — список путей-кандидатов;
+    единица засчитана, если существует хотя бы один путь из списка.
+    Для заявок вида «N экспозиций/разделов одним томом», где перечень
+    именован и каждая единица — отдельная страница."""
+    root = root or ""
+    units = spec.get("units") or []
+    satisfied, missing = 0, []
+    for unit in units:
+        if any(os.path.isfile(os.path.join(root, p)) for p in unit):
+            satisfied += 1
+        else:
+            missing.append(unit[0])
+    note = f"единиц {satisfied}/{len(units)}"
+    if missing:
+        note += "; нет: " + ", ".join(missing)
+    return satisfied, note
+
+
 def _count_files_with(root, spec):
     sub = os.path.join(root, spec.get("sub", ""))
     if not os.path.isdir(sub):
         return None, f"нет пути {spec.get('sub')}"
     needle = spec["needle"]
-    exts = tuple(exts) if exts else None
+    exts = tuple(spec.get("exts") or ()) or None
     n = 0
     for dirpath, _dirs, files in os.walk(sub):
         for f in files:
@@ -433,6 +462,7 @@ CHECKERS = {
     "pdf_pages": lambda s, r, c, a, ctx: _pdf_pages(c.path(r) or "", s),
     "audio_count": lambda s, r, c, a, ctx: _count_files(c.path(r) or "", {**s, "exts": AUDIO_EXT}),
     "count_files_with": lambda s, r, c, a, ctx: _count_files_with(c.path(r) or "", s),
+    "count_units": lambda s, r, c, a, ctx: _count_units(c.path(r) or "", s),
     "count_source_glob": lambda s, r, c, a, ctx: _count_source_glob(c.path(r) or "", s),
     "api_repo_repo_count": lambda s, r, c, a, ctx: _api_repo_repo_count(a, s["repo"]),
     "semantic": lambda s, r, c, a, ctx: ("SEMANTIC", s.get("note", "")),
@@ -538,22 +568,36 @@ def compare(claim, fact, spec, note):
     return "FAIL", f"заявлено {value}, факт {fact}; {note}"
 
 
+def claim_identity_key(claim):
+    """Устойчивый ключ утверждения; claim_id намеренно не входит в идентичность."""
+    parts = [
+        str(claim.get("source_ref") or ""),
+        str(claim.get("qty") or ""),
+        str(claim.get("scope") or "global"),
+        str(claim.get("value")),
+        (claim.get("quote") or "").strip()[:48],
+    ]
+    return json.dumps(parts, ensure_ascii=False, separators=(",", ":"))
+
+
 def _result_key(r):
-    return (r.get("qty"), r.get("scope") or "global", str(r.get("value")),
-            (r.get("quote") or "").strip()[:48])
+    return r.get("claim_key") or claim_identity_key(r)
 
 
 def merge_results(prev_results, new_results):
-    """Кумулятивный реестр доказательств: новые результаты обновляют по ключу,
-    доказательства прошлых прогонов сохраняются."""
+    """Сохранить прежние результаты отдельно; текущие результаты не смешивать с историей."""
     merged = {_result_key(r): r for r in prev_results}
     for r in new_results:
         merged[_result_key(r)] = r
-    out = list(merged.values())
+    return list(merged.values())
+
+
+def _summary(results):
     summary = {}
-    for r in out:
-        summary[r["verdict"]] = summary.get(r["verdict"], 0) + 1
-    return out, summary
+    for result in results:
+        verdict = result.get("verdict", "UNKNOWN")
+        summary[verdict] = summary.get(verdict, 0) + 1
+    return summary
 
 
 def main():
@@ -604,7 +648,10 @@ def main():
         if spec["type"] in ("semantic", "manual"):
             fact = None
         results.append({
-            "claim_id": c.get("id"), "qty": c.get("qty"),
+            "claim_id": c.get("id"),
+            "claim_key": claim_identity_key(c),
+            "source_ref": c.get("source_ref") or "",
+            "qty": c.get("qty"),
             "scope": c.get("scope") or "global", "value": c.get("value"),
             "check": spec["type"], "spec_note": spec.get("note", ""),
             "fact": fact, "verdict": verdict,
@@ -612,41 +659,53 @@ def main():
             "quote": (c.get("quote") or "")[:140],
         })
 
-    summary = {}
-    for r in results:
-        summary[r["verdict"]] = summary.get(r["verdict"], 0) + 1
-    doc = {
-        "schema": "inv-automat.deep-verification.v1",
-        "run": datetime.now(timezone.utc).strftime("R%Y%m%dT%H%M%SZ"),
-        "user": args.user,
-        "claims_total": len(claims),
-        "unverifiable_total": sum(1 for c in claims if c.get("verdict") == "UNVERIFIABLE"),
-        "checked": len(results),
-        "matched_specs": matched,
-        "summary": summary,
-        "results": results,
-    }
-    # НАКОПЛЕНИЕ СВИДЕТЕЛЬСТВ: deep-verification.json — кумулятивный реестр.
-    # Прогон добавляет/обновляет результаты по ключу заявления, но не выбрасывает
-    # доказательства прошлых прогонов (заявления, ставшие PASS в прошлом цикле,
-    # в текущем UN-срезе отсутствуют — их доказательства обязаны выжить).
+    run_id = os.environ.get("INV_RUN_ID") or datetime.now(timezone.utc).strftime("R%Y%m%dT%H%M%SZ")
+    for result in results:
+        result["evidence_run_id"] = run_id
+        result["result_state"] = "current"
+    current_summary = _summary(results)
     os.makedirs(args.out, exist_ok=True)
     out_json = os.path.join(args.out, "deep-verification.json")
+    carried_results = []
     carried = 0
     if os.path.isfile(out_json):
         try:
             prev = json.load(open(out_json, encoding="utf-8"))
-            results, summary = merge_results(prev.get("results", []), results)
-            carried = len(prev.get("results", []))
-            doc["results"] = results
-            doc["checked"] = len(results)
-            doc["summary"] = summary
-            doc["carried_from_previous"] = carried
-        except Exception as e:  # noqa: BLE001 — честная полная перезапись при битом файле
-            print(f"[deep] накопление не удалось ({e}) — пишется свежий срез")
+            # v2 уже разделяет свежий срез и историю; v1 мигрируется целиком в историю.
+            previous_current = prev.get("current_results")
+            if previous_current is None:
+                previous_current = prev.get("results", [])
+            previous_history = prev.get("carried_results", [])
+            for historical in previous_history + previous_current:
+                historical["result_state"] = "carried"
+                historical.setdefault("evidence_run_id", prev.get("run") or "legacy-unknown")
+            carried_results = merge_results(previous_history, previous_current)
+            carried = len(carried_results)
+        except Exception as e:  # noqa: BLE001 — битая история не загрязняет текущий срез
+            print(f"[deep] история не загружена ({e}) — сохраняется свежий срез")
+            carried_results = []
+    doc = {
+        "schema": "inv-automat.deep-verification.v2",
+        "run": run_id,
+        "user": args.user,
+        "claims_total": len(claims),
+        "unverifiable_total": sum(1 for c in claims if c.get("verdict") == "UNVERIFIABLE"),
+        "checked": matched,
+        "checked_this_run": matched,
+        "matched_specs": matched,
+        "carried_from_previous": carried,
+        "cumulative_results": len(results) + len(carried_results),
+        "summary": current_summary,
+        "cumulative_summary": _summary(carried_results + results),
+        "current_results": results,
+        "carried_results": carried_results,
+        # Совместимость с читателями v1: results теперь строго текущий срез.
+        "results": results,
+    }
     json.dump(doc, open(out_json, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(json.dumps({"checked": len(results), "summary": summary,
-                      "out": out_json}, ensure_ascii=False))
+    print(json.dumps({"checked": matched, "current_results": len(results),
+                      "carried_results": len(carried_results),
+                      "summary": current_summary, "out": out_json}, ensure_ascii=False))
 
 
 def apply_deep_results(claims, path=None):
@@ -658,16 +717,20 @@ def apply_deep_results(claims, path=None):
         doc = json.load(open(path, encoding="utf-8"))
     except Exception:  # noqa: BLE001
         return 0
+    # Только текущий запуск может менять claims. Для v1 fallback нужен
+    # для старых артефактов; после первой записи v2 история не применяется.
+    current_results = doc.get("current_results")
+    if current_results is None:
+        current_results = doc.get("results", [])
     by_key = {}
-    for r in doc.get("results", []):
-        by_key[(r.get("qty"), r.get("scope"), str(r.get("value")),
-                (r.get("quote") or "").strip()[:48])] = r
+    for r in current_results:
+        key = r.get("claim_key") or claim_identity_key(r)
+        by_key[key] = r
     n = 0
     for c in claims:
         if c.get("verdict") != "UNVERIFIABLE":
             continue
-        r = by_key.get((c.get("qty"), c.get("scope") or "global",
-                        str(c.get("value")), (c.get("quote") or "").strip()[:48]))
+        r = by_key.get(claim_identity_key(c))
         if not r:
             continue
         n += 1

@@ -71,7 +71,7 @@ class Automat:
         self.workers = workers
         self.core_wait = core_wait
         self.profile_cache = profile_cache
-        self.run_id = "R" + datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+        self.run_id = os.environ.get("INV_RUN_ID") or ("R" + datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ"))
         self.ledger_path = os.path.join(repo_dir, "automat/ledger/runs.jsonl")
         self.state_path = os.path.join(repo_dir, "automat/state.json")
         self.report_path = os.path.join(repo_dir, "docs/index.html")

@@ -13,6 +13,7 @@ on:
   push:
     branches:
       - fix/dom-avtomat-workflow-2026-12-08
+      - fix/deep-evidence-persistence-2026-12-09
   schedule:
     - cron: "50 5 * * *"
 permissions:
