@@ -9,6 +9,7 @@ on:
   push:
     branches:
       - fix/dom-avtomat-workflow-2026-12-08
+      - fix/deep-evidence-persistence-2026-12-09
 permissions:
   contents: write
 # Inventory writes its ledger back to the same branch. Serialize runs so two
@@ -40,6 +41,7 @@ jobs:
           retention-days: 90
           path: |
             docs/inventory.json
+            docs/deep-verification.json
             docs/index.html
             automat/ledger/runs.jsonl
             automat/state.json
@@ -51,12 +53,13 @@ jobs:
           git config user.name "inv-automat[bot]"
           git config user.email "inv-automat@users.noreply.github.com"
           tmp="$(mktemp -d)"
-          cp docs/inventory.json docs/index.html automat/state.json "$tmp/"
+          cp docs/inventory.json docs/deep-verification.json docs/index.html automat/state.json "$tmp/"
           cp automat/ledger/runs.jsonl "$tmp/local-ledger.jsonl"
           for attempt in 1 2 3; do
             git fetch origin "$BRANCH"
             git reset --hard "origin/$BRANCH"
             cp "$tmp/inventory.json" docs/inventory.json
+            cp "$tmp/deep-verification.json" docs/deep-verification.json
             cp "$tmp/index.html" docs/index.html
             cp "$tmp/state.json" automat/state.json
             python3 - "$tmp/local-ledger.jsonl" automat/ledger/runs.jsonl <<'PY'
@@ -71,7 +74,7 @@ jobs:
           with open(remote_path, "w", encoding="utf-8") as f:
               f.write("\n".join(merged) + ("\n" if merged else ""))
           PY
-            git add automat/ledger/runs.jsonl automat/state.json docs/inventory.json docs/index.html
+            git add automat/ledger/runs.jsonl automat/state.json docs/inventory.json docs/deep-verification.json docs/index.html
             if git diff --cached --quiet; then
               echo "Свидетельства уже присутствуют в ветке"
               exit 0
