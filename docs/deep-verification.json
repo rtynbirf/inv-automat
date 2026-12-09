@@ -1,17 +1,17 @@
 {
  "schema": "inv-automat.deep-verification.v1",
- "run": "R20261208T214818Z",
+ "run": "R20261209T065758Z",
  "user": "rtynbirf",
- "claims_total": 220,
- "unverifiable_total": 205,
+ "claims_total": 217,
+ "unverifiable_total": 126,
  "checked": 205,
- "matched_specs": 205,
+ "matched_specs": 119,
  "summary": {
-  "PASS": 64,
-  "STILL_UNVERIFIABLE": 51,
+  "PASS": 61,
+  "STILL_UNVERIFIABLE": 47,
   "SEMANTIC_SCOPE": 63,
-  "STALE": 25,
-  "FAIL": 2
+  "FAIL": 2,
+  "STALE": 32
  },
  "results": [
   {
@@ -51,7 +51,7 @@
    "quote": "Offline karaoke universe RUVSON: 68 songs × 197 languages (goal 200). PWA — download it, open it, sing."
   },
   {
-   "claim_id": 14,
+   "claim_id": 88,
    "qty": "worlds",
    "scope": "POLYMATH-ATLAS-GESTALT-CANON",
    "value": 25,
@@ -63,7 +63,7 @@
    "quote": "| `OSA4/ModelCheck.lean` | MODEL CHECK ядра: исчерпывающий перебор законов на конечных областях (алгебры `PT`, `EffectLevel`, `Belief`; 25 м"
   },
   {
-   "claim_id": 15,
+   "claim_id": 89,
    "qty": "tests",
    "scope": "POLYMATH-ATLAS-GESTALT-CANON",
    "value": 20,
@@ -90,7 +90,7 @@
    "quote": "selftest 135/135, лестница 16 веток ZERO-FLIP, батареи 6/6 REPRODUCED=0"
   },
   {
-   "claim_id": 17,
+   "claim_id": 91,
    "qty": "tests",
    "scope": "uace-pml",
    "value": 195,
@@ -102,7 +102,7 @@
    "quote": "| **v29.0.1-evidence** (HOTFIX H1–H13) | `download/uace-pml-v29.0.1-evidence.user.js` | `8e267bf454c08cdaabf183aa24d0d7ad` | node --check PA"
   },
   {
-   "claim_id": 18,
+   "claim_id": 92,
    "qty": "tests_ratio",
    "scope": "uace-pml",
    "value": null,
@@ -126,7 +126,7 @@
    "quote": "python3 scripts/test_negative.py         # П54 ×6: негативный тест 8/8 — красный гейт доказан"
   },
   {
-   "claim_id": 20,
+   "claim_id": 76,
    "qty": "tools",
    "scope": "H-PE11-PHOENIX",
    "value": 3128,
@@ -150,7 +150,7 @@
    "quote": "Personal sovereign media-OS. 5-layer LFS-style self-bootstrapping repo. SINGULYAR Emergent Intent Runtime v0.6. 35 ADRs. make verify 33/33. "
   },
   {
-   "claim_id": 22,
+   "claim_id": 95,
    "qty": "tests",
    "scope": "polymath-os",
    "value": 4,
@@ -162,15 +162,15 @@
    "quote": "| Последний релиз | **v3.25.0** (2026-11-06) · 8 артефактов · цепь аттестаций ×4 (cosign + SLSA) |"
   },
   {
-   "claim_id": 23,
+   "claim_id": 96,
    "qty": "tests",
    "scope": "polymath-os",
    "value": 295,
    "check": "run",
    "spec_note": "снимок README: 295; живой прогон 291 passed / 0 failed",
-   "fact": 291,
-   "verdict": "STALE",
-   "note": "снимок: заявлено 295, живой факт 291; $ bash -c 'cd runtime && python3 -m pytest -q 2>&1 | tail -3' → rc=0; .....................sss................................................ [ 97%] | ...s...                                                                  [100%] | 291 passed, 4 skipped in 11.68s",
+   "fact": null,
+   "verdict": "STILL_UNVERIFIABLE",
+   "note": "число пройденных тестов не распознано; $ bash -c 'cd runtime && python3 -m pytest -q 2>&1 | tail -3' → rc=0; /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3: No module named pytest",
    "quote": "| 01  | SINGULYAR EIR passes all 295 tests (including real `os._exit` between effect and recording, +12 new for v0.6 phrase matching) | `cd "
   },
   {
@@ -276,7 +276,7 @@
    "quote": "**To reproduce**: clone this repo, run `make verify`. You will see the same 33/33 PASS result."
   },
   {
-   "claim_id": 31,
+   "claim_id": 104,
    "qty": "dependencies",
    "scope": "polymath-os",
    "value": 310,
@@ -300,7 +300,7 @@
    "quote": "- Дополнения ПОЛИМАТа (знания модели + веб-данные 2025-2026): 120 инструментов (список SUPPLEMENTS в scripts/02_add_supplements.py)"
   },
   {
-   "claim_id": 35,
+   "claim_id": 105,
    "qty": "tests",
    "scope": "combain-v2",
    "value": 22,
@@ -324,7 +324,7 @@
    "quote": "test/smoke.js         63 интеграционных теста (REST+WS+security, изолированная БД)"
   },
   {
-   "claim_id": 37,
+   "claim_id": 107,
    "qty": "repositories",
    "scope": "repo-seed",
    "value": 1,
@@ -348,7 +348,7 @@
    "quote": "python3 src/runtime/harness/confession_test.py   # живой прогон 7 фаз: фабрикации, scope, бюджет, сбой, подделка журнала"
   },
   {
-   "claim_id": 39,
+   "claim_id": 109,
    "qty": "languages",
    "scope": "nous",
    "value": 5,
@@ -360,7 +360,7 @@
    "quote": "| `docs/razbor/` | Досье РАЗБОР 9 | аудит монолога исполнителя, сетевая разведка вопроса в 5 языках, КОСТЬ 0 (тикет 0018) |"
   },
   {
-   "claim_id": 40,
+   "claim_id": 110,
    "qty": "cells",
    "scope": "nous",
    "value": 80,
@@ -396,7 +396,7 @@
    "quote": "9493 коммита · 3 подписчика · ρ̇ > 0** (снимок суточной сверки; проверка —"
   },
   {
-   "claim_id": 43,
+   "claim_id": 113,
    "qty": "worlds",
    "scope": "nous",
    "value": 11,
@@ -432,7 +432,7 @@
    "quote": "| `audit/inventory-2026-11-08.json` | Снимок-сверка аккаунта на дату мандата (41 репозиторий) |"
   },
   {
-   "claim_id": 46,
+   "claim_id": 114,
    "qty": "tests",
    "scope": "invariant-manifest",
    "value": 7170,
@@ -444,7 +444,7 @@
    "quote": "МАНИФЕСТ ИНВАРИАНТА · FORK 3 · v0.2.3 · CONDITIONAL PASS · seed 7170 · stdlib-only · порождение должно мочь быть опровергнутым"
   },
   {
-   "claim_id": 47,
+   "claim_id": 115,
    "qty": "tests",
    "scope": "invariant-manifest",
    "value": 7170,
@@ -468,7 +468,7 @@
    "quote": "Слепой клон-суд R4–R6 (2026-11-18): 10 дефектных клеток, BREAK-претензия C10-T2b. Механика: 8/8 PASS. ПОЛНЫЙ PASS — только через внешнего су"
   },
   {
-   "claim_id": 49,
+   "claim_id": 117,
    "qty": "languages",
    "scope": "invariant-manifest",
    "value": 7170,
@@ -492,7 +492,7 @@
    "quote": "| Инструменты из открытого source загружены? | ✅ Реестр **41 инструмента** `tools/open_source_tools.json` (ComfyUI, FLUX.1-schnell, SDXL, Wa"
   },
   {
-   "claim_id": 51,
+   "claim_id": 119,
    "qty": "paintings",
    "scope": "polymath-gen",
    "value": 1,
@@ -516,7 +516,7 @@
    "quote": "- Аккаунт: rtynbirf «Полимат-Универсум», 53 публичных репозитория, создан 2022-12-01."
   },
   {
-   "claim_id": 53,
+   "claim_id": 121,
    "qty": "languages",
    "scope": "domovoy-ritual",
    "value": 20,
@@ -528,7 +528,7 @@
    "quote": "- Вселено: `linguistic-code` — издание «Лингвистический код: 20 языков»; `domovoy-ritual` — настоящий Закон и Домовой."
   },
   {
-   "claim_id": 54,
+   "claim_id": 122,
    "qty": "repositories",
    "scope": "github-runbook",
    "value": 40,
@@ -540,7 +540,7 @@
    "quote": "GitHub после создания репозитория предлагает ~40 переключателей. Документация объясняет"
   },
   {
-   "claim_id": 55,
+   "claim_id": 123,
    "qty": "repositories",
    "scope": "github-runbook",
    "value": 2,
@@ -552,7 +552,7 @@
    "quote": "3. **Выключи шум**: Wiki, Projects, Discussions — OFF, если работаешь через файлы в репо (`02`)."
   },
   {
-   "claim_id": 56,
+   "claim_id": 81,
    "qty": "tools",
    "scope": "agryp",
    "value": 2444,
@@ -564,7 +564,7 @@
    "quote": "санитайзеры ASan+UBSan; каталог инструментов 2444 позиции × 34 категории;"
   },
   {
-   "claim_id": 57,
+   "claim_id": 82,
    "qty": "repositories",
    "scope": "agryp",
    "value": 16,
@@ -576,7 +576,7 @@
    "quote": "- [CONSTITUTION.md](CONSTITUTION.md) — конституция репо: 16 статей,"
   },
   {
-   "claim_id": 58,
+   "claim_id": 124,
    "qty": "tests_ratio",
    "scope": "polymath-atlas-v107",
    "value": null,
@@ -588,7 +588,7 @@
    "quote": "4. **TerminalGate 6/7 PASS (85.7%)** — метрика, определённая самой системой. Самооценка, не внешний суд."
   },
   {
-   "claim_id": 59,
+   "claim_id": 125,
    "qty": "repositories",
    "scope": "code",
    "value": 1,
@@ -612,7 +612,7 @@
    "quote": "> Собрана 2026-11-11 из 6 репозиториев аккаунта rtynbirf. Каждая глава — снимок `main` оригинала на дату сборки (см. `PROVENANCE.md` внутри "
   },
   {
-   "claim_id": 61,
+   "claim_id": 86,
    "qty": "tools",
    "scope": "ekspozicii",
    "value": 55,
@@ -624,19 +624,19 @@
    "quote": "| [polymath-tools-atlas](https://github.com/rtynbirf/ekspozicii/tree/main/glavy/polymath-tools-atlas) | [оригинал](https://github.com/rtynbi"
   },
   {
-   "claim_id": 62,
+   "claim_id": 87,
    "qty": "repositories",
    "scope": "ekspozicii",
    "value": 7,
    "check": "count_files",
    "spec_note": "",
-   "fact": null,
-   "verdict": "STILL_UNVERIFIABLE",
-   "note": "CHECK_ERROR: cannot access local variable 'exts' where it is not associated with a value",
+   "fact": 22,
+   "verdict": "FAIL",
+   "note": "заявлено 7, факт 22; файлов  = 22",
    "quote": "Книга: 7 автономных HTML-экспозиций одним томом — Эволюция Веба, Хроника Windows, Язык сквозь эпохи (2 редакции), философия языка, TOOLS-ATL"
   },
   {
-   "claim_id": 63,
+   "claim_id": 80,
    "qty": "tests",
    "scope": "os-forge",
    "value": 1,
@@ -648,7 +648,7 @@
    "quote": "первого входа (`OSFORGE:rotate-pass`, Order 1) заменяет его на новый"
   },
   {
-   "claim_id": 64,
+   "claim_id": 126,
    "qty": "tests",
    "scope": "relomat",
    "value": 11,
@@ -672,7 +672,7 @@
    "quote": "**ВЕРСИЯ:** 1.0 · **ДАТА:** 2026-11-20 · **СТАТУС:** работает (unittest 11/11 · пары 43/43 · эмерджентные 11/11)"
   },
   {
-   "claim_id": 66,
+   "claim_id": 128,
    "qty": "tools",
    "scope": "relomat",
    "value": 4,
@@ -684,7 +684,7 @@
    "quote": "| Категориальные ловушки (категория×метод, свойство×инструмент, экземпляр×класс) | 4/4 |"
   },
   {
-   "claim_id": 67,
+   "claim_id": 74,
    "qty": "repositories",
    "scope": "release-vault",
    "value": 500,
@@ -696,7 +696,7 @@
    "quote": "Actions-storage квоты приватных репо (лимит 500 МБ был переполнен ×50)."
   },
   {
-   "claim_id": 68,
+   "claim_id": 75,
    "qty": "repositories",
    "scope": "release-vault",
    "value": 8112026,
@@ -732,7 +732,7 @@
    "quote": "Исполнение канона — автомат **relomat** (см. соседний репозиторий): unittest 11/11, верификация строк"
   },
   {
-   "claim_id": 71,
+   "claim_id": 131,
    "qty": "worlds",
    "scope": "global-practice-atlas",
    "value": 2026,
@@ -756,7 +756,7 @@
    "quote": "- `УСТАВ-ЭМЕРДЖЕНТНЫЙ.md` — эмерджентный слой: 8 сходящихся принципов П1–П8 + 7 уставов У-1–У-7 (синтез мировых практик 2025–2026)."
   },
   {
-   "claim_id": 73,
+   "claim_id": 132,
    "qty": "tests",
    "scope": "lex-domus",
    "value": 71,
@@ -795,7 +795,7 @@
    "quote": "- ✅ v2 автономия: compose → render → критик → рефайн → autolog; selftest **24/24** (ядро + сервер + проекты + M5 + M6);"
   },
   {
-   "claim_id": 76,
+   "claim_id": 135,
    "qty": "tests",
    "scope": "revo",
    "value": 21,
@@ -807,7 +807,7 @@
    "quote": "- ✅ реестр рендер-бэкендов (F-25: `backend_registry.py` + плагин `poster`, новый бэкенд = файл в backends/ без правки ядра) и image2layout ("
   },
   {
-   "claim_id": 77,
+   "claim_id": 64,
    "qty": "worlds",
    "scope": "factum",
    "value": 12,
@@ -819,7 +819,7 @@
    "quote": "за 336 сеянцев в двух мирах (SKI 12 поколений, CHEM 30 поколений)."
   },
   {
-   "claim_id": 78,
+   "claim_id": 65,
    "qty": "repositories",
    "scope": "factum",
    "value": 10,
@@ -867,7 +867,7 @@
    "quote": "Канон правил агентов: `.github/AGENTS.md` (наследуется всеми 63 репо)."
   },
   {
-   "claim_id": 82,
+   "claim_id": 137,
    "qty": "repositories",
    "scope": "meta",
    "value": 1,
@@ -903,19 +903,19 @@
    "quote": "| Артефакт | `MAP.md` + `map.json` — сборка 2026-11-25T20:27:04+00:00: 83 публичных репо, 7 языков, 83 пуша за 30 дней |"
   },
   {
-   "claim_id": 85,
+   "claim_id": 140,
    "qty": "tests",
    "scope": "lex-naturae",
    "value": 68,
    "check": "run",
    "spec_note": "",
-   "fact": 71,
-   "verdict": "PASS",
-   "note": "pytest: 71 passed; выросло 68→71; $ python3 -m pytest -q test_lex_naturae.py → rc=0; .......................................................................  [100%] | 71 passed in 0.41s",
+   "fact": null,
+   "verdict": "STILL_UNVERIFIABLE",
+   "note": "число пройденных тестов не распознано; $ python3 -m pytest -q test_lex_naturae.py → rc=1; /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3: No module named pytest",
    "quote": "Независимый аудит v0.6→v0.7 выполнен Z.ai (не автором v0.6). 20 атак, не входящих в 68 тестов автора. 19 отбиты v0.6; 1 gap (BOM) исправлен "
   },
   {
-   "claim_id": 86,
+   "claim_id": 141,
    "qty": "tests",
    "scope": "singulyar-a0-audit",
    "value": 7,
@@ -927,7 +927,7 @@
    "quote": "STRUCTURE PASS 7 узлов + lex-naturae valid=true 8/8; границы в PROVENANCE.md)"
   },
   {
-   "claim_id": 87,
+   "claim_id": 142,
    "qty": "tests",
    "scope": "singulyar-a0-audit",
    "value": 920,
@@ -951,7 +951,7 @@
    "quote": "> Собрана 2026-11-11 из 2 репозиториев аккаунта rtynbirf. Каждая глава — снимок `main` оригинала на дату сборки (см. `PROVENANCE.md` внутри "
   },
   {
-   "claim_id": 89,
+   "claim_id": 67,
    "qty": "tests",
    "scope": "runtime-protocol",
    "value": 7,
@@ -963,7 +963,7 @@
    "quote": "make verify    # 17 живых приёмок (unittest: 7 ядра + 10 контура)"
   },
   {
-   "claim_id": 90,
+   "claim_id": 68,
    "qty": "dependencies",
    "scope": "runtime-protocol",
    "value": 310,
@@ -975,19 +975,19 @@
    "quote": "Зависимости: Python 3.10+ (stdlib only). Ничего скачивать не нужно."
   },
   {
-   "claim_id": 91,
+   "claim_id": 69,
    "qty": "tests",
    "scope": "nemoy-svidetel",
    "value": 29,
    "check": "run",
    "spec_note": "",
-   "fact": 42,
-   "verdict": "PASS",
-   "note": "pytest: 42 passed; выросло 29→42; $ python3 -m pytest -q tests/ → rc=0; ..........................................                               [100%] | 42 passed in 0.36s",
+   "fact": null,
+   "verdict": "STILL_UNVERIFIABLE",
+   "note": "число пройденных тестов не распознано; $ python3 -m pytest -q tests/ → rc=1; /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3: No module named pytest",
    "quote": "python3 -m pytest -q tests/             # 29 тестов (19 colleague + 10 merge)"
   },
   {
-   "claim_id": 92,
+   "claim_id": 70,
    "qty": "tests",
    "scope": "nemoy-svidetel",
    "value": 83,
@@ -999,7 +999,7 @@
    "quote": "gates:            83 PASS / 1 FAIL / 36 UNKNOWN"
   },
   {
-   "claim_id": 93,
+   "claim_id": 71,
    "qty": "tests",
    "scope": "nemoy-svidetel",
    "value": 5,
@@ -1011,15 +1011,15 @@
    "quote": "all-pass:         5/24"
   },
   {
-   "claim_id": 94,
+   "claim_id": 144,
    "qty": "tests",
    "scope": "lfs-core",
    "value": 15,
    "check": "run",
    "spec_note": "",
-   "fact": 5,
-   "verdict": "FAIL",
-   "note": "заявлено 15, фактически пройдено 5; $ python3 -m pytest -q tests/test_core.py → rc=0; .....                                                                    [100%] | 5 passed in 0.24s",
+   "fact": null,
+   "verdict": "STILL_UNVERIFIABLE",
+   "note": "число пройденных тестов не распознано; $ python3 -m pytest -q tests/test_core.py → rc=1; /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3: No module named pytest",
    "quote": "| `v0.6.1` | большой аудит | commitment ценен; функциональная ценность целей НЕ подтверждена; decay/harsh; 15 тестов |"
   },
   {
@@ -1035,7 +1035,7 @@
    "quote": "> Собрана 2026-11-11 из 6 репозиториев аккаунта rtynbirf; снимки глав сведены с живыми HEAD оригиналов тактом «ФОНД 71 ЕДИНЫЙ» 2026-12-01. К"
   },
   {
-   "claim_id": 96,
+   "claim_id": 146,
    "qty": "songs",
    "scope": "ruvson",
    "value": 71,
@@ -1071,7 +1071,7 @@
    "quote": "**Живая вселенная песни — вне книги**: репозиторий [singulyar](https://github.com/rtynbirf/singulyar) · сайт https://rtynbirf.github.io/sing"
   },
   {
-   "claim_id": 99,
+   "claim_id": 14,
    "qty": "dependencies",
    "scope": "domovoy-tweaker",
    "value": 102,
@@ -1083,7 +1083,7 @@
    "quote": "группы функций с зависимостями поверх профилей (№102); явная миграция журнала"
   },
   {
-   "claim_id": 100,
+   "claim_id": 149,
    "qty": "repositories",
    "scope": "kb",
    "value": 1,
@@ -1107,7 +1107,7 @@
    "quote": "| репо всего | **91** |"
   },
   {
-   "claim_id": 103,
+   "claim_id": 17,
    "qty": "repositories",
    "scope": "karta",
    "value": 21172,
@@ -1119,7 +1119,7 @@
    "quote": "| коммитов в живых репо | 21172 |"
   },
   {
-   "claim_id": 105,
+   "claim_id": 19,
    "qty": "tests",
    "scope": "karta",
    "value": 290,
@@ -1155,15 +1155,15 @@
    "quote": "| [singulyar](singulyar) | SINGULYAR | 395 | 819311 KB | СИНГУЛЯР — офлайн-вселенная караоке RUVSON: 68 песен · 197 языков (цель 200) · ОРКЕ"
   },
   {
-   "claim_id": 108,
+   "claim_id": 22,
    "qty": "songs",
    "scope": "karta",
    "value": 65,
    "check": "count_files",
    "spec_note": "",
-   "fact": null,
-   "verdict": "STILL_UNVERIFIABLE",
-   "note": "CHECK_ERROR: cannot access local variable 'exts' where it is not associated with a value",
+   "fact": 68,
+   "verdict": "STALE",
+   "note": "снимок: заявлено 65, живой факт 68",
    "quote": "| [ruvson-lyrics](ruvson-lyrics) | РЕВО·ЭКСПОЗИЦИИ | 286 | 7390 KB | RUVSON — тексты 65 треков: черновики, пайплайн, финальный ZIP |"
   },
   {
@@ -1179,7 +1179,7 @@
    "quote": "| [hologram](hologram) | РОЙ·ЯЧЕЙКИ | 284 | 3528 KB | осколок знает целое: Merkle-осколки + Рид-Соломон (Целое из любых k из n), 87 репо все"
   },
   {
-   "claim_id": 110,
+   "claim_id": 24,
    "qty": "tests",
    "scope": "karta",
    "value": 7170,
@@ -1227,7 +1227,7 @@
    "quote": "| репо всего | 88 | 91 | **RASSINHRON** | расхождение +3; перепись организма 2026-12-01 (такт «ФОНД 71 ЕДИНЫЙ»: API /user/repos, 88 тел) — з"
   },
   {
-   "claim_id": 115,
+   "claim_id": 29,
    "qty": "pages",
    "scope": "karta",
    "value": 100,
@@ -1239,7 +1239,7 @@
    "quote": "| коммитов всего | 16040 | 21251 | **RASSINHRON** | расхождение +5211; перепись организма 2026-12-01, живой счёт через API /commits per_page"
   },
   {
-   "claim_id": 116,
+   "claim_id": 30,
    "qty": "commits",
    "scope": "karta",
    "value": 2308,
@@ -1251,7 +1251,7 @@
    "quote": "| 2308 коммитов за ноябрь 2026 | — | не перепроверено этим прогоном | **UNVERIFIED_SUBMITTER_ASSERTION** | заявка 15.11 — нужна выборка по д"
   },
   {
-   "claim_id": 117,
+   "claim_id": 31,
    "qty": "paintings",
    "scope": "karta",
    "value": 42,
@@ -1263,7 +1263,7 @@
    "quote": "| 42 полотна | — | не перепроверено этим прогоном | **UNVERIFIED_SUBMITTER_ASSERTION** | заявка 15.11 — счёт по репо-экспозициям |"
   },
   {
-   "claim_id": 118,
+   "claim_id": 32,
    "qty": "repositories",
    "scope": "karta",
    "value": 115,
@@ -1275,7 +1275,7 @@
    "quote": "- вынесено из монокультуры вендора: **70/91 репо**, полная история: 115 веток, 293 тегов"
   },
   {
-   "claim_id": 119,
+   "claim_id": 33,
    "qty": "rooms",
    "scope": "karta",
    "value": 21,
@@ -1287,7 +1287,7 @@
    "quote": "- зеркало отстаёт от территории на 21 комнат(у): они родились после зеркала; перезеркалить по приказу Хозяина"
   },
   {
-   "claim_id": 120,
+   "claim_id": 34,
    "qty": "repositories",
    "scope": "karta",
    "value": 69,
@@ -1299,7 +1299,7 @@
    "quote": "- дыра первой зеркалировки (`.github`, 68 записей манифеста при 69 репо; dot-слепой глоб `*.git` генератора v1) лечится `gen_manifest.py` (o"
   },
   {
-   "claim_id": 121,
+   "claim_id": 151,
    "qty": "cells",
    "scope": "edinyy-svod",
    "value": 96,
@@ -1311,7 +1311,7 @@
    "quote": "канона. Дом — конечный автомат: автомат статуса (8 состояний × 12 событий = 96 клеток) и"
   },
   {
-   "claim_id": 122,
+   "claim_id": 152,
    "qty": "cells",
    "scope": "edinyy-svod",
    "value": 120,
@@ -1323,7 +1323,7 @@
    "quote": "автомат дисциплины мышления (10 состояний × 12 событий = 120 клеток), грамматика одна —"
   },
   {
-   "claim_id": 123,
+   "claim_id": 153,
    "qty": "tests_ratio",
    "scope": "edinyy-svod",
    "value": null,
@@ -1335,19 +1335,19 @@
    "quote": "| Проверки | независимый прогон из чистого клона GitHub — **60/60 PASS** · pytest **40/40** · ДМ-автомат **67/67** · закон `dm/automaton_del"
   },
   {
-   "claim_id": 124,
+   "claim_id": 154,
    "qty": "tests",
    "scope": "edinyy-svod",
    "value": 40,
    "check": "run",
    "spec_note": "",
-   "fact": 40,
-   "verdict": "PASS",
-   "note": "pytest: 40 passed — пройдено 40; $ bash -c 'cd singulyar_host && python3 -m pytest -q 2>&1 | tail -3' → rc=0; ........................................                                 [100%] | 40 passed in 0.26s",
+   "fact": null,
+   "verdict": "STILL_UNVERIFIABLE",
+   "note": "число пройденных тестов не распознано; $ bash -c 'cd singulyar_host && python3 -m pytest -q 2>&1 | tail -3' → rc=0; /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3: No module named pytest",
    "quote": "| Проверки | независимый прогон из чистого клона GitHub — **60/60 PASS** · pytest **40/40** · ДМ-автомат **67/67** · закон `dm/automaton_del"
   },
   {
-   "claim_id": 125,
+   "claim_id": 150,
    "qty": "tests",
    "scope": "cell65-host",
    "value": 8,
@@ -1371,7 +1371,7 @@
    "quote": "Настроено API по всем 17 репо (кроме двух архивов — они read-only):"
   },
   {
-   "claim_id": 127,
+   "claim_id": 156,
    "qty": "repositories",
    "scope": "repo-doctrine",
    "value": 15,
@@ -1383,7 +1383,7 @@
    "quote": "## БЫСТРЫЙ СТАРТ: НОВОЕ РЕПО ЗА 15 МИНУТ"
   },
   {
-   "claim_id": 128,
+   "claim_id": 157,
    "qty": "pages",
    "scope": "repo-doctrine",
    "value": 512711,
@@ -1395,7 +1395,7 @@
    "quote": "### Соц-превью · правило страниц (правило 51, 27.11.2026)"
   },
   {
-   "claim_id": 129,
+   "claim_id": 158,
    "qty": "tests",
    "scope": "neutral-browser",
    "value": 36,
@@ -1431,7 +1431,7 @@
    "quote": "| Числовые символьные ссылки с нормативной таблицей windows-1252 (0x80–0x9F) и правилами U+FFFD | VERIFIED | юнит-тесты: `&#128;`→€, `&#xD80"
   },
   {
-   "claim_id": 132,
+   "claim_id": 161,
    "qty": "pages",
    "scope": "neutral-browser",
    "value": 6,
@@ -1443,7 +1443,7 @@
    "quote": "| Каскад (author origin): победитель = max(important, inline, специфичность, порядок источника); инлайн-стиль бьёт обычные правила листа, `!"
   },
   {
-   "claim_id": 133,
+   "claim_id": 162,
    "qty": "tests",
    "scope": "neutral-browser",
    "value": 11,
@@ -1467,15 +1467,15 @@
    "quote": "фолда регистра); юнит-тесты 111→123."
   },
   {
-   "claim_id": 135,
+   "claim_id": 164,
    "qty": "tests_ratio",
    "scope": "voice-atlas-llm",
    "value": null,
    "check": "run",
    "spec_note": "",
-   "fact": 30,
-   "verdict": "STALE",
-   "note": "снимок: заявлено None, живой факт 30; $ python3 -m pytest -q tests/ 2>&1 | tail -3 → rc=0; -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html | 30 passed, 1 warning in 2.81s",
+   "fact": null,
+   "verdict": "STILL_UNVERIFIABLE",
+   "note": "число пройденных тестов не распознано; $ python3 -m pytest -q tests/ 2>&1 | tail -3 → rc=0; /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3: No module named pytest",
    "quote": "проверенный Voice Fidelity Engine 0.5.0 (41/41 тестов воспроизведены независимо)."
   },
   {
@@ -1491,19 +1491,19 @@
    "quote": "осколок знает целое: Merkle-осколки + Рид-Соломон (Целое из любых k из n), 87 репо вселенной (сверка 30.11, было 64 — РАССИНХРОН-2 закрыт жу"
   },
   {
-   "claim_id": 137,
+   "claim_id": 166,
    "qty": "songs",
    "scope": "ruvson-lyrics",
    "value": 65,
    "check": "count_files",
    "spec_note": "",
-   "fact": null,
-   "verdict": "STILL_UNVERIFIABLE",
-   "note": "CHECK_ERROR: cannot access local variable 'exts' where it is not associated with a value",
+   "fact": 68,
+   "verdict": "STALE",
+   "note": "снимок: заявлено 65, живой факт 68",
    "quote": "RUVSON — тексты 65 треков: черновики, пайплайн, финальный ZIP"
   },
   {
-   "claim_id": 138,
+   "claim_id": 167,
    "qty": "tests_ratio",
    "scope": "ruvson-lyrics",
    "value": null,
@@ -1511,23 +1511,23 @@
    "spec_note": "заявлено 26/26; живой прогон Ran 23 tests OK",
    "fact": 23,
    "verdict": "STILL_UNVERIFIABLE",
-   "note": "unittest: Ran 23 tests; $ python3 engine/tests.py → rc=0;  ... ok | test_universal_theorem_poly (__main__.TestKernelVsBruteForce.test_universal_theorem_poly) | POLY: P(z) = гистограмма длин путей из перебора. ... ok | ---------------------------------------------------------------------- | Ran 23 tests in 0.055s | OK",
+   "note": "unittest: Ran 23 tests; $ python3 engine/tests.py → rc=0;  ... ok | test_universal_theorem_poly (__main__.TestKernelVsBruteForce.test_universal_theorem_poly) | POLY: P(z) = гистограмма длин путей из перебора. ... ok | ---------------------------------------------------------------------- | Ran 23 tests in 0.097s | OK",
    "quote": "Проверки: sha256-самоверификация MATCH, **108/108 цитат дословны**, 26/26 тестов PASS."
   },
   {
-   "claim_id": 139,
+   "claim_id": 168,
    "qty": "songs",
    "scope": "ruvson-lyrics",
    "value": 68,
    "check": "count_files",
    "spec_note": "",
-   "fact": null,
-   "verdict": "STILL_UNVERIFIABLE",
-   "note": "CHECK_ERROR: cannot access local variable 'exts' where it is not associated with a value",
+   "fact": 68,
+   "verdict": "PASS",
+   "note": "файлов ДАННЫЕ/ЧИСТОВИКИ/lyrics = 68",
    "quote": "Пять слоёв: контентный движок (68 песен ЧИСТОВИК — весь корпус с текстами,"
   },
   {
-   "claim_id": 140,
+   "claim_id": 169,
    "qty": "tests",
    "scope": "ruvson-lyrics",
    "value": 60,
@@ -1539,19 +1539,19 @@
    "quote": "(тест диапазона, разогрев 60 сек, транспонирование ±12 с сохранением"
   },
   {
-   "claim_id": 141,
+   "claim_id": 170,
    "qty": "songs",
    "scope": "ruvson-lyrics",
    "value": 65,
    "check": "count_files",
    "spec_note": "",
-   "fact": null,
-   "verdict": "STILL_UNVERIFIABLE",
-   "note": "CHECK_ERROR: cannot access local variable 'exts' where it is not associated with a value",
+   "fact": 68,
+   "verdict": "STALE",
+   "note": "снимок: заявлено 65, живой факт 68",
    "quote": "SPEC-0011, волна №32). Живой корпус 65 треков как граф (392 вершины,"
   },
   {
-   "claim_id": 142,
+   "claim_id": 171,
    "qty": "songs",
    "scope": "ruvson-lyrics",
    "value": 107,
@@ -1563,19 +1563,19 @@
    "quote": "107 треков автора (звук + текст дословно): **103 играют** (68 полных"
   },
   {
-   "claim_id": 143,
+   "claim_id": 172,
    "qty": "repositories",
    "scope": "ruvson-lyrics",
    "value": 9,
    "check": "count_files",
    "spec_note": "",
-   "fact": null,
-   "verdict": "STILL_UNVERIFIABLE",
-   "note": "CHECK_ERROR: cannot access local variable 'exts' where it is not associated with a value",
+   "fact": 4,
+   "verdict": "STALE",
+   "note": "снимок: заявлено 9, живой факт 4",
    "quote": "19 оживших в v5 (взяты из репо дома): 9 из `singulyar minus/голос/`"
   },
   {
-   "claim_id": 144,
+   "claim_id": 173,
    "qty": "repositories",
    "scope": "ruvson-lyrics",
    "value": 89,
@@ -1599,7 +1599,7 @@
    "quote": "> Собрана 2026-11-11 из 2 репозиториев аккаунта rtynbirf. Каждая глава — снимок `main` оригинала на дату сборки (см. `PROVENANCE.md` внутри "
   },
   {
-   "claim_id": 146,
+   "claim_id": 175,
    "qty": "repositories",
    "scope": "meta-layer-kit",
    "value": 1,
@@ -1635,7 +1635,7 @@
    "quote": "> Собрана 2026-11-11 из 2 репозиториев аккаунта rtynbirf. Каждая глава — снимок `main` оригинала на дату сборки (см. `PROVENANCE.md` внутри "
   },
   {
-   "claim_id": 149,
+   "claim_id": 178,
    "qty": "pages",
    "scope": "free-man",
    "value": 7,
@@ -1671,7 +1671,7 @@
    "quote": "> Собрана 2026-11-11 из 6 репозиториев аккаунта rtynbirf. Каждая глава — снимок `main` оригинала на дату сборки (см. `PROVENANCE.md` внутри "
   },
   {
-   "claim_id": 152,
+   "claim_id": 181,
    "qty": "pages",
    "scope": "fond-host",
    "value": 1,
@@ -1683,7 +1683,7 @@
    "quote": "- **Почему отдельное тело**: у выкладки singulyar свой бюджет Pages ≤ 1 ГБ при"
   },
   {
-   "claim_id": 153,
+   "claim_id": 182,
    "qty": "songs",
    "scope": "karaoke-dream",
    "value": 157,
@@ -1695,7 +1695,7 @@
    "quote": "- **Песня «157 голосов»** — вторая встроенная композиция (эхо флагмана СИНГУЛЯР), минус и гид синтезируются в браузере;"
   },
   {
-   "claim_id": 154,
+   "claim_id": 183,
    "qty": "songs",
    "scope": "karaoke-dream",
    "value": 2,
@@ -1707,7 +1707,7 @@
    "quote": "демо: синтез офлайн        свой трек: decode + (L−R)/√2"
   },
   {
-   "claim_id": 155,
+   "claim_id": 184,
    "qty": "rooms",
    "scope": "karaoke-dream",
    "value": 3,
@@ -1719,7 +1719,7 @@
    "quote": "Честные ограничения прототипа: минус-вокал методом центр-канала не справляется с широкими сведениями (ML-стемы — фаза 2); оценка точности пи"
   },
   {
-   "claim_id": 156,
+   "claim_id": 185,
    "qty": "dependencies",
    "scope": "karaoke-dream",
    "value": 5,
@@ -1743,7 +1743,7 @@
    "quote": "ruvson-catalog.js     # каталог RUVSON целиком: 63 трека с текстами (генерируется из ruvson-lyrics)"
   },
   {
-   "claim_id": 158,
+   "claim_id": 187,
    "qty": "tests",
    "scope": "karaoke-dream",
    "value": 21,
@@ -1751,11 +1751,11 @@
    "spec_note": "",
    "fact": null,
    "verdict": "STILL_UNVERIFIABLE",
-   "note": "число пройденных тестов не распознано; $ node --test tests/ → rc=1;   requireStack: [] | } | Node.js v24.23.0 | ✖ tests (31.771062ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 38.551313 | ✖ failing tests: | test at tests:1:1 | ✖ tests (31.771062ms) |   'test failed'",
+   "note": "число пройденных тестов не распознано; $ node --test tests/ → rc=1;   requireStack: [] | } | Node.js v24.22.3 | ✖ tests (43.474641ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 55.509372 | ✖ failing tests: | test at tests:1:1 | ✖ tests (43.474641ms) |   'test failed'",
    "quote": "tests/                # node:test — 21 тест чистой логики"
   },
   {
-   "claim_id": 159,
+   "claim_id": 188,
    "qty": "tests",
    "scope": "karaoke-dream",
    "value": 18,
@@ -1763,19 +1763,19 @@
    "spec_note": "",
    "fact": null,
    "verdict": "STILL_UNVERIFIABLE",
-   "note": "число пройденных тестов не распознано; $ node --test tests/ → rc=1;   requireStack: [] | } | Node.js v24.23.0 | ✖ tests (30.141152ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 36.489286 | ✖ failing tests: | test at tests:1:1 | ✖ tests (30.141152ms) |   'test failed'",
+   "note": "число пройденных тестов не распознано; $ node --test tests/ → rc=1;   requireStack: [] | } | Node.js v24.22.3 | ✖ tests (30.448663ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 38.484711 | ✖ failing tests: | test at tests:1:1 | ✖ tests (30.448663ms) |   'test failed'",
    "quote": "npm test        # unit-тесты чистой логики (Node ≥ 18, без зависимостей)"
   },
   {
-   "claim_id": 160,
+   "claim_id": 189,
    "qty": "tests",
    "scope": "polymath-multiagent",
    "value": 90,
    "check": "run",
    "spec_note": "",
-   "fact": 198,
-   "verdict": "PASS",
-   "note": "pytest: 198 passed; выросло 90→198; $ python3 -m pytest -q → rc=0; .................................................................. [ 36%] | ........................................................................ [ 72%] | ......................................................                   [100%] | 198 passed in 25.17s",
+   "fact": null,
+   "verdict": "STILL_UNVERIFIABLE",
+   "note": "число пройденных тестов не распознано; $ python3 -m pytest -q → rc=1; /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3: No module named pytest",
    "quote": "pytest -q      # 90 тестов: контракт навыков, параллельность, синтез, MCP, SSE,"
   },
   {
@@ -1863,7 +1863,7 @@
    "quote": "| Языки флагмана | **197** (цель 200) | versions.json → `счётчики.языков` (157 реальных srt+txt — `ДАННЫЕ/флагман_157_языков/` + 40 конвейер"
   },
   {
-   "claim_id": 168,
+   "claim_id": 39,
    "qty": "pages",
    "scope": "singulyar",
    "value": 15,
@@ -1875,19 +1875,19 @@
    "quote": "СИНГУЛЯР_27_ФУНДАМЕНТ.html        ·27 «ФУНДАМЕНТ» — визуальный канон v3.0 «Ambient OS»: 15 страниц"
   },
   {
-   "claim_id": 169,
+   "claim_id": 41,
    "qty": "songs",
    "scope": "singulyar",
    "value": 61,
    "check": "count_files",
    "spec_note": "",
-   "fact": null,
-   "verdict": "STILL_UNVERIFIABLE",
-   "note": "CHECK_ERROR: cannot access local variable 'exts' where it is not associated with a value",
+   "fact": 68,
+   "verdict": "STALE",
+   "note": "снимок: заявлено 61, живой факт 68",
    "quote": "ДАННЫЕ/                           Тексты 61 песни (srt/lrc/txt),"
   },
   {
-   "claim_id": 170,
+   "claim_id": 42,
    "qty": "tests",
    "scope": "singulyar",
    "value": 16,
@@ -1911,7 +1911,7 @@
    "quote": "- Тесты: логика 55/55 (node, реальный код страницы), браузер 29/29 (Playwright: полный цикл события + реле)."
   },
   {
-   "claim_id": 172,
+   "claim_id": 44,
    "qty": "pages",
    "scope": "singulyar",
    "value": 29,
@@ -1923,7 +1923,7 @@
    "quote": "- Тесты: логика 55/55 (node, реальный код страницы), браузер 29/29 (Playwright: полный цикл события + реле)."
   },
   {
-   "claim_id": 173,
+   "claim_id": 45,
    "qty": "tests",
    "scope": "singulyar",
    "value": 19,
@@ -1971,7 +1971,7 @@
    "quote": "языки 18, фильтр моста 9, голос 6, сплит-регрессии), браузер **28/28** (Playwright: бандл грузится, чипы"
   },
   {
-   "claim_id": 177,
+   "claim_id": 48,
    "qty": "tests",
    "scope": "singulyar",
    "value": 18,
@@ -1995,27 +1995,27 @@
    "quote": "- Тесты: мосты 21/21 (+6 memory.decide), ·21 логика расширена (след), новый"
   },
   {
-   "claim_id": 179,
+   "claim_id": 50,
    "qty": "tools",
    "scope": "singulyar",
    "value": 54,
    "check": "count_files",
    "spec_note": "",
-   "fact": null,
-   "verdict": "STILL_UNVERIFIABLE",
-   "note": "CHECK_ERROR: cannot access local variable 'exts' where it is not associated with a value",
+   "fact": 147,
+   "verdict": "STALE",
+   "note": "снимок: заявлено 54, живой факт 147",
    "quote": "мозг 30 · транспорт 9 · данные 384 · тесты/инструменты 54 · документы 14 ·"
   },
   {
-   "claim_id": 180,
+   "claim_id": 51,
    "qty": "tests",
    "scope": "singulyar",
    "value": 54,
    "check": "count_files",
    "spec_note": "",
-   "fact": null,
-   "verdict": "STILL_UNVERIFIABLE",
-   "note": "CHECK_ERROR: cannot access local variable 'exts' where it is not associated with a value",
+   "fact": 147,
+   "verdict": "STALE",
+   "note": "снимок: заявлено 54, живой факт 147",
    "quote": "мозг 30 · транспорт 9 · данные 384 · тесты/инструменты 54 · документы 14 ·"
   },
   {
@@ -2031,7 +2031,7 @@
    "quote": "- Тесты: мосты 15/15 (`node --test ИНСТРУМЕНТЫ/test_crystal_bridges.mjs`),"
   },
   {
-   "claim_id": 182,
+   "claim_id": 53,
    "qty": "dependencies",
    "scope": "singulyar",
    "value": 33,
@@ -2043,19 +2043,19 @@
    "quote": "- Конфиг `ФОНД/ОБЩАК.json` дополнен: `дом_фонда`, `устав`, `независимость`; зеркало в ·33 вшито синхронно."
   },
   {
-   "claim_id": 183,
+   "claim_id": 54,
    "qty": "songs",
    "scope": "singulyar",
    "value": 62,
    "check": "count_files",
    "spec_note": "",
-   "fact": null,
-   "verdict": "STILL_UNVERIFIABLE",
-   "note": "CHECK_ERROR: cannot access local variable 'exts' where it is not associated with a value",
+   "fact": 79,
+   "verdict": "STALE",
+   "note": "снимок: заявлено 62, живой факт 79",
    "quote": "62 локальные минусовки (`minus/`, ремастер 128 кбит/с) + тексты 62 песен вшиты из корпуса"
   },
   {
-   "claim_id": 184,
+   "claim_id": 55,
    "qty": "pages",
    "scope": "singulyar",
    "value": 26,
@@ -2067,7 +2067,7 @@
    "quote": "- **СИНГУЛЯР·КОРД** (`БИБЛИОТЕКИ/корд/корд.js`, вшит первым скриптом во все 26 страниц):"
   },
   {
-   "claim_id": 185,
+   "claim_id": 56,
    "qty": "worlds",
    "scope": "singulyar",
    "value": 2026,
@@ -2079,7 +2079,7 @@
    "quote": "- **Мировые практики 2026**: View Transitions (`@view-transition`) в мосту —"
   },
   {
-   "claim_id": 186,
+   "claim_id": 57,
    "qty": "tests",
    "scope": "singulyar",
    "value": 111,
@@ -2091,7 +2091,7 @@
    "quote": "фраз, 16 страниц. Тест логики 111/111."
   },
   {
-   "claim_id": 187,
+   "claim_id": 58,
    "qty": "pages",
    "scope": "singulyar",
    "value": 16,
@@ -2151,15 +2151,15 @@
    "quote": "сохранение и переживание перезагрузки, сброс, 0 ошибок консоли), архивный тест ядра **31/31**."
   },
   {
-   "claim_id": 192,
+   "claim_id": 63,
    "qty": "languages",
    "scope": "singulyar",
    "value": 158,
    "check": "count_files",
    "spec_note": "",
-   "fact": null,
-   "verdict": "STILL_UNVERIFIABLE",
-   "note": "CHECK_ERROR: cannot access local variable 'exts' where it is not associated with a value",
+   "fact": 158,
+   "verdict": "PASS",
+   "note": "файлов ДАННЫЕ/флагман_157_языков/srt = 157 +1",
    "quote": "- **Флагман** «Когда теряем» (OutShadow feat RUVSON): оригинал + **157 YouTube-переводов** = 158 языков,"
   },
   {
@@ -2187,7 +2187,7 @@
    "quote": "[MIT](LICENSE) · © 2026 Полимат-Универсум (rtynbirf) · Канон флота: MIT (26 репо дома)."
   },
   {
-   "claim_id": 195,
+   "claim_id": 192,
    "qty": "pages",
    "scope": "global-video-platforms-registry",
    "value": 10,
@@ -2199,7 +2199,7 @@
    "quote": "- **Формат:** CSV (UTF-8 BOM, 17 колонок), JSON, XLSX (4 листа), PDF-отчёт (10+ страниц)"
   },
   {
-   "claim_id": 196,
+   "claim_id": 193,
    "qty": "dependencies",
    "scope": "domovenok",
    "value": 1,
@@ -2211,7 +2211,7 @@
    "quote": "# 1. Зависимости"
   },
   {
-   "claim_id": 197,
+   "claim_id": 194,
    "qty": "rooms",
    "scope": "domovenok",
    "value": 6,
@@ -2223,19 +2223,19 @@
    "quote": "При первом запросе дом сам засеется демо-данными: 6 комнат, задачи и траты — можно играть сразу."
   },
   {
-   "claim_id": 198,
+   "claim_id": 195,
    "qty": "songs",
    "scope": "task-graph-propagator",
    "value": 65,
    "check": "count_files",
    "spec_note": "",
-   "fact": null,
-   "verdict": "STILL_UNVERIFIABLE",
-   "note": "CHECK_ERROR: cannot access local variable 'exts' where it is not associated with a value",
+   "fact": 68,
+   "verdict": "STALE",
+   "note": "снимок: заявлено 65, живой факт 68",
    "quote": "- `ruvson-lyrics` (приватный дом) — корпус 65 треков RUVSON как граф задач:"
   },
   {
-   "claim_id": 199,
+   "claim_id": 196,
    "qty": "pages",
    "scope": "singulyar-llm",
    "value": 12,
@@ -2247,7 +2247,7 @@
    "quote": "open («открой зал» — голосовая навигация по 12 страницам платформы),"
   },
   {
-   "claim_id": 200,
+   "claim_id": 197,
    "qty": "languages",
    "scope": "linguistic-code",
    "value": 6,
@@ -2316,7 +2316,7 @@
    "quote": "- живой пробой источников `node tools/probe_sources.mjs` (2026-11-25): **4/4 PASS** —"
   },
   {
-   "claim_id": 205,
+   "claim_id": 202,
    "qty": "tests_ratio",
    "scope": "svobodny-dom",
    "value": null,
@@ -2328,7 +2328,7 @@
    "quote": "rulesets активны, ПКМ жив, E2E-блок доказан (домен статики роняется, контроль проходит) — **7/7 + 2/2 PASS**."
   },
   {
-   "claim_id": 206,
+   "claim_id": 203,
    "qty": "tools",
    "scope": "language-through-the-ages",
    "value": 100,
@@ -2340,7 +2340,7 @@
    "quote": "- Шрифты: 21/21 woff2 открываются fontTools; 100% покрытие букв кириллицы/греческого/латиницы"
   },
   {
-   "claim_id": 207,
+   "claim_id": 204,
    "qty": "languages",
    "scope": "language-through-the-ages",
    "value": 5,
@@ -2352,7 +2352,7 @@
    "quote": "- **Сводная таблица** «одна мысль — шесть языков»: 5 шагов структуры × 6 эпох"
   },
   {
-   "claim_id": 208,
+   "claim_id": 205,
    "qty": "tools",
    "scope": "polymath-atlas",
    "value": 30,
@@ -2364,15 +2364,15 @@
    "quote": "| `ToolInventory` | Инвентарь из **28** инструментов (не 30, как в неформальном тексте — расхождение задокументировано, не спрятано) | дефиц"
   },
   {
-   "claim_id": 209,
+   "claim_id": 206,
    "qty": "pages",
    "scope": "polymath-atlas",
    "value": 1293,
    "check": "pdf_pages",
    "spec_note": "",
-   "fact": 1293,
-   "verdict": "PASS",
-   "note": "archive/POLYMATH_ATLAS_ALL_SESSIONS_IMPERIAL.pdf: страниц = 1293",
+   "fact": null,
+   "verdict": "STILL_UNVERIFIABLE",
+   "note": "нет pypdf/PyPDF2 в среде",
    "quote": "| 2 | **[PDF «Documentum Imperiale»](archive/POLYMATH_ATLAS_ALL_SESSIONS_IMPERIAL.pdf)** | 1293 страницы, векторный текст, та же имперская т"
   },
   {
@@ -2388,7 +2388,7 @@
    "quote": "- mirror-part-S1..S4-singulyar — тяжёлое тело singulyar (2627 МБ, 2387 коммитов, HEAD a981d64)"
   },
   {
-   "claim_id": 211,
+   "claim_id": 208,
    "qty": "worlds",
    "scope": "ruvson-rse2",
    "value": 2023,
@@ -2400,7 +2400,7 @@
    "quote": "Конвейер на мировых трендах 2023–2026 (Mel-Band RoFormer, Seed-VC,"
   },
   {
-   "claim_id": 212,
+   "claim_id": 209,
    "qty": "pages",
    "scope": "web-evolution-1991-2026",
    "value": 22,
@@ -2412,7 +2412,7 @@
    "quote": "- **Здоровье страницы** — контраст WCAG 2.2 ≥ 4.5:1 и APCA Lc ≥ 75 в обеих темах,"
   },
   {
-   "claim_id": 213,
+   "claim_id": 210,
    "qty": "tests_ratio",
    "scope": "disciplina-myshleniya",
    "value": null,
@@ -2496,7 +2496,7 @@
    "quote": "- `data/genesis-v04.json` — реальные находки флота rtynbirf: 85 репо, 13960 коммитов,"
   },
   {
-   "claim_id": 220,
+   "claim_id": 217,
    "qty": "tests",
    "scope": "genesis-v05",
    "value": 3285,
@@ -2507,5 +2507,6 @@
    "note": "паттерн «N PASS / N FAIL» не найден; $ python3 witness_v05.py → rc=0; контрольные случаи родителям и ребёнку независимо\" |  }, |  \"fake\": { |   \"verdict\": \"REFUTED\", |   \"why\": \"заявленная новизна уже достижима родителем\", |   \"claimed\": [ |    \"observations\" |   ], |   \"truly_emergent\": [ |    \"observation_count\" |   ] |  } | }",
    "quote": "неглубоких клонов 0, ядро 48, мостов 16, дедуп-пар 12, свидетель 3285 PASS / 0 FAIL."
   }
- ]
+ ],
+ "carried_from_previous": 205
 }
