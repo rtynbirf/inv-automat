@@ -639,14 +639,18 @@ def main():
             results, summary = merge_results(prev.get("results", []), results)
             carried = len(prev.get("results", []))
             doc["results"] = results
-            doc["checked"] = len(results)
             doc["summary"] = summary
             doc["carried_from_previous"] = carried
         except Exception as e:  # noqa: BLE001 — честная полная перезапись при битом файле
             print(f"[deep] накопление не удалось ({e}) — пишется свежий срез")
+    # checked описывает только текущий запуск; накопительный реестр отдельно.
+    doc["checked"] = matched
+    doc["checked_this_run"] = matched
+    doc["cumulative_results"] = len(results)
+    doc["results"] = results
     json.dump(doc, open(out_json, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(json.dumps({"checked": len(results), "summary": summary,
-                      "out": out_json}, ensure_ascii=False))
+    print(json.dumps({"checked": matched, "cumulative_results": len(results),
+                      "summary": summary, "out": out_json}, ensure_ascii=False))
 
 
 def apply_deep_results(claims, path=None):
