@@ -232,5 +232,56 @@ class _FakeClones:
         return self.root
 
 
+class TestReverificationContract(unittest.TestCase):
+    def test_verify_claim_recomputes_pass_claim(self):
+        """Утверждение с уже выставленным PASS перепроверяется свежим фактом:
+        при смене факта вердикт честно меняется (без опоры на прошлый вердикт)."""
+        import tempfile
+        claim = {"id": 7, "qty": "repositories", "scope": "ekspozicii", "value": 2,
+                 "source_type": "raw:README", "source_ref": "README ekspozicii",
+                 "quote": "2 автономных главы тома", "verdict": "PASS", "method": "api"}
+        spec = {"key": ["repositories", "ekspozicii", "2", "2 автономных главы тома"],
+                "id": 99, "type": "count_units", "repo": "ekspozicii",
+                "units": [["glavy/a/index.html"], ["glavy/b/missing.html"]]}
+        with tempfile.TemporaryDirectory() as root:
+            os.makedirs(os.path.join(root, "glavy", "a"))
+            open(os.path.join(root, "glavy", "a", "index.html"), "w").close()
+            res = deep_verify.verify_claim(claim, spec, _FakeClones(root), None)
+        self.assertEqual(res["fact"], 1)
+        self.assertEqual(res["verdict"], "FAIL")
+        self.assertIn("glavy/b/missing.html", res["note"])
+
+    def test_find_spec_is_verdict_agnostic(self):
+        """Спека находится по ключу независимо от текущего вердикта claim:
+        перепроверка не фильтруется по UNVERIFIABLE."""
+        claim_pass = {"qty": "tests", "scope": "revo", "value": 24,
+                      "quote": "- ✅ v2 автономия: compose → render → критик → ре",
+                      "verdict": "PASS"}
+        claim_unv = dict(claim_pass, verdict="UNVERIFIABLE")
+        checks = [{"key": ["tests", "revo", "24",
+                           "- ✅ v2 автономия: compose → render → критик → ре"],
+                   "id": 75, "type": "run"}]
+        self.assertIsNotNone(deep_verify.find_spec(claim_pass, checks))
+        self.assertEqual(deep_verify.find_spec(claim_pass, checks),
+                         deep_verify.find_spec(claim_unv, checks))
+
+    def test_d_table_covers_202_unverifiable_except_documented(self):
+        """Ключи 202 UNVERIFIABLE-заявлений живого среза покрыты таблицей,
+        кроме честно недокументированных (manual/semantic-решения)."""
+        import json
+        inv_path = os.path.join(ROOT, "docs", "inventory.json")
+        if not os.path.isfile(inv_path):
+            self.skipTest("нет docs/inventory.json")
+        sys.path.insert(0, os.path.join(ROOT, "automat"))
+        from deep_checks import CHECKS  # noqa: PLC0415
+        inv = json.load(open(inv_path, encoding="utf-8"))
+        missing = [c.get("id") for c in inv["claims"]
+                   if c.get("verdict") == "UNVERIFIABLE"
+                   and deep_verify.find_spec(c, CHECKS) is None]
+        self.assertLessEqual(
+            len(missing), 3,
+            f"не покрытые спеками UNVERIFIABLE: {missing}")
+
+
 if __name__ == "__main__":
     unittest.main()
