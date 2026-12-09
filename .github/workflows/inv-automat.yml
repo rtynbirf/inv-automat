@@ -31,8 +31,8 @@ jobs:
         run: |
           export INV_RUN_ID="R$(date -u '+%Y%m%dT%H%M%SZ')"
           echo "[run] shared evidence id: $INV_RUN_ID"
-          python3 automat/deep_verify.py --user rtynbirf \
-            --inventory docs/inventory.json --out docs || echo "[deep] прогон не удался — слой пропускается честно"
+          # Deep verification запускается внутри FSM после формирования свежих claims.
+          # Так проверка и применение относятся к одному и тому же снимку.
           python3 automat/inv_automat.py --user rtynbirf --repo-dir .
       - name: Сохранить артефакты инвентаризации
         if: always()
