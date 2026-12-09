@@ -116,6 +116,26 @@ class TestApplyDeepResults(unittest.TestCase):
         self.assertNotEqual(deep_verify.claim_identity_key(base),
                             deep_verify.claim_identity_key(other))
 
+    def test_apply_rejects_results_from_another_run(self):
+        """FSM не применяет файл deep-доказательств от предыдущего запуска."""
+        import tempfile
+        doc = {"run": "R-old", "current_results": [{
+            "qty": "tests", "scope": "repa", "value": 10,
+            "quote": "selftest 10/10", "verdict": "PASS",
+            "fact": 10, "note": "old result"}]}
+        with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8") as f:
+            json.dump(doc, f, ensure_ascii=False)
+            path = f.name
+        claims = [{"qty": "tests", "scope": "repa", "value": 10,
+                   "quote": "selftest 10/10", "verdict": "UNVERIFIABLE"}]
+        try:
+            n = deep_verify.apply_deep_results(
+                claims, path=path, expected_run_id="R-new")
+        finally:
+            os.unlink(path)
+        self.assertEqual(n, 0)
+        self.assertEqual(claims[0]["verdict"], "UNVERIFIABLE")
+
     def test_apply_uses_current_results_only(self):
         """Исторический CHECK_ERROR не должен применяться к новому claim с тем же id."""
         import tempfile
