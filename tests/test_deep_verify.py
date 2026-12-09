@@ -60,6 +60,34 @@ class TestDeepVerifyContract(unittest.TestCase):
                     f"id {r['claim_id']}: вердикт {r['verdict']} без факта")
 
 
+    def test_count_files_uses_extensions_from_spec(self):
+        """Счёт файлов фильтрует расширения из спецификации, не падая с UnboundLocalError."""
+        import tempfile
+        with tempfile.TemporaryDirectory() as root:
+            sub = os.path.join(root, "assets")
+            os.makedirs(sub)
+            open(os.path.join(sub, "a.mp3"), "w").close()
+            open(os.path.join(sub, "b.txt"), "w").close()
+            fact, note = deep_verify._count_files(root, {"sub": "assets", "exts": [".mp3"]})
+            self.assertEqual(fact, 1)
+            self.assertIn("файлов assets = 1", note)
+
+    def test_count_files_with_uses_extensions_from_spec(self):
+        """Поиск содержимого ограничивается указанными расширениями."""
+        import tempfile
+        with tempfile.TemporaryDirectory() as root:
+            sub = os.path.join(root, "assets")
+            os.makedirs(sub)
+            with open(os.path.join(sub, "a.py"), "w", encoding="utf-8") as f:
+                f.write("needle")
+            with open(os.path.join(sub, "b.txt"), "w", encoding="utf-8") as f:
+                f.write("needle")
+            fact, note = deep_verify._count_files_with(
+                root, {"sub": "assets", "needle": "needle", "exts": [".py"]})
+            self.assertEqual(fact, 1)
+            self.assertIn("файлов с", note)
+
+
 class TestApplyDeepResults(unittest.TestCase):
     def test_merge_results_keeps_prior_evidence(self):
         """Кумулятивный реестр: прошлые доказательства живут, новые обновляют по ключу."""
