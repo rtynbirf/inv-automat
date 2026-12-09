@@ -1,7 +1,7 @@
 {
  "meta": {
   "mechanism": "inv-automat FSM",
-  "run_started": "R20261209T082737Z",
+  "run_started": "R20261209T083511Z",
   "user": "rtynbirf",
   "errors": [],
   "calls": {
@@ -12,7 +12,7 @@
   },
   "git_clones": 91,
   "profile_source": "core /users (живой)",
-  "run_finished": "2026-12-09T08:32:11Z"
+  "run_finished": "2026-12-09T08:39:04Z"
  },
  "profile": {
   "login": "rtynbirf",
@@ -61,9 +61,9 @@
    "search_only": []
   },
   "repos_tab_count": null,
-  "commits_author_search": 10715,
-  "commits_sum_clones": 21724,
-  "commits_sum_clones_union": 21724,
+  "commits_author_search": 10716,
+  "commits_sum_clones": 21728,
+  "commits_sum_clones_union": 21728,
   "per_repo": {
    ".github": 822,
    "agryp": 301,
@@ -95,7 +95,7 @@
    "H-PE11-PHOENIX": 540,
    "hologram": 284,
    "index": 651,
-   "inv-automat": 410,
+   "inv-automat": 414,
    "invariant-manifest": 239,
    "karaoke-dream": 232,
    "karta": 342,
@@ -175,7 +175,7 @@
    "size_kb": 3822,
    "created_at": "2026-11-20T18:22:48Z",
    "updated_at": "2026-12-02T11:56:21Z",
-   "pushed_at": "2026-12-09T08:27:27Z",
+   "pushed_at": "2026-12-09T08:35:12Z",
    "days_since_push": 0,
    "archived": false,
    "fork": false,
@@ -189,8 +189,8 @@
    ],
    "homepage": "https://rtynbirf.github.io/inv-automat/",
    "has_issues": true,
-   "git_commits": 410,
-   "git_last_commit_at": "2026-12-09T08:27:26Z",
+   "git_commits": 414,
+   "git_last_commit_at": "2026-12-09T08:35:12Z",
    "git_file_count": 87,
    "git_error": null
   },
@@ -299,7 +299,7 @@
    "stars": 0,
    "forks": 0,
    "open_issues": 2,
-   "size_kb": 38740,
+   "size_kb": 38760,
    "created_at": "2026-11-07T22:18:59Z",
    "updated_at": "2026-11-19T15:07:27Z",
    "pushed_at": "2026-12-09T07:36:12Z",
@@ -3346,8 +3346,8 @@
    "file_count": 82
   },
   "inv-automat": {
-   "commits": 410,
-   "last_commit_at": "2026-12-09T08:27:26Z",
+   "commits": 414,
+   "last_commit_at": "2026-12-09T08:35:12Z",
    "file_count": 87
   },
   "invariant-manifest": {
@@ -3655,7 +3655,7 @@
   "repos_count": 91,
   "stars_total": 3,
   "forks_total": 1,
-  "size_kb_total": 1728037,
+  "size_kb_total": 1728057,
   "size_gb_total": 1.65,
   "open_issues_total": 333,
   "languages": {
@@ -3798,13 +3798,13 @@
   ],
   "newest_push": [
    "inv-automat",
-   "2026-12-09T08:27:27Z"
+   "2026-12-09T08:35:12Z"
   ],
   "oldest_created": [
    "cell65-host",
    "2026-09-30T06:34:33Z"
   ],
-  "commits_sum_clones": 21724,
+  "commits_sum_clones": 21728,
   "clone_ok": 91,
   "clone_fail": 0
  },
@@ -4184,16 +4184,16 @@
   "events": {
    "count": 300,
    "types": {
-    "PushEvent": 189,
-    "PullRequestEvent": 16,
-    "IssueCommentEvent": 8,
+    "PullRequestEvent": 18,
+    "PushEvent": 188,
+    "IssueCommentEvent": 7,
     "CreateEvent": 32,
     "DeleteEvent": 55
    },
    "push_commits": 0,
    "window": [
-    "2026-12-08T08:27:06Z",
-    "2026-12-08T13:06:41Z"
+    "2026-12-09T08:35:02Z",
+    "2026-12-08T00:12:56Z"
    ]
   }
  },
@@ -4224,10 +4224,10 @@
    "source_type": "raw:README",
    "source_ref": "README профиля @ rtynbirf",
    "quote": "| Коммитов всего | **21240** |",
-   "fact": 21724,
+   "fact": 21728,
    "verdict": "PASS",
-   "delta": 484,
-   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10715, не используется для total; вырос на +484 с даты утверждения",
+   "delta": 488,
+   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10716, не используется для total; вырос на +488 с даты утверждения",
    "method": "api"
   },
   {
@@ -4352,10 +4352,10 @@
    "source_type": "raw:витрина",
    "source_ref": "rtynbirf.github.io",
    "quote": "91 public repositories, 17000+ commits since 2022.",
-   "fact": 21724,
+   "fact": 21728,
    "verdict": "PASS",
    "delta": null,
-   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10715, не используется для total; требовалось ≥17000",
+   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10716, не используется для total; требовалось ≥17000",
    "method": "api"
   },
   {
@@ -4384,10 +4384,10 @@
    "source_type": "raw:витрина",
    "source_ref": "rtynbirf.github.io",
    "quote": "71 SONGS OFFLINE",
-   "fact": 68,
-   "verdict": "FAIL",
+   "fact": 71,
+   "verdict": "PASS",
    "delta": null,
-   "note": "deep: заявлено 71, факт 68; ДАННЫЕ/ЧИСТОВИКИ/registry.json counts.tracks = 68",
+   "note": "deep: ДАННЫЕ/ЧИСТОВИКИ/RUVSON_ТЕКСТЫ_71_ПЛОМБЫ.json counts.songs = 71",
    "method": "deep"
   },
   {
@@ -4579,7 +4579,7 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "deep: число пройденных тестов не распознано; $ node --test tests/ → rc=1;   requireStack: [] | } | Node.js v24.22.3 | ✖ tests (30.643145ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 39.397061 | ✖ failing tests: | test ",
+   "note": "deep: число пройденных тестов не распознано; $ node --test tests/ → rc=1;   requireStack: [] | } | Node.js v24.22.3 | ✖ tests (34.987043ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 49.592919 | ✖ failing tests: | test ",
    "method": "deep"
   },
   {
@@ -4595,7 +4595,7 @@
    "fact": null,
    "verdict": "UNVERIFIABLE",
    "delta": null,
-   "note": "deep: число пройденных тестов не распознано; $ node --test tests/ → rc=1;   requireStack: [] | } | Node.js v24.22.3 | ✖ tests (23.681314ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 28.185895 | ✖ failing tests: | test ",
+   "note": "deep: число пройденных тестов не распознано; $ node --test tests/ → rc=1;   requireStack: [] | } | Node.js v24.22.3 | ✖ tests (27.127553ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 32.932014 | ✖ failing tests: | test ",
    "method": "deep"
   },
   {
@@ -4723,7 +4723,7 @@
    "fact": "ok",
    "verdict": "PASS",
    "delta": null,
-   "note": "deep: rc=0 — прогон завершился rc=0; $ python3 src/runtime/harness/confession_test.py → rc=0; --------------------------------------------------------------- |   OVERALL: ALL PASS — enforcement layer detects simulation mechanically |   Journal: /tmp/mvah-run-2566/reports/receipts",
+   "note": "deep: rc=0 — прогон завершился rc=0; $ python3 src/runtime/harness/confession_test.py → rc=0; --------------------------------------------------------------- |   OVERALL: ALL PASS — enforcement layer detects simulation mechanically |   Journal: /tmp/mvah-run-2295/reports/receipts",
    "method": "deep"
   },
   {
@@ -4816,10 +4816,10 @@
    "source_type": "raw:README",
    "source_ref": "README singulyar",
    "quote": "Офлайн-ядро караоке-вселенной RUVSON: **71 песня · флагман «Когда теряем» на 157 языках (конвейер: 197) · ОРКЕСТРАТОР ·15 · ОС из 17 модулей · PWA** (канон: `da",
-   "fact": 68,
-   "verdict": "FAIL",
+   "fact": 71,
+   "verdict": "PASS",
    "delta": null,
-   "note": "deep: заявлено 71, факт 68; ДАННЫЕ/ЧИСТОВИКИ/registry.json counts.tracks = 68",
+   "note": "deep: ДАННЫЕ/ЧИСТОВИКИ/RUVSON_ТЕКСТЫ_71_ПЛОМБЫ.json counts.songs = 71",
    "method": "deep"
   },
   {
@@ -5043,7 +5043,7 @@
    "fact": 11,
    "verdict": "DRIFT",
    "delta": null,
-   "note": "deep: заявка с даты: 21; сейчас проб-скрипт выполняется (rc=0) с другим счётом: 11; $ node ИНСТРУМЕНТЫ/test_nit_s55_mosty.mjs → rc=0; а в SG65 (СИНГУЛЯР_26_ЛИНИЯ.html) (0.885862ms) | ✔ обратная нить: ·55 помнит все девять дверей (сг47-помеченные мосты с их стороны) (0.257895ms) |",
+   "note": "deep: заявка с даты: 21; сейчас проб-скрипт выполняется (rc=0) с другим счётом: 11; $ node ИНСТРУМЕНТЫ/test_nit_s55_mosty.mjs → rc=0; а в SG65 (СИНГУЛЯР_26_ЛИНИЯ.html) (0.514003ms) | ✔ обратная нить: ·55 помнит все девять дверей (сг47-помеченные мосты с их стороны) (0.313691ms) |",
    "method": "deep"
   },
   {
@@ -5091,7 +5091,7 @@
    "fact": 30,
    "verdict": "DRIFT",
    "delta": null,
-   "note": "deep: заявка с даты: 15; сейчас проб-скрипт выполняется (rc=0) с другим счётом: 30; $ node ИНСТРУМЕНТЫ/test_crystal_bridges.mjs → rc=0; l: без подписи — честный текст; причина попадает в событие (0.043645ms) | ✔ call.signal: публикация через мост и schema-легальность (0.176663ms)",
+   "note": "deep: заявка с даты: 15; сейчас проб-скрипт выполняется (rc=0) с другим счётом: 30; $ node ИНСТРУМЕНТЫ/test_crystal_bridges.mjs → rc=0; l: без подписи — честный текст; причина попадает в событие (0.080511ms) | ✔ call.signal: публикация через мост и schema-легальность (0.274382ms)",
    "method": "deep"
   },
   {
@@ -5504,10 +5504,10 @@
    "source_type": "raw:README",
    "source_ref": "README karta",
    "quote": "| коммитов всего | **21251** |",
-   "fact": 21724,
+   "fact": 21728,
    "verdict": "PASS",
-   "delta": 473,
-   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10715, не используется для total; вырос на +473 с даты утверждения",
+   "delta": 477,
+   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10716, не используется для total; вырос на +477 с даты утверждения",
    "method": "api"
   },
   {
@@ -5536,10 +5536,10 @@
    "source_type": "raw:README",
    "source_ref": "README karta",
    "quote": "| коммитов в живых репо | 21172 |",
-   "fact": 21724,
+   "fact": 21728,
    "verdict": "PASS",
-   "delta": 552,
-   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10715, не используется для total; вырос на +552 с даты утверждения",
+   "delta": 556,
+   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10716, не используется для total; вырос на +556 с даты утверждения",
    "method": "api"
   },
   {
@@ -5696,10 +5696,10 @@
    "source_type": "raw:README",
    "source_ref": "README karta",
    "quote": "| коммитов всего | 16040 | 21251 | **RASSINHRON** | расхождение +5211; перепись организма 2026-12-01, живой счёт через API /commits per_page=100&page=N |",
-   "fact": 21724,
+   "fact": 21728,
    "verdict": "PASS",
-   "delta": 5684,
-   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10715, не используется для total; вырос на +5684 с даты утверждения",
+   "delta": 5688,
+   "note": "сумма git rev-list по клонам (все авторы) | отдельный search /commits (автор)=10716, не используется для total; вырос на +5688 с даты утверждения",
    "method": "api"
   },
   {
@@ -7411,7 +7411,7 @@
    "fact": "4/0",
    "verdict": "PASS",
    "delta": null,
-   "note": "deep: итог: PASS 4 · FAIL 0 — PASS 4 · FAIL 0; $ node tools/probe_sources.mjs → rc=0; т не взято · 764 мс |   PASS anudeepND blacklist: adservers: 42358 доменов · пропущено 0 · мусора в счёт не взято · 47 мс |   PASS AdAway default blocklist: 6540 доменов · пропущено 2 · мусора в",
+   "note": "deep: итог: PASS 4 · FAIL 0 — PASS 4 · FAIL 0; $ node tools/probe_sources.mjs → rc=0; т не взято · 774 мс |   PASS anudeepND blacklist: adservers: 42358 доменов · пропущено 0 · мусора в счёт не взято · 49 мс |   PASS AdAway default blocklist: 6540 доменов · пропущено 2 · мусора в",
    "method": "deep"
   },
   {
@@ -8580,23 +8580,23 @@
   }
  ],
  "fsm": {
-  "run_id": "R20261209T082737Z",
+  "run_id": "R20261209T083511Z",
   "summary": {
-   "run_id": "R20261209T082737Z",
-   "ts": "2026-12-09T08:32:11Z",
+   "run_id": "R20261209T083511Z",
+   "ts": "2026-12-09T08:39:04Z",
    "repos": 91,
-   "commits_sum_clones": 21724,
-   "commits_author_search": 10715,
+   "commits_sum_clones": 21728,
+   "commits_author_search": 10716,
    "claims": 217,
-   "claims_pass": 76,
-   "claims_fail": 2,
+   "claims_pass": 78,
+   "claims_fail": 0,
    "contradictions": 32,
    "degraded_from": null,
    "delta_vs_prev": {
     "repos": 0,
     "commits_sum_clones": 4,
     "claims": 0,
-    "claims_fail": 2,
+    "claims_fail": -2,
     "contradictions": 0
    }
   },
