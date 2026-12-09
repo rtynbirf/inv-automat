@@ -1,0 +1,12 @@
+{
+ "claim_id": 60,
+ "source_ref": "README singulyar",
+ "qty": "worlds",
+ "value": 2026,
+ "quote": "- **Мировые практики 2026**: View Transitions (`@view-transition`) в мосту —",
+ "spec_note": "«Мировые практики 2026» — год"
+}
+referent_class: год
+referent_hit: 2026
+location: README.md:507
+run_id: C20261209T101002Z

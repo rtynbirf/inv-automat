@@ -1,0 +1,12 @@
+{
+ "claim_id": 95,
+ "source_ref": "README karta",
+ "qty": "pages",
+ "value": 100,
+ "quote": "| коммитов всего | 16040 | 21251 | **RASSINHRON** | расхождение +5211; перепись организма 2026-12-01, живой счёт через API /commits per_page",
+ "spec_note": "строка РАССИНХРОН: числа 16040/21251 — коммиты, не страницы"
+}
+referent_class: год
+referent_hit: 2026
+location: README.md:157
+run_id: C20261209T101002Z

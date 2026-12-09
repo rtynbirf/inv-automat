@@ -1,0 +1,12 @@
+{
+ "claim_id": 140,
+ "source_ref": "README domovoy-ritual",
+ "qty": "languages",
+ "value": 20,
+ "quote": "- Вселено: `linguistic-code` — издание «Лингвистический код: 20 языков»; `domovoy-ritual` — настоящий Закон и Домовой.",
+ "spec_note": "«Лингвистический код: 20 языков» — название издания"
+}
+referent_class: None
+referent_hit: None
+location: README.md:176
+run_id: C20261209T101002Z

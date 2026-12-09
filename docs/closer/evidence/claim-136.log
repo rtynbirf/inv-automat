@@ -1,0 +1,12 @@
+{
+ "claim_id": 136,
+ "source_ref": "README invariant-manifest",
+ "qty": "languages",
+ "value": 7170,
+ "quote": "2. **C02 T2a fixed.** Референт числа 7170 восстановлен: «7170 живых языков» (было «7170 адресаций» — референт смещён). C02: DRIFT → SOFT.",
+ "spec_note": "«7170 живых языков» — референт канон-вселенной манифеста, не языки репо"
+}
+referent_class: None
+referent_hit: None
+location: README.md:73
+run_id: C20261209T101002Z

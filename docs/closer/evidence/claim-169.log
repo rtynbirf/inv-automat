@@ -1,0 +1,5 @@
+# УСТРОЙСТВО ЗАКРЫТИЯ · C20261209T101002Z · claim 169 · repo edinyy-svod
+# ts: 2026-12-09T10:10:27Z · claimed value: 40
+$ python3 singulyar_host/tests/test_activation_capability_continuity.py
+rc=0
+

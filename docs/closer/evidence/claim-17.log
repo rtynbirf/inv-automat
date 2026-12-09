@@ -1,0 +1,12 @@
+{
+ "claim_id": 17,
+ "source_ref": "README combain-v2",
+ "qty": "tests",
+ "value": 22,
+ "quote": "| **CI/CD** | Тесты на Node 22/24, CodeQL (`security-extended`), авто-публикация образа в GHCR (Node 22 LTS), Dependabot (npm+docker+actions",
+ "spec_note": "22 ← «Node 22/24»: версия платформы, не счёт тестов"
+}
+referent_class: версия
+referent_hit: Node 22
+location: README.md:77
+run_id: C20261209T101002Z

@@ -1,0 +1,12 @@
+{
+ "claim_id": 133,
+ "source_ref": "описание invariant-manifest",
+ "qty": "tests",
+ "value": 7170,
+ "quote": "МАНИФЕСТ ИНВАРИАНТА · FORK 3 · v0.2.3 · CONDITIONAL PASS · seed 7170 · stdlib-only · порождение должно мочь быть опровергнутым",
+ "spec_note": "7170 — seed FORK 3, не счёт тестов"
+}
+referent_class: seed
+referent_hit: seed 7170
+location: None
+run_id: C20261209T101002Z

@@ -1,0 +1,12 @@
+{
+ "claim_id": 185,
+ "source_ref": "README free-man",
+ "qty": "pages",
+ "value": 7,
+ "quote": "- **Страница «План на 7 дней»** (`guide.html`, она же options page): чек-лист, настройки Brave/Firefox/NextDNS, таблица отказа от обучения, ",
+ "spec_note": "«План на 7 дней» — название страницы расширения"
+}
+referent_class: None
+referent_hit: None
+location: README.md:107
+run_id: C20261209T101002Z

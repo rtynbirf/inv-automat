@@ -1,0 +1,12 @@
+{
+ "claim_id": 57,
+ "source_ref": "README singulyar",
+ "qty": "dependencies",
+ "value": 33,
+ "quote": "- Конфиг `ФОНД/ОБЩАК.json` дополнен: `дом_фонда`, `устав`, `независимость`; зеркало в ·33 вшито синхронно.",
+ "spec_note": "«·33» — номер зеркала модуля"
+}
+referent_class: None
+referent_hit: None
+location: README.md:412
+run_id: C20261209T101002Z

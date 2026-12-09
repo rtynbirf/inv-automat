@@ -1,0 +1,631 @@
+# УСТРОЙСТВО ЗАКРЫТИЯ · C20261209T101002Z · claim 113 · repo agryp
+# ts: 2026-12-09T10:10:14Z · claimed value: 16
+$ python3 -m pytest -q tests/
+rc=1
+FFFFFFFFFF.FF.FFFFFFFFFF......F...........                               [100%]
+=================================== FAILURES ===================================
+________ TestEd25519PrimitiveRFC8032.test_cross_check_with_cryptography ________
+
+self = <test_p37_ed25519.TestEd25519PrimitiveRFC8032 testMethod=test_cross_check_with_cryptography>
+
+    @unittest.skipUnless(HAVE_CRYPTO, "python-cryptography недоступна — пропускаем")
+    def test_cross_check_with_cryptography(self):
+        """Независимая реализация обязана дать ту же подпись и подтвердить ours."""
+        msg = b"agryp wave x6 cross-check \xf0\x9f\x8c\x8a"
+        key = Ed25519PrivateKey.from_private_bytes(TEST_ONLY_SEED)
+        ref_sig = key.sign(msg)
+>       tool_sig = se.ed25519_sign(TEST_ONLY_SEED, msg)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_p37_ed25519.py:117: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tools/signed_envelope.py:115: in ed25519_sign
+    rc, out, err = _run_tool([_tool(), "sign", _hex(seed), "-"], stdin_bytes=msg)
+                              ^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def _tool() -> str:
+        """Путь к собранному CLI примитива. Нет бинаря — fail-closed: отказ."""
+        if not TOOL.exists():
+>           raise EnvelopeError(f"нет {TOOL.name} — соберите примитив: make ed25519tool")
+E           signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+
+tools/signed_envelope.py:89: EnvelopeError
+__________ TestEd25519PrimitiveRFC8032.test_tampered_message_refused ___________
+
+self = <test_p37_ed25519.TestEd25519PrimitiveRFC8032 testMethod=test_tampered_message_refused>
+
+    def test_tampered_message_refused(self):
+        vec = RFC8032[1]
+        bad_msg = bytes([0x73])  # соседний байт
+>       ok = se.ed25519_verify(bytes.fromhex(vec["pub"]), bad_msg,
+                               bytes.fromhex(vec["sig"]))
+
+tests/test_p37_ed25519.py:94: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tools/signed_envelope.py:123: in ed25519_verify
+    rc, _, _ = _run_tool([_tool(), "verify", _hex(pub), "-", _hex(sig)],
+                          ^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def _tool() -> str:
+        """Путь к собранному CLI примитива. Нет бинаря — fail-closed: отказ."""
+        if not TOOL.exists():
+>           raise EnvelopeError(f"нет {TOOL.name} — соберите примитив: make ed25519tool")
+E           signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+
+tools/signed_envelope.py:89: EnvelopeError
+_________ TestEd25519PrimitiveRFC8032.test_tampered_signature_refused __________
+
+self = <test_p37_ed25519.TestEd25519PrimitiveRFC8032 testMethod=test_tampered_signature_refused>
+
+    def test_tampered_signature_refused(self):
+        vec = RFC8032[2]
+        sig = bytearray(bytes.fromhex(vec["sig"]))
+        sig[0] ^= 0x01
+>       ok = se.ed25519_verify(bytes.fromhex(vec["pub"]), vec["msg"], bytes(sig))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_p37_ed25519.py:102: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tools/signed_envelope.py:123: in ed25519_verify
+    rc, _, _ = _run_tool([_tool(), "verify", _hex(pub), "-", _hex(sig)],
+                          ^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def _tool() -> str:
+        """Путь к собранному CLI примитива. Нет бинаря — fail-closed: отказ."""
+        if not TOOL.exists():
+>           raise EnvelopeError(f"нет {TOOL.name} — соберите примитив: make ed25519tool")
+E           signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+
+tools/signed_envelope.py:89: EnvelopeError
+_________________ TestEd25519PrimitiveRFC8032.test_tool_built __________________
+
+self = <test_p37_ed25519.TestEd25519PrimitiveRFC8032 testMethod=test_tool_built>
+
+    def test_tool_built(self):
+>       self.assertTrue(se.TOOL.exists(),
+                        "нет tools/ed25519tool — соберите: make ed25519tool")
+E       AssertionError: False is not true : нет tools/ed25519tool — соберите: make ed25519tool
+
+tests/test_p37_ed25519.py:75: AssertionError
+_____________ TestEd25519PrimitiveRFC8032.test_vectors_pub_and_sig _____________
+
+self = <test_p37_ed25519.TestEd25519PrimitiveRFC8032 testMethod=test_vectors_pub_and_sig>
+
+    def test_vectors_pub_and_sig(self):
+        for vec in RFC8032:
+>           pub = se.ed25519_pub(bytes.fromhex(vec["seed"])).hex()
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_p37_ed25519.py:80: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tools/signed_envelope.py:108: in ed25519_pub
+    rc, out, err = _run_tool([_tool(), "pub", _hex(seed)])
+                              ^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def _tool() -> str:
+        """Путь к собранному CLI примитива. Нет бинаря — fail-closed: отказ."""
+        if not TOOL.exists():
+>           raise EnvelopeError(f"нет {TOOL.name} — соберите примитив: make ed25519tool")
+E           signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+
+tools/signed_envelope.py:89: EnvelopeError
+_____________ TestEd25519PrimitiveRFC8032.test_vectors_verify_good _____________
+
+self = <test_p37_ed25519.TestEd25519PrimitiveRFC8032 testMethod=test_vectors_verify_good>
+
+    def test_vectors_verify_good(self):
+        for vec in RFC8032:
+>           ok = se.ed25519_verify(bytes.fromhex(vec["pub"]), vec["msg"],
+                                   bytes.fromhex(vec["sig"]))
+
+tests/test_p37_ed25519.py:87: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tools/signed_envelope.py:123: in ed25519_verify
+    rc, _, _ = _run_tool([_tool(), "verify", _hex(pub), "-", _hex(sig)],
+                          ^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def _tool() -> str:
+        """Путь к собранному CLI примитива. Нет бинаря — fail-closed: отказ."""
+        if not TOOL.exists():
+>           raise EnvelopeError(f"нет {TOOL.name} — соберите примитив: make ed25519tool")
+E           signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+
+tools/signed_envelope.py:89: EnvelopeError
+______________ TestEd25519PrimitiveRFC8032.test_wrong_key_refused ______________
+
+self = <test_p37_ed25519.TestEd25519PrimitiveRFC8032 testMethod=test_wrong_key_refused>
+
+    def test_wrong_key_refused(self):
+        vec = RFC8032[0]
+        other_pub = bytes.fromhex(RFC8032[1]["pub"])
+>       ok = se.ed25519_verify(other_pub, vec["msg"], bytes.fromhex(vec["sig"]))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_p37_ed25519.py:108: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tools/signed_envelope.py:123: in ed25519_verify
+    rc, _, _ = _run_tool([_tool(), "verify", _hex(pub), "-", _hex(sig)],
+                          ^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def _tool() -> str:
+        """Путь к собранному CLI примитива. Нет бинаря — fail-closed: отказ."""
+        if not TOOL.exists():
+>           raise EnvelopeError(f"нет {TOOL.name} — соберите примитив: make ed25519tool")
+E           signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+
+tools/signed_envelope.py:89: EnvelopeError
+________________ TestEd25519Envelope.test_broken_key_id_refused ________________
+
+self = <test_p37_ed25519.TestEd25519Envelope testMethod=test_broken_key_id_refused>
+
+    def test_broken_key_id_refused(self):
+>       _, env = make_envelope()
+                 ^^^^^^^^^^^^^^^
+
+tests/test_p37_ed25519.py:172: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_p37_ed25519.py:64: in make_envelope
+    signer = se.CellSigner(seq=seq, seed=seed)  # TEST ONLY ключ
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tools/signed_envelope.py:284: in __init__
+    self.pub_hex = _hex(ed25519_pub(self.seed))
+                        ^^^^^^^^^^^^^^^^^^^^^^
+tools/signed_envelope.py:108: in ed25519_pub
+    rc, out, err = _run_tool([_tool(), "pub", _hex(seed)])
+                              ^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def _tool() -> str:
+        """Путь к собранному CLI примитива. Нет бинаря — fail-closed: отказ."""
+        if not TOOL.exists():
+>           raise EnvelopeError(f"нет {TOOL.name} — соберите примитив: make ed25519tool")
+E           signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+
+tools/signed_envelope.py:89: EnvelopeError
+___________ TestEd25519Envelope.test_deterministic_seed_from_secret ____________
+
+self = <test_p37_ed25519.TestEd25519Envelope testMethod=test_deterministic_seed_from_secret>
+
+    def test_deterministic_seed_from_secret(self):
+>       s1 = se.CellSigner(b"cell-secret-02")  # TEST ONLY
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_p37_ed25519.py:263: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tools/signed_envelope.py:284: in __init__
+    self.pub_hex = _hex(ed25519_pub(self.seed))
+                        ^^^^^^^^^^^^^^^^^^^^^^
+tools/signed_envelope.py:108: in ed25519_pub
+    rc, out, err = _run_tool([_tool(), "pub", _hex(seed)])
+                              ^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def _tool() -> str:
+        """Путь к собранному CLI примитива. Нет бинаря — fail-closed: отказ."""
+        if not TOOL.exists():
+>           raise EnvelopeError(f"нет {TOOL.name} — соберите примитив: make ed25519tool")
+E           signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+
+tools/signed_envelope.py:89: EnvelopeError
+_____________ TestEd25519Envelope.test_gate_fail_closed_on_garbage _____________
+
+self = <test_p37_ed25519.TestEd25519Envelope testMethod=test_gate_fail_closed_on_garbage>
+
+    def test_gate_fail_closed_on_garbage(self):
+>       signer, _ = make_envelope()
+                    ^^^^^^^^^^^^^^^
+
+tests/test_p37_ed25519.py:203: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_p37_ed25519.py:64: in make_envelope
+    signer = se.CellSigner(seq=seq, seed=seed)  # TEST ONLY ключ
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tools/signed_envelope.py:284: in __init__
+    self.pub_hex = _hex(ed25519_pub(self.seed))
+                        ^^^^^^^^^^^^^^^^^^^^^^
+tools/signed_envelope.py:108: in ed25519_pub
+    rc, out, err = _run_tool([_tool(), "pub", _hex(seed)])
+                              ^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def _tool() -> str:
+        """Путь к собранному CLI примитива. Нет бинаря — fail-closed: отказ."""
+        if not TOOL.exists():
+>           raise EnvelopeError(f"нет {TOOL.name} — соберите примитив: make ed25519tool")
+E           signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+
+tools/signed_envelope.py:89: EnvelopeError
+_______________ TestEd25519Envelope.test_good_envelope_verifies ________________
+
+self = <test_p37_ed25519.TestEd25519Envelope testMethod=test_good_envelope_verifies>
+
+    def test_good_envelope_verifies(self):
+>       signer, env = make_envelope()
+                      ^^^^^^^^^^^^^^^
+
+tests/test_p37_ed25519.py:130: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_p37_ed25519.py:64: in make_envelope
+    signer = se.CellSigner(seq=seq, seed=seed)  # TEST ONLY ключ
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tools/signed_envelope.py:284: in __init__
+    self.pub_hex = _hex(ed25519_pub(self.seed))
+                        ^^^^^^^^^^^^^^^^^^^^^^
+tools/signed_envelope.py:108: in ed25519_pub
+    rc, out, err = _run_tool([_tool(), "pub", _hex(seed)])
+                              ^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def _tool() -> str:
+        """Путь к собранному CLI примитива. Нет бинаря — fail-closed: отказ."""
+        if not TOOL.exists():
+>           raise EnvelopeError(f"нет {TOOL.name} — соберите примитив: make ed25519tool")
+E           signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+
+tools/signed_envelope.py:89: EnvelopeError
+______________ TestEd25519Envelope.test_key_substitution_refused _______________
+
+self = <test_p37_ed25519.TestEd25519Envelope testMethod=test_key_substitution_refused>
+
+    def test_key_substitution_refused(self):
+>       _, env = make_envelope()
+                 ^^^^^^^^^^^^^^^
+
+tests/test_p37_ed25519.py:164: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_p37_ed25519.py:64: in make_envelope
+    signer = se.CellSigner(seq=seq, seed=seed)  # TEST ONLY ключ
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tools/signed_envelope.py:284: in __init__
+    self.pub_hex = _hex(ed25519_pub(self.seed))
+                        ^^^^^^^^^^^^^^^^^^^^^^
+tools/signed_envelope.py:108: in ed25519_pub
+    rc, out, err = _run_tool([_tool(), "pub", _hex(seed)])
+                              ^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def _tool() -> str:
+        """Путь к собранному CLI примитива. Нет бинаря — fail-closed: отказ."""
+        if not TOOL.exists():
+>           raise EnvelopeError(f"нет {TOOL.name} — соберите примитив: make ed25519tool")
+E           signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+
+tools/signed_envelope.py:89: EnvelopeError
+________ TestEd25519Envelope.test_missing_primitive_refused_fail_closed ________
+
+self = <test_p37_ed25519.TestEd25519Envelope testMethod=test_missing_primitive_refused_fail_closed>
+
+    def test_missing_primitive_refused_fail_closed(self):
+        """Нет бинаря примитива — конверт НЕ годен (fail-closed, не crash)."""
+>       _, env = make_envelope()
+                 ^^^^^^^^^^^^^^^
+
+tests/test_p37_ed25519.py:223: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_p37_ed25519.py:64: in make_envelope
+    signer = se.CellSigner(seq=seq, seed=seed)  # TEST ONLY ключ
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tools/signed_envelope.py:284: in __init__
+    self.pub_hex = _hex(ed25519_pub(self.seed))
+                        ^^^^^^^^^^^^^^^^^^^^^^
+tools/signed_envelope.py:108: in ed25519_pub
+    rc, out, err = _run_tool([_tool(), "pub", _hex(seed)])
+                              ^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def _tool() -> str:
+        """Путь к собранному CLI примитива. Нет бинаря — fail-closed: отказ."""
+        if not TOOL.exists():
+>           raise EnvelopeError(f"нет {TOOL.name} — соберите примитив: make ed25519tool")
+E           signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+
+tools/signed_envelope.py:89: EnvelopeError
+___________ TestEd25519Envelope.test_missing_signature_field_refused ___________
+
+self = <test_p37_ed25519.TestEd25519Envelope testMethod=test_missing_signature_field_refused>
+
+    def test_missing_signature_field_refused(self):
+>       _, env = make_envelope()
+                 ^^^^^^^^^^^^^^^
+
+tests/test_p37_ed25519.py:178: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_p37_ed25519.py:64: in make_envelope
+    signer = se.CellSigner(seq=seq, seed=seed)  # TEST ONLY ключ
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tools/signed_envelope.py:284: in __init__
+    self.pub_hex = _hex(ed25519_pub(self.seed))
+                        ^^^^^^^^^^^^^^^^^^^^^^
+tools/signed_envelope.py:108: in ed25519_pub
+    rc, out, err = _run_tool([_tool(), "pub", _hex(seed)])
+                              ^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def _tool() -> str:
+        """Путь к собранному CLI примитива. Нет бинаря — fail-closed: отказ."""
+        if not TOOL.exists():
+>           raise EnvelopeError(f"нет {TOOL.name} — соберите примитив: make ed25519tool")
+E           signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+
+tools/signed_envelope.py:89: EnvelopeError
+_______________ TestEd25519Envelope.test_replay_refused_by_gate ________________
+
+self = <test_p37_ed25519.TestEd25519Envelope testMethod=test_replay_refused_by_gate>
+
+    def test_replay_refused_by_gate(self):
+>       signer, env = make_envelope(seq=5)
+                      ^^^^^^^^^^^^^^^^^^^^
+
+tests/test_p37_ed25519.py:192: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_p37_ed25519.py:64: in make_envelope
+    signer = se.CellSigner(seq=seq, seed=seed)  # TEST ONLY ключ
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tools/signed_envelope.py:284: in __init__
+    self.pub_hex = _hex(ed25519_pub(self.seed))
+                        ^^^^^^^^^^^^^^^^^^^^^^
+tools/signed_envelope.py:108: in ed25519_pub
+    rc, out, err = _run_tool([_tool(), "pub", _hex(seed)])
+                              ^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def _tool() -> str:
+        """Путь к собранному CLI примитива. Нет бинаря — fail-closed: отказ."""
+        if not TOOL.exists():
+>           raise EnvelopeError(f"нет {TOOL.name} — соберите примитив: make ed25519tool")
+E           signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+
+tools/signed_envelope.py:89: EnvelopeError
+______________ TestEd25519Envelope.test_rogue_key_refused_by_gate ______________
+
+self = <test_p37_ed25519.TestEd25519Envelope testMethod=test_rogue_key_refused_by_gate>
+
+    def test_rogue_key_refused_by_gate(self):
+>       signer, _ = make_envelope()
+                    ^^^^^^^^^^^^^^^
+
+tests/test_p37_ed25519.py:184: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_p37_ed25519.py:64: in make_envelope
+    signer = se.CellSigner(seq=seq, seed=seed)  # TEST ONLY ключ
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tools/signed_envelope.py:284: in __init__
+    self.pub_hex = _hex(ed25519_pub(self.seed))
+                        ^^^^^^^^^^^^^^^^^^^^^^
+tools/signed_envelope.py:108: in ed25519_pub
+    rc, out, err = _run_tool([_tool(), "pub", _hex(seed)])
+                              ^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def _tool() -> str:
+        """Путь к собранному CLI примитива. Нет бинаря — fail-closed: отказ."""
+        if not TOOL.exists():
+>           raise EnvelopeError(f"нет {TOOL.name} — соберите примитив: make ed25519tool")
+E           signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+
+tools/signed_envelope.py:89: EnvelopeError
+______________ TestEd25519Envelope.test_seq_state_file_persisted _______________
+
+self = <test_p37_ed25519.TestEd25519Envelope testMethod=test_seq_state_file_persisted>
+
+    def test_seq_state_file_persisted(self):
+        with tempfile.TemporaryDirectory() as td:
+            sp = str(Path(td) / "state" / "seq")
+>           s1 = se.CellSigner(seed=TEST_ONLY_SEED, state_path=sp)  # TEST ONLY
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_p37_ed25519.py:257: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tools/signed_envelope.py:284: in __init__
+    self.pub_hex = _hex(ed25519_pub(self.seed))
+                        ^^^^^^^^^^^^^^^^^^^^^^
+tools/signed_envelope.py:108: in ed25519_pub
+    rc, out, err = _run_tool([_tool(), "pub", _hex(seed)])
+                              ^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def _tool() -> str:
+        """Путь к собранному CLI примитива. Нет бинаря — fail-closed: отказ."""
+        if not TOOL.exists():
+>           raise EnvelopeError(f"нет {TOOL.name} — соберите примитив: make ed25519tool")
+E           signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+
+tools/signed_envelope.py:89: EnvelopeError
+______________ TestEd25519Envelope.test_tampered_payload_refused _______________
+
+self = <test_p37_ed25519.TestEd25519Envelope testMethod=test_tampered_payload_refused>
+
+    def test_tampered_payload_refused(self):
+>       _, env = make_envelope()
+                 ^^^^^^^^^^^^^^^
+
+tests/test_p37_ed25519.py:138: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_p37_ed25519.py:64: in make_envelope
+    signer = se.CellSigner(seq=seq, seed=seed)  # TEST ONLY ключ
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tools/signed_envelope.py:284: in __init__
+    self.pub_hex = _hex(ed25519_pub(self.seed))
+                        ^^^^^^^^^^^^^^^^^^^^^^
+tools/signed_envelope.py:108: in ed25519_pub
+    rc, out, err = _run_tool([_tool(), "pub", _hex(seed)])
+                              ^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def _tool() -> str:
+        """Путь к собранному CLI примитива. Нет бинаря — fail-closed: отказ."""
+        if not TOOL.exists():
+>           raise EnvelopeError(f"нет {TOOL.name} — соберите примитив: make ed25519tool")
+E           signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+
+tools/signed_envelope.py:89: EnvelopeError
+________________ TestEd25519Envelope.test_tampered_seq_refused _________________
+
+self = <test_p37_ed25519.TestEd25519Envelope testMethod=test_tampered_seq_refused>
+
+    def test_tampered_seq_refused(self):
+>       _, env = make_envelope()
+                 ^^^^^^^^^^^^^^^
+
+tests/test_p37_ed25519.py:150: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_p37_ed25519.py:64: in make_envelope
+    signer = se.CellSigner(seq=seq, seed=seed)  # TEST ONLY ключ
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tools/signed_envelope.py:284: in __init__
+    self.pub_hex = _hex(ed25519_pub(self.seed))
+                        ^^^^^^^^^^^^^^^^^^^^^^
+tools/signed_envelope.py:108: in ed25519_pub
+    rc, out, err = _run_tool([_tool(), "pub", _hex(seed)])
+                              ^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def _tool() -> str:
+        """Путь к собранному CLI примитива. Нет бинаря — fail-closed: отказ."""
+        if not TOOL.exists():
+>           raise EnvelopeError(f"нет {TOOL.name} — соберите примитив: make ed25519tool")
+E           signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+
+tools/signed_envelope.py:89: EnvelopeError
+_____________ TestEd25519Envelope.test_tampered_signature_refused ______________
+
+self = <test_p37_ed25519.TestEd25519Envelope testMethod=test_tampered_signature_refused>
+
+    def test_tampered_signature_refused(self):
+>       _, env = make_envelope()
+                 ^^^^^^^^^^^^^^^
+
+tests/test_p37_ed25519.py:156: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_p37_ed25519.py:64: in make_envelope
+    signer = se.CellSigner(seq=seq, seed=seed)  # TEST ONLY ключ
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tools/signed_envelope.py:284: in __init__
+    self.pub_hex = _hex(ed25519_pub(self.seed))
+                        ^^^^^^^^^^^^^^^^^^^^^^
+tools/signed_envelope.py:108: in ed25519_pub
+    rc, out, err = _run_tool([_tool(), "pub", _hex(seed)])
+                              ^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def _tool() -> str:
+        """Путь к собранному CLI примитива. Нет бинаря — fail-closed: отказ."""
+        if not TOOL.exists():
+>           raise EnvelopeError(f"нет {TOOL.name} — соберите примитив: make ed25519tool")
+E           signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+
+tools/signed_envelope.py:89: EnvelopeError
+________________ TestEd25519Envelope.test_tampered_unit_refused ________________
+
+self = <test_p37_ed25519.TestEd25519Envelope testMethod=test_tampered_unit_refused>
+
+    def test_tampered_unit_refused(self):
+>       _, env = make_envelope()
+                 ^^^^^^^^^^^^^^^
+
+tests/test_p37_ed25519.py:144: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_p37_ed25519.py:64: in make_envelope
+    signer = se.CellSigner(seq=seq, seed=seed)  # TEST ONLY ключ
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tools/signed_envelope.py:284: in __init__
+    self.pub_hex = _hex(ed25519_pub(self.seed))
+                        ^^^^^^^^^^^^^^^^^^^^^^
+tools/signed_envelope.py:108: in ed25519_pub
+    rc, out, err = _run_tool([_tool(), "pub", _hex(seed)])
+                              ^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def _tool() -> str:
+        """Путь к собранному CLI примитива. Нет бинаря — fail-closed: отказ."""
+        if not TOOL.exists():
+>           raise EnvelopeError(f"нет {TOOL.name} — соберите примитив: make ed25519tool")
+E           signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+
+tools/signed_envelope.py:89: EnvelopeError
+_________________ TestEd25519Envelope.test_unknown_alg_refused _________________
+
+self = <test_p37_ed25519.TestEd25519Envelope testMethod=test_unknown_alg_refused>
+
+    def test_unknown_alg_refused(self):
+>       _, env = make_envelope()
+                 ^^^^^^^^^^^^^^^
+
+tests/test_p37_ed25519.py:246: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_p37_ed25519.py:64: in make_envelope
+    signer = se.CellSigner(seq=seq, seed=seed)  # TEST ONLY ключ
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tools/signed_envelope.py:284: in __init__
+    self.pub_hex = _hex(ed25519_pub(self.seed))
+                        ^^^^^^^^^^^^^^^^^^^^^^
+tools/signed_envelope.py:108: in ed25519_pub
+    rc, out, err = _run_tool([_tool(), "pub", _hex(seed)])
+                              ^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def _tool() -> str:
+        """Путь к собранному CLI примитива. Нет бинаря — fail-closed: отказ."""
+        if not TOOL.exists():
+>           raise EnvelopeError(f"нет {TOOL.name} — соберите примитив: make ed25519tool")
+E           signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+
+tools/signed_envelope.py:89: EnvelopeError
+_______________ TestSignedEnvelope.test_key_substitution_refused _______________
+
+self = <test_p37_envelope.TestSignedEnvelope testMethod=test_key_substitution_refused>
+
+    def test_key_substitution_refused(self):
+        _, env = make_envelope()
+>       other = se.CellSigner(b"rogue-secret")
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_p37_envelope.py:72: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tools/signed_envelope.py:284: in __init__
+    self.pub_hex = _hex(ed25519_pub(self.seed))
+                        ^^^^^^^^^^^^^^^^^^^^^^
+tools/signed_envelope.py:108: in ed25519_pub
+    rc, out, err = _run_tool([_tool(), "pub", _hex(seed)])
+                              ^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def _tool() -> str:
+        """Путь к собранному CLI примитива. Нет бинаря — fail-closed: отказ."""
+        if not TOOL.exists():
+>           raise EnvelopeError(f"нет {TOOL.name} — соберите примитив: make ed25519tool")
+E           signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+
+tools/signed_envelope.py:89: EnvelopeError
+=========================== short test summary info ============================
+FAILED tests/test_p37_ed25519.py::TestEd25519PrimitiveRFC8032::test_cross_check_with_cryptography - signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+FAILED tests/test_p37_ed25519.py::TestEd25519PrimitiveRFC8032::test_tampered_message_refused - signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+FAILED tests/test_p37_ed25519.py::TestEd25519PrimitiveRFC8032::test_tampered_signature_refused - signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+FAILED tests/test_p37_ed25519.py::TestEd25519PrimitiveRFC8032::test_tool_built - AssertionError: False is not true : нет tools/ed25519tool — соберите: make ed25519tool
+FAILED tests/test_p37_ed25519.py::TestEd25519PrimitiveRFC8032::test_vectors_pub_and_sig - signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+FAILED tests/test_p37_ed25519.py::TestEd25519PrimitiveRFC8032::test_vectors_verify_good - signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+FAILED tests/test_p37_ed25519.py::TestEd25519PrimitiveRFC8032::test_wrong_key_refused - signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+FAILED tests/test_p37_ed25519.py::TestEd25519Envelope::test_broken_key_id_refused - signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+FAILED tests/test_p37_ed25519.py::TestEd25519Envelope::test_deterministic_seed_from_secret - signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+FAILED tests/test_p37_ed25519.py::TestEd25519Envelope::test_gate_fail_closed_on_garbage - signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+FAILED tests/test_p37_ed25519.py::TestEd25519Envelope::test_good_envelope_verifies - signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+FAILED tests/test_p37_ed25519.py::TestEd25519Envelope::test_key_substitution_refused - signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+FAILED tests/test_p37_ed25519.py::TestEd25519Envelope::test_missing_primitive_refused_fail_closed - signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+FAILED tests/test_p37_ed25519.py::TestEd25519Envelope::test_missing_signature_field_refused - signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+FAILED tests/test_p37_ed25519.py::TestEd25519Envelope::test_replay_refused_by_gate - signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+FAILED tests/test_p37_ed25519.py::TestEd25519Envelope::test_rogue_key_refused_by_gate - signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+FAILED tests/test_p37_ed25519.py::TestEd25519Envelope::test_seq_state_file_persisted - signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+FAILED tests/test_p37_ed25519.py::TestEd25519Envelope::test_tampered_payload_refused - signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+FAILED tests/test_p37_ed25519.py::TestEd25519Envelope::test_tampered_seq_refused - signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+FAILED tests/test_p37_ed25519.py::TestEd25519Envelope::test_tampered_signature_refused - signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+FAILED tests/test_p37_ed25519.py::TestEd25519Envelope::test_tampered_unit_refused - signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+FAILED tests/test_p37_ed25519.py::TestEd25519Envelope::test_unknown_alg_refused - signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+FAILED tests/test_p37_envelope.py::TestSignedEnvelope::test_key_substitution_refused - signed_envelope.EnvelopeError: нет ed25519tool — соберите примитив: make ed25519tool
+23 failed, 19 passed in 0.68s
+

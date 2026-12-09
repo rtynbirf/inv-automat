@@ -1,0 +1,12 @@
+{
+ "claim_id": 144,
+ "source_ref": "README code",
+ "qty": "repositories",
+ "value": 1,
+ "quote": "> 1 смысл = 1 репо: это библиотека ПЕРЕИСПОЛЬЗУЕМОГО КОДА, не знаний и не адресов",
+ "spec_note": "«1 смысл = 1 репо» — доктрина"
+}
+referent_class: None
+referent_hit: None
+location: README.md:66
+run_id: C20261209T101002Z

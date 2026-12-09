@@ -719,7 +719,11 @@ def main():
         # Совместимость с читателями v1: results теперь строго текущий срез.
         "results": results,
     }
-    json.dump(doc, open(out_json, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    # Атомарная запись: читатель никогда не видит пустой файл (цикл 09:32 запечатал 0 байт).
+    _tmp = out_json + ".tmp"
+    with open(_tmp, "w", encoding="utf-8") as _f:
+        json.dump(doc, _f, ensure_ascii=False, indent=1)
+    os.replace(_tmp, out_json)
     print(json.dumps({"checked": matched, "current_results": len(results),
                       "carried_results": len(carried_results),
                       "summary": current_summary, "out": out_json}, ensure_ascii=False))

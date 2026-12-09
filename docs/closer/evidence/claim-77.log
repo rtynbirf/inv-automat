@@ -1,0 +1,12 @@
+{
+ "claim_id": 77,
+ "source_ref": "README neutral-browser",
+ "qty": "pages",
+ "value": 6,
+ "quote": "| Каскад (author origin): победитель = max(important, inline, специфичность, порядок источника); инлайн-стиль бьёт обычные правила листа, `!",
+ "spec_note": "пункт спецификации CSS-каскада, не страницы"
+}
+referent_class: None
+referent_hit: None
+location: README.md:103
+run_id: C20261209T101002Z

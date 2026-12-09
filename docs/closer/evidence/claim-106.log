@@ -1,0 +1,12 @@
+{
+ "claim_id": 106,
+ "source_ref": "README release-vault",
+ "qty": "repositories",
+ "value": 500,
+ "quote": "Actions-storage квоты приватных репо (лимит 500 МБ был переполнен ×50).",
+ "spec_note": "«500 МБ» — лимит хранилища Actions, не репо"
+}
+referent_class: лимит
+referent_hit: 500 МБ
+location: README.md:50
+run_id: C20261209T101002Z

@@ -1,0 +1,12 @@
+{
+ "claim_id": 51,
+ "source_ref": "README singulyar",
+ "qty": "languages",
+ "value": 17,
+ "quote": "языки 17, фильтр моста 6, голос 6, сплит-регрессии 3), браузер **28/28** (Playwright: бандл грузится, чипы",
+ "spec_note": "«языки 17» — параметр модуля моста (·20), не счёт корпуса"
+}
+referent_class: None
+referent_hit: None
+location: README.md:242
+run_id: C20261209T101002Z

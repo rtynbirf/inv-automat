@@ -1,0 +1,12 @@
+{
+ "claim_id": 98,
+ "source_ref": "README karta",
+ "qty": "repositories",
+ "value": 115,
+ "quote": "- вынесено из монокультуры вендора: **70/91 репо**, полная история: 115 веток, 293 тегов",
+ "spec_note": "115 — ветки (полная история), не репо"
+}
+referent_class: None
+referent_hit: None
+location: README.md:165
+run_id: C20261209T101002Z

@@ -1,0 +1,12 @@
+{
+ "claim_id": 34,
+ "source_ref": "README nous",
+ "qty": "languages",
+ "value": 5,
+ "quote": "| `docs/razbor/` | Досье РАЗБОР 9 | аудит монолога исполнителя, сетевая разведка вопроса в 5 языках, КОСТЬ 0 (тикет 0018) |",
+ "spec_note": "5 — языки сетевой разведки в досье, не языковая метрика репо"
+}
+referent_class: None
+referent_hit: None
+location: README.md:136
+run_id: C20261209T101002Z

@@ -1,0 +1,12 @@
+{
+ "claim_id": 204,
+ "source_ref": "README language-through-the-ages",
+ "qty": "languages",
+ "value": 5,
+ "quote": "- **Сводная таблица** «одна мысль — шесть языков»: 5 шагов структуры × 6 эпох",
+ "spec_note": "«5 шагов × 6 эпох» — структура таблицы, не языки"
+}
+referent_class: None
+referent_hit: None
+location: README.md:131
+run_id: C20261209T101002Z

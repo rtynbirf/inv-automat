@@ -1,0 +1,12 @@
+{
+ "claim_id": 170,
+ "source_ref": "README cell65-host",
+ "qty": "tests",
+ "value": 8,
+ "quote": "## 8. Тесты",
+ "spec_note": "«## 8. Тесты» — номер раздела README"
+}
+referent_class: раздел
+referent_hit: ## 8
+location: README.md:182
+run_id: C20261209T101002Z
