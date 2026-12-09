@@ -1,0 +1,12 @@
+{
+ "claim_id": 100,
+ "source_ref": "README karta",
+ "qty": "repositories",
+ "value": 69,
+ "quote": "- дыра первой зеркалировки (`.github`, 68 записей манифеста при 69 репо; dot-слепой глоб `*.git` генератора v1) лечится `gen_manifest.py` (o",
+ "spec_note": "исторический аудит зеркала v1 (68 записей при 69 репо)"
+}
+referent_class: None
+referent_hit: None
+location: README.md:172
+run_id: C20261209T101314Z

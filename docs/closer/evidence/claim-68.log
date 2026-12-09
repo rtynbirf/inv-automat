@@ -1,0 +1,12 @@
+{
+ "claim_id": 68,
+ "source_ref": "README factum",
+ "qty": "worlds",
+ "value": 12,
+ "quote": "за 336 сеянцев в двух мирах (SKI 12 поколений, CHEM 30 поколений).",
+ "spec_note": "«SKI 12 поколений, CHEM 30» — поколения эволюции модели, не миры аккаунта"
+}
+referent_class: None
+referent_hit: None
+location: README.md:76
+run_id: C20261209T101314Z

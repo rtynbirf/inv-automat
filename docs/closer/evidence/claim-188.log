@@ -1,0 +1,12 @@
+{
+ "claim_id": 188,
+ "source_ref": "README fond-host",
+ "qty": "pages",
+ "value": 1,
+ "quote": "- **Почему отдельное тело**: у выкладки singulyar свой бюджет Pages ≤ 1 ГБ при",
+ "spec_note": "«≤ 1 ГБ» — бюджет Pages, не счёт страниц"
+}
+referent_class: лимит
+referent_hit: 1 ГБ
+location: README.md:73
+run_id: C20261209T101314Z

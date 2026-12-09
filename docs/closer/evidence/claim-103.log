@@ -1,0 +1,6 @@
+# УСТРОЙСТВО ЗАКРЫТИЯ · C20261209T101314Z · claim 103 · repo nemoy-svidetel
+# ts: 2026-12-09T10:13:42Z · claimed value: 29
+$ python3 -m pytest -q tests/
+rc=1
+/opt/hostedtoolcache/Python/3.12.16/x64/bin/python3: No module named pytest
+

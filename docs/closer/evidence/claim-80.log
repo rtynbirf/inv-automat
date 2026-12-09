@@ -1,0 +1,12 @@
+{
+ "claim_id": 80,
+ "source_ref": "README domovoy-tweaker",
+ "qty": "dependencies",
+ "value": 102,
+ "quote": "группы функций с зависимостями поверх профилей (№102); явная миграция журнала",
+ "spec_note": "№102 — номер пункта changelog domovoy-tweaker, не счёт зависимостей"
+}
+referent_class: раздел
+referent_hit: №102
+location: README.md:219
+run_id: C20261209T101314Z

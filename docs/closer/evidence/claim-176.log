@@ -1,0 +1,12 @@
+{
+ "claim_id": 176,
+ "source_ref": "README ruvson-lyrics",
+ "qty": "tests",
+ "value": 60,
+ "quote": "(тест диапазона, разогрев 60 сек, транспонирование ±12 с сохранением",
+ "spec_note": "«разогрев 60 сек» — параметр теста, не счёт"
+}
+referent_class: None
+referent_hit: None
+location: README.md:97
+run_id: C20261209T101314Z

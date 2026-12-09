@@ -1,0 +1,5 @@
+# УСТРОЙСТВО ЗАКРЫТИЯ · C20261209T101314Z · claim 169 · repo edinyy-svod
+# ts: 2026-12-09T10:13:47Z · claimed value: 40
+$ python3 singulyar_host/singulyar_host/attestation.py
+rc=0
+

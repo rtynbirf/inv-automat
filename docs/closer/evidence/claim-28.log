@@ -1,0 +1,12 @@
+{
+ "claim_id": 28,
+ "source_ref": "README repo-doctrine",
+ "qty": "repositories",
+ "value": 15,
+ "quote": "## БЫСТРЫЙ СТАРТ: НОВОЕ РЕПО ЗА 15 МИНУТ",
+ "spec_note": "«за 15 минут» — темп доктрины, не счёт"
+}
+referent_class: лимит
+referent_hit: 15 МИНУТ
+location: README.md:130
+run_id: C20261209T101314Z

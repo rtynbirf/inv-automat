@@ -1,0 +1,12 @@
+{
+ "claim_id": 102,
+ "source_ref": "README runtime-protocol",
+ "qty": "dependencies",
+ "value": 310,
+ "quote": "Зависимости: Python 3.10+ (stdlib only). Ничего скачивать не нужно.",
+ "spec_note": "310 ← «Python 3.10+»; заявка — stdlib only"
+}
+referent_class: версия
+referent_hit: Python 3.10
+location: README.md:74
+run_id: C20261209T101314Z

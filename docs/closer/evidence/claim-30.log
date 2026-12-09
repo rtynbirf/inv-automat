@@ -1,0 +1,12 @@
+{
+ "claim_id": 30,
+ "source_ref": "описание relomat",
+ "qty": "tests",
+ "value": 11,
+ "quote": "РЕЛОМАТ — канон типизированных отношений как конечный детерминированный автомат: SAME, IS-A, PART-OF, TOOL-OF, METHOD-OF, RELATED, COMPLEMEN",
+ "spec_note": "знаменатель «11 типов» — канон описания; ANN_ORDER несёт 9 порядковых, словарь описаний шире: счёт зависит от выбранного знаменателя"
+}
+referent_class: None
+referent_hit: None
+location: None
+run_id: C20261209T101314Z

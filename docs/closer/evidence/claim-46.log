@@ -1,0 +1,12 @@
+{
+ "claim_id": 46,
+ "source_ref": "README singulyar",
+ "qty": "tests",
+ "value": 16,
+ "quote": "ИНСТРУМЕНТЫ/                      Grabber + алгоритм + тесты ·16/·17/·18/·19/·20/·21 (Fusion, QR, зал, сервер,",
+ "spec_note": "«·16/·17/…·21» — номера модулей, не счёт тестов"
+}
+referent_class: None
+referent_hit: None
+location: README.md:173
+run_id: C20261209T101314Z

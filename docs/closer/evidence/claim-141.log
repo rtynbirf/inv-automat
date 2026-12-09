@@ -1,0 +1,12 @@
+{
+ "claim_id": 141,
+ "source_ref": "README github-runbook",
+ "qty": "repositories",
+ "value": 40,
+ "quote": "GitHub после создания репозитория предлагает ~40 переключателей. Документация объясняет",
+ "spec_note": "«~40 переключателей» — элементы UI GitHub, не репо"
+}
+referent_class: None
+referent_hit: None
+location: README.md:68
+run_id: C20261209T101314Z

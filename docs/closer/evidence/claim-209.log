@@ -1,0 +1,12 @@
+{
+ "claim_id": 209,
+ "source_ref": "README web-evolution-1991-2026",
+ "qty": "pages",
+ "value": 22,
+ "quote": "- **Здоровье страницы** — контраст WCAG 2.2 ≥ 4.5:1 и APCA Lc ≥ 75 в обеих темах,",
+ "spec_note": "«≥ 4.5:1» — порог контраста WCAG"
+}
+referent_class: порог
+referent_hit: 4.5:1
+location: README.md:72
+run_id: C20261209T101314Z

@@ -1,0 +1,12 @@
+{
+ "claim_id": 205,
+ "source_ref": "README polymath-atlas",
+ "qty": "tools",
+ "value": 30,
+ "quote": "| `ToolInventory` | Инвентарь из **28** инструментов (не 30, как в неформальном тексте — расхождение задокументировано, не спрятано) | дефиц",
+ "spec_note": "парсер взял отрицаемое «не 30»; заявлено 28 (ToolInventory, PROVED в README)"
+}
+referent_class: None
+referent_hit: None
+location: README.md:94
+run_id: C20261209T101314Z

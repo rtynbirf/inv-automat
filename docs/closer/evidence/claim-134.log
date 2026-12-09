@@ -1,0 +1,12 @@
+{
+ "claim_id": 134,
+ "source_ref": "README invariant-manifest",
+ "qty": "tests",
+ "value": 7170,
+ "quote": "**Вердикт FORK 3 = PARTIAL/CONTESTED (опровергнут слепым клон-судом W3) · Статус релиза v0.2.3 = CONDITIONAL PASS · seed = 7170 · stdlib-onl",
+ "spec_note": "7170 — seed релиза, не счёт тестов"
+}
+referent_class: None
+referent_hit: None
+location: README.md:65
+run_id: C20261209T101314Z

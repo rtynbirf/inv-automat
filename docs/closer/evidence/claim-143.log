@@ -1,0 +1,12 @@
+{
+ "claim_id": 143,
+ "source_ref": "README polymath-atlas-v107",
+ "qty": "tests_ratio",
+ "value": null,
+ "quote": "4. **TerminalGate 6/7 PASS (85.7%)** — метрика, определённая самой системой. Самооценка, не внешний суд.",
+ "spec_note": "TerminalGate 6/7 — самооценка системы (заявлено самой цитатой)"
+}
+referent_class: None
+referent_hit: None
+location: README.md:80
+run_id: C20261209T101314Z

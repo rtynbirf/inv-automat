@@ -1,0 +1,6 @@
+# УСТРОЙСТВО ЗАКРЫТИЯ · C20261209T101314Z · claim 160 · repo lfs-core
+# ts: 2026-12-09T10:13:44Z · claimed value: 15
+$ python3 -m pytest -q tests/
+rc=1
+/opt/hostedtoolcache/Python/3.12.16/x64/bin/python3: No module named pytest
+

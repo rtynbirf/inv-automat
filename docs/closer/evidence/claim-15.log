@@ -1,0 +1,12 @@
+{
+ "claim_id": 15,
+ "source_ref": "README ekspozicii",
+ "qty": "tools",
+ "value": 55,
+ "quote": "| [polymath-tools-atlas](https://github.com/rtynbirf/ekspozicii/tree/main/glavy/polymath-tools-atlas) | [оригинал](https://github.com/rtynbi",
+ "spec_note": "смешанный знаменатель строки главы (число из другой колонки)"
+}
+referent_class: None
+referent_hit: None
+location: README.md:66
+run_id: C20261209T101314Z

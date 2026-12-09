@@ -1,0 +1,43 @@
+# УСТРОЙСТВО ЗАКРЫТИЯ · C20261209T101314Z · claim 174 · repo ruvson-lyrics
+# ts: 2026-12-09T10:13:59Z · claimed value: None
+$ python3 docs/OPE1_RELATION_GENESIS_v0.1.3/run_tests.py
+rc=0
+PASS canon: empty object
+PASS canon: nested int sample sorted
+PASS canon: RFC8785 anchor hash (v0.1.0 audit protocol)
+PASS canon: escaping quotes/backslash
+PASS canon: short escapes
+PASS canon: control U+0001 escaped lowercase
+PASS canon: U+001F escaped
+PASS canon: bool/null
+PASS canon: I-JSON max int ok
+PASS canon: I-JSON overflow rejected
+PASS canon: I-JSON underflow rejected
+PASS canon: float rejected (as before)
+PASS canon: lone surrogate rejected
+PASS canon: UTF-16 key order (RFC 8785)
+PASS canon: utf16 order differs from codepoint order (regression guard)
+PASS verifier: clean_v013.json -> UNKNOWN
+PASS verifier: removed_header.json -> REFUTED
+PASS verifier: removed_provenance.json -> REFUTED
+PASS verifier: removed_previous.json -> REFUTED
+PASS verifier: bad_previous_format.json -> REFUTED
+PASS verifier: chain_ok.json -> UNKNOWN
+PASS verifier: chain_broken.json -> REFUTED
+PASS verifier: chain_last_mismatch.json -> REFUTED
+PASS verifier: attacker_rehashed.json -> UNKNOWN
+PASS verifier: duplicate_keys.json -> REFUTED
+PASS verifier: legacy_v012_package.json -> REFUTED
+PASS verifier: unknown_package_version.json -> REFUTED
+PASS verifier: control_char.json -> UNKNOWN
+PASS verifier: unescaped_control.json -> REFUTED
+PASS verifier: big_int.json -> REFUTED
+PASS verifier: float_rejected.json -> REFUTED
+PASS verifier: example_leak.json -> REFUTED
+PASS verifier: example_noise.json -> REFUTED
+PASS verifier: non-object package -> REFUTED, no crash
+PASS verifier: relation as string -> REFUTED, no crash
+PASS verdict: MECHANICAL_NOVELTY_CONFIRMED never returned
+
+ALL TESTS PASSED
+

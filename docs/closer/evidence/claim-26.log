@@ -1,0 +1,12 @@
+{
+ "claim_id": 26,
+ "source_ref": "README H-PE11-PHOENIX",
+ "qty": "tools",
+ "value": 3128,
+ "quote": "| X:\\Tools | Python 3.12.8 embeddable, wget.cmd (обёртка curl), 7-Zip (7zr), Notepad++ 8.9.8, Sysinternals (9 exe) |",
+ "spec_note": "3128 ← «Python 3.12.8»: номер версии, не счёт инструментов"
+}
+referent_class: версия
+referent_hit: Python 3.12.8
+location: README.md:80
+run_id: C20261209T101314Z

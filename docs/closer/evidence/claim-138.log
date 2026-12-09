@@ -1,0 +1,12 @@
+{
+ "claim_id": 138,
+ "source_ref": "README polymath-gen",
+ "qty": "paintings",
+ "value": 1,
+ "quote": "# 1. картинка с самокритикой (требуется z-ai CLI или --llm ollama)",
+ "spec_note": "«# 1» — нумерация примера в документе"
+}
+referent_class: раздел
+referent_hit: # 1
+location: README.md:123
+run_id: C20261209T101314Z

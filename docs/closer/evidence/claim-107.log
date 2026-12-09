@@ -1,0 +1,12 @@
+{
+ "claim_id": 107,
+ "source_ref": "README release-vault",
+ "qty": "repositories",
+ "value": 8112026,
+ "quote": "- `import/branches-2026-11-08/` — шифротексты релизных ассетов, вынесенных из приватных репо 08.11.2026, с их `__SHA256SUMS.txt`.",
+ "spec_note": "8112026 ← дата 08.11.2026 из имени каталога"
+}
+referent_class: год
+referent_hit: 2026
+location: README.md:83
+run_id: C20261209T101314Z

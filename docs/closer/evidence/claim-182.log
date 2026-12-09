@@ -1,0 +1,12 @@
+{
+ "claim_id": 182,
+ "source_ref": "README meta-layer-kit",
+ "qty": "repositories",
+ "value": 1,
+ "quote": "> 1 смысл = 1 репо: здесь живёт единый ZIP комплекта мета-управления домом — и ничего больше.",
+ "spec_note": "«1 смысл = 1 репо» — доктрина"
+}
+referent_class: None
+referent_hit: None
+location: README.md:57
+run_id: C20261209T101314Z

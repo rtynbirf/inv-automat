@@ -1,0 +1,12 @@
+{
+ "claim_id": 52,
+ "source_ref": "README singulyar",
+ "qty": "tests",
+ "value": 18,
+ "quote": "0 ошибок консоли). Косяк среды: python `http.server` в песочнице виснет → тесты ·18/·20 переведены на",
+ "spec_note": "«·18/·20 переведены» — история инфраструктуры тестов"
+}
+referent_class: None
+referent_hit: None
+location: README.md:244
+run_id: C20261209T101314Z

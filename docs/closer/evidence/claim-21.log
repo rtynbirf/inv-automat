@@ -1,0 +1,12 @@
+{
+ "claim_id": 21,
+ "source_ref": "README karaoke-dream",
+ "qty": "rooms",
+ "value": 3,
+ "quote": "Честные ограничения прототипа: минус-вокал методом центр-канала не справляется с широкими сведениями (ML-стемы — фаза 2); оценка точности пи",
+ "spec_note": "число из описания ограничений, не комнаты"
+}
+referent_class: None
+referent_hit: None
+location: README.md:142
+run_id: C20261209T101314Z

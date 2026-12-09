@@ -1,0 +1,12 @@
+{
+ "claim_id": 197,
+ "source_ref": "README linguistic-code",
+ "qty": "languages",
+ "value": 6,
+ "quote": "6 языковых эпох — каждая своим словарем, без анахронизмов.",
+ "spec_note": "«6 языковых эпох» — структура издания linguistic-code"
+}
+referent_class: None
+referent_hit: None
+location: README.md:90
+run_id: C20261209T101314Z

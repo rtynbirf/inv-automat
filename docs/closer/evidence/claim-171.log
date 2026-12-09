@@ -1,0 +1,9 @@
+# УСТРОЙСТВО ЗАКРЫТИЯ · C20261209T101314Z · claim 171 · repo voice-atlas-llm
+# ts: 2026-12-09T10:13:47Z · claimed value: None
+$ python3 -m pip install --quiet --disable-pip-version-check -r requirements.txt
+rc=0
+
+$ python3 -m pytest -q tests/
+rc=1
+/opt/hostedtoolcache/Python/3.12.16/x64/bin/python3: No module named pytest
+

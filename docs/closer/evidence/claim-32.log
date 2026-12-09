@@ -1,0 +1,12 @@
+{
+ "claim_id": 32,
+ "source_ref": "README relomat",
+ "qty": "tools",
+ "value": 4,
+ "quote": "| Категориальные ловушки (категория×метод, свойство×инструмент, экземпляр×класс) | 4/4 |",
+ "spec_note": "«4/4» — строка таблицы ловушек, не счёт инструментов"
+}
+referent_class: None
+referent_hit: None
+location: README.md:99
+run_id: C20261209T101314Z

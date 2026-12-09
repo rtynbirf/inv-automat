@@ -1,0 +1,12 @@
+{
+ "claim_id": 165,
+ "source_ref": "README kb",
+ "qty": "repositories",
+ "value": 1,
+ "quote": "> 1 смысл = 1 репо: это хранилище ЗНАНИЙ (тексты, досье, гайды), не кода и не адресов",
+ "spec_note": "«1 смысл = 1 репо» — доктрина"
+}
+referent_class: None
+referent_hit: None
+location: README.md:66
+run_id: C20261209T101314Z

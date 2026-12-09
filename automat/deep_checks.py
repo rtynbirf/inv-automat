@@ -225,3 +225,25 @@ CHECKS = [
     {'key': ['tests', 'singulyar', '58', '- Тесты: логика **58/58** (`node ИНСТРУМЕНТЫ/tes'], 'id': 227, 'type': 'run', 'repo': 'singulyar', 'cmd': 'node ИНСТРУМЕНТЫ/test_s20_logic.js', 'parse': 'count_ok', 'mode': 'snapshot', 'timeout': 180, 'note': 'README-снимок 58/58; живой прогон — зелёные пробы'},
     {'key': ['languages', 'singulyar', '17', 'языки 17, фильтр моста 6, голос 6, сплит-регресс'], 'id': 228, 'type': 'semantic', 'note': '«языки 17» — параметр модуля моста (·20), не счёт корпуса'},
 ]
+# --- сгенерировано устройством 2026-12-09 (18 спек для закрытия дыры D-таблицы) ---
+EXTRA_CHECKS = [
+    {'key': ['repositories', 'domovoy-ritual', '91', '- Аккаунт: rtynbirf «Полимат-Универсум», 91 публ'], 'id': 36, 'type': 'api_repos', 'note': '91 публичный репозиторий = живой счёт /users/rtynbirf'},
+    {'key': ['repositories', 'uace-polymat', '91', '[MIT](LICENSE) · © 2026 Полимат-Универсум (rtynb'], 'id': 41, 'type': 'api_repos', 'note': '91 репо дома = живой счёт /users/rtynbirf'},
+    {'key': ['repositories', 'index', '91', 'Канон правил агентов: `.github/AGENTS.md` (насле'], 'id': 42, 'type': 'api_repos', 'note': '91 репо дома = живой счёт /users/rtynbirf'},
+    {'key': ['repositories', 'repo-doctrine', '91', 'Настроено API по всем 91 репо (пересчёт 2026-12-'], 'id': 43, 'type': 'api_repos', 'note': '91 репо = живой счёт; README выправлен 17→91 (закрытие STALE id 27)'},
+    {'key': ['repositories', 'lex-domus', '91', '- `repo_desc` — самоописание узла (hologram: «91'], 'id': 55, 'type': 'api_repos', 'note': '91 репо вселенной = живой счёт /users/rtynbirf'},
+    {'key': ['tests', 'door-zero', '204', 'make test     # дверь 204 · дверь 403 Void · уда'], 'id': 38, 'type': 'semantic', 'note': '204 ← «дверь 204»: номер двери, не счёт тестов'},
+    {'key': ['songs', 'task-graph-propagator', '68', '- `ruvson-lyrics` (приватный дом) — корпус 68 тр'], 'id': 39, 'type': 'count_json', 'repo': 'singulyar', 'path': 'ДАННЫЕ/ЧИСТОВИКИ/registry.json', 'chains': [['counts', 'tracks']], 'note': '68 треков RUVSON = канон-пломба чистовиков (знаменатель корпуса)'},
+    {'key': ['repositories', 'ruvson-lyrics', '9', '19 оживших в v5 (взяты из репозиториев дома): 9 '], 'id': 51, 'type': 'count_files', 'repo': 'singulyar', 'sub': 'minus/голос', 'mode': 'snapshot', 'note': '9 треков из singulyar minus/голос — знаменатель v5; qty ложно помечен repositories'},
+    {'key': ['songs', 'ruvson-lyrics', '9', '19 оживших в v5 (взяты из репозиториев дома): 9 '], 'id': 52, 'type': 'count_files', 'repo': 'singulyar', 'sub': 'minus/голос', 'mode': 'snapshot', 'note': '9 треков из singulyar minus/голос — знаменатель v5'},
+    {'key': ['songs', 'singulyar', '68', 'ДАННЫЕ/                           Тексты 68 песе'], 'id': 62, 'type': 'count_files', 'repo': 'singulyar', 'sub': 'ДАННЫЕ/ЧИСТОВИКИ/lyrics', 'mode': 'snapshot', 'note': 'счётчик README выправлен 61→68 — счёт текстов ЧИСТОВИКОВ'},
+    {'key': ['tests', 'singulyar', '63', '- Тесты: логика 63/63 (node, реальный код страни'], 'id': 64, 'type': 'run', 'repo': 'singulyar', 'cmd': 'node ИНСТРУМЕНТЫ/test_s18_logic.js', 'parse': 'count_ok', 'timeout': 180, 'note': 'логика s18: песочница 2026-12-09 — passed=63'},
+    {'key': ['tests', 'singulyar', '11', '- Тесты: мосты 11/11 (пересчёт 2026-12-09: node '], 'id': 69, 'type': 'run', 'repo': 'singulyar', 'cmd': 'node ИНСТРУМЕНТЫ/test_nit_s55_mosty.mjs', 'parse': 'count_ok', 'timeout': 180, 'note': 'мосты s55: живой прогон решает'},
+    {'key': ['tools', 'singulyar', '147', 'мозг 30 · транспорт 9 · данные 384 · тесты/инстр'], 'id': 70, 'type': 'count_files', 'repo': 'singulyar', 'sub': 'ИНСТРУМЕНТЫ', 'mode': 'snapshot', 'note': '147 = живой счёт ИНСТРУМЕНТЫ (закрытие STALE id 54)'},
+    {'key': ['tests', 'singulyar', '147', 'мозг 30 · транспорт 9 · данные 384 · тесты/инстр'], 'id': 71, 'type': 'count_files', 'repo': 'singulyar', 'sub': 'ИНСТРУМЕНТЫ', 'mode': 'snapshot', 'note': '147 = живой счёт ИНСТРУМЕНТЫ'},
+    {'key': ['tests', 'singulyar', '30', '- Тесты: мосты 30/30 (`node --test ИНСТРУМЕНТЫ/t'], 'id': 72, 'type': 'run', 'repo': 'singulyar', 'cmd': 'node ИНСТРУМЕНТЫ/test_crystal_bridges.mjs', 'parse': 'count_ok', 'timeout': 180, 'note': 'мосты crystal: песочница 30/30'},
+    {'key': ['tests', 'singulyar', '153', '- Тесты: логика **153/153** (`node ИНСТРУМЕНТЫ/t'], 'id': 80, 'type': 'run', 'repo': 'singulyar', 'cmd': 'node ИНСТРУМЕНТЫ/test_s22_logic.js', 'parse': 'count_ok', 'timeout': 180, 'note': 's22: песочница 153/153'},
+    {'key': ['tests', 'singulyar', '54', '- Тесты: логика **54/54** (`node ИНСТРУМЕНТЫ/tes'], 'id': 81, 'type': 'run', 'repo': 'singulyar', 'cmd': 'node ИНСТРУМЕНТЫ/test_s21_logic.js', 'parse': 'count_ok', 'timeout': 180, 'note': 's21: живой прогон решает'},
+    {'key': ['songs', 'singulyar', '61', '- **61 песня** канала RUVSON, **447 дорожек**, *'], 'id': 82, 'type': 'semantic', 'note': '61 — знаменатель «канала RUVSON» (строка мозаики), корпус канона = 68 чистовиков + 3 ASR (ЗНАМЕНАТЕЛИ п.1)'},
+]
+CHECKS.extend(EXTRA_CHECKS)

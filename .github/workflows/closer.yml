@@ -1,0 +1,94 @@
+name: УСТРОЙСТВО ЗАКРЫТИЯ (closer-device)
+# Устройство превращает UNVERIFIABLE в вердикты доказательствами, не переименованием:
+# живые прогоны тестов, механические проверки референтов, пересчёт STALE-фактов,
+# независимый HTTP-watchdog Pages. Каждый вердикт несёт команду, счёт и sha256 лога.
+# Триггеры: расписание (каждые 3 часа) + ручной запуск + рабочий пуш устройства.
+# Пуш от GITHUB_TOKEN не стартует workflow — самозапуска нет.
+on:
+  schedule:
+    - cron: "23 */3 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - fix/closer-device-2026-12-09
+permissions:
+  contents: write
+# Один контур устройства: два цикла не гоняются за очередью и ledger.
+concurrency:
+  group: closer-device
+  cancel-in-progress: false
+jobs:
+  closer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4 — канон М-28
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5 — канон М-28
+        with:
+          python-version: "3.12"
+      - name: "УСТРОЙСТВО: прогоны → референты → пересчёт → watchdog Pages"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          export INV_RUN_ID="C$(date -u '+%Y%m%dT%H%M%SZ')"
+          echo "[closer] run id: $INV_RUN_ID"
+          python3 automat/closer.py --user rtynbirf \
+            --deep docs/deep-verification.json \
+            --breakdown docs/breakdown-107-2026-12-09.json \
+            --out docs/closer --ledger automat/ledger/runs.jsonl
+      - name: Сохранить свидетельства устройства (артефакт)
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: closer-evidence-${{ github.run_id }}-${{ github.run_attempt }}
+          retention-days: 90
+          path: |
+            docs/closer/closer-state.json
+            docs/closer/pult.html
+            docs/closer/evidence/
+            docs/closer/fixes/
+      - name: Коммит свидетельств устройства (append-only, без force)
+        env:
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          git config user.name "closer-device[bot]"
+          git config user.email "closer-device@users.noreply.github.com"
+          tmp="$(mktemp -d)"
+          cp docs/closer/closer-state.json docs/closer/pult.html "$tmp/"
+          cp automat/ledger/runs.jsonl "$tmp/local-ledger.jsonl"
+          mkdir -p "$tmp/evidence" "$tmp/fixes"
+          cp -r docs/closer/evidence/. "$tmp/evidence/" 2>/dev/null || true
+          cp -r docs/closer/fixes/. "$tmp/fixes/" 2>/dev/null || true
+          for attempt in 1 2 3; do
+            git fetch origin "$BRANCH"
+            git reset --hard "origin/$BRANCH"
+            mkdir -p docs/closer/evidence docs/closer/fixes
+            cp "$tmp/closer-state.json" docs/closer/closer-state.json
+            cp "$tmp/pult.html" docs/closer/pult.html
+            cp -r "$tmp/evidence/." docs/closer/evidence/
+            cp -r "$tmp/fixes/." docs/closer/fixes/
+            python3 - "$tmp/local-ledger.jsonl" automat/ledger/runs.jsonl <<'PY'
+          import sys
+          local_path, remote_path = sys.argv[1:]
+          with open(remote_path, encoding="utf-8") as f:
+              remote = f.read().splitlines()
+          with open(local_path, encoding="utf-8") as f:
+              local = f.read().splitlines()
+          seen = set(remote)
+          merged = remote + [line for line in local if line and line not in seen]
+          with open(remote_path, "w", encoding="utf-8") as f:
+              f.write("\n".join(merged) + ("\n" if merged else ""))
+          PY
+            git add docs/closer automat/ledger/runs.jsonl
+            if git diff --cached --quiet; then
+              echo "Свидетельства устройства уже присутствуют в ветке"
+              exit 0
+            fi
+            git commit -m "closer-device: цикл $(date -u '+%F %T') — вердикты с первоисточниками"
+            if git push origin "HEAD:$BRANCH"; then
+              exit 0
+            fi
+            echo "push race на попытке $attempt; повторяю после свежего reset"
+          done
+          echo "Не удалось опубликовать свидетельства устройства после 3 безопасных попыток" >&2
+          exit 1

@@ -1,0 +1,12 @@
+{
+ "claim_id": 193,
+ "source_ref": "README domovenok",
+ "qty": "dependencies",
+ "value": 1,
+ "quote": "# 1. Зависимости",
+ "spec_note": "«# 1. Зависимости» — номер раздела"
+}
+referent_class: раздел
+referent_hit: # 1
+location: README.md:149
+run_id: C20261209T101314Z

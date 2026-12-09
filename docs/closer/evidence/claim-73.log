@@ -1,0 +1,12 @@
+{
+ "claim_id": 73,
+ "source_ref": "README repo-seed",
+ "qty": "repositories",
+ "value": 1,
+ "quote": "- `README.md` — паспорт смысла (1 смысл = 1 репо)",
+ "spec_note": "«1 смысл = 1 репо» — доктрина, не счёт"
+}
+referent_class: None
+referent_hit: None
+location: README.md:55
+run_id: C20261209T101314Z

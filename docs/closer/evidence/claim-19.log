@@ -1,0 +1,12 @@
+{
+ "claim_id": 19,
+ "source_ref": "README karaoke-dream",
+ "qty": "songs",
+ "value": 157,
+ "quote": "- **Песня «157 голосов»** — вторая встроенная композиция (эхо флагмана СИНГУЛЯР), минус и гид синтезируются в браузере;",
+ "spec_note": "«157 голосов» — название песни"
+}
+referent_class: None
+referent_hit: None
+location: README.md:100
+run_id: C20261209T101314Z
