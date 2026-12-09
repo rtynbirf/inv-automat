@@ -630,6 +630,9 @@ def main():
         })
 
     run_id = os.environ.get("INV_RUN_ID") or datetime.now(timezone.utc).strftime("R%Y%m%dT%H%M%SZ")
+    for result in results:
+        result["evidence_run_id"] = run_id
+        result["result_state"] = "current"
     current_summary = _summary(results)
     os.makedirs(args.out, exist_ok=True)
     out_json = os.path.join(args.out, "deep-verification.json")
@@ -643,6 +646,9 @@ def main():
             if previous_current is None:
                 previous_current = prev.get("results", [])
             previous_history = prev.get("carried_results", [])
+            for historical in previous_history + previous_current:
+                historical["result_state"] = "carried"
+                historical.setdefault("evidence_run_id", prev.get("run") or "legacy-unknown")
             carried_results = merge_results(previous_history, previous_current)
             carried = len(carried_results)
         except Exception as e:  # noqa: BLE001 — битая история не загрязняет текущий срез
