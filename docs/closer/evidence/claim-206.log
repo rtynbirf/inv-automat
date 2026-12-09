@@ -1,7 +1,6 @@
-# УСТРОЙСТВО ЗАКРЫТИЯ · C20261209T101002Z · claim 206 · repo polymath-atlas
-# ts: 2026-12-09T10:11:10Z · claimed value: 1293
+# УСТРОЙСТВО ЗАКРЫТИЯ · C20261209T101314Z · claim 206 · repo polymath-atlas
+# ts: 2026-12-09T10:14:54Z · claimed value: 1293
 $ python3 -m pytest -q tests/
-rc=0
-...                                                                      [100%]
-3 passed in 0.05s
+rc=1
+/opt/hostedtoolcache/Python/3.12.16/x64/bin/python3: No module named pytest
 

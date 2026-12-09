@@ -1,10 +1,9 @@
-# УСТРОЙСТВО ЗАКРЫТИЯ · C20261209T101002Z · claim 62 · repo singulyar
-# ts: 2026-12-09T10:10:07Z · claimed value: 16
-$ python3 БИБЛИОТЕКИ/рантайм-намерений/tests/test_durability.py
-rc=0
-..........
-----------------------------------------------------------------------
-Ran 10 tests in 0.096s
-
-OK
+# УСТРОЙСТВО ЗАКРЫТИЯ · C20261209T101314Z · claim 62 · repo singulyar
+# ts: 2026-12-09T10:13:40Z · claimed value: 16
+$ python3 ИНСТРУМЕНТЫ/test_crypto_browser.py
+rc=1
+Traceback (most recent call last):
+  File "/tmp/closer-work/singulyar/ИНСТРУМЕНТЫ/test_crypto_browser.py", line 17, in <module>
+    from playwright.sync_api import sync_playwright
+ModuleNotFoundError: No module named 'playwright'
 
