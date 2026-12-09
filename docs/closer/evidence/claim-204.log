@@ -1,12 +1,12 @@
 {
  "claim_id": 204,
- "source_ref": "README language-through-the-ages",
- "qty": "languages",
- "value": 5,
- "quote": "- **Сводная таблица** «одна мысль — шесть языков»: 5 шагов структуры × 6 эпох",
- "spec_note": "«5 шагов × 6 эпох» — структура таблицы, не языки"
+ "source_ref": "README ruvson-rse2",
+ "qty": "worlds",
+ "value": 2023,
+ "quote": "Конвейер на мировых трендах 2023–2026 (Mel-Band RoFormer, Seed-VC,",
+ "spec_note": "«тренды 2023–2026» — годы"
 }
-referent_class: None
-referent_hit: None
-location: README.md:131
-run_id: C20261209T101314Z
+referent_class: год
+referent_hit: 2023–2026
+location: README.md:64
+run_id: C20261209T110417Z

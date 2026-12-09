@@ -1,0 +1,12 @@
+{
+ "claim_id": 117,
+ "source_ref": "README runtime-protocol",
+ "qty": "tests",
+ "value": 7,
+ "quote": "make verify    # 17 живых приёмок (unittest: 7 ядра + 10 контура)",
+ "spec_note": "«7 ядра» — доля из 17 приёмок make verify; полный прогон проверяется в CI репозитория"
+}
+referent_class: None
+referent_hit: None
+location: README.md:71
+run_id: C20261209T110417Z

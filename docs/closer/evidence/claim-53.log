@@ -1,0 +1,12 @@
+{
+ "claim_id": 53,
+ "source_ref": "README ruvson-lyrics",
+ "qty": "repositories",
+ "value": 89,
+ "quote": "Файл лежит **в самом репо** пятью частями (~89 МБ, лимит git — 100 МБ",
+ "spec_note": "«~89 МБ» — вес файла, не репо"
+}
+referent_class: лимит
+referent_hit: 89 МБ
+location: README.md:178
+run_id: C20261209T110417Z

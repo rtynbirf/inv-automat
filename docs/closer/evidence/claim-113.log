@@ -1,6 +1,6 @@
-# УСТРОЙСТВО ЗАКРЫТИЯ · C20261209T101314Z · claim 113 · repo agryp
-# ts: 2026-12-09T10:13:43Z · claimed value: 16
-$ python3 -m pytest -q tests/
-rc=1
-/opt/hostedtoolcache/Python/3.12.16/x64/bin/python3: No module named pytest
-
+# RECOMPUTE-SPEC · C20261209T110417Z · claim 113 · repo neutral-browser
+check: count_source_glob (спека deep_checks id=131)
+claimed: 128
+fact: 123
+note: совпадений #\[test\] по 14 файлам = 123
+ts: 2026-12-09T11:11:09Z

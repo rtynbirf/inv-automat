@@ -1,12 +1,7 @@
-{
- "claim_id": 29,
- "source_ref": "README repo-doctrine",
- "qty": "pages",
- "value": 512711,
- "quote": "### Соц-превью · правило страниц (правило 51, 27.11.2026)",
- "spec_note": "512711 ← «правило 51, 27.11.2026»: номер правила и дата"
-}
-referent_class: год
-referent_hit: 2026
-location: README.md:189
-run_id: C20261209T101314Z
+# УСТРОЙСТВО ЗАКРЫТИЯ · C20261209T110417Z · claim 29 · repo karta
+# ts: 2026-12-09T11:04:17Z · claimed value: 42
+$ python3 -m pytest -q tests/
+rc=0
+....                                                                     [100%]
+4 passed in 0.06s
+

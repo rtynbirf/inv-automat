@@ -1,12 +1,12 @@
 {
  "claim_id": 49,
- "source_ref": "README singulyar",
+ "source_ref": "README ruvson-lyrics",
  "qty": "tests",
- "value": 19,
- "quote": "- Тесты: ·19+сервер 12/12 (node --test, живой сервер на случайном порту), ·18 логика 55/55 (после патча),",
- "spec_note": "«·19» — номер модуля; серверная проба «12/12» подтверждена живым прогоном (12 зелёных)"
+ "value": 60,
+ "quote": "(тест диапазона, разогрев 60 сек, транспонирование ±12 с сохранением",
+ "spec_note": "«разогрев 60 сек» — параметр теста, не счёт"
 }
 referent_class: None
 referent_hit: None
-location: README.md:225
-run_id: C20261209T101314Z
+location: README.md:97
+run_id: C20261209T110417Z

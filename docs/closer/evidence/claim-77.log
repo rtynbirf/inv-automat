@@ -1,12 +1,10 @@
-{
- "claim_id": 77,
- "source_ref": "README neutral-browser",
- "qty": "pages",
- "value": 6,
- "quote": "| Каскад (author origin): победитель = max(important, inline, специфичность, порядок источника); инлайн-стиль бьёт обычные правила листа, `!",
- "spec_note": "пункт спецификации CSS-каскада, не страницы"
-}
-referent_class: None
-referent_hit: None
-location: README.md:103
-run_id: C20261209T101314Z
+# УСТРОЙСТВО ЗАКРЫТИЯ · C20261209T110417Z · claim 77 · repo singulyar
+# ts: 2026-12-09T11:05:59Z · claimed value: 16
+$ python3 БИБЛИОТЕКИ/рантайм-намерений/tests/test_agent_message_bridge.py
+rc=0
+...............
+----------------------------------------------------------------------
+Ran 15 tests in 0.004s
+
+OK
+

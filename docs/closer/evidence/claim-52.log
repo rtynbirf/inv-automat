@@ -1,12 +1,6 @@
-{
- "claim_id": 52,
- "source_ref": "README singulyar",
- "qty": "tests",
- "value": 18,
- "quote": "0 ошибок консоли). Косяк среды: python `http.server` в песочнице виснет → тесты ·18/·20 переведены на",
- "spec_note": "«·18/·20 переведены» — история инфраструктуры тестов"
-}
-referent_class: None
-referent_hit: None
-location: README.md:244
-run_id: C20261209T101314Z
+# RECOMPUTE-SPEC · C20261209T110417Z · claim 52 · repo ruvson-lyrics
+check: count_files (спека deep_checks id=52)
+claimed: 9
+fact: 4
+note: файлов minus/голос = 4
+ts: 2026-12-09T11:11:06Z

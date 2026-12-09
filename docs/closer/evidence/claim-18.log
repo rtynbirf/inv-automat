@@ -1,0 +1,12 @@
+{
+ "claim_id": 18,
+ "source_ref": "README karta",
+ "qty": "tests",
+ "value": 290,
+ "quote": "| [polymath-os](polymath-os) | ПОЛИМАТ-УЛЕЙ | 507 | 9468 KB | Personal sovereign media-OS. 5-layer LFS-style self-bootstrapping repo. SINGUL",
+ "spec_note": "290 в строке таблицы karta — деск polymath-os, другой знаменатель"
+}
+referent_class: None
+referent_hit: None
+location: README.md:44
+run_id: C20261209T110417Z

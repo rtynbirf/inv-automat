@@ -1,0 +1,380 @@
+{
+ "schema": "closer-breakdown/v2",
+ "built_from_run": "R20261209T102520Z",
+ "built_at": "2026-12-09T11:01:37Z",
+ "note": "свежий разбор очереди устройства закрытия по текущему срезу deep; секции still/semantic/stale/fail",
+ "still": [
+  {
+   "claim_id": 16
+  },
+  {
+   "claim_id": 28
+  },
+  {
+   "claim_id": 29
+  },
+  {
+   "claim_id": 31
+  },
+  {
+   "claim_id": 47
+  },
+  {
+   "claim_id": 50
+  },
+  {
+   "claim_id": 54
+  },
+  {
+   "claim_id": 60
+  },
+  {
+   "claim_id": 61
+  },
+  {
+   "claim_id": 76
+  },
+  {
+   "claim_id": 77
+  },
+  {
+   "claim_id": 90
+  },
+  {
+   "claim_id": 94
+  },
+  {
+   "claim_id": 95
+  },
+  {
+   "claim_id": 102
+  },
+  {
+   "claim_id": 105
+  },
+  {
+   "claim_id": 107
+  },
+  {
+   "claim_id": 111
+  },
+  {
+   "claim_id": 119
+  },
+  {
+   "claim_id": 120
+  },
+  {
+   "claim_id": 121
+  },
+  {
+   "claim_id": 128
+  },
+  {
+   "claim_id": 129
+  },
+  {
+   "claim_id": 132
+  },
+  {
+   "claim_id": 133
+  },
+  {
+   "claim_id": 135
+  },
+  {
+   "claim_id": 136
+  },
+  {
+   "claim_id": 140
+  },
+  {
+   "claim_id": 168
+  },
+  {
+   "claim_id": 169
+  },
+  {
+   "claim_id": 172
+  },
+  {
+   "claim_id": 175
+  },
+  {
+   "claim_id": 176
+  },
+  {
+   "claim_id": 177
+  },
+  {
+   "claim_id": 178
+  },
+  {
+   "claim_id": 179
+  },
+  {
+   "claim_id": 188
+  },
+  {
+   "claim_id": 189
+  },
+  {
+   "claim_id": 191
+  },
+  {
+   "claim_id": 198
+  },
+  {
+   "claim_id": 202
+  },
+  {
+   "claim_id": 206
+  },
+  {
+   "claim_id": 213
+  }
+ ],
+ "semantic": [
+  {
+   "claim_id": 18
+  },
+  {
+   "claim_id": 22
+  },
+  {
+   "claim_id": 27
+  },
+  {
+   "claim_id": 30
+  },
+  {
+   "claim_id": 32
+  },
+  {
+   "claim_id": 33
+  },
+  {
+   "claim_id": 35
+  },
+  {
+   "claim_id": 37
+  },
+  {
+   "claim_id": 38
+  },
+  {
+   "claim_id": 44
+  },
+  {
+   "claim_id": 45
+  },
+  {
+   "claim_id": 49
+  },
+  {
+   "claim_id": 53
+  },
+  {
+   "claim_id": 63
+  },
+  {
+   "claim_id": 65
+  },
+  {
+   "claim_id": 67
+  },
+  {
+   "claim_id": 68
+  },
+  {
+   "claim_id": 73
+  },
+  {
+   "claim_id": 75
+  },
+  {
+   "claim_id": 82
+  },
+  {
+   "claim_id": 85
+  },
+  {
+   "claim_id": 87
+  },
+  {
+   "claim_id": 89
+  },
+  {
+   "claim_id": 91
+  },
+  {
+   "claim_id": 92
+  },
+  {
+   "claim_id": 96
+  },
+  {
+   "claim_id": 97
+  },
+  {
+   "claim_id": 99
+  },
+  {
+   "claim_id": 101
+  },
+  {
+   "claim_id": 106
+  },
+  {
+   "claim_id": 109
+  },
+  {
+   "claim_id": 110
+  },
+  {
+   "claim_id": 114
+  },
+  {
+   "claim_id": 115
+  },
+  {
+   "claim_id": 117
+  },
+  {
+   "claim_id": 118
+  },
+  {
+   "claim_id": 122
+  },
+  {
+   "claim_id": 123
+  },
+  {
+   "claim_id": 127
+  },
+  {
+   "claim_id": 139
+  },
+  {
+   "claim_id": 148
+  },
+  {
+   "claim_id": 149
+  },
+  {
+   "claim_id": 150
+  },
+  {
+   "claim_id": 152
+  },
+  {
+   "claim_id": 154
+  },
+  {
+   "claim_id": 155
+  },
+  {
+   "claim_id": 156
+  },
+  {
+   "claim_id": 157
+  },
+  {
+   "claim_id": 158
+  },
+  {
+   "claim_id": 161
+  },
+  {
+   "claim_id": 163
+  },
+  {
+   "claim_id": 165
+  },
+  {
+   "claim_id": 170
+  },
+  {
+   "claim_id": 173
+  },
+  {
+   "claim_id": 174
+  },
+  {
+   "claim_id": 182
+  },
+  {
+   "claim_id": 184
+  },
+  {
+   "claim_id": 187
+  },
+  {
+   "claim_id": 190
+  },
+  {
+   "claim_id": 193
+  },
+  {
+   "claim_id": 199
+  },
+  {
+   "claim_id": 200
+  },
+  {
+   "claim_id": 201
+  },
+  {
+   "claim_id": 204
+  },
+  {
+   "claim_id": 205
+  }
+ ],
+ "stale": [
+  {
+   "claim_id": 25
+  },
+  {
+   "claim_id": 46
+  },
+  {
+   "claim_id": 51
+  },
+  {
+   "claim_id": 52
+  },
+  {
+   "claim_id": 74
+  },
+  {
+   "claim_id": 78
+  },
+  {
+   "claim_id": 103
+  },
+  {
+   "claim_id": 104
+  },
+  {
+   "claim_id": 113
+  },
+  {
+   "claim_id": 131
+  },
+  {
+   "claim_id": 166
+  },
+  {
+   "claim_id": 192
+  },
+  {
+   "claim_id": 203
+  }
+ ],
+ "fail": [
+  {
+   "claim_id": 81
+  }
+ ]
+}

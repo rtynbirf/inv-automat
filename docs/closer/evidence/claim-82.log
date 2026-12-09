@@ -1,0 +1,12 @@
+{
+ "claim_id": 82,
+ "source_ref": "README singulyar",
+ "qty": "songs",
+ "value": 61,
+ "quote": "- **61 песня** канала RUVSON, **447 дорожек**, **24 620 строк** лирики",
+ "spec_note": "61 — знаменатель «канала RUVSON» (строка мозаики), корпус канона = 68 чистовиков + 3 ASR (ЗНАМЕНАТЕЛИ п.1)"
+}
+referent_class: None
+referent_hit: None
+location: README.md:741
+run_id: C20261209T110417Z

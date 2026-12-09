@@ -1,12 +1,16 @@
-{
- "claim_id": 140,
- "source_ref": "README domovoy-ritual",
- "qty": "languages",
- "value": 20,
- "quote": "- Вселено: `linguistic-code` — издание «Лингвистический код: 20 языков»; `domovoy-ritual` — настоящий Закон и Домовой.",
- "spec_note": "«Лингвистический код: 20 языков» — название издания"
-}
-referent_class: None
-referent_hit: None
-location: README.md:176
-run_id: C20261209T101314Z
+# УСТРОЙСТВО ЗАКРЫТИЯ · C20261209T110417Z · claim 140 · repo polymath-os
+# ts: 2026-12-09T11:06:15Z · claimed value: 295
+$ npm install --silent --no-audit --no-fund
+rc=0
+
+$ npm test --silent
+rc=1
+
+   • Packages in scope: polymath-os-garden
+   • Running test in 1 package
+   • Remote caching disabled
+
+  x Unable to find package manager binary: cannot find binary path
+  `-> cannot find binary path
+
+

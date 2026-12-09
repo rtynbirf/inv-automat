@@ -1,0 +1,12 @@
+{
+ "claim_id": 115,
+ "source_ref": "README neutral-browser",
+ "qty": "tests",
+ "value": 11,
+ "quote": "| Разрешение href ссылок (подмножество RFC 3986 §5): абсолютный/scheme-relative/абсолютный путь/относительный со снятием dot-сегментов, quer",
+ "spec_note": "11 — юнит-тесты подсекции href (RFC 3986 §5); сумма #[test] по всем модулям — 123: знаменатели разные"
+}
+referent_class: None
+referent_hit: None
+location: README.md:107
+run_id: C20261209T110417Z

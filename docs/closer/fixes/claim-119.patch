@@ -1,0 +1,4 @@
+# runtime-STALE claim 119 · nemoy-svidetel · tests
+# было: 29  стало: 42
+# цитата: python3 -m pytest -q tests/             # 29 тестов (19 colleague + 10 merge)
+# заменить 29 → 42 в README nemoy-svidetel

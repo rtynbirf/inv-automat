@@ -1,12 +1,12 @@
 {
  "claim_id": 106,
- "source_ref": "README release-vault",
- "qty": "repositories",
- "value": 500,
- "quote": "Actions-storage квоты приватных репо (лимит 500 МБ был переполнен ×50).",
- "spec_note": "«500 МБ» — лимит хранилища Actions, не репо"
+ "source_ref": "README factum",
+ "qty": "worlds",
+ "value": 12,
+ "quote": "за 336 сеянцев в двух мирах (SKI 12 поколений, CHEM 30 поколений).",
+ "spec_note": "«SKI 12 поколений, CHEM 30» — поколения эволюции модели, не миры аккаунта"
 }
-referent_class: лимит
-referent_hit: 500 МБ
-location: README.md:50
-run_id: C20261209T101314Z
+referent_class: None
+referent_hit: None
+location: README.md:76
+run_id: C20261209T110417Z

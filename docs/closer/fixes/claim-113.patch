@@ -1,0 +1,4 @@
+# recompute-STALE claim 113 · neutral-browser · tests
+# было: 128  стало: 123
+# цитата: | Числовые символьные ссылки с нормативной таблицей windows-1252 (0x80–0x9F) и правилами U+FFFD | VERIFIED | юнит-тесты:
+# заменить 128 → 123 в README neutral-browser

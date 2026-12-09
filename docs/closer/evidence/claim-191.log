@@ -1,5 +1,27 @@
-# RECOMPUTE · C20261209T101314Z · claim 191 · repo uace-polymat
-check: api_repos
-claimed: 26
-fact: 91
-ts: 2026-12-09T10:15:34Z
+# УСТРОЙСТВО ЗАКРЫТИЯ · C20261209T110417Z · claim 191 · repo domovenok
+# ts: 2026-12-09T11:07:19Z · claimed value: 6
+$ npm install --silent --no-audit --no-fund
+rc=0
+
+$ npm test --silent
+rc=0
+
+ RUN  v5.1.2 /tmp/closer-work/domovenok
+
+ ✓ tests/unit/home-index.test.ts (18 tests) 7ms
+ ✓ tests/unit/inventory.test.ts (22 tests) 27ms
+ ✓ tests/unit/csv.test.ts (11 tests) 5ms
+ ✓ tests/unit/recurring.test.ts (7 tests) 4ms
+
+ Test Files  4 passed (4)
+      Tests  58 passed (58)
+   Start at  11:08:58
+   Duration  668ms (transform 52%, import 20%, tests 20%, worker 8%)
+
+    Isolate  4 workers spawned · ~103ms startup each (spawn + environment, per file)
+             at least ~309ms faster with isolate: false — reuses workers across files instead of one per file
+
+(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - ESM syntax in a file loaded as CommonJS (vitest.config.ts:1:1). Use a `.mjs` extension or set `"type": "module"` in the closest package.json
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+

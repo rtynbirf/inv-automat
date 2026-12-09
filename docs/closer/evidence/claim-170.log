@@ -1,12 +1,12 @@
 {
  "claim_id": 170,
- "source_ref": "README cell65-host",
+ "source_ref": "README singulyar-a0-audit",
  "qty": "tests",
- "value": 8,
- "quote": "## 8. Тесты",
- "spec_note": "«## 8. Тесты» — номер раздела README"
+ "value": 920,
+ "quote": "- jsonschema 4.26.0, rfc8785 0.1.4, rfc3339-validator 0.1.4, rfc3986-validator 0.1.1, pytest 9.2.0, reportlab 5.1.0",
+ "spec_note": "920 ← «pytest 9.2.0»: версия пакета, не счёт тестов"
 }
-referent_class: раздел
-referent_hit: ## 8
-location: README.md:182
-run_id: C20261209T101314Z
+referent_class: версия
+referent_hit: 4.26.0
+location: README.md:116
+run_id: C20261209T110417Z

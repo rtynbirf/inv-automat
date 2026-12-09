@@ -1,12 +1,12 @@
 {
  "claim_id": 22,
- "source_ref": "README karaoke-dream",
- "qty": "dependencies",
- "value": 5,
- "quote": "| [`docs/04-roadmap.md`](docs/04-roadmap.md) | фазы 0–5, зависимости, KPI |",
- "spec_note": "«фазы 0–5» — дорожная карта, не зависимости"
+ "source_ref": "README karta",
+ "qty": "tests",
+ "value": 7170,
+ "quote": "| [invariant-manifest](invariant-manifest) | НЕРАЗДЕКОДИРОВАН | 236 | 4534 KB | МАНИФЕСТ ИНВАРИАНТА · FORK 3 · v0.2.3 · CONDITIONAL PASS · s",
+ "spec_note": "seed 7170 — не счёт тестов"
 }
-referent_class: None
-referent_hit: None
-location: README.md:151
-run_id: C20261209T101314Z
+referent_class: seed
+referent_hit: seed 7170
+location: README.md:69
+run_id: C20261209T110417Z

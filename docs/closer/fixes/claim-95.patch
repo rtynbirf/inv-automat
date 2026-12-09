@@ -1,0 +1,4 @@
+# runtime-STALE claim 95 · karaoke-dream · tests
+# было: 18  стало: 27
+# цитата: npm test        # unit-тесты чистой логики (Node ≥ 18, без зависимостей)
+# заменить 18 → 27 в README karaoke-dream

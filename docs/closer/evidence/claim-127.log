@@ -1,0 +1,12 @@
+{
+ "claim_id": 127,
+ "source_ref": "README os-forge",
+ "qty": "tests",
+ "value": 1,
+ "quote": "первого входа (`OSFORGE:rotate-pass`, Order 1) заменяет его на новый",
+ "spec_note": "«Order 1» — порядок ротації пароля, не счёт тестов"
+}
+referent_class: None
+referent_hit: None
+location: README.md:130
+run_id: C20261209T110417Z

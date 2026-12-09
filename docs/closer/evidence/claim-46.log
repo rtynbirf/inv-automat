@@ -1,12 +1,6 @@
-{
- "claim_id": 46,
- "source_ref": "README singulyar",
- "qty": "tests",
- "value": 16,
- "quote": "ИНСТРУМЕНТЫ/                      Grabber + алгоритм + тесты ·16/·17/·18/·19/·20/·21 (Fusion, QR, зал, сервер,",
- "spec_note": "«·16/·17/…·21» — номера модулей, не счёт тестов"
-}
-referent_class: None
-referent_hit: None
-location: README.md:173
-run_id: C20261209T101314Z
+# RECOMPUTE-SPEC · C20261209T110417Z · claim 46 · repo ruvson-lyrics
+check: count_files (спека deep_checks id=137)
+claimed: 65
+fact: 68
+note: файлов data/lyrics = 68
+ts: 2026-12-09T11:11:06Z

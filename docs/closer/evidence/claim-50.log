@@ -1,0 +1,43 @@
+# УСТРОЙСТВО ЗАКРЫТИЯ · C20261209T110417Z · claim 50 · repo ruvson-lyrics
+# ts: 2026-12-09T11:04:24Z · claimed value: 107
+$ python3 engine/tests.py
+rc=0
+test_best_matches_simulation (__main__.TestCorridor.test_best_matches_simulation) ... ok
+test_corr_semiring_laws (__main__.TestCorridor.test_corr_semiring_laws) ... ok
+test_known_values (__main__.TestCorridor.test_known_values) ... ok
+test_damped_loop_gain_named (__main__.TestCycles.test_damped_loop_gain_named)
+3-цикл в COUNT: усиление петли β³, стоячая волна β/(1−β³). ... ok
+test_divergence_honest (__main__.TestCycles.test_divergence_honest)
+Усиление петли ≥ 1 в COUNT — ряд расходится, converged=False. ... ok
+test_geometric_series_count (__main__.TestCycles.test_geometric_series_count)
+Кольцо с затуханием ρ=0.5 в COUNT: ряд сходится к 1/(1−ρ²). ... ok
+test_sweep_forbids_cycles (__main__.TestCycles.test_sweep_forbids_cycles) ... ok
+test_criticality_counts_paths (__main__.TestEtalon.test_criticality_counts_paths) ... ok
+test_free_energy_cools_to_T (__main__.TestEtalon.test_free_energy_cools_to_T) ... ok
+test_makespan_and_reserve (__main__.TestEtalon.test_makespan_and_reserve) ... ok
+test_poly_of_etalon (__main__.TestEtalon.test_poly_of_etalon) ... ok
+test_viter_chooses_reliable_branch (__main__.TestEtalon.test_viter_chooses_reliable_branch) ... ok
+test_beta_must_be_positive (__main__.TestFailClosed.test_beta_must_be_positive) ... ok
+test_criticality_needs_a_path (__main__.TestFailClosed.test_criticality_needs_a_path) ... ok
+test_negative_duration (__main__.TestFailClosed.test_negative_duration) ... ok
+test_phi_must_cover (__main__.TestFailClosed.test_phi_must_cover) ... ok
+test_prob_out_of_range (__main__.TestFailClosed.test_prob_out_of_range) ... ok
+test_unknown_semiring (__main__.TestFailClosed.test_unknown_semiring) ... ok
+/tmp/closer-work/ruvson-lyrics/engine/house_graph.py:71: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/closer-work/ruvson-lyrics/scripts/build_zip.py' mode='r' encoding='utf-8'>
+  encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/closer-work/ruvson-lyrics/engine/house_graph.py:105: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/closer-work/ruvson-lyrics/karaoke/songs.js' mode='r' encoding='utf-8'>
+  encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+test_corpus_facts (__main__.TestHouse.test_corpus_facts) ... ok
+test_graph_builds_and_schedules (__main__.TestHouse.test_graph_builds_and_schedules) ... ok
+test_report_is_text_nerve (__main__.TestHouse.test_report_is_text_nerve) ... ok
+test_random_dags_five_semirings (__main__.TestKernelVsBruteForce.test_random_dags_five_semirings) ... ok
+test_universal_theorem_poly (__main__.TestKernelVsBruteForce.test_universal_theorem_poly)
+POLY: P(z) = гистограмма длин путей из перебора. ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.053s
+
+OK
+

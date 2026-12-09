@@ -1,12 +1,6 @@
-{
- "claim_id": 51,
- "source_ref": "README singulyar",
- "qty": "languages",
- "value": 17,
- "quote": "языки 17, фильтр моста 6, голос 6, сплит-регрессии 3), браузер **28/28** (Playwright: бандл грузится, чипы",
- "spec_note": "«языки 17» — параметр модуля моста (·20), не счёт корпуса"
-}
-referent_class: None
-referent_hit: None
-location: README.md:242
-run_id: C20261209T101314Z
+# RECOMPUTE-SPEC · C20261209T110417Z · claim 51 · repo ruvson-lyrics
+check: count_files (спека deep_checks id=51)
+claimed: 9
+fact: 4
+note: файлов minus/голос = 4
+ts: 2026-12-09T11:11:06Z

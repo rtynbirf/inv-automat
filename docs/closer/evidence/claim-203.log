@@ -1,12 +1,7 @@
-{
- "claim_id": 203,
- "source_ref": "README language-through-the-ages",
- "qty": "tools",
- "value": 100,
- "quote": "- Шрифты: 21/21 woff2 открываются fontTools; 100% покрытие букв кириллицы/греческого/латиницы",
- "spec_note": "100 ← «100% покрытие»; заявка: 21/21 woff2 (счёт шрифтов в клоне даёт факт)"
-}
-referent_class: None
-referent_hit: None
-location: README.md:98
-run_id: C20261209T101314Z
+# RECOMPUTE · C20261209T110417Z · claim 203 · repo mirror-vault · АМЕНДМЕНТ
+check: git_commits
+claimed: 2387
+fact: 23
+note: заявка 2387, живой факт 23 — патч-предложение
+amendment: прежний fact=1 был shallow-артефактом кэша; пересчёт по полной истории
+ts: 2026-12-09T11:14:53Z

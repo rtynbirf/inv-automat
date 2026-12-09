@@ -1,12 +1,10 @@
-{
- "claim_id": 60,
- "source_ref": "README singulyar",
- "qty": "worlds",
- "value": 2026,
- "quote": "- **Мировые практики 2026**: View Transitions (`@view-transition`) в мосту —",
- "spec_note": "«Мировые практики 2026» — год"
-}
-referent_class: год
-referent_hit: 2026
-location: README.md:507
-run_id: C20261209T101314Z
+# УСТРОЙСТВО ЗАКРЫТИЯ · C20261209T110417Z · claim 60 · repo singulyar
+# ts: 2026-12-09T11:04:25Z · claimed value: 15
+$ python3 БИБЛИОТЕКИ/рантайм-намерений/tests/test_agent_message_bridge.py
+rc=0
+...............
+----------------------------------------------------------------------
+Ran 15 tests in 0.004s
+
+OK
+

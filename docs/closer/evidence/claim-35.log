@@ -1,0 +1,12 @@
+{
+ "claim_id": 35,
+ "source_ref": "README ruvson",
+ "qty": "songs",
+ "value": 71,
+ "quote": "Книга: песенная вселенная RUVSON/СИНГУЛЯР одним томом — тексты 71 трека (68 чистовиков + 3 честные ASR-транскрипции), станок RSE-2, караоке-",
+ "spec_note": "71 = 68 чистовиков + 3 ASR-транскрипции (составная метрика); компонент 68 подтверждён реестром (id 12/106/166)"
+}
+referent_class: None
+referent_hit: None
+location: README.md:61
+run_id: C20261209T110417Z

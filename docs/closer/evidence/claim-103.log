@@ -1,6 +1,7 @@
-# УСТРОЙСТВО ЗАКРЫТИЯ · C20261209T101314Z · claim 103 · repo nemoy-svidetel
-# ts: 2026-12-09T10:13:42Z · claimed value: 29
-$ python3 -m pytest -q tests/
-rc=1
-/opt/hostedtoolcache/Python/3.12.16/x64/bin/python3: No module named pytest
-
+# RECOMPUTE · C20261209T110417Z · claim 103 · repo nous · АМЕНДМЕНТ
+check: git_commits
+claimed: 9493
+fact: 220
+note: заявка 9493, живой факт 220 — патч-предложение
+amendment: прежний fact=1 был shallow-артефактом кэша; пересчёт по полной истории
+ts: 2026-12-09T11:14:53Z

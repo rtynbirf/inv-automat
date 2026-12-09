@@ -172,13 +172,21 @@ def detect_runner(repo_dir):
                     break
             target = "tests/" if cand == "tests" else "."
             return "python", ["python3", "-m", "pytest", "-q", target], deps
-    # unittest-файл
+    # unittest-файл: только по-настоящему запускаемые (урок UNPARSED: слово
+    # «attestation» содержит «test» — библиотека без main молчит и даёт UNPARSED)
     for root, _dirs, files in os.walk(repo_dir):
         if ".git" in root:
             continue
-        for f in files:
+        for f in sorted(files):
             if "test" in f.lower() and f.endswith(".py"):
-                return "python", ["python3", os.path.relpath(os.path.join(root, f), repo_dir)], None
+                p = os.path.join(root, f)
+                try:
+                    text = open(p, encoding="utf-8", errors="replace").read()
+                except OSError:
+                    continue
+                if "unittest.main(" not in text and "__main__" not in text:
+                    continue  # библиотека/модуль — не раннер
+                return "python", ["python3", os.path.relpath(p, repo_dir)], None
     return None, None, None
 
 
@@ -231,6 +239,7 @@ def verify_runtime(item, user, work_root, evidence_dir, budget_left):
         else:
             rec.update(verdict="STALE", fact=count,
                        note=f"заявка {claimed}, живой счёт {count} — счётчик отстал")
+            write_fix_patch(item, count, "runtime-STALE", evidence_dir)
     elif rc == 0 and count is None:
         rec.update(verdict="UNPARSED", note="rc=0, счёт не распознан — докормить паттерны")
     else:
@@ -286,6 +295,26 @@ def verify_referent(item, user, work_root, evidence_dir):
 API_RE = re.compile(r"https://api\.github\.com")
 
 
+def clone_full(repo, user, work_root):
+    """Полная история (blobless) в отдельном кэше full-<repo>.
+    Урок цикла C20261209T110417Z: shallow-обновление кэша clone_repo
+    (fetch --depth 1 после референта того же репо) даёт rev-list --count = 1
+    — счётчик коммитов обязан считать по полной истории, как deep_verify."""
+    dest = os.path.join(work_root, "full-" + repo)
+    url = f"https://github.com/{user}/{repo}.git"
+    if os.path.isdir(os.path.join(dest, ".git")):
+        shallow = os.path.isfile(os.path.join(dest, ".git", "shallow"))
+        rc, _, _ = run_cmd(["git", "fetch", "--quiet", "--all"], cwd=dest, timeout=300)
+        if rc == 0 and not shallow:
+            return dest
+        subprocess.run(["rm", "-rf", dest], check=False)
+    p = subprocess.run(["git", "clone", "--quiet", "--filter=blob:none", url, dest],
+                       capture_output=True, text=True, timeout=600)
+    if p.returncode != 0:
+        return None
+    return dest
+
+
 def api_count_repos(user, token):
     """Живой счёт публичных репо пользователя."""
     url = f"https://api.github.com/users/{user}"
@@ -298,9 +327,45 @@ def api_count_repos(user, token):
     return d.get("public_repos")
 
 
+def write_fix_patch(item, fact, origin, evidence_dir):
+    """Патч-предложение для STALE/FAIL (не авто-правка чужого репо — протокол цикла 2026-12-08)."""
+    repo = item.get("repo") or item["source_ref"].replace("README ", "").replace("описание ", "").strip()
+    fix_dir = os.path.join(os.path.dirname(evidence_dir.rstrip("/")), "fixes")
+    os.makedirs(fix_dir, exist_ok=True)
+    with open(os.path.join(fix_dir, f"claim-{item['claim_id']}.patch"), "w", encoding="utf-8") as f:
+        f.write(f"# {origin} claim {item['claim_id']} · {repo} · {item.get('qty')}\n"
+                f"# было: {item.get('value')}  стало: {fact}\n"
+                f"# цитата: {(item.get('quote') or '')[:120]}\n"
+                f"# заменить {item.get('value')} → {fact} в {item.get('source_ref')}\n")
+
+
+# пересчёт по предметным спекам deep_checks — та же механика, что в полном прогоне
+SPEC_CHECKS = {"count_files", "count_dir", "count_json", "count_source", "count_source_glob",
+               "count_files_with", "count_units", "contains", "audio_count", "pdf_pages",
+               "git_branches", "api_user", "api_repo_field", "api_repo_repo_count"}
+_DEEP = None
+
+
+def _deep_mech():
+    """Ленивый импорт механики deep_verify: те же спеки, те же счётчики — reuse, не дубль."""
+    global _DEEP
+    if _DEEP is None:
+        here = os.path.dirname(os.path.abspath(__file__))
+        if here not in sys.path:
+            sys.path.insert(0, here)
+        import deep_verify
+        import deep_checks
+        _DEEP = (deep_verify, deep_checks.CHECKS)
+    return _DEEP
+
+
 def verify_recompute(item, user, work_root, evidence_dir, token, api_left):
-    """Пересчёт факта живым источником для STALE-заявок."""
+    """Пересчёт факта живым источником для STALE/FAIL-заявок.
+    Быстрые пути: api_repos, git_commits. Остальное — по предметной спеке
+    из deep_checks (та же механика, что в полном прогоне inv-automat)."""
     repo = item["source_ref"].replace("README ", "").replace("описание ", "").strip()
+    item.setdefault("repo", repo)
+    item["_evidence_dir"] = evidence_dir
     rec = {"claim_id": item["claim_id"], "repo": repo, "strategy": "recompute", "ts": NOW()}
     check = item.get("check") or ""
     if check == "api_repos":
@@ -314,12 +379,64 @@ def verify_recompute(item, user, work_root, evidence_dir, token, api_left):
             rec.update(verdict="ENV_BLOCKED", reason=f"API недоступен: {e}")
             return rec
     elif check == "git_commits":
-        repo_dir = clone_repo(repo, user, work_root)
+        repo_dir = clone_full(repo, user, work_root)
         if not repo_dir:
             rec.update(verdict="ENV_BLOCKED", reason="клон недоступен")
             return rec
         rc, out, _ = run_cmd(["git", "rev-list", "--count", "HEAD"], cwd=repo_dir, timeout=120)
         fact = int(out.strip()) if rc == 0 and out.strip().isdigit() else None
+    elif check in SPEC_CHECKS:
+        try:
+            dv, CHECKS = _deep_mech()
+        except Exception as e:
+            rec.update(verdict="ENV_BLOCKED", reason=f"механика deep_verify недоступна: {e}")
+            return rec
+        spec = dv.find_spec(item, CHECKS)
+        if not spec or spec.get("type") != check:
+            rec.update(verdict="QUEUED",
+                       reason=f"спека {check} не найдена в deep_checks — пересчёт в полном прогоне inv-automat")
+            return rec
+        if check.startswith("api_") and api_left <= 0:
+            rec.update(verdict="QUEUED", reason="API-бюджет цикла исчерпан — следующий прогон")
+            return rec
+        clones = dv.Clones(None, work_root)
+        api = dv.Api(token)
+        ctx = {}
+        try:
+            fact, note = dv.CHECKERS[check](spec, spec.get("repo") or item.get("scope") or repo,
+                                            clones, api, ctx)
+        except Exception as e:  # noqa: BLE001
+            fact, note = None, f"CHECK_ERROR: {e}"
+        rec["api_calls"] = 1 if check.startswith("api_") else 0
+        rec["fact"] = fact
+        if ctx.get("evidence"):
+            rec["evidence_cmd"] = ctx["evidence"][:200]
+        body = (f"# RECOMPUTE-SPEC · {RUN_ID} · claim {item['claim_id']} · repo {repo}\n"
+                f"check: {check} (спека deep_checks id={spec.get('id')})\n"
+                f"claimed: {item.get('value')}\nfact: {fact}\n"
+                f"note: {note}\nts: {rec['ts']}\n")
+        log_name = f"claim-{item['claim_id']}.log"
+        with open(os.path.join(evidence_dir, log_name), "w", encoding="utf-8") as f:
+            f.write(body)
+        rec["evidence"] = f"docs/closer/evidence/{log_name}"
+        rec["evidence_sha256"] = sha256_bytes(body.encode())
+        if fact is None:
+            rec.update(verdict="ENV_BLOCKED", reason=f"факт не пересчитан: {note}")
+            return rec
+        verdict, vnote = dv.compare(item, fact, spec, note or "")
+        if verdict == "PASS":
+            rec.update(verdict="PASS", note=f"пересчёт по спеке: {vnote or note}")
+        elif verdict in ("STALE", "FAIL"):
+            rec.update(verdict=verdict,
+                       note=(f"заявка {item.get('value')}, живой факт {fact} — патч-предложение"
+                             if verdict == "STALE" else f"факт противоречит заявке: {vnote or note}"),
+                       fact=fact)
+            write_fix_patch(item, fact, f"recompute-{verdict}", evidence_dir)
+        elif verdict == "SEMANTIC_SCOPE":
+            rec.update(verdict="REFERENT", note=f"число вне счётной метрики: {vnote or note}")
+        else:
+            rec.update(verdict="QUEUED", reason=vnote or note or "спека не дала вердикта")
+        return rec
     else:
         rec.update(verdict="QUEUED", reason=f"check={check}: пересчёт в полном прогоне inv-automat")
         return rec
@@ -337,14 +454,7 @@ def verify_recompute(item, user, work_root, evidence_dir, token, api_left):
         rec.update(verdict="PASS", note=f"живой пересчёт: {fact} == заявка — источник уже выправлен")
     else:
         rec.update(verdict="STALE", note=f"заявка {item['value']}, живой факт {fact} — патч-предложение")
-        # патч-предложение (не авто-правка чужого репо — протокол цикла 2026-12-08)
-        fix_dir = os.path.join(os.path.dirname(evidence_dir.rstrip("/")), "fixes")
-        os.makedirs(fix_dir, exist_ok=True)
-        with open(os.path.join(fix_dir, f"claim-{item['claim_id']}.patch"), "w", encoding="utf-8") as f:
-            f.write(f"# STALE claim {item['claim_id']} · {repo} · {item['qty']}\n"
-                    f"# было: {item['value']}  стало: {fact}\n"
-                    f"# цитата: {(item.get('quote') or '')[:120]}\n"
-                    f"# заменить {item['value']} → {fact} в {item['source_ref']}\n")
+        write_fix_patch(item, fact, "recompute-STALE", evidence_dir)
     return rec
 
 
@@ -404,7 +514,15 @@ def build_queue(deep, breakdown):
         cid = sec["claim_id"]
         item = dict(by_id.get(cid, sec))
         item["verdict"] = item.get("verdict") or "STILL_UNVERIFIABLE"
-        item["strategy"] = decide_strategy(item)
+        chk = item.get("check") or ""
+        # известная механическая проверка — пересчёт по спеке; run — живой прогон;
+        # остальное — прежняя эвристика по тексту (браузер/снимок/внешний контур)
+        if chk in SPEC_CHECKS or chk in ("api_repos", "git_commits"):
+            item["strategy"] = "recompute"
+        elif chk == "run":
+            item["strategy"] = "runtime"
+        else:
+            item["strategy"] = decide_strategy(item)
         queue.append(item)
     for sec in breakdown.get("semantic", []):
         item = dict(by_id.get(sec["claim_id"], sec))
@@ -412,7 +530,12 @@ def build_queue(deep, breakdown):
         queue.append(item)
     for sec in breakdown.get("stale", []):
         item = dict(by_id.get(sec["claim_id"], sec))
-        item["strategy"] = "recompute"
+        # run-проверка — это живой прогон, а не API-пересчёт
+        item["strategy"] = "runtime" if item.get("check") == "run" else "recompute"
+        queue.append(item)
+    for sec in breakdown.get("fail", []):
+        item = dict(by_id.get(sec["claim_id"], sec))
+        item["strategy"] = "runtime" if item.get("check") == "run" else "recompute"
         queue.append(item)
     seen, uniq = set(), []
     for it in queue:
@@ -428,7 +551,7 @@ def build_pult(state):
     red, green = "#C43B27", "#4F8F3B"
     rows = []
     for r in state["results"]:
-        color = {"PASS": green, "STALE": red, "REFERENT": gold, "ENV_BLOCKED": dim}.get(r["verdict"], ink)
+        color = {"PASS": green, "STALE": red, "FAIL": red, "REFERENT": gold, "ENV_BLOCKED": dim}.get(r["verdict"], ink)
         rows.append(
             f"<tr><td>#{r['claim_id']}</td><td>{r.get('repo','—')}</td><td>{r.get('strategy','—')}</td>"
             f"<td style='color:{color};font-weight:bold'>{r['verdict']}</td>"
@@ -497,7 +620,7 @@ def main():
         st = item["strategy"]
         if st == "runtime" and not args.skip_runtime:
             rec = verify_runtime(item, args.user, args.work, evidence_dir, runtime_left)
-            if rec["verdict"] in ("PASS", "STALE", "ENV_BLOCKED", "UNPARSED"):
+            if rec["verdict"] in ("PASS", "STALE", "FAIL", "ENV_BLOCKED", "UNPARSED"):
                 runtime_left -= 1
         elif st == "browser":
             rec = {"claim_id": item["claim_id"], "repo": item["source_ref"], "strategy": "browser",

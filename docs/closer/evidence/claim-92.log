@@ -1,0 +1,12 @@
+{
+ "claim_id": 92,
+ "source_ref": "README karaoke-dream",
+ "qty": "dependencies",
+ "value": 5,
+ "quote": "| [`docs/04-roadmap.md`](docs/04-roadmap.md) | фазы 0–5, зависимости, KPI |",
+ "spec_note": "«фазы 0–5» — дорожная карта, не зависимости"
+}
+referent_class: None
+referent_hit: None
+location: README.md:151
+run_id: C20261209T110417Z

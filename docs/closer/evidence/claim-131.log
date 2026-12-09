@@ -1,0 +1,6 @@
+# RECOMPUTE-SPEC · C20261209T110417Z · claim 131 · repo polimat-hub
+check: count_json (спека deep_checks id=45)
+claimed: 41
+fact: 42
+note: len(repos) = 42
+ts: 2026-12-09T11:11:09Z

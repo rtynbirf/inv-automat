@@ -1,0 +1,4 @@
+# runtime-STALE claim 172 · lfs-core · tests
+# было: 15  стало: 5
+# цитата: | `v0.6.1` | большой аудит | commitment ценен; функциональная ценность целей НЕ подтверждена; decay/harsh; 15 тестов |
+# заменить 15 → 5 в README lfs-core

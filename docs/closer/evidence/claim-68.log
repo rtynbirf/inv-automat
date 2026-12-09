@@ -1,12 +1,12 @@
 {
  "claim_id": 68,
- "source_ref": "README factum",
- "qty": "worlds",
- "value": 12,
- "quote": "за 336 сеянцев в двух мирах (SKI 12 поколений, CHEM 30 поколений).",
- "spec_note": "«SKI 12 поколений, CHEM 30» — поколения эволюции модели, не миры аккаунта"
+ "source_ref": "README singulyar",
+ "qty": "tests",
+ "value": 18,
+ "quote": "0 ошибок консоли). Косяк среды: python `http.server` в песочнице виснет → тесты ·18/·20 переведены на",
+ "spec_note": "«·18/·20 переведены» — история инфраструктуры тестов"
 }
 referent_class: None
 referent_hit: None
-location: README.md:76
-run_id: C20261209T101314Z
+location: README.md:244
+run_id: C20261209T110417Z

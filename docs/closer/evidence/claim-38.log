@@ -1,0 +1,12 @@
+{
+ "claim_id": 38,
+ "source_ref": "README door-zero",
+ "qty": "tests",
+ "value": 204,
+ "quote": "make test     # дверь 204 · дверь 403 Void · удаление ломает boot",
+ "spec_note": "204 ← «дверь 204»: номер двери, не счёт тестов"
+}
+referent_class: None
+referent_hit: None
+location: README.md:67
+run_id: C20261209T110417Z

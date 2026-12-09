@@ -1,0 +1,12 @@
+{
+ "claim_id": 65,
+ "source_ref": "README singulyar",
+ "qty": "tests",
+ "value": 19,
+ "quote": "- Тесты: ·19+сервер 12/12 (node --test, живой сервер на случайном порту), ·18 логика 55/55 (после патча),",
+ "spec_note": "«·19» — номер модуля; серверная проба «12/12» подтверждена живым прогоном (12 зелёных)"
+}
+referent_class: None
+referent_hit: None
+location: README.md:225
+run_id: C20261209T110417Z
