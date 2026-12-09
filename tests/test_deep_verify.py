@@ -21,9 +21,9 @@ class TestDeepVerifyContract(unittest.TestCase):
         """Каждый результат несёт схемные поля и допустимый вердикт."""
         self.assertTrue(self.has_artifact, "docs/deep-verification.json должен существовать")
         doc = json.load(open(self.path, encoding="utf-8"))
-        self.assertEqual(doc["schema"], "inv-automat.deep-verification.v1")
+        self.assertEqual(doc["schema"], "inv-automat.deep-verification.v2")
         allowed = {"PASS", "FAIL", "STALE", "SEMANTIC_SCOPE", "STILL_UNVERIFIABLE"}
-        for r in doc["results"]:
+        for r in doc["current_results"]:
             self.assertIn(r["verdict"], allowed)
             self.assertIn("note", r)
             self.assertIn("fact", r)
@@ -41,7 +41,7 @@ class TestDeepVerifyContract(unittest.TestCase):
         dv = json.load(open(os.path.join(ROOT, "docs", "deep-verification.json"), encoding="utf-8"))
         keys = {tuple(ch["key"]) for ch in CHECKS}
         missing = []
-        for r in dv["results"]:
+        for r in dv["current_results"]:
             k = (r.get("qty"), r.get("scope") or "global", str(r.get("value")),
                  (r.get("quote") or "").strip()[:48])
             if k not in keys:
@@ -53,7 +53,7 @@ class TestDeepVerifyContract(unittest.TestCase):
         if not self.has_artifact:
             self.skipTest("нет артефакта")
         doc = json.load(open(self.path, encoding="utf-8"))
-        for r in doc["results"]:
+        for r in doc.get("current_results", doc["results"]):
             if r["verdict"] in ("PASS", "FAIL"):
                 self.assertTrue(
                     r["fact"] is not None or "rc=0" in r["note"],
@@ -97,13 +97,51 @@ class TestApplyDeepResults(unittest.TestCase):
                 "fact": 3, "quote": "selftest 10/10"},
                {"qty": "songs", "scope": "repa", "value": 5, "verdict": "PASS",
                 "fact": 5, "quote": "песен 5"}]
-        out, summary = deep_verify.merge_results(prev, new)
+        out = deep_verify.merge_results(prev, new)
         keys = {(x["qty"], x["scope"]) for x in out}
         self.assertEqual(keys, {("tests", "repa"), ("songs", "repa")})
         byk = {(x["qty"], x["scope"]): x for x in out}
         self.assertEqual(byk[("tests", "repa")]["verdict"], "FAIL", "новое свидетельство обязано обновить старое")
         self.assertEqual(byk[("songs", "repa")]["verdict"], "PASS")
-        self.assertEqual(summary["FAIL"], 1)
+        self.assertEqual(deep_verify._summary(out)["FAIL"], 1)
+
+    def test_identity_key_uses_claim_fields_not_numeric_id(self):
+        """Разные утверждения с одинаковым id не смешиваются; id не влияет на ключ."""
+        base = {"id": 164, "qty": "languages", "scope": "singulyar",
+                "value": 157, "quote": "флагман на 157 языках"}
+        same = {**base, "id": 999}
+        other = {**base, "scope": "voice-atlas-llm"}
+        self.assertEqual(deep_verify.claim_identity_key(base),
+                         deep_verify.claim_identity_key(same))
+        self.assertNotEqual(deep_verify.claim_identity_key(base),
+                            deep_verify.claim_identity_key(other))
+
+    def test_apply_uses_current_results_only(self):
+        """Исторический CHECK_ERROR не должен применяться к новому claim с тем же id."""
+        import tempfile
+        current = {"qty": "languages", "scope": "singulyar", "value": 157,
+                   "quote": "флагман на 157 языках", "fact": 157,
+                   "verdict": "PASS", "note": "fresh result"}
+        carried = {"claim_id": 164, "qty": "languages", "scope": "singulyar",
+                   "value": 157, "quote": "флагман на 157 языках",
+                   "fact": None, "verdict": "STILL_UNVERIFIABLE",
+                   "note": "CHECK_ERROR: old historical error"}
+        doc = {"current_results": [{**current,
+                                    "claim_key": deep_verify.claim_identity_key(current)}],
+               "carried_results": [carried], "results": [carried]}
+        tmp = tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8")
+        json.dump(doc, tmp, ensure_ascii=False)
+        tmp.close()
+        claims = [{"id": 164, "qty": "languages", "scope": "singulyar",
+                   "value": 157, "quote": "флагман на 157 языках",
+                   "verdict": "UNVERIFIABLE"}]
+        try:
+            n = deep_verify.apply_deep_results(claims, path=tmp.name)
+        finally:
+            os.unlink(tmp.name)
+        self.assertEqual(n, 1)
+        self.assertEqual(claims[0]["verdict"], "PASS")
+        self.assertEqual(claims[0]["note"], "deep: fresh result")
 
     def test_apply_maps_verdicts(self):
         """PASS→PASS, FAIL→FAIL, STALE→DRIFT, остальные остаются UNVERIFIABLE с причиной."""
