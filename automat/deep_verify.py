@@ -10,6 +10,11 @@ deep_verify.py — ГЛУБОКАЯ ПРОВЕРКА утверждений inv-
   * git-счётчики (blob-less клоны — коммиты, ls-remote — ветки);
   * статические сверканья кода/канона (#[test], SUPPLEMENTS, «N/N» в таблицах).
 
+ПЕРЕПРОВЕРКА: каждое утверждение, у которого есть предметная спека,
+исполняется заново каждым прогоном — вердикт зарабатывается свежим
+свидетельством текущего прогона, а не переносится из накопленной истории
+(история ведётся в carried_results и применяется только как provenance).
+
 Терминальные вердикты:
   PASS              — факт добыт и совпал (или вырос в рамках «>=»)
   FAIL              — факт добыт и противоречит заявке
@@ -600,6 +605,42 @@ def _summary(results):
     return summary
 
 
+def find_spec(claim, checks):
+    """Найти предметную спеку по устойчивому ключу (qty, scope, value, quote[:48])."""
+    for ch in checks:
+        k = ch["key"]
+        if (claim.get("qty") == k[0] and (claim.get("scope") or "global") == k[1]
+                and str(claim.get("value")) == k[2]
+                and (claim.get("quote") or "").strip()[:48] == k[3]):
+            return ch
+    return None
+
+
+def verify_claim(claim, spec, clones, api):
+    """Исполнить одну предметную проверку и вернуть запись результата."""
+    ctx = {}
+    try:
+        fact, note = CHECKERS[spec["type"]](
+            spec, spec.get("repo") or claim.get("scope") or "global",
+            clones, api, ctx)
+    except Exception as e:  # noqa: BLE001
+        fact, note = None, f"CHECK_ERROR: {e}"
+    verdict, vnote = compare(claim, fact, spec, note)
+    if spec["type"] in ("semantic", "manual"):
+        fact = None
+    return {
+        "claim_id": claim.get("id"),
+        "claim_key": claim_identity_key(claim),
+        "source_ref": claim.get("source_ref") or "",
+        "qty": claim.get("qty"),
+        "scope": claim.get("scope") or "global", "value": claim.get("value"),
+        "check": spec["type"], "spec_note": spec.get("note", ""),
+        "fact": fact, "verdict": verdict,
+        "note": (vnote + ("; " + ctx["evidence"] if ctx.get("evidence") else ""))[:400],
+        "quote": (claim.get("quote") or "")[:140],
+    }
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--user", default="rtynbirf")
@@ -623,41 +664,17 @@ def main():
 
     results = []
     matched = 0
+    # Каждое утверждение с предметной спекой перепроверяется КАЖДЫЙ прогон:
+    # вердикт зарабатывается свежим свидетельством, а не переносится из истории.
+    # Фильтр «только UNVERIFIABLE» здесь запрещён: иначе после первого прогона,
+    # применившего вердикты, фактические проверки выпадают из цикла и свежие
+    # claims откатываются к бездоказательному состоянию.
     for c in claims:
-        if c.get("verdict") != "UNVERIFIABLE":
-            continue
-        spec = None
-        for ch in CHECKS:
-            k = ch["key"]
-            if (c.get("qty") == k[0] and (c.get("scope") or "global") == k[1]
-                    and str(c.get("value")) == k[2]
-                    and (c.get("quote") or "").strip()[:48] == k[3]):
-                spec = ch
-                break
+        spec = find_spec(c, CHECKS)
         if spec is None:
             continue
         matched += 1
-        ctx = {}
-        fact, note = None, ""
-        try:
-            fact, note = CHECKERS[spec["type"]](spec, spec.get("repo") or c.get("scope") or "global",
-                                                clones, api, ctx)
-        except Exception as e:  # noqa: BLE001
-            fact, note = None, f"CHECK_ERROR: {e}"
-        verdict, vnote = compare(c, fact, spec, note)
-        if spec["type"] in ("semantic", "manual"):
-            fact = None
-        results.append({
-            "claim_id": c.get("id"),
-            "claim_key": claim_identity_key(c),
-            "source_ref": c.get("source_ref") or "",
-            "qty": c.get("qty"),
-            "scope": c.get("scope") or "global", "value": c.get("value"),
-            "check": spec["type"], "spec_note": spec.get("note", ""),
-            "fact": fact, "verdict": verdict,
-            "note": (vnote + ("; " + ctx["evidence"] if ctx.get("evidence") else ""))[:400],
-            "quote": (c.get("quote") or "")[:140],
-        })
+        results.append(verify_claim(c, spec, clones, api))
 
     run_id = os.environ.get("INV_RUN_ID") or datetime.now(timezone.utc).strftime("R%Y%m%dT%H%M%SZ")
     for result in results:

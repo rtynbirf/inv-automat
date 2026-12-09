@@ -214,4 +214,14 @@ CHECKS = [
     {'key': ['repositories', 'genesis-v05', '85', '- `data/genesis-v04.json` — реальные находки фло'], 'id': 218, 'type': 'count_json', 'repo': 'genesis-v05', 'path': 'data/genesis-v04.json', 'chains': [['history', 'repos']]},
     {'key': ['commits', 'genesis-v05', '13960', '- `data/genesis-v04.json` — реальные находки фло'], 'id': 219, 'type': 'count_json', 'repo': 'genesis-v05', 'path': 'data/genesis-v04.json', 'chains': [['history', 'total_commits']]},
     {'key': ['tests', 'genesis-v05', '3285', 'неглубоких клонов 0, ядро 48, мостов 16, дедуп-п'], 'id': 220, 'type': 'run', 'repo': 'genesis-v05', 'cmd': 'python3 witness_v05.py', 'parse': 'passfail', 'timeout': 300},
+
+    # --- дополнение 2026-12-09: утверждения после среза D (id 221-228) ---
+    {'key': ['songs', 'global', '71', '71 SONGS OFFLINE'], 'id': 221, 'type': 'count_json', 'repo': 'singulyar', 'path': 'ДАННЫЕ/ЧИСТОВИКИ/registry.json', 'chains': [['counts', 'tracks']], 'note': 'знаменатель — канон-реестр чистовиков; честный вердикт по факту'},
+    {'key': ['languages', 'global', '197', 'Offline karaoke universe RUVSON: 71 songs × 197 '], 'id': 222, 'type': 'count_json', 'repo': 'singulyar', 'path': 'data/versions.json', 'chains': [['счётчики', 'языков']]},
+    {'key': ['tests', 'combain-v2', '2', 'test/smoke.js         2 интеграционных smoke-бло'], 'id': 223, 'type': 'count_source', 'repo': 'combain-v2', 'file': 'backend/test/smoke.js', 'regex': '\\btest\\s*\\(', 'note': '«2 smoke-блока» — два test( блока в файле'},
+    {'key': ['songs', 'singulyar', '71', 'Офлайн-ядро караоке-вселенной RUVSON: **71 песня'], 'id': 224, 'type': 'count_json', 'repo': 'singulyar', 'path': 'ДАННЫЕ/ЧИСТОВИКИ/registry.json', 'chains': [['counts', 'tracks']], 'note': 'знаменатель — канон-реестр чистовиков; честный вердикт по факту'},
+    {'key': ['languages', 'singulyar', '157', 'Офлайн-ядро караоке-вселенной RUVSON: **71 песня'], 'id': 225, 'type': 'count_files', 'repo': 'singulyar', 'sub': 'ДАННЫЕ/флагман_157_языков/srt', 'exts': ['.srt'], 'note': 'флагман «Когда теряем»: языки = srt-тела в папке флагмана'},
+    {'key': ['songs', 'singulyar', '64', 'СИНГУЛЯР_32_СЦЕНА.html            ·32 «СЦЕНА» — '], 'id': 226, 'type': 'manual', 'note': 'счёт песен модуля «СЦЕНА»: знаменатель реестра сцены в клоне не идентифицирован'},
+    {'key': ['tests', 'singulyar', '58', '- Тесты: логика **58/58** (`node ИНСТРУМЕНТЫ/tes'], 'id': 227, 'type': 'run', 'repo': 'singulyar', 'cmd': 'node ИНСТРУМЕНТЫ/test_s20_logic.js', 'parse': 'count_ok', 'mode': 'snapshot', 'timeout': 180, 'note': 'README-снимок 58/58; живой прогон — зелёные пробы'},
+    {'key': ['languages', 'singulyar', '17', 'языки 17, фильтр моста 6, голос 6, сплит-регресс'], 'id': 228, 'type': 'semantic', 'note': '«языки 17» — параметр модуля моста (·20), не счёт корпуса'},
 ]
