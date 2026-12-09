@@ -538,22 +538,35 @@ def compare(claim, fact, spec, note):
     return "FAIL", f"заявлено {value}, факт {fact}; {note}"
 
 
+def claim_identity_key(claim):
+    """Устойчивый ключ утверждения; claim_id намеренно не входит в идентичность."""
+    parts = (
+        str(claim.get("qty") or ""),
+        str(claim.get("scope") or "global"),
+        str(claim.get("value")),
+        (claim.get("quote") or "").strip()[:48],
+    )
+    return "|".join(parts)
+
+
 def _result_key(r):
-    return (r.get("qty"), r.get("scope") or "global", str(r.get("value")),
-            (r.get("quote") or "").strip()[:48])
+    return r.get("claim_key") or claim_identity_key(r)
 
 
 def merge_results(prev_results, new_results):
-    """Кумулятивный реестр доказательств: новые результаты обновляют по ключу,
-    доказательства прошлых прогонов сохраняются."""
+    """Сохранить прежние результаты отдельно; текущие результаты не смешивать с историей."""
     merged = {_result_key(r): r for r in prev_results}
     for r in new_results:
         merged[_result_key(r)] = r
-    out = list(merged.values())
+    return list(merged.values())
+
+
+def _summary(results):
     summary = {}
-    for r in out:
-        summary[r["verdict"]] = summary.get(r["verdict"], 0) + 1
-    return out, summary
+    for result in results:
+        verdict = result.get("verdict", "UNKNOWN")
+        summary[verdict] = summary.get(verdict, 0) + 1
+    return summary
 
 
 def main():
@@ -604,7 +617,9 @@ def main():
         if spec["type"] in ("semantic", "manual"):
             fact = None
         results.append({
-            "claim_id": c.get("id"), "qty": c.get("qty"),
+            "claim_id": c.get("id"),
+            "claim_key": claim_identity_key(c),
+            "qty": c.get("qty"),
             "scope": c.get("scope") or "global", "value": c.get("value"),
             "check": spec["type"], "spec_note": spec.get("note", ""),
             "fact": fact, "verdict": verdict,
@@ -612,45 +627,47 @@ def main():
             "quote": (c.get("quote") or "")[:140],
         })
 
-    summary = {}
-    for r in results:
-        summary[r["verdict"]] = summary.get(r["verdict"], 0) + 1
-    doc = {
-        "schema": "inv-automat.deep-verification.v1",
-        "run": os.environ.get("INV_RUN_ID") or datetime.now(timezone.utc).strftime("R%Y%m%dT%H%M%SZ"),
-        "user": args.user,
-        "claims_total": len(claims),
-        "unverifiable_total": sum(1 for c in claims if c.get("verdict") == "UNVERIFIABLE"),
-        "checked": len(results),
-        "matched_specs": matched,
-        "summary": summary,
-        "results": results,
-    }
-    # НАКОПЛЕНИЕ СВИДЕТЕЛЬСТВ: deep-verification.json — кумулятивный реестр.
-    # Прогон добавляет/обновляет результаты по ключу заявления, но не выбрасывает
-    # доказательства прошлых прогонов (заявления, ставшие PASS в прошлом цикле,
-    # в текущем UN-срезе отсутствуют — их доказательства обязаны выжить).
+    run_id = os.environ.get("INV_RUN_ID") or datetime.now(timezone.utc).strftime("R%Y%m%dT%H%M%SZ")
+    current_summary = _summary(results)
     os.makedirs(args.out, exist_ok=True)
     out_json = os.path.join(args.out, "deep-verification.json")
+    carried_results = []
     carried = 0
     if os.path.isfile(out_json):
         try:
             prev = json.load(open(out_json, encoding="utf-8"))
-            results, summary = merge_results(prev.get("results", []), results)
-            carried = len(prev.get("results", []))
-            doc["results"] = results
-            doc["summary"] = summary
-            doc["carried_from_previous"] = carried
-        except Exception as e:  # noqa: BLE001 — честная полная перезапись при битом файле
-            print(f"[deep] накопление не удалось ({e}) — пишется свежий срез")
-    # checked описывает только текущий запуск; накопительный реестр отдельно.
-    doc["checked"] = matched
-    doc["checked_this_run"] = matched
-    doc["cumulative_results"] = len(results)
-    doc["results"] = results
+            # v2 уже разделяет свежий срез и историю; v1 мигрируется целиком в историю.
+            previous_current = prev.get("current_results")
+            if previous_current is None:
+                previous_current = prev.get("results", [])
+            previous_history = prev.get("carried_results", [])
+            carried_results = merge_results(previous_history, previous_current)
+            carried = len(carried_results)
+        except Exception as e:  # noqa: BLE001 — битая история не загрязняет текущий срез
+            print(f"[deep] история не загружена ({e}) — сохраняется свежий срез")
+            carried_results = []
+    doc = {
+        "schema": "inv-automat.deep-verification.v2",
+        "run": run_id,
+        "user": args.user,
+        "claims_total": len(claims),
+        "unverifiable_total": sum(1 for c in claims if c.get("verdict") == "UNVERIFIABLE"),
+        "checked": matched,
+        "checked_this_run": matched,
+        "matched_specs": matched,
+        "carried_from_previous": carried,
+        "cumulative_results": len(results) + len(carried_results),
+        "summary": current_summary,
+        "cumulative_summary": _summary(carried_results + results),
+        "current_results": results,
+        "carried_results": carried_results,
+        # Совместимость с читателями v1: results теперь строго текущий срез.
+        "results": results,
+    }
     json.dump(doc, open(out_json, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(json.dumps({"checked": matched, "cumulative_results": len(results),
-                      "summary": summary, "out": out_json}, ensure_ascii=False))
+    print(json.dumps({"checked": matched, "current_results": len(results),
+                      "carried_results": len(carried_results),
+                      "summary": current_summary, "out": out_json}, ensure_ascii=False))
 
 
 def apply_deep_results(claims, path=None):
@@ -662,16 +679,20 @@ def apply_deep_results(claims, path=None):
         doc = json.load(open(path, encoding="utf-8"))
     except Exception:  # noqa: BLE001
         return 0
+    # Только текущий запуск может менять claims. Для v1 fallback нужен
+    # для старых артефактов; после первой записи v2 история не применяется.
+    current_results = doc.get("current_results")
+    if current_results is None:
+        current_results = doc.get("results", [])
     by_key = {}
-    for r in doc.get("results", []):
-        by_key[(r.get("qty"), r.get("scope"), str(r.get("value")),
-                (r.get("quote") or "").strip()[:48])] = r
+    for r in current_results:
+        key = r.get("claim_key") or claim_identity_key(r)
+        by_key[key] = r
     n = 0
     for c in claims:
         if c.get("verdict") != "UNVERIFIABLE":
             continue
-        r = by_key.get((c.get("qty"), c.get("scope") or "global",
-                        str(c.get("value")), (c.get("quote") or "").strip()[:48]))
+        r = by_key.get(claim_identity_key(c))
         if not r:
             continue
         n += 1
