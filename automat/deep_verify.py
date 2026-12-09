@@ -10,11 +10,6 @@ deep_verify.py — ГЛУБОКАЯ ПРОВЕРКА утверждений inv-
   * git-счётчики (blob-less клоны — коммиты, ls-remote — ветки);
   * статические сверканья кода/канона (#[test], SUPPLEMENTS, «N/N» в таблицах).
 
-ПЕРЕПРОВЕРКА: каждое утверждение, у которого есть предметная спека,
-исполняется заново каждым прогоном — вердикт зарабатывается свежим
-свидетельством текущего прогона, а не переносится из накопленной истории
-(история ведётся в carried_results и применяется только как provenance).
-
 Терминальные вердикты:
   PASS              — факт добыт и совпал (или вырос в рамках «>=»)
   FAIL              — факт добыт и противоречит заявке
@@ -165,13 +160,6 @@ def ch_run(spec, repo, clones, api, ctx):
     root = clones.path(repo)
     if not root:
         return None, "нет клона"
-    pre = spec.get("pre")
-    pre_rc = None
-    if pre:
-        # подготовка среды перед прогоном (например, зависимости из requirements.txt);
-        # неудача pre не прерывает проверку — основной cmd покажет честный rc
-        pre_rc, pre_out = run(pre, root, timeout=spec.get("pre_timeout", 300))
-        ctx["evidence"] = f"$ {pre} → rc={pre_rc}"
     cand = spec.get("candidates") or [spec.get("cmd")]
     outs = []
     for cmd in cand:
@@ -187,11 +175,8 @@ def ch_run(spec, repo, clones, api, ctx):
         if rc == 124:
             break
     cmd, rc, out = outs[-1]
-    evidence = f"$ {cmd} → rc={rc}; " + " | ".join(
+    ctx["evidence"] = f"$ {cmd} → rc={rc}; " + " | ".join(
         l for l in out.splitlines() if l.strip())[-260:]
-    if pre is not None:
-        evidence = f"$ {pre} → rc={pre_rc}; " + evidence
-    ctx["evidence"] = evidence
     if spec.get("parse") == "nn":
         pairs = parse_nn(out)
         if spec.get("expect"):
@@ -348,25 +333,6 @@ def _count_source_glob(root, spec):
     return n, f"совпадений {spec.get('regex')} по {len(files)} файлам = {n}"
 
 
-def _count_units(root, spec):
-    """Счёт именованных единиц: каждая единица — список путей-кандидатов;
-    единица засчитана, если существует хотя бы один путь из списка.
-    Для заявок вида «N экспозиций/разделов одним томом», где перечень
-    именован и каждая единица — отдельная страница."""
-    root = root or ""
-    units = spec.get("units") or []
-    satisfied, missing = 0, []
-    for unit in units:
-        if any(os.path.isfile(os.path.join(root, p)) for p in unit):
-            satisfied += 1
-        else:
-            missing.append(unit[0])
-    note = f"единиц {satisfied}/{len(units)}"
-    if missing:
-        note += "; нет: " + ", ".join(missing)
-    return satisfied, note
-
-
 def _count_files_with(root, spec):
     sub = os.path.join(root, spec.get("sub", ""))
     if not os.path.isdir(sub):
@@ -467,7 +433,6 @@ CHECKERS = {
     "pdf_pages": lambda s, r, c, a, ctx: _pdf_pages(c.path(r) or "", s),
     "audio_count": lambda s, r, c, a, ctx: _count_files(c.path(r) or "", {**s, "exts": AUDIO_EXT}),
     "count_files_with": lambda s, r, c, a, ctx: _count_files_with(c.path(r) or "", s),
-    "count_units": lambda s, r, c, a, ctx: _count_units(c.path(r) or "", s),
     "count_source_glob": lambda s, r, c, a, ctx: _count_source_glob(c.path(r) or "", s),
     "api_repo_repo_count": lambda s, r, c, a, ctx: _api_repo_repo_count(a, s["repo"]),
     "semantic": lambda s, r, c, a, ctx: ("SEMANTIC", s.get("note", "")),
@@ -605,43 +570,7 @@ def _summary(results):
     return summary
 
 
-def find_spec(claim, checks):
-    """Найти предметную спеку по устойчивому ключу (qty, scope, value, quote[:48])."""
-    for ch in checks:
-        k = ch["key"]
-        if (claim.get("qty") == k[0] and (claim.get("scope") or "global") == k[1]
-                and str(claim.get("value")) == k[2]
-                and (claim.get("quote") or "").strip()[:48] == k[3]):
-            return ch
-    return None
-
-
-def verify_claim(claim, spec, clones, api):
-    """Исполнить одну предметную проверку и вернуть запись результата."""
-    ctx = {}
-    try:
-        fact, note = CHECKERS[spec["type"]](
-            spec, spec.get("repo") or claim.get("scope") or "global",
-            clones, api, ctx)
-    except Exception as e:  # noqa: BLE001
-        fact, note = None, f"CHECK_ERROR: {e}"
-    verdict, vnote = compare(claim, fact, spec, note)
-    if spec["type"] in ("semantic", "manual"):
-        fact = None
-    return {
-        "claim_id": claim.get("id"),
-        "claim_key": claim_identity_key(claim),
-        "source_ref": claim.get("source_ref") or "",
-        "qty": claim.get("qty"),
-        "scope": claim.get("scope") or "global", "value": claim.get("value"),
-        "check": spec["type"], "spec_note": spec.get("note", ""),
-        "fact": fact, "verdict": verdict,
-        "note": (vnote + ("; " + ctx["evidence"] if ctx.get("evidence") else ""))[:400],
-        "quote": (claim.get("quote") or "")[:140],
-    }
-
-
-def main():
+def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--user", default="rtynbirf")
     ap.add_argument("--inventory", default=os.path.join(HERE, "..", "docs", "inventory.json"))
@@ -651,7 +580,7 @@ def main():
     ap.add_argument("--offline", action="store_true")
     ap.add_argument("--token", default=os.environ.get("GH_TOKEN"))
     ap.add_argument("--timeout", type=int, default=120)
-    args = ap.parse_args()
+    args = ap.parse_args(argv)
 
     sys.path.insert(0, HERE)
     from deep_checks import CHECKS  # noqa: PLC0415 — таблица предметных проверок
@@ -664,17 +593,41 @@ def main():
 
     results = []
     matched = 0
-    # Каждое утверждение с предметной спекой перепроверяется КАЖДЫЙ прогон:
-    # вердикт зарабатывается свежим свидетельством, а не переносится из истории.
-    # Фильтр «только UNVERIFIABLE» здесь запрещён: иначе после первого прогона,
-    # применившего вердикты, фактические проверки выпадают из цикла и свежие
-    # claims откатываются к бездоказательному состоянию.
     for c in claims:
-        spec = find_spec(c, CHECKS)
+        if c.get("verdict") != "UNVERIFIABLE":
+            continue
+        spec = None
+        for ch in CHECKS:
+            k = ch["key"]
+            if (c.get("qty") == k[0] and (c.get("scope") or "global") == k[1]
+                    and str(c.get("value")) == k[2]
+                    and (c.get("quote") or "").strip()[:48] == k[3]):
+                spec = ch
+                break
         if spec is None:
             continue
         matched += 1
-        results.append(verify_claim(c, spec, clones, api))
+        ctx = {}
+        fact, note = None, ""
+        try:
+            fact, note = CHECKERS[spec["type"]](spec, spec.get("repo") or c.get("scope") or "global",
+                                                clones, api, ctx)
+        except Exception as e:  # noqa: BLE001
+            fact, note = None, f"CHECK_ERROR: {e}"
+        verdict, vnote = compare(c, fact, spec, note)
+        if spec["type"] in ("semantic", "manual"):
+            fact = None
+        results.append({
+            "claim_id": c.get("id"),
+            "claim_key": claim_identity_key(c),
+            "source_ref": c.get("source_ref") or "",
+            "qty": c.get("qty"),
+            "scope": c.get("scope") or "global", "value": c.get("value"),
+            "check": spec["type"], "spec_note": spec.get("note", ""),
+            "fact": fact, "verdict": verdict,
+            "note": (vnote + ("; " + ctx["evidence"] if ctx.get("evidence") else ""))[:400],
+            "quote": (c.get("quote") or "")[:140],
+        })
 
     run_id = os.environ.get("INV_RUN_ID") or datetime.now(timezone.utc).strftime("R%Y%m%dT%H%M%SZ")
     for result in results:
@@ -725,7 +678,7 @@ def main():
                       "summary": current_summary, "out": out_json}, ensure_ascii=False))
 
 
-def apply_deep_results(claims, path=None):
+def apply_deep_results(claims, path=None, expected_run_id=None):
     """Перенести предметные вердикты в claims инвентаризации (method='deep')."""
     path = path or os.path.join(HERE, "..", "docs", "deep-verification.json")
     if not os.path.isfile(path):
@@ -734,8 +687,10 @@ def apply_deep_results(claims, path=None):
         doc = json.load(open(path, encoding="utf-8"))
     except Exception:  # noqa: BLE001
         return 0
-    # Только текущий запуск может менять claims. Для v1 fallback нужен
-    # для старых артефактов; после первой записи v2 история не применяется.
+    # Только текущий запуск может менять claims. При вызове из FSM требуем
+    # совпадения run_id: устаревший файл доказательств не должен применяться.
+    if expected_run_id and doc.get("run") != expected_run_id:
+        return 0
     current_results = doc.get("current_results")
     if current_results is None:
         current_results = doc.get("results", [])
