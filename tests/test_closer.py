@@ -112,7 +112,7 @@ def test_build_queue_covers_all_no_dupes():
 
 def test_detect_runner_bootstraps_pytest_without_requirements(tmp_path):
     (tmp_path / "tests").mkdir()
-    (tmp_path / "tests" / "test_sample.py").write_text("def test_ok(): pass\\n", encoding="utf-8")
+    (tmp_path / "tests" / "test_sample.py").write_text("def test_ok(): pass\n", encoding="utf-8")
     kind, cmd, deps = closer.detect_runner(str(tmp_path))
     assert kind == "python"
     assert cmd[:4] == ["python3", "-m", "pytest", "-q"]
@@ -122,8 +122,8 @@ def test_detect_runner_bootstraps_pytest_without_requirements(tmp_path):
 
 def test_detect_runner_installs_requirements_and_pytest(tmp_path):
     (tmp_path / "tests").mkdir()
-    (tmp_path / "tests" / "test_sample.py").write_text("def test_ok(): pass\\n", encoding="utf-8")
-    (tmp_path / "requirements.txt").write_text("requests>=2\\n", encoding="utf-8")
+    (tmp_path / "tests" / "test_sample.py").write_text("def test_ok(): pass\n", encoding="utf-8")
+    (tmp_path / "requirements.txt").write_text("requests>=2\n", encoding="utf-8")
     kind, cmd, deps = closer.detect_runner(str(tmp_path))
     assert kind == "python"
     assert deps[-3:] == ["-r", "requirements.txt", "pytest"]
