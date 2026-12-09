@@ -126,8 +126,8 @@ def test_detect_runner_installs_requirements_and_pytest(tmp_path):
     (tmp_path / "requirements.txt").write_text("requests>=2\\n", encoding="utf-8")
     kind, cmd, deps = closer.detect_runner(str(tmp_path))
     assert kind == "python"
-    assert deps[-2:] == ["-r", "requirements.txt"] or deps[-1] == "pytest"
-    assert "pytest" in deps and "requirements.txt" in deps
+    assert deps[-3:] == ["-r", "requirements.txt", "pytest"]
+    assert deps.count("pytest") == 1
 
 # ---------------------------------------------------------------- runtime-вердикты
 class _Fake:
