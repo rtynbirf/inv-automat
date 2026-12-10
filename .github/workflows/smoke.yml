@@ -30,5 +30,6 @@ jobs:
           python-version: "3.12"
       - name: Установить pytest (шрам 2026-12-09 19:29 UTC: ModuleNotFoundError: No module named 'pytest' в test_closer)
         run: python3 -m pip install --quiet pytest
+      # контроль шрама pytest: прогон родным триггером pull_request (диспатч 422, push — привидение 0 jobs)
       - name: Контрактные и smoke-тесты
         run: python3 -m unittest discover -s tests -v
