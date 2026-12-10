@@ -1,12 +1,12 @@
 {
  "claim_id": 111,
- "source_ref": "README os-forge",
+ "source_ref": "README neutral-browser",
  "qty": "tests",
- "value": 1,
- "quote": "первого входа (`OSFORGE:rotate-pass`, Order 1) заменяет его на новый",
- "spec_note": "«Order 1» — порядок ротації пароля, не счёт тестов"
+ "value": 36,
+ "quote": "| Fetch-цепочка целиком через брокер | VERIFIED | `E2E_TEST=PASS` — 36 случаев (T1–T29, 273 проверки) на живом локальном сервере |",
+ "spec_note": "E2E-стенд на живом сервере — среда без такого стенда"
 }
 referent_class: None
 referent_hit: None
-location: README.md:130
-run_id: C20261209T101314Z
+location: README.md:90
+run_id: C20261210T031357Z

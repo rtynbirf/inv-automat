@@ -1,7 +1,12 @@
-# RECOMPUTE · C20261209T110417Z · claim 203 · repo mirror-vault · АМЕНДМЕНТ
-check: git_commits
-claimed: 2387
-fact: 23
-note: заявка 2387, живой факт 23 — патч-предложение
-amendment: прежний fact=1 был shallow-артефактом кэша; пересчёт по полной истории
-ts: 2026-12-09T11:14:53Z
+{
+ "claim_id": 203,
+ "source_ref": "README mirror-vault",
+ "qty": "commits",
+ "value": 2387,
+ "quote": "- mirror-part-S1..S4-singulyar — тяжёлое тело singulyar (2627 МБ, 2387 коммитов, HEAD a981d64)",
+ "spec_note": "зеркало считало ВСЕ ветки (2387); живой singulyar на default-branch — 397; знаменатели разные"
+}
+referent_class: лимит
+referent_hit: 2627 МБ
+location: README.md:31
+run_id: C20261210T031357Z

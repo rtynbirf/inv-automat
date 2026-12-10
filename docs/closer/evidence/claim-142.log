@@ -1,12 +1,12 @@
 {
  "claim_id": 142,
- "source_ref": "README github-runbook",
- "qty": "repositories",
- "value": 2,
- "quote": "3. **Выключи шум**: Wiki, Projects, Discussions — OFF, если работаешь через файлы в репо (`02`).",
- "spec_note": "«Wiki, Projects, Discussions — OFF» — доктрина настройки"
+ "source_ref": "README polymath-os",
+ "qty": "tests",
+ "value": 130,
+ "quote": "| 28  | Polymath-agent v3.8.0 selftest 130/130 (v3.22.0)                                                                              | `pyt",
+ "spec_note": ""
 }
-referent_class: None
-referent_hit: None
-location: README.md:91
-run_id: C20261209T101314Z
+referent_class: версия
+referent_hit: v3.22.0
+location: README.md:173
+run_id: C20261210T031357Z

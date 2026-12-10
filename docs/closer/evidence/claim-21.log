@@ -1,12 +1,12 @@
 {
  "claim_id": 21,
- "source_ref": "README karaoke-dream",
- "qty": "rooms",
- "value": 3,
- "quote": "Честные ограничения прототипа: минус-вокал методом центр-канала не справляется с широкими сведениями (ML-стемы — фаза 2); оценка точности пи",
- "spec_note": "число из описания ограничений, не комнаты"
+ "source_ref": "README karta",
+ "qty": "repositories",
+ "value": 87,
+ "quote": "| [hologram](hologram) | РОЙ·ЯЧЕЙКИ | 284 | 3528 KB | осколок знает целое: Merkle-осколки + Рид-Соломон (Целое из любых k из n), 87 репо все",
+ "spec_note": "строка karta цитирует описание hologram"
 }
 referent_class: None
 referent_hit: None
-location: README.md:142
-run_id: C20261209T101314Z
+location: None
+run_id: C20261210T031357Z

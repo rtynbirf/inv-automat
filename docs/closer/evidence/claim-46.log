@@ -1,6 +1,12 @@
-# RECOMPUTE-SPEC · C20261209T110417Z · claim 46 · repo ruvson-lyrics
-check: count_files (спека deep_checks id=137)
-claimed: 65
-fact: 68
-note: файлов data/lyrics = 68
-ts: 2026-12-09T11:11:06Z
+{
+ "claim_id": 46,
+ "source_ref": "описание ruvson-lyrics",
+ "qty": "songs",
+ "value": 65,
+ "quote": "RUVSON — тексты 65 треков: черновики, пайплайн, финальный ZIP",
+ "spec_note": ""
+}
+referent_class: None
+referent_hit: None
+location: None
+run_id: C20261210T031357Z

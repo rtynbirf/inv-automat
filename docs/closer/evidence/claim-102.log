@@ -1,12 +1,12 @@
 {
  "claim_id": 102,
- "source_ref": "README runtime-protocol",
- "qty": "dependencies",
- "value": 310,
- "quote": "Зависимости: Python 3.10+ (stdlib only). Ничего скачивать не нужно.",
- "spec_note": "310 ← «Python 3.10+»; заявка — stdlib only"
+ "source_ref": "README nous",
+ "qty": "cells",
+ "value": 80,
+ "quote": "SWARM-SYNC 20 XI 2026 · дубль два (режим анти-галлюцинации): **80 клеток ·",
+ "spec_note": "80 клеток — состояние роя на дату; нужен живой снапшот роя"
 }
-referent_class: версия
-referent_hit: Python 3.10
-location: README.md:74
-run_id: C20261209T101314Z
+referent_class: год
+referent_hit: 2026
+location: README.md:170
+run_id: C20261210T031357Z

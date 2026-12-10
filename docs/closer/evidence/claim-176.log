@@ -1,6 +1,12 @@
-# RECOMPUTE-SPEC · C20261209T110417Z · claim 176 · repo edinyy-svod
-check: contains (спека deep_checks id=122)
-claimed: 120
-fact: None
-note: нет файлов: АВТОМАТ_ДИСЦИПЛИНЫ_МЫШЛЕНИЯ.md
-ts: 2026-12-09T11:06:37Z
+{
+ "claim_id": 176,
+ "source_ref": "README edinyy-svod",
+ "qty": "cells",
+ "value": 120,
+ "quote": "автомат дисциплины мышления (10 состояний × 12 событий = 120 клеток), грамматика одна —",
+ "spec_note": ""
+}
+referent_class: None
+referent_hit: None
+location: README.md:78
+run_id: C20261210T031357Z

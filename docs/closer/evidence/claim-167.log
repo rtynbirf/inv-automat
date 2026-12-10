@@ -1,5 +1,6 @@
-# УСТРОЙСТВО ЗАКРЫТИЯ · C20261209T101314Z · claim 167 · repo edinyy-svod
-# ts: 2026-12-09T10:13:46Z · claimed value: 120
-$ python3 singulyar_host/singulyar_host/attestation.py
-rc=0
-
+# RECOMPUTE-SPEC · C20261210T031357Z · claim 167 · repo meta
+check: count_json (спека deep_checks id=84)
+claimed: 7
+fact: 7
+note: map.json languages = 7
+ts: 2026-12-10T03:14:40Z

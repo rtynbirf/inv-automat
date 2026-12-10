@@ -1,10 +1,12 @@
-# УСТРОЙСТВО ЗАКРЫТИЯ · C20261209T110417Z · claim 60 · repo singulyar
-# ts: 2026-12-09T11:04:25Z · claimed value: 15
-$ python3 БИБЛИОТЕКИ/рантайм-намерений/tests/test_agent_message_bridge.py
-rc=0
-...............
-----------------------------------------------------------------------
-Ran 15 tests in 0.004s
-
-OK
-
+{
+ "claim_id": 60,
+ "source_ref": "README singulyar",
+ "qty": "pages",
+ "value": 15,
+ "quote": "СИНГУЛЯР_27_ФУНДАМЕНТ.html        ·27 «ФУНДАМЕНТ» — визуальный канон v3.0 «Ambient OS»: 15 страниц",
+ "spec_note": "канон-страница «ФУНДАМЕНТ» не несёт машинных меток страниц; нужен рендер"
+}
+referent_class: None
+referent_hit: None
+location: README.md:118
+run_id: C20261210T031357Z

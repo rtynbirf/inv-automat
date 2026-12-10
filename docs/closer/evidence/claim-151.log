@@ -1,12 +1,12 @@
 {
  "claim_id": 151,
- "source_ref": "README revo",
- "qty": "tests",
- "value": 21,
- "quote": "- ✅ реестр рендер-бэкендов (F-25: `backend_registry.py` + плагин `poster`, новый бэкенд = файл в backends/ без правки ядра) и image2layout (",
- "spec_note": "21/21 — смоук M5 на дату 2026-11-09; текущий selftest 24/24 проверяется отдельно (id 75)"
+ "source_ref": "README invariant-manifest",
+ "qty": "tests_ratio",
+ "value": null,
+ "quote": "Слепой клон-суд R4–R6 (2026-11-18): 10 дефектных клеток, BREAK-претензия C10-T2b. Механика: 8/8 PASS. ПОЛНЫЙ PASS — только через внешнего су",
+ "spec_note": "run_all завершился rc=0: ВЕРДИКТ КОРПУСА PASS · СТАТУС РЕЛИЗА PASS · хеш-цепь цела"
 }
 referent_class: год
 referent_hit: 2026
-location: README.md:141
-run_id: C20261209T101314Z
+location: README.md:67
+run_id: C20261210T031357Z

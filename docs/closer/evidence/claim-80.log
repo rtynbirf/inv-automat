@@ -1,12 +1,12 @@
 {
  "claim_id": 80,
- "source_ref": "README domovoy-tweaker",
- "qty": "dependencies",
- "value": 102,
- "quote": "группы функций с зависимостями поверх профилей (№102); явная миграция журнала",
- "spec_note": "№102 — номер пункта changelog domovoy-tweaker, не счёт зависимостей"
+ "source_ref": "README singulyar",
+ "qty": "tests",
+ "value": 153,
+ "quote": "- Тесты: логика **153/153** (`node ИНСТРУМЕНТЫ/test_s22_logic.js` — ядро из отгруженного файла по маркерам; пересчёт 2026-12-09),",
+ "spec_note": "s22: песочница 153/153"
 }
-referent_class: раздел
-referent_hit: №102
-location: README.md:219
-run_id: C20261209T101314Z
+referent_class: год
+referent_hit: 2026
+location: README.md:644
+run_id: C20261210T031357Z

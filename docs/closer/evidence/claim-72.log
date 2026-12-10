@@ -1,5 +1,9 @@
-# RECOMPUTE · C20261209T101314Z · claim 72 · repo index
-check: api_repos
-claimed: 63
-fact: 91
-ts: 2026-12-09T10:15:33Z
+# УСТРОЙСТВО ЗАКРЫТИЯ · C20261210T031357Z · claim 72 · repo singulyar
+# ts: 2026-12-10T03:15:21Z · claimed value: 30
+$ python3 ИНСТРУМЕНТЫ/test_adapter_os_wire.py
+rc=1
+Traceback (most recent call last):
+  File "/tmp/closer-work/singulyar/ИНСТРУМЕНТЫ/test_adapter_os_wire.py", line 14, in <module>
+    from playwright.sync_api import sync_playwright
+ModuleNotFoundError: No module named 'playwright'
+

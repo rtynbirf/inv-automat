@@ -1,12 +1,12 @@
 {
  "claim_id": 57,
  "source_ref": "README singulyar",
- "qty": "dependencies",
- "value": 33,
- "quote": "- Конфиг `ФОНД/ОБЩАК.json` дополнен: `дом_фонда`, `устав`, `независимость`; зеркало в ·33 вшито синхронно.",
- "spec_note": "«·33» — номер зеркала модуля"
+ "qty": "languages",
+ "value": 157,
+ "quote": "Офлайн-ядро караоке-вселенной RUVSON: **71 песня · флагман «Когда теряем» на 157 языках (конвейер: 197) · ОРКЕСТРАТОР ·15 · ОС из 17 модулей",
+ "spec_note": "флагман «Когда теряем»: языки = srt-тела в папке флагмана"
 }
 referent_class: None
 referent_hit: None
-location: README.md:412
-run_id: C20261209T101314Z
+location: README.md:54
+run_id: C20261210T031357Z

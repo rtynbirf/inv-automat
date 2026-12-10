@@ -1,6 +1,6 @@
-# RECOMPUTE-SPEC · C20261209T110417Z · claim 202 · repo polymath-atlas
+# RECOMPUTE-SPEC · C20261210T031357Z · claim 202 · repo polymath-atlas
 check: pdf_pages (спека deep_checks id=209)
 claimed: 1293
-fact: 1293
-note: archive/POLYMATH_ATLAS_ALL_SESSIONS_IMPERIAL.pdf: страниц = 1293
-ts: 2026-12-09T11:08:59Z
+fact: None
+note: нет pypdf/PyPDF2 в среде
+ts: 2026-12-10T03:14:44Z

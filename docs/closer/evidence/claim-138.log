@@ -1,12 +1,12 @@
 {
  "claim_id": 138,
- "source_ref": "README polymath-gen",
- "qty": "paintings",
- "value": 1,
- "quote": "# 1. картинка с самокритикой (требуется z-ai CLI или --llm ollama)",
- "spec_note": "«# 1» — нумерация примера в документе"
+ "source_ref": "описание polymath-os",
+ "qty": "tests",
+ "value": 290,
+ "quote": "Personal sovereign media-OS. 5-layer LFS-style self-bootstrapping repo. SINGULYAR Emergent Intent Runtime v0.6. 35 ADRs. make verify 33/33. ",
+ "spec_note": "в описании: make verify 33/33 — подтверждено; «290 tests green» — другой знаменатель"
 }
-referent_class: раздел
-referent_hit: # 1
-location: README.md:123
-run_id: C20261209T101314Z
+referent_class: None
+referent_hit: None
+location: None
+run_id: C20261210T031357Z

@@ -1,12 +1,12 @@
 {
  "claim_id": 208,
- "source_ref": "README ruvson-rse2",
- "qty": "worlds",
- "value": 2023,
- "quote": "Конвейер на мировых трендах 2023–2026 (Mel-Band RoFormer, Seed-VC,",
- "spec_note": "«тренды 2023–2026» — годы"
+ "source_ref": "README disciplina-myshleniya",
+ "qty": "cells",
+ "value": 120,
+ "quote": "10×12 = 120 клеток (10 переходов, 40 именованных запретов, 70 наблюдений, дыр 0);",
+ "spec_note": ""
 }
-referent_class: год
-referent_hit: 2023–2026
-location: README.md:64
-run_id: C20261209T101314Z
+referent_class: None
+referent_hit: None
+location: README.md:25
+run_id: C20261210T031357Z

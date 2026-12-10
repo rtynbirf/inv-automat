@@ -1,12 +1,12 @@
 {
  "claim_id": 134,
- "source_ref": "README invariant-manifest",
+ "source_ref": "README polimat-task174",
  "qty": "tests",
- "value": 7170,
- "quote": "**Вердикт FORK 3 = PARTIAL/CONTESTED (опровергнут слепым клон-судом W3) · Статус релиза v0.2.3 = CONDITIONAL PASS · seed = 7170 · stdlib-onl",
- "spec_note": "7170 — seed релиза, не счёт тестов"
+ "value": 135,
+ "quote": "selftest 135/135, лестница 16 веток ZERO-FLIP, батареи 6/6 REPRODUCED=0",
+ "spec_note": ""
 }
-referent_class: None
-referent_hit: None
-location: README.md:65
-run_id: C20261209T101314Z
+referent_class: версия
+referent_hit: python3
+location: README.md:185
+run_id: C20261210T031357Z

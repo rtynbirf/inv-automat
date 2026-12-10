@@ -1,12 +1,12 @@
 {
  "claim_id": 144,
- "source_ref": "README code",
- "qty": "repositories",
- "value": 1,
- "quote": "> 1 смысл = 1 репо: это библиотека ПЕРЕИСПОЛЬЗУЕМОГО КОДА, не знаний и не адресов",
- "spec_note": "«1 смысл = 1 репо» — доктрина"
+ "source_ref": "README polymath-os",
+ "qty": "tests",
+ "value": 13,
+ "quote": "| 30  | POLIMAT_PIPELINE v1.2 selftest 13/13 (v3.24.1)                                                                                | `pyt",
+ "spec_note": ""
 }
-referent_class: None
-referent_hit: None
-location: README.md:66
-run_id: C20261209T101314Z
+referent_class: версия
+referent_hit: v3.24.1
+location: README.md:175
+run_id: C20261210T031357Z

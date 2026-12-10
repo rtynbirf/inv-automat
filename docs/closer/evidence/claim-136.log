@@ -1,12 +1,12 @@
 {
  "claim_id": 136,
- "source_ref": "README invariant-manifest",
- "qty": "languages",
- "value": 7170,
- "quote": "2. **C02 T2a fixed.** Референт числа 7170 восстановлен: «7170 живых языков» (было «7170 адресаций» — референт смещён). C02: DRIFT → SOFT.",
- "spec_note": "«7170 живых языков» — референт канон-вселенной манифеста, не языки репо"
+ "source_ref": "README uace-pml",
+ "qty": "tests_ratio",
+ "value": null,
+ "quote": "python3 scripts/verify_v291.py           # 21/21 PASS",
+ "spec_note": "verify_v291.py читает собранный артефакт по жёсткому пути ~/download; артефакта в репо нет, сборщик в этой среде не завершается"
 }
-referent_class: None
-referent_hit: None
-location: README.md:73
-run_id: C20261209T101314Z
+referent_class: версия
+referent_hit: python3
+location: README.md:89
+run_id: C20261210T031357Z

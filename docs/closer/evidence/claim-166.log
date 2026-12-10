@@ -1,6 +1,6 @@
-# RECOMPUTE-SPEC · C20261209T110417Z · claim 166 · repo meta
+# RECOMPUTE-SPEC · C20261210T031357Z · claim 166 · repo meta
 check: count_json (спека deep_checks id=83)
 claimed: 83
 fact: 91
 note: map.json repos = 91
-ts: 2026-12-09T11:11:23Z
+ts: 2026-12-10T03:14:39Z

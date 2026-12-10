@@ -1,24 +1,6 @@
-# УСТРОЙСТВО ЗАКРЫТИЯ · C20261209T101314Z · claim 194 · repo domovenok
-# ts: 2026-12-09T10:14:01Z · claimed value: 6
-$ npm install --silent --no-audit --no-fund
-rc=0
-
-$ npm test --silent
-rc=0
-
-[1m[30m[46m RUN [49m[39m[22m [36mv5.1.2 [39m[90m/tmp/closer-work/domovenok[39m
-
- [32m✓[39m tests/unit/csv.test.ts [2m([22m[2m11 tests[22m[2m)[22m[32m 10[2mms[22m[39m
- [32m✓[39m tests/unit/home-index.test.ts [2m([22m[2m18 tests[22m[2m)[22m[32m 12[2mms[22m[39m
- [32m✓[39m tests/unit/inventory.test.ts [2m([22m[2m22 tests[22m[2m)[22m[32m 32[2mms[22m[39m
- [32m✓[39m tests/unit/recurring.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 5[2mms[22m[39m
-
-[2m Test Files [22m [1m[32m4 passed[39m[22m[90m (4)[39m
-[2m      Tests [22m [1m[32m58 passed[39m[22m[90m (58)[39m
-[2m   Start at [22m 10:14:54
-[2m   Duration [22m 405ms[2m (transform 51%, import 24%, tests 18%, worker 6%)[22m
-
-[33m(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
-  - ESM syntax in a file loaded as CommonJS (vitest.config.ts:1:1). Use a `.mjs` extension or set `"type": "module"` in the closest package.json
-Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.[39m
+# УСТРОЙСТВО ЗАКРЫТИЯ · C20261210T031357Z · claim 194 · repo svobodny-dom
+# ts: 2026-12-10T03:14:43Z · claimed value: None
+$ python3 -m pytest -q tests/
+rc=1
+/opt/hostedtoolcache/Python/3.12.16/x64/bin/python3: No module named pytest
 

@@ -1,10 +1,12 @@
-# УСТРОЙСТВО ЗАКРЫТИЯ · C20261209T110417Z · claim 78 · repo singulyar
-# ts: 2026-12-09T11:11:07Z · claimed value: 23
-$ python3 БИБЛИОТЕКИ/рантайм-намерений/tests/test_agent_message_bridge.py
-rc=0
-...............
-----------------------------------------------------------------------
-Ran 15 tests in 0.004s
-
-OK
-
+{
+ "claim_id": 78,
+ "source_ref": "README singulyar",
+ "qty": "tests",
+ "value": 23,
+ "quote": "ИНСТРУКЦИЯ_СТАРТ 4-з/4-и/4-к/4-л, ссылки в КРУГЕ ·23. Тесты: `ИНСТРУМЕНТЫ/test_s24_logic.js` — 49/49 (пересчёт 2026-12-09),",
+ "spec_note": ""
+}
+referent_class: год
+referent_hit: 2026
+location: README.md:617
+run_id: C20261210T031357Z

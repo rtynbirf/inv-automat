@@ -1,0 +1,16 @@
+# УСТРОЙСТВО ЗАКРЫТИЯ · C20261210T031357Z · claim 124 · repo polymath-os
+# ts: 2026-12-10T03:14:28Z · claimed value: 295
+$ npm install --silent --no-audit --no-fund
+rc=0
+
+$ npm test --silent
+rc=1
+
+   • Packages in scope: polymath-os-garden
+   • Running test in 1 package
+   • Remote caching disabled
+
+  x Unable to find package manager binary: cannot find binary path
+  `-> cannot find binary path
+
+

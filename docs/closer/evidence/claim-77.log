@@ -1,10 +1,12 @@
-# УСТРОЙСТВО ЗАКРЫТИЯ · C20261209T110417Z · claim 77 · repo singulyar
-# ts: 2026-12-09T11:05:59Z · claimed value: 16
-$ python3 БИБЛИОТЕКИ/рантайм-намерений/tests/test_agent_message_bridge.py
-rc=0
-...............
-----------------------------------------------------------------------
-Ran 15 tests in 0.004s
-
-OK
-
+{
+ "claim_id": 77,
+ "source_ref": "README singulyar",
+ "qty": "pages",
+ "value": 16,
+ "quote": "фраз, 16 страниц. Тест логики 111/111.",
+ "spec_note": "«16 страниц» модуля: машинных меток страниц нет"
+}
+referent_class: None
+referent_hit: None
+location: None
+run_id: C20261210T031357Z

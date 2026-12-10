@@ -1,9 +1,12 @@
-# УСТРОЙСТВО ЗАКРЫТИЯ · C20261209T110417Z · claim 188 · repo polymath-multiagent
-# ts: 2026-12-09T11:06:48Z · claimed value: 90
-$ python3 -m pytest -q tests/
-rc=0
-........................................................................ [ 36%]
-........................................................................ [ 72%]
-......................................................                   [100%]
-198 passed in 25.17s
-
+{
+ "claim_id": 188,
+ "source_ref": "README polymath-multiagent",
+ "qty": "tests",
+ "value": 90,
+ "quote": "pytest -q      # 90 тестов: контракт навыков, параллельность, синтез, MCP, SSE,",
+ "spec_note": ""
+}
+referent_class: версия
+referent_hit: python3
+location: None
+run_id: C20261210T031357Z

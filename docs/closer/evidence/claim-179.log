@@ -1,18 +1,9 @@
-# УСТРОЙСТВО ЗАКРЫТИЯ · C20261209T110417Z · claim 179 · repo voice-atlas-llm
-# ts: 2026-12-09T11:06:38Z · claimed value: None
+# УСТРОЙСТВО ЗАКРЫТИЯ · C20261210T031357Z · claim 179 · repo voice-atlas-llm
+# ts: 2026-12-10T03:15:22Z · claimed value: None
 $ python3 -m pip install --quiet --disable-pip-version-check -r requirements.txt
 rc=0
 
 $ python3 -m pytest -q tests/
-rc=0
-..............................                                           [100%]
-=============================== warnings summary ===============================
-tests/test_works_wav_hashes.py::test_repo_wavs_bite_identical_vs_report
-  /home/z/.venv/lib/python3.12/site-packages/_pytest/python.py:170: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_works_wav_hashes.py::test_repo_wavs_bite_identical_vs_report returned <class 'int'>.
-  Did you mean to use `assert` instead of `return`?
-  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
-    warnings.warn(
-
--- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
-30 passed, 1 warning in 3.27s
+rc=1
+/opt/hostedtoolcache/Python/3.12.16/x64/bin/python3: No module named pytest
 

@@ -1,12 +1,12 @@
 {
  "claim_id": 132,
- "source_ref": "README polymath-os",
- "qty": "dependencies",
- "value": 310,
- "quote": "- **`runtime/` alone** — SINGULYAR EIR v0.6 is self-contained, MIT-licensed, zero dependencies (Python 3.10+, standard library only). Drop i",
- "spec_note": "310 ← «Python 3.10+»; настоящая заявка — zero dependencies (runtime stdlib-only)"
+ "source_ref": "README POLYMATH-ATLAS-GESTALT-CANON",
+ "qty": "worlds",
+ "value": 25,
+ "quote": "| `OSA4/ModelCheck.lean` | MODEL CHECK ядра: исчерпывающий перебор законов на конечных областях (алгебры `PT`, `EffectLevel`, `Belief`; 25 м",
+ "spec_note": "ревизия канона OSA4 (ModelCheck.lean) в клоне отсутствует: lean-канон живёт в RequestProject/Atlas — заявка ссылается на ревизию, которой нет в main"
 }
-referent_class: версия
-referent_hit: Python 3.10
-location: README.md:239
-run_id: C20261209T101314Z
+referent_class: None
+referent_hit: None
+location: README.md:432
+run_id: C20261210T031357Z

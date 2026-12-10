@@ -1,6 +1,12 @@
-# RECOMPUTE-SPEC · C20261209T110417Z · claim 51 · repo ruvson-lyrics
-check: count_files (спека deep_checks id=51)
-claimed: 9
-fact: 4
-note: файлов minus/голос = 4
-ts: 2026-12-09T11:11:06Z
+{
+ "claim_id": 51,
+ "source_ref": "README ruvson-lyrics",
+ "qty": "repositories",
+ "value": 9,
+ "quote": "19 оживших в v5 (взяты из репозиториев дома): 9 треков из `singulyar minus/голос/`",
+ "spec_note": "9 треков из singulyar minus/голос — знаменатель v5; qty ложно помечен repositories"
+}
+referent_class: None
+referent_hit: None
+location: README.md:171
+run_id: C20261210T031357Z

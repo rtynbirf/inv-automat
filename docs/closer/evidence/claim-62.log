@@ -1,9 +1,6 @@
-# УСТРОЙСТВО ЗАКРЫТИЯ · C20261209T101314Z · claim 62 · repo singulyar
-# ts: 2026-12-09T10:13:40Z · claimed value: 16
-$ python3 ИНСТРУМЕНТЫ/test_crypto_browser.py
-rc=1
-Traceback (most recent call last):
-  File "/tmp/closer-work/singulyar/ИНСТРУМЕНТЫ/test_crypto_browser.py", line 17, in <module>
-    from playwright.sync_api import sync_playwright
-ModuleNotFoundError: No module named 'playwright'
-
+# RECOMPUTE-SPEC · C20261210T031357Z · claim 62 · repo singulyar
+check: count_files (спека deep_checks id=62)
+claimed: 68
+fact: 68
+note: файлов ДАННЫЕ/ЧИСТОВИКИ/lyrics = 68
+ts: 2026-12-10T03:14:21Z

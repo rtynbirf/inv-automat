@@ -1,16 +1,12 @@
-# УСТРОЙСТВО ЗАКРЫТИЯ · C20261209T110417Z · claim 140 · repo polymath-os
-# ts: 2026-12-09T11:06:15Z · claimed value: 295
-$ npm install --silent --no-audit --no-fund
-rc=0
-
-$ npm test --silent
-rc=1
-
-   • Packages in scope: polymath-os-garden
-   • Running test in 1 package
-   • Remote caching disabled
-
-  x Unable to find package manager binary: cannot find binary path
-  `-> cannot find binary path
-
-
+{
+ "claim_id": 140,
+ "source_ref": "README polymath-os",
+ "qty": "tests",
+ "value": 295,
+ "quote": "| 01  | SINGULYAR EIR passes all 295 tests (including real `os._exit` between effect and recording, +12 new for v0.6 phrase matching) | `cd ",
+ "spec_note": "снимок README: 295; живой прогон 291 passed / 0 failed"
+}
+referent_class: версия
+referent_hit: python3
+location: README.md:146
+run_id: C20261210T031357Z

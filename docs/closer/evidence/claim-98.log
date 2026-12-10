@@ -1,12 +1,12 @@
 {
  "claim_id": 98,
- "source_ref": "README karta",
- "qty": "repositories",
- "value": 115,
- "quote": "- вынесено из монокультуры вендора: **70/91 репо**, полная история: 115 веток, 293 тегов",
- "spec_note": "115 — ветки (полная история), не репо"
+ "source_ref": "README relomat",
+ "qty": "tests",
+ "value": 11,
+ "quote": "**ВЕРСИЯ:** 1.0 · **ДАТА:** 2026-11-20 · **СТАТУС:** работает (unittest 11/11 · пары 43/43 · эмерджентные 11/11)",
+ "spec_note": ""
 }
-referent_class: None
-referent_hit: None
-location: README.md:165
-run_id: C20261209T101314Z
+referent_class: год
+referent_hit: 2026
+location: README.md:57
+run_id: C20261210T031357Z

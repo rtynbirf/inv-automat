@@ -1,12 +1,12 @@
 {
  "claim_id": 209,
- "source_ref": "README web-evolution-1991-2026",
- "qty": "pages",
- "value": 22,
- "quote": "- **Здоровье страницы** — контраст WCAG 2.2 ≥ 4.5:1 и APCA Lc ≥ 75 в обеих темах,",
- "spec_note": "«≥ 4.5:1» — порог контраста WCAG"
+ "source_ref": "описание genesis-v05",
+ "qty": "tests",
+ "value": 31,
+ "quote": "GENESIS v0.5: Operator Genesis + неподвижная точка x*=T(x*) — метаоператор M, Ψ-эмерджентность, Reconcile, свидетель W; 31 тест; CI eженедел",
+ "spec_note": ""
 }
-referent_class: порог
-referent_hit: 4.5:1
-location: README.md:72
-run_id: C20261209T101314Z
+referent_class: версия
+referent_hit: python3
+location: None
+run_id: C20261210T031357Z

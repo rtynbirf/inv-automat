@@ -1,7 +1,6 @@
-# УСТРОЙСТВО ЗАКРЫТИЯ · C20261209T110417Z · claim 168 · repo lex-naturae
-# ts: 2026-12-09T11:06:27Z · claimed value: 68
+# УСТРОЙСТВО ЗАКРЫТИЯ · C20261210T031357Z · claim 168 · repo lex-naturae
+# ts: 2026-12-10T03:14:40Z · claimed value: 68
 $ python3 -m pytest -q .
-rc=0
-.......................................................................  [100%]
-71 passed in 0.28s
+rc=1
+/opt/hostedtoolcache/Python/3.12.16/x64/bin/python3: No module named pytest
 

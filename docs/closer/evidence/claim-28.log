@@ -1,12 +1,12 @@
 {
  "claim_id": 28,
- "source_ref": "README repo-doctrine",
- "qty": "repositories",
- "value": 15,
- "quote": "## БЫСТРЫЙ СТАРТ: НОВОЕ РЕПО ЗА 15 МИНУТ",
- "spec_note": "«за 15 минут» — темп доктрины, не счёт"
+ "source_ref": "README karta",
+ "qty": "commits",
+ "value": 2308,
+ "quote": "| 2308 коммитов за ноябрь 2026 | — | не перепроверено этим прогоном | **UNVERIFIED_SUBMITTER_ASSERTION** | заявка 15.11 — нужна выборка по д",
+ "spec_note": "2308 коммитов за ноябрь — нужен помесячный срез по 91 репо (полный прогон)"
 }
-referent_class: лимит
-referent_hit: 15 МИНУТ
-location: README.md:130
-run_id: C20261209T101314Z
+referent_class: год
+referent_hit: 2026
+location: None
+run_id: C20261210T031357Z

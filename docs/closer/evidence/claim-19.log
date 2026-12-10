@@ -1,12 +1,12 @@
 {
  "claim_id": 19,
- "source_ref": "README karaoke-dream",
+ "source_ref": "README karta",
  "qty": "songs",
- "value": 157,
- "quote": "- **Песня «157 голосов»** — вторая встроенная композиция (эхо флагмана СИНГУЛЯР), минус и гид синтезируются в браузере;",
- "spec_note": "«157 голосов» — название песни"
+ "value": 68,
+ "quote": "| [singulyar](singulyar) | SINGULYAR | 395 | 819311 KB | СИНГУЛЯР — офлайн-вселенная караоке RUVSON: 68 песен · 197 языков (цель 200) · ОРКЕ",
+ "spec_note": ""
 }
 referent_class: None
 referent_hit: None
-location: README.md:100
-run_id: C20261209T101314Z
+location: None
+run_id: C20261210T031357Z

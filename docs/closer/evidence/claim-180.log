@@ -1,12 +1,12 @@
 {
  "claim_id": 180,
- "source_ref": "README ruvson-lyrics",
+ "source_ref": "описание hologram",
  "qty": "repositories",
- "value": 89,
- "quote": "Файл лежит **в самом репо** пятью частями (~89 МБ, лимит git — 100 МБ",
- "spec_note": "«~89 МБ» — вес файла, не репо"
+ "value": 87,
+ "quote": "осколок знает целое: Merkle-осколки + Рид-Соломон (Целое из любых k из n), 87 репо вселенной (сверка 30.11, было 64 — РАССИНХРОН-2 закрыт жу",
+ "spec_note": ""
 }
-referent_class: лимит
-referent_hit: 89 МБ
-location: README.md:178
-run_id: C20261209T101314Z
+referent_class: версия
+referent_hit: 30.11
+location: README.md:54
+run_id: C20261210T031357Z

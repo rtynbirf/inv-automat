@@ -1,12 +1,12 @@
 {
  "claim_id": 153,
- "source_ref": "README meta",
- "qty": "repositories",
- "value": 1,
- "quote": "> 1 смысл = 1 репо: карта публичного слоя дома, которую считает машина и",
- "spec_note": "«1 смысл = 1 репо» — доктрина"
+ "source_ref": "README polymath-gen",
+ "qty": "tools",
+ "value": 41,
+ "quote": "| Инструменты из открытого source загружены? | ✅ Реестр **41 инструмента** `tools/open_source_tools.json` (ComfyUI, FLUX.1-schnell, SDXL, Wa",
+ "spec_note": ""
 }
 referent_class: None
 referent_hit: None
-location: README.md:57
-run_id: C20261209T101314Z
+location: README.md:94
+run_id: C20261210T031357Z

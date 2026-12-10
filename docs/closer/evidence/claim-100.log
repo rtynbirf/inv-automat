@@ -1,12 +1,12 @@
 {
  "claim_id": 100,
- "source_ref": "README karta",
- "qty": "repositories",
- "value": 69,
- "quote": "- дыра первой зеркалировки (`.github`, 68 записей манифеста при 69 репо; dot-слепой глоб `*.git` генератора v1) лечится `gen_manifest.py` (o",
- "spec_note": "исторический аудит зеркала v1 (68 записей при 69 репо)"
+ "source_ref": "README nous",
+ "qty": "tests",
+ "value": 7,
+ "quote": "python3 src/runtime/harness/confession_test.py   # живой прогон 7 фаз: фабрикации, scope, бюджет, сбой, подделка журнала",
+ "spec_note": "7 фаз исполнены; итог прогона — OVERALL ALL PASS (свидетель в выводе)"
 }
-referent_class: None
-referent_hit: None
-location: README.md:172
-run_id: C20261209T101314Z
+referent_class: версия
+referent_hit: python3
+location: README.md:125
+run_id: C20261210T031357Z

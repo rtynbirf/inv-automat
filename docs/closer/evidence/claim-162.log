@@ -1,12 +1,12 @@
 {
  "claim_id": 162,
- "source_ref": "README ruvson",
- "qty": "songs",
- "value": 71,
- "quote": "Книга: песенная вселенная RUVSON/СИНГУЛЯР одним томом — тексты 71 трека (68 чистовиков + 3 честные ASR-транскрипции), станок RSE-2, караоке-",
- "spec_note": "71 = 68 чистовиков + 3 ASR-транскрипции (составная метрика); компонент 68 подтверждён реестром (id 12/106/166)"
+ "source_ref": "README revo",
+ "qty": "tests",
+ "value": 24,
+ "quote": "- ✅ v2 автономия: compose → render → критик → рефайн → autolog; selftest **24/24** (ядро + сервер + проекты + M5 + M6);",
+ "spec_note": "selftest требует pillow (requirements.txt): pre-шаг ставит зависимости перед прогоном"
 }
-referent_class: None
-referent_hit: None
-location: README.md:61
-run_id: C20261209T101314Z
+referent_class: год
+referent_hit: 2027
+location: README.md:131
+run_id: C20261210T031357Z

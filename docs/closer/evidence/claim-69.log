@@ -1,0 +1,9 @@
+# УСТРОЙСТВО ЗАКРЫТИЯ · C20261210T031357Z · claim 69 · repo singulyar
+# ts: 2026-12-10T03:14:21Z · claimed value: 11
+$ python3 ИНСТРУМЕНТЫ/test_adapter_os_wire.py
+rc=1
+Traceback (most recent call last):
+  File "/tmp/closer-work/singulyar/ИНСТРУМЕНТЫ/test_adapter_os_wire.py", line 14, in <module>
+    from playwright.sync_api import sync_playwright
+ModuleNotFoundError: No module named 'playwright'
+
