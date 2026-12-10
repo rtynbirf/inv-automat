@@ -1,6 +1,6 @@
-# RECOMPUTE-SPEC · C20261210T031357Z · claim 202 · repo polymath-atlas
+# RECOMPUTE-SPEC · C20261210T182600Z · claim 202 · repo polymath-atlas
 check: pdf_pages (спека deep_checks id=209)
 claimed: 1293
 fact: None
 note: нет pypdf/PyPDF2 в среде
-ts: 2026-12-10T03:14:44Z
+ts: 2026-12-10T18:26:39Z
