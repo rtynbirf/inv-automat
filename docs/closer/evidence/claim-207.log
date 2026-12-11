@@ -1,6 +1,6 @@
-# RECOMPUTE-SPEC · C20261210T182600Z · claim 207 · repo disciplina-myshleniya
+# RECOMPUTE-SPEC · C20261211T105555Z · claim 207 · repo disciplina-myshleniya
 check: contains (спека deep_checks id=214)
 claimed: 120
 fact: 1
 note: README.md: «120 клеток»
-ts: 2026-12-10T18:27:14Z
+ts: 2026-12-11T10:56:58Z
