@@ -1,5 +1,5 @@
-# УСТРОЙСТВО ЗАКРЫТИЯ · C20261212T222041Z · claim 72 · repo singulyar
-# ts: 2026-12-12T22:22:02Z · claimed value: 30
+# УСТРОЙСТВО ЗАКРЫТИЯ · C20261213T133344Z · claim 72 · repo singulyar
+# ts: 2026-12-13T13:35:16Z · claimed value: 30
 $ python3 ИНСТРУМЕНТЫ/test_adapter_os_wire.py
 rc=1
 Traceback (most recent call last):
