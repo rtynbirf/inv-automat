@@ -1,0 +1,3 @@
+# CODEOWNERS тела «inv-automat» — владельцы обязательны к ревью
+*       @rtynbirf
+/.github/  @rtynbirf
