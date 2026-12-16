@@ -1,5 +1,5 @@
-# УСТРОЙСТВО ЗАКРЫТИЯ · C20261215T231852Z · claim 47 · repo ruvson-lyrics
-# ts: 2026-12-15T23:20:17Z · claimed value: None
+# УСТРОЙСТВО ЗАКРЫТИЯ · C20261216T114706Z · claim 47 · repo ruvson-lyrics
+# ts: 2026-12-16T11:48:20Z · claimed value: None
 $ python3 engine/tests.py
 rc=0
 test_best_matches_simulation (__main__.TestCorridor.test_best_matches_simulation) ... ok
@@ -37,7 +37,7 @@ test_universal_theorem_poly (__main__.TestKernelVsBruteForce.test_universal_theo
 POLY: P(z) = гистограмма длин путей из перебора. ... ok
 
 ----------------------------------------------------------------------
-Ran 23 tests in 0.074s
+Ran 23 tests in 0.058s
 
 OK
 

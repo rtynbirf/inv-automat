@@ -1,6 +1,6 @@
-# RECOMPUTE-SPEC · C20261215T231852Z · claim 183 · repo lean-canon
+# RECOMPUTE-SPEC · C20261216T114706Z · claim 183 · repo lean-canon
 check: count_dir (спека deep_checks id=148)
 claimed: 2
 fact: 2
 note: записей в glavy = 2
-ts: 2026-12-15T23:20:31Z
+ts: 2026-12-16T11:48:35Z
