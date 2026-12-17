@@ -1,6 +1,6 @@
-# RECOMPUTE-SPEC · C20261217T175647Z · claim 59 · repo singulyar
+# RECOMPUTE-SPEC · C20261217T221118Z · claim 59 · repo singulyar
 check: count_json (спека deep_checks id=167)
 claimed: 197
 fact: 197
 note: data/versions.json счётчики.языков = 197
-ts: 2026-12-17T17:58:21Z
+ts: 2026-12-17T22:12:23Z
