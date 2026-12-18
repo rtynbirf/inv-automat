@@ -1,6 +1,6 @@
-# RECOMPUTE-SPEC · C20261217T221118Z · claim 104 · repo nous
+# RECOMPUTE-SPEC · C20261218T053044Z · claim 104 · repo nous
 check: api_user (спека deep_checks id=42)
 claimed: 3
 fact: 1
 note: api /users.followers
-ts: 2026-12-17T22:11:40Z
+ts: 2026-12-18T05:31:02Z
