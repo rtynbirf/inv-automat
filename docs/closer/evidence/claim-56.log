@@ -1,6 +1,6 @@
-# RECOMPUTE-SPEC · C20261218T125432Z · claim 56 · repo singulyar
+# RECOMPUTE-SPEC · C20261218T194914Z · claim 56 · repo singulyar
 check: count_json (спека deep_checks id=224)
 claimed: 71
 fact: 71
 note: ДАННЫЕ/ЧИСТОВИКИ/RUVSON_ТЕКСТЫ_71_ПЛОМБЫ.json counts.songs = 71
-ts: 2026-12-18T12:55:59Z
+ts: 2026-12-18T19:50:10Z
