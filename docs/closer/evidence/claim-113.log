@@ -1,6 +1,6 @@
-# RECOMPUTE-SPEC · C20261218T194914Z · claim 113 · repo neutral-browser
+# RECOMPUTE-SPEC · C20261219T003644Z · claim 113 · repo neutral-browser
 check: count_source_glob (спека deep_checks id=131)
 claimed: 128
 fact: 123
 note: совпадений #\[test\] по 14 файлам = 123
-ts: 2026-12-18T19:49:37Z
+ts: 2026-12-19T00:37:12Z

@@ -1,6 +1,6 @@
-# RECOMPUTE-SPEC · C20261218T194914Z · claim 93 · repo karaoke-dream
+# RECOMPUTE-SPEC · C20261219T003644Z · claim 93 · repo karaoke-dream
 check: count_source (спека deep_checks id=157)
 claimed: 63
 fact: 63
 note: совпадений "num" в ruvson-catalog.js = 63
-ts: 2026-12-18T19:50:13Z
+ts: 2026-12-19T00:38:13Z
