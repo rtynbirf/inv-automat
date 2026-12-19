@@ -1,5 +1,5 @@
-# УСТРОЙСТВО ЗАКРЫТИЯ · C20261219T150319Z · claim 194 · repo svobodny-dom
-# ts: 2026-12-19T15:03:53Z · claimed value: None
+# УСТРОЙСТВО ЗАКРЫТИЯ · C20261219T190831Z · claim 194 · repo svobodny-dom
+# ts: 2026-12-19T19:09:14Z · claimed value: None
 $ python3 -m pytest -q tests/
 rc=1
 /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3: No module named pytest

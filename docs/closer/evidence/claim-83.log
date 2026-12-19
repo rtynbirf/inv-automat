@@ -1,6 +1,6 @@
-# RECOMPUTE-SPEC · C20261219T150319Z · claim 83 · repo singulyar
+# RECOMPUTE-SPEC · C20261219T190831Z · claim 83 · repo singulyar
 check: count_files (спека deep_checks id=192)
 claimed: 158
 fact: 158
 note: файлов ДАННЫЕ/флагман_157_языков/srt = 157 +1
-ts: 2026-12-19T15:03:41Z
+ts: 2026-12-19T19:08:55Z

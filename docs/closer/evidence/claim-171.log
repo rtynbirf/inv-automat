@@ -1,6 +1,6 @@
-# RECOMPUTE-SPEC · C20261219T150319Z · claim 171 · repo ekonomika
+# RECOMPUTE-SPEC · C20261219T190831Z · claim 171 · repo ekonomika
 check: count_dir (спека deep_checks id=88)
 claimed: 2
 fact: 2
 note: записей в glavy = 2
-ts: 2026-12-19T15:03:52Z
+ts: 2026-12-19T19:09:12Z
