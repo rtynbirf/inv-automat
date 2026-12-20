@@ -1,5 +1,5 @@
-# УСТРОЙСТВО ЗАКРЫТИЯ · C20261220T122842Z · claim 24 · repo karta
-# ts: 2026-12-20T12:28:59Z · claimed value: 31
+# УСТРОЙСТВО ЗАКРЫТИЯ · C20261220T192358Z · claim 24 · repo karta
+# ts: 2026-12-20T19:24:12Z · claimed value: 31
 $ python3 -m pytest -q tests/
 rc=1
 /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3: No module named pytest

@@ -1,6 +1,6 @@
-# RECOMPUTE-SPEC · C20261220T122842Z · claim 196 · repo svobodny-dom
+# RECOMPUTE-SPEC · C20261220T192358Z · claim 196 · repo svobodny-dom
 check: count_json (спека deep_checks id=203)
 claimed: 108
 fact: 108
 note: len() = 108
-ts: 2026-12-20T12:30:21Z
+ts: 2026-12-20T19:25:22Z
