@@ -32,6 +32,7 @@ import argparse
 import json
 import os
 import sys
+import tempfile
 import time
 from datetime import datetime, timezone
 
@@ -295,8 +296,32 @@ class Automat:
         for c in claims:
             c.update(M.verify_claim(c, facts, deep_map))
         try:
-            import deep_verify as DV  # слой предметных доказательств (если прогон сделан)
-            n_deep = DV.apply_deep_results(claims)
+            import deep_verify as DV  # предметная проверка именно свежего набора claims
+            docs_dir = os.path.join(self.repo_dir, "docs")
+            os.makedirs(docs_dir, exist_ok=True)
+            inventory_input = os.path.join(
+                docs_dir, f".deep-input-{self.run_id}.json")
+            with open(inventory_input, "w", encoding="utf-8") as f:
+                json.dump({"claims": claims}, f, ensure_ascii=False, indent=1)
+            previous_run_id = os.environ.get("INV_RUN_ID")
+            os.environ["INV_RUN_ID"] = self.run_id
+            try:
+                DV.main(["--user", self.user, "--inventory", inventory_input,
+                         "--out", docs_dir])
+            finally:
+                if previous_run_id is None:
+                    os.environ.pop("INV_RUN_ID", None)
+                else:
+                    os.environ["INV_RUN_ID"] = previous_run_id
+                try:
+                    os.unlink(inventory_input)
+                except OSError:
+                    pass
+            n_deep = DV.apply_deep_results(
+                claims,
+                path=os.path.join(docs_dir, "deep-verification.json"),
+                expected_run_id=self.run_id)
+            print(f"[deep] свежий срез применён: {n_deep}/{len(claims)} claims")
         except Exception as _dv_err:  # noqa: BLE001 — слой не обязателен, честный пропуск
             n_deep = 0
             print(f"[deep] слой предметных проверок пропущен: {_dv_err}")
