@@ -1,12 +1,12 @@
 {
  "claim_id": 17,
- "source_ref": "README combain-v2",
- "qty": "tests",
- "value": 22,
- "quote": "| **CI/CD** | Тесты на Node 22/24, CodeQL (`security-extended`), авто-публикация образа в GHCR (Node 22 LTS), Dependabot (npm+docker+actions",
- "spec_note": "22 ← «Node 22/24»: версия платформы, не счёт тестов"
+ "source_ref": "README singulyar",
+ "qty": "languages",
+ "value": 197,
+ "quote": "| Языки флагмана | **197** (цель 200) | versions.json → `счётчики.языков` (157 реальных srt+txt — `ДАННЫЕ/флагман_157_языков/` + 40 конвейер",
+ "spec_note": ""
 }
-referent_class: версия
-referent_hit: Node 22
-location: README.md:77
-run_id: C20261221T104440Z
+referent_class: None
+referent_hit: None
+location: README.md:73
+run_id: C20261221T210737Z

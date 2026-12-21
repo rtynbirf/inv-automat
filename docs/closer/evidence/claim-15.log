@@ -1,12 +1,12 @@
 {
  "claim_id": 15,
- "source_ref": "README ekspozicii",
- "qty": "tools",
- "value": 55,
- "quote": "| [polymath-tools-atlas](https://github.com/rtynbirf/ekspozicii/tree/main/glavy/polymath-tools-atlas) | [оригинал](https://github.com/rtynbi",
- "spec_note": "смешанный знаменатель строки главы (число из другой колонки)"
+ "source_ref": "README singulyar",
+ "qty": "languages",
+ "value": 157,
+ "quote": "Офлайн-ядро караоке-вселенной RUVSON: **71 песня · флагман «Когда теряем» на 157 языках (конвейер: 197) · ОРКЕСТРАТОР ·15 · ОС из 17 модулей",
+ "spec_note": "флагман «Когда теряем»: языки = srt-тела в папке флагмана"
 }
 referent_class: None
 referent_hit: None
-location: README.md:66
-run_id: C20261221T104440Z
+location: README.md:54
+run_id: C20261221T210737Z

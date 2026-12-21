@@ -1,12 +1,12 @@
 {
  "claim_id": 26,
- "source_ref": "README H-PE11-PHOENIX",
- "qty": "tools",
- "value": 3128,
- "quote": "| X:\\Tools | Python 3.12.8 embeddable, wget.cmd (обёртка curl), 7-Zip (7zr), Notepad++ 8.9.8, Sysinternals (9 exe) |",
- "spec_note": "3128 ← «Python 3.12.8»: номер версии, не счёт инструментов"
+ "source_ref": "README singulyar",
+ "qty": "tests",
+ "value": 18,
+ "quote": "0 ошибок консоли). Косяк среды: python `http.server` в песочнице виснет → тесты ·18/·20 переведены на",
+ "spec_note": "«·18/·20 переведены» — история инфраструктуры тестов"
 }
-referent_class: версия
-referent_hit: Python 3.12.8
-location: README.md:80
-run_id: C20261221T104440Z
+referent_class: None
+referent_hit: None
+location: README.md:244
+run_id: C20261221T210737Z

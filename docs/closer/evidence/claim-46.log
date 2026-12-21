@@ -1,12 +1,12 @@
 {
  "claim_id": 46,
- "source_ref": "описание ruvson-lyrics",
- "qty": "songs",
- "value": 65,
- "quote": "RUVSON — тексты 65 треков: черновики, пайплайн, финальный ZIP",
- "spec_note": ""
+ "source_ref": "README karta",
+ "qty": "tests",
+ "value": 290,
+ "quote": "| [polymath-os](polymath-os) | ПОЛИМАТ-УЛЕЙ | 507 | 9468 KB | Personal sovereign media-OS. 5-layer LFS-style self-bootstrapping repo. SINGUL",
+ "spec_note": "290 в строке таблицы karta — деск polymath-os, другой знаменатель"
 }
 referent_class: None
 referent_hit: None
-location: None
-run_id: C20261221T104440Z
+location: README.md:34
+run_id: C20261221T210737Z

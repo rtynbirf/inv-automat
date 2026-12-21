@@ -1,12 +1,12 @@
 {
  "claim_id": 21,
- "source_ref": "README karta",
- "qty": "repositories",
- "value": 87,
- "quote": "| [hologram](hologram) | РОЙ·ЯЧЕЙКИ | 284 | 3528 KB | осколок знает целое: Merkle-осколки + Рид-Соломон (Целое из любых k из n), 87 репо все",
- "spec_note": "строка karta цитирует описание hologram"
+ "source_ref": "README singulyar",
+ "qty": "tests",
+ "value": 16,
+ "quote": "ИНСТРУМЕНТЫ/                      Grabber + алгоритм + тесты ·16/·17/·18/·19/·20/·21 (Fusion, QR, зал, сервер,",
+ "spec_note": "«·16/·17/…·21» — номера модулей, не счёт тестов"
 }
 referent_class: None
 referent_hit: None
-location: None
-run_id: C20261221T104440Z
+location: README.md:173
+run_id: C20261221T210737Z

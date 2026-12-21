@@ -1,12 +1,12 @@
 {
  "claim_id": 57,
- "source_ref": "README singulyar",
- "qty": "languages",
- "value": 157,
- "quote": "Офлайн-ядро караоке-вселенной RUVSON: **71 песня · флагман «Когда теряем» на 157 языках (конвейер: 197) · ОРКЕСТРАТОР ·15 · ОС из 17 модулей",
- "spec_note": "флагман «Когда теряем»: языки = srt-тела в папке флагмана"
+ "source_ref": "README karta",
+ "qty": "paintings",
+ "value": 42,
+ "quote": "| 42 полотна | — | не перепроверено этим прогоном | **UNVERIFIED_SUBMITTER_ASSERTION** | заявка 15.11 — счёт по репо-экспозициям |",
+ "spec_note": "«42 полотна» — нет канона счёта полотен; нужна договорённость о знаменателе"
 }
-referent_class: None
-referent_hit: None
-location: README.md:54
-run_id: C20261221T104440Z
+referent_class: версия
+referent_hit: 15.11
+location: None
+run_id: C20261221T210737Z

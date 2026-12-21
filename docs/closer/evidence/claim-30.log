@@ -1,12 +1,12 @@
 {
  "claim_id": 30,
- "source_ref": "README karta",
- "qty": "repositories",
- "value": 115,
- "quote": "- вынесено из монокультуры вендора: **70/91 репо**, полная история: 115 веток, 293 тегов",
- "spec_note": "115 — ветки (полная история), не репо"
+ "source_ref": "README singulyar",
+ "qty": "tests",
+ "value": 30,
+ "quote": "- Тесты: мосты 30/30 (`node --test ИНСТРУМЕНТЫ/test_crystal_bridges.mjs`; пересчёт 2026-12-09),",
+ "spec_note": "мосты crystal: песочница 30/30"
 }
-referent_class: None
-referent_hit: None
-location: None
-run_id: C20261221T104440Z
+referent_class: год
+referent_hit: 2026
+location: README.md:325
+run_id: C20261221T210737Z

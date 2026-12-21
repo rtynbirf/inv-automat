@@ -1,12 +1,12 @@
 {
  "claim_id": 51,
- "source_ref": "README ruvson-lyrics",
- "qty": "repositories",
- "value": 9,
- "quote": "19 оживших в v5 (взяты из репозиториев дома): 9 треков из `singulyar minus/голос/`",
- "spec_note": "9 треков из singulyar minus/голос — знаменатель v5; qty ложно помечен repositories"
+ "source_ref": "README karta",
+ "qty": "tests",
+ "value": 11,
+ "quote": "| [relomat](relomat) | НЕРАЗДЕКОДИРОВАН | 144 | 2066 KB | РЕЛОМАТ — канон типизированных отношений как конечный детерминированный автомат: S",
+ "spec_note": ""
 }
-referent_class: None
-referent_hit: None
-location: README.md:171
-run_id: C20261221T104440Z
+referent_class: год
+referent_hit: 2066 
+location: README.md:77
+run_id: C20261221T210737Z

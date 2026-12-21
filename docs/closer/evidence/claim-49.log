@@ -1,12 +1,12 @@
 {
  "claim_id": 49,
- "source_ref": "README ruvson-lyrics",
- "qty": "tests",
- "value": 60,
- "quote": "(тест диапазона, разогрев 60 сек, транспонирование ±12 с сохранением",
- "spec_note": "«разогрев 60 сек» — параметр теста, не счёт"
+ "source_ref": "README karta",
+ "qty": "repositories",
+ "value": 87,
+ "quote": "| [hologram](hologram) | РОЙ·ЯЧЕЙКИ | 284 | 3528 KB | осколок знает целое: Merkle-осколки + Рид-Соломон (Целое из любых k из n), 87 репо все",
+ "spec_note": "строка karta цитирует описание hologram"
 }
 referent_class: None
 referent_hit: None
-location: README.md:97
-run_id: C20261221T104440Z
+location: None
+run_id: C20261221T210737Z

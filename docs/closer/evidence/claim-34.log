@@ -1,12 +1,12 @@
 {
  "claim_id": 34,
- "source_ref": "README ruvson",
- "qty": "repositories",
- "value": 6,
- "quote": "> Собрана 2026-11-11 из 6 репозиториев аккаунта rtynbirf; снимки глав сведены с живыми HEAD оригиналов тактом «ФОНД 71 ЕДИНЫЙ» 2026-12-01. К",
- "spec_note": ""
+ "source_ref": "README singulyar",
+ "qty": "tests",
+ "value": 111,
+ "quote": "фраз, 16 страниц. Тест логики 111/111.",
+ "spec_note": "тест «111/111» модуля канон-архива: файл не найден в текущем наборе ИНСТРУМЕНТЫ"
 }
-referent_class: год
-referent_hit: 2026
-location: README.md:46
-run_id: C20261221T104440Z
+referent_class: None
+referent_hit: None
+location: None
+run_id: C20261221T210737Z

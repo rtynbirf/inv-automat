@@ -1,12 +1,12 @@
 {
  "claim_id": 78,
- "source_ref": "README singulyar",
- "qty": "tests",
- "value": 23,
- "quote": "ИНСТРУКЦИЯ_СТАРТ 4-з/4-и/4-к/4-л, ссылки в КРУГЕ ·23. Тесты: `ИНСТРУМЕНТЫ/test_s24_logic.js` — 49/49 (пересчёт 2026-12-09),",
- "spec_note": ""
+ "source_ref": "README ruvson-lyrics",
+ "qty": "songs",
+ "value": 107,
+ "quote": "107 треков автора (звук + текст дословно): **103 играют** (68 полных",
+ "spec_note": "аудио-тела в ruvson-lyrics отсутствуют: репо хранит тексты; «107 треков (звук+текст)» — счёт объединённой вселенной (звук в singulyar)"
 }
-referent_class: год
-referent_hit: 2026
-location: README.md:617
-run_id: C20261221T104440Z
+referent_class: None
+referent_hit: None
+location: None
+run_id: C20261221T210737Z

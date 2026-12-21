@@ -1,12 +1,12 @@
 {
  "claim_id": 29,
- "source_ref": "README karta",
- "qty": "paintings",
- "value": 42,
- "quote": "| 42 полотна | — | не перепроверено этим прогоном | **UNVERIFIED_SUBMITTER_ASSERTION** | заявка 15.11 — счёт по репо-экспозициям |",
- "spec_note": "«42 полотна» — нет канона счёта полотен; нужна договорённость о знаменателе"
+ "source_ref": "README singulyar",
+ "qty": "tests",
+ "value": 147,
+ "quote": "мозг 30 · транспорт 9 · данные 384 · тесты/инструменты 147 · документы 14 ·",
+ "spec_note": "147 = живой счёт ИНСТРУМЕНТЫ"
 }
-referent_class: версия
-referent_hit: 15.11
-location: None
-run_id: C20261221T104440Z
+referent_class: None
+referent_hit: None
+location: README.md:275
+run_id: C20261221T210737Z

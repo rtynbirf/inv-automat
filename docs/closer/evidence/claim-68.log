@@ -1,12 +1,12 @@
 {
  "claim_id": 68,
- "source_ref": "README singulyar",
+ "source_ref": "README uace-polymat",
  "qty": "tests",
- "value": 18,
- "quote": "0 ошибок консоли). Косяк среды: python `http.server` в песочнице виснет → тесты ·18/·20 переведены на",
- "spec_note": "«·18/·20 переведены» — история инфраструктуры тестов"
+ "value": 8,
+ "quote": "4. **КРИПТО** — `crypto_smoke.mjs`: 8 тестов WebCrypto.",
+ "spec_note": "WebCrypto-смоук завершён rc=0 (8 PASS-проб в выводе)"
 }
 referent_class: None
 referent_hit: None
-location: README.md:244
-run_id: C20261221T104440Z
+location: README.md:83
+run_id: C20261221T210737Z

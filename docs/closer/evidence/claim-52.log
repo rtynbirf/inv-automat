@@ -1,12 +1,12 @@
 {
  "claim_id": 52,
- "source_ref": "README ruvson-lyrics",
- "qty": "songs",
- "value": 9,
- "quote": "19 оживших в v5 (взяты из репозиториев дома): 9 треков из `singulyar minus/голос/`",
- "spec_note": "9 треков из singulyar minus/голос — знаменатель v5"
+ "source_ref": "README karta",
+ "qty": "tests",
+ "value": 31,
+ "quote": "| [genesis-v05](genesis-v05) | НЕРАЗДЕКОДИРОВАН | 46 | 1130 KB | GENESIS v0.5: Operator Genesis + неподвижная точка x*=T(x*) — метаоператор ",
+ "spec_note": ""
 }
-referent_class: None
-referent_hit: None
-location: README.md:171
-run_id: C20261221T104440Z
+referent_class: версия
+referent_hit: python3
+location: README.md:33
+run_id: C20261221T210737Z

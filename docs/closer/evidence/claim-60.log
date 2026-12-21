@@ -1,12 +1,12 @@
 {
  "claim_id": 60,
- "source_ref": "README singulyar",
- "qty": "pages",
- "value": 15,
- "quote": "СИНГУЛЯР_27_ФУНДАМЕНТ.html        ·27 «ФУНДАМЕНТ» — визуальный канон v3.0 «Ambient OS»: 15 страниц",
- "spec_note": "канон-страница «ФУНДАМЕНТ» не несёт машинных меток страниц; нужен рендер"
+ "source_ref": "README karta",
+ "qty": "repositories",
+ "value": 69,
+ "quote": "- дыра первой зеркалировки (`.github`, 68 записей манифеста при 69 репо; dot-слепой глоб `*.git` генератора v1) лечится `gen_manifest.py` (o",
+ "spec_note": "исторический аудит зеркала v1 (68 записей при 69 репо)"
 }
 referent_class: None
 referent_hit: None
-location: README.md:118
-run_id: C20261221T104440Z
+location: README.md:163
+run_id: C20261221T210737Z

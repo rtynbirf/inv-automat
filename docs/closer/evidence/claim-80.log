@@ -1,12 +1,12 @@
 {
  "claim_id": 80,
- "source_ref": "README singulyar",
- "qty": "tests",
- "value": 153,
- "quote": "- Тесты: логика **153/153** (`node ИНСТРУМЕНТЫ/test_s22_logic.js` — ядро из отгруженного файла по маркерам; пересчёт 2026-12-09),",
- "spec_note": "s22: песочница 153/153"
+ "source_ref": "README ruvson-lyrics",
+ "qty": "songs",
+ "value": 9,
+ "quote": "19 оживших в v5 (взяты из репозиториев дома): 9 треков из `singulyar minus/голос/`",
+ "spec_note": "9 треков из singulyar minus/голос — знаменатель v5"
 }
-referent_class: год
-referent_hit: 2026
-location: README.md:644
-run_id: C20261221T104440Z
+referent_class: None
+referent_hit: None
+location: README.md:171
+run_id: C20261221T210737Z

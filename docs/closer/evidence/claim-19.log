@@ -1,12 +1,12 @@
 {
  "claim_id": 19,
- "source_ref": "README karta",
+ "source_ref": "README singulyar",
  "qty": "songs",
- "value": 68,
- "quote": "| [singulyar](singulyar) | SINGULYAR | 395 | 819311 KB | СИНГУЛЯР — офлайн-вселенная караоке RUVSON: 68 песен · 197 языков (цель 200) · ОРКЕ",
- "spec_note": ""
+ "value": 64,
+ "quote": "СИНГУЛЯР_32_СЦЕНА.html            ·32 «СЦЕНА» — караоке фонда дома: 64 песни — играют оригинал с голосом автора",
+ "spec_note": "счёт песен модуля «СЦЕНА»: знаменатель реестра сцены в клоне не идентифицирован"
 }
 referent_class: None
 referent_hit: None
-location: None
-run_id: C20261221T104440Z
+location: README.md:134
+run_id: C20261221T210737Z
