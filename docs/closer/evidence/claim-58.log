@@ -1,6 +1,6 @@
-# RECOMPUTE-SPEC · C20261220T192358Z · claim 58 · repo singulyar
+# RECOMPUTE-SPEC · C20261221T002729Z · claim 58 · repo singulyar
 check: count_json (спека deep_checks id=165)
 claimed: 6
 fact: 6
 note: data/versions.json счётчики.миров = 6
-ts: 2026-12-20T19:25:10Z
+ts: 2026-12-21T00:28:25Z
