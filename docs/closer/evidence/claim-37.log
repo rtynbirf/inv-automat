@@ -1,6 +1,6 @@
-# RECOMPUTE-SPEC · C20261223T101553Z · claim 37 · repo singulyar
+# RECOMPUTE-SPEC · C20261223T190416Z · claim 37 · repo singulyar
 check: contains (спека deep_checks id=189)
 claimed: 128
 fact: 1
 note: ИНСТРУМЕНТЫ/test_s22_logic.js: «128»
-ts: 2026-12-23T10:17:27Z
+ts: 2026-12-23T19:05:40Z
