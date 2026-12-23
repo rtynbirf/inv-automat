@@ -1,6 +1,6 @@
-# RECOMPUTE-SPEC · C20261223T012702Z · claim 48 · repo karta
+# RECOMPUTE-SPEC · C20261223T101553Z · claim 48 · repo karta
 check: count_json (спека deep_checks id=107)
 claimed: 197
 fact: 197
 note: data/versions.json счётчики.языков = 197
-ts: 2026-12-23T01:27:28Z
+ts: 2026-12-23T10:16:26Z
