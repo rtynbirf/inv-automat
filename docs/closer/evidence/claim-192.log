@@ -1,6 +1,6 @@
-# RECOMPUTE-SPEC · C20261223T190416Z · claim 192 · repo singulyar-llm
+# RECOMPUTE-SPEC · C20261224T013334Z · claim 192 · repo singulyar-llm
 check: count_files_with (спека deep_checks id=199)
 claimed: 12
 fact: 0
 note: файлов с «корд.js» = 0
-ts: 2026-12-23T19:05:06Z
+ts: 2026-12-24T01:34:12Z
