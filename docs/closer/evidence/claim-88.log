@@ -1,6 +1,6 @@
-# RECOMPUTE-SPEC · C20261225T184543Z · claim 88 · repo combain-v2
+# RECOMPUTE-SPEC · C20261226T011831Z · claim 88 · repo combain-v2
 check: count_source (спека deep_checks id=223)
 claimed: 2
 fact: 2
 note: совпадений \btest\s*\( в backend/test/smoke.js = 2
-ts: 2026-12-25T18:46:53Z
+ts: 2026-12-26T01:19:33Z
