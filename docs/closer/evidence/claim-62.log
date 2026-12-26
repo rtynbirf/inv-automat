@@ -1,6 +1,6 @@
-# RECOMPUTE-SPEC · C20261226T174311Z · claim 62 · repo ruvson
+# RECOMPUTE-SPEC · C20261226T215720Z · claim 62 · repo ruvson
 check: count_dir (спека deep_checks id=95)
 claimed: 6
 fact: 6
 note: записей в glavy = 6
-ts: 2026-12-26T17:43:33Z
+ts: 2026-12-26T21:57:44Z
