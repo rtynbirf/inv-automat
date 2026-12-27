@@ -1,6 +1,6 @@
-# RECOMPUTE-SPEC · C20261227T055336Z · claim 167 · repo meta
+# RECOMPUTE-SPEC · C20261227T132827Z · claim 167 · repo meta
 check: count_json (спека deep_checks id=84)
 claimed: 7
 fact: 7
 note: map.json languages = 7
-ts: 2026-12-27T05:54:21Z
+ts: 2026-12-27T13:29:12Z
