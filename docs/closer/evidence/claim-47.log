@@ -1,6 +1,6 @@
-# RECOMPUTE-SPEC · C20261228T011554Z · claim 47 · repo karta
+# RECOMPUTE-SPEC · C20261228T114217Z · claim 47 · repo karta
 check: count_json (спека deep_checks id=106)
 claimed: 68
 fact: 68
 note: ДАННЫЕ/ЧИСТОВИКИ/registry.json counts.tracks = 68
-ts: 2026-12-28T01:17:04Z
+ts: 2026-12-28T11:43:56Z
