@@ -1,12 +1,12 @@
 {
  "claim_id": 71,
- "source_ref": "README repo-doctrine",
- "qty": "repositories",
- "value": 91,
- "quote": "Настроено API по всем 91 репо (пересчёт 2026-12-09; архивы — read-only):",
- "spec_note": "91 репо = живой счёт; README выправлен 17→91 (закрытие STALE id 27)"
+ "source_ref": "README singulyar",
+ "qty": "tests",
+ "value": 128,
+ "quote": "(доступен без устройств); железобетонный тест перебирает все 128 комбинаций возможностей × 9 каналов —",
+ "spec_note": ""
 }
-referent_class: год
-referent_hit: 2026
-location: README.md:109
-run_id: C20261228T114217Z
+referent_class: None
+referent_hit: None
+location: README.md:631
+run_id: C20261228T223503Z

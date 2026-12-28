@@ -1,12 +1,12 @@
 {
  "claim_id": 151,
- "source_ref": "README invariant-manifest",
- "qty": "tests_ratio",
- "value": null,
- "quote": "Слепой клон-суд R4–R6 (2026-11-18): 10 дефектных клеток, BREAK-претензия C10-T2b. Механика: 8/8 PASS. ПОЛНЫЙ PASS — только через внешнего су",
- "spec_note": "run_all завершился rc=0: ВЕРДИКТ КОРПУСА PASS · СТАТУС РЕЛИЗА PASS · хеш-цепь цела"
+ "source_ref": "README index",
+ "qty": "repositories",
+ "value": 91,
+ "quote": "Канон правил агентов: `.github/AGENTS.md` (наследуется всеми 91 репо; пересчёт 2026-12-09).",
+ "spec_note": "91 репо дома = живой счёт /users/rtynbirf"
 }
 referent_class: год
 referent_hit: 2026
-location: README.md:67
-run_id: C20261228T114217Z
+location: README.md:50
+run_id: C20261228T223503Z

@@ -1,12 +1,12 @@
 {
  "claim_id": 19,
- "source_ref": "README singulyar",
- "qty": "songs",
- "value": 64,
- "quote": "СИНГУЛЯР_32_СЦЕНА.html            ·32 «СЦЕНА» — караоке фонда дома: 64 песни — играют оригинал с голосом автора",
- "spec_note": "счёт песен модуля «СЦЕНА»: знаменатель реестра сцены в клоне не идентифицирован"
+ "source_ref": "описание polymath-os",
+ "qty": "tests",
+ "value": 290,
+ "quote": "Personal sovereign media-OS. 5-layer LFS-style self-bootstrapping repo. SINGULYAR Emergent Intent Runtime v0.6. 35 ADRs. make verify 33/33. ",
+ "spec_note": "в описании: make verify 33/33 — подтверждено; «290 tests green» — другой знаменатель"
 }
 referent_class: None
 referent_hit: None
-location: README.md:134
-run_id: C20261228T114217Z
+location: None
+run_id: C20261228T223503Z

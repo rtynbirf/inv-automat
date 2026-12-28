@@ -1,12 +1,12 @@
 {
  "claim_id": 132,
- "source_ref": "README POLYMATH-ATLAS-GESTALT-CANON",
- "qty": "worlds",
- "value": 25,
- "quote": "| `OSA4/ModelCheck.lean` | MODEL CHECK ядра: исчерпывающий перебор законов на конечных областях (алгебры `PT`, `EffectLevel`, `Belief`; 25 м",
- "spec_note": "ревизия канона OSA4 (ModelCheck.lean) в клоне отсутствует: lean-канон живёт в RequestProject/Atlas — заявка ссылается на ревизию, которой нет в main"
+ "source_ref": "README domovenok",
+ "qty": "dependencies",
+ "value": 1,
+ "quote": "# 1. Зависимости",
+ "spec_note": "«# 1. Зависимости» — номер раздела"
 }
-referent_class: None
-referent_hit: None
-location: README.md:432
-run_id: C20261228T114217Z
+referent_class: раздел
+referent_hit: # 1
+location: README.md:149
+run_id: C20261228T223503Z

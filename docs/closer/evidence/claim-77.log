@@ -1,12 +1,12 @@
 {
  "claim_id": 77,
- "source_ref": "README ruvson-lyrics",
- "qty": "tests",
- "value": 60,
- "quote": "(тест диапазона, разогрев 60 сек, транспонирование ±12 с сохранением",
- "spec_note": "«разогрев 60 сек» — параметр теста, не счёт"
+ "source_ref": "README neutral-browser",
+ "qty": "pages",
+ "value": 6,
+ "quote": "| Каскад (author origin): победитель = max(important, inline, специфичность, порядок источника); инлайн-стиль бьёт обычные правила листа, `!",
+ "spec_note": "пункт спецификации CSS-каскада, не страницы"
 }
 referent_class: None
 referent_hit: None
-location: README.md:97
-run_id: C20261228T114217Z
+location: README.md:103
+run_id: C20261228T223503Z

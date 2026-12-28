@@ -1,12 +1,12 @@
 {
  "claim_id": 203,
- "source_ref": "README mirror-vault",
- "qty": "commits",
- "value": 2387,
- "quote": "- mirror-part-S1..S4-singulyar — тяжёлое тело singulyar (2627 МБ, 2387 коммитов, HEAD a981d64)",
- "spec_note": "зеркало считало ВСЕ ветки (2387); живой singulyar на default-branch — 397; знаменатели разные"
+ "source_ref": "описание disciplina-myshleniya",
+ "qty": "cells",
+ "value": 120,
+ "quote": "ДИСЦИПЛИНА МЫШЛЕНИЯ = МЕХАНИЗМ УСТРОЙСТВО: конечный автомат устройства. Q=10 состояний, Σ=12 символов, δ=120 клеток (10 переходов, 40 именов",
+ "spec_note": ""
 }
-referent_class: лимит
-referent_hit: 2627 МБ
-location: README.md:31
-run_id: C20261228T114217Z
+referent_class: None
+referent_hit: None
+location: None
+run_id: C20261228T223503Z

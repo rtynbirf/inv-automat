@@ -1,6 +1,12 @@
-# RECOMPUTE-SPEC · C20261228T114217Z · claim 62 · repo ruvson
-check: count_dir (спека deep_checks id=95)
-claimed: 6
-fact: 6
-note: записей в glavy = 6
-ts: 2026-12-28T11:42:51Z
+{
+ "claim_id": 62,
+ "source_ref": "README singulyar",
+ "qty": "tests",
+ "value": 18,
+ "quote": "0 ошибок консоли). Косяк среды: python `http.server` в песочнице виснет → тесты ·18/·20 переведены на",
+ "spec_note": "«·18/·20 переведены» — история инфраструктуры тестов"
+}
+referent_class: None
+referent_hit: None
+location: README.md:244
+run_id: C20261228T223503Z

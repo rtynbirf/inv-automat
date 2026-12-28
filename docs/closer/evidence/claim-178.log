@@ -1,43 +1,43 @@
-# УСТРОЙСТВО ЗАКРЫТИЯ · C20261209T101314Z · claim 178 · repo ruvson-lyrics
-# ts: 2026-12-09T10:14:00Z · claimed value: 107
-$ python3 docs/OPE1_RELATION_GENESIS_v0.1.3/run_tests.py
+# УСТРОЙСТВО ЗАКРЫТИЯ · C20261228T223503Z · claim 178 · repo ruvson-lyrics
+# ts: 2026-12-28T22:36:01Z · claimed value: 107
+$ python3 engine/tests.py
 rc=0
-PASS canon: empty object
-PASS canon: nested int sample sorted
-PASS canon: RFC8785 anchor hash (v0.1.0 audit protocol)
-PASS canon: escaping quotes/backslash
-PASS canon: short escapes
-PASS canon: control U+0001 escaped lowercase
-PASS canon: U+001F escaped
-PASS canon: bool/null
-PASS canon: I-JSON max int ok
-PASS canon: I-JSON overflow rejected
-PASS canon: I-JSON underflow rejected
-PASS canon: float rejected (as before)
-PASS canon: lone surrogate rejected
-PASS canon: UTF-16 key order (RFC 8785)
-PASS canon: utf16 order differs from codepoint order (regression guard)
-PASS verifier: clean_v013.json -> UNKNOWN
-PASS verifier: removed_header.json -> REFUTED
-PASS verifier: removed_provenance.json -> REFUTED
-PASS verifier: removed_previous.json -> REFUTED
-PASS verifier: bad_previous_format.json -> REFUTED
-PASS verifier: chain_ok.json -> UNKNOWN
-PASS verifier: chain_broken.json -> REFUTED
-PASS verifier: chain_last_mismatch.json -> REFUTED
-PASS verifier: attacker_rehashed.json -> UNKNOWN
-PASS verifier: duplicate_keys.json -> REFUTED
-PASS verifier: legacy_v012_package.json -> REFUTED
-PASS verifier: unknown_package_version.json -> REFUTED
-PASS verifier: control_char.json -> UNKNOWN
-PASS verifier: unescaped_control.json -> REFUTED
-PASS verifier: big_int.json -> REFUTED
-PASS verifier: float_rejected.json -> REFUTED
-PASS verifier: example_leak.json -> REFUTED
-PASS verifier: example_noise.json -> REFUTED
-PASS verifier: non-object package -> REFUTED, no crash
-PASS verifier: relation as string -> REFUTED, no crash
-PASS verdict: MECHANICAL_NOVELTY_CONFIRMED never returned
+test_best_matches_simulation (__main__.TestCorridor.test_best_matches_simulation) ... ok
+test_corr_semiring_laws (__main__.TestCorridor.test_corr_semiring_laws) ... ok
+test_known_values (__main__.TestCorridor.test_known_values) ... ok
+test_damped_loop_gain_named (__main__.TestCycles.test_damped_loop_gain_named)
+3-цикл в COUNT: усиление петли β³, стоячая волна β/(1−β³). ... ok
+test_divergence_honest (__main__.TestCycles.test_divergence_honest)
+Усиление петли ≥ 1 в COUNT — ряд расходится, converged=False. ... ok
+test_geometric_series_count (__main__.TestCycles.test_geometric_series_count)
+Кольцо с затуханием ρ=0.5 в COUNT: ряд сходится к 1/(1−ρ²). ... ok
+test_sweep_forbids_cycles (__main__.TestCycles.test_sweep_forbids_cycles) ... ok
+test_criticality_counts_paths (__main__.TestEtalon.test_criticality_counts_paths) ... ok
+test_free_energy_cools_to_T (__main__.TestEtalon.test_free_energy_cools_to_T) ... ok
+test_makespan_and_reserve (__main__.TestEtalon.test_makespan_and_reserve) ... ok
+test_poly_of_etalon (__main__.TestEtalon.test_poly_of_etalon) ... ok
+test_viter_chooses_reliable_branch (__main__.TestEtalon.test_viter_chooses_reliable_branch) ... ok
+test_beta_must_be_positive (__main__.TestFailClosed.test_beta_must_be_positive) ... ok
+test_criticality_needs_a_path (__main__.TestFailClosed.test_criticality_needs_a_path) ... ok
+test_negative_duration (__main__.TestFailClosed.test_negative_duration) ... ok
+test_phi_must_cover (__main__.TestFailClosed.test_phi_must_cover) ... ok
+test_prob_out_of_range (__main__.TestFailClosed.test_prob_out_of_range) ... ok
+test_unknown_semiring (__main__.TestFailClosed.test_unknown_semiring) ... ok
+/tmp/closer-work/ruvson-lyrics/engine/house_graph.py:71: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/closer-work/ruvson-lyrics/scripts/build_zip.py' mode='r' encoding='utf-8'>
+  encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/closer-work/ruvson-lyrics/engine/house_graph.py:105: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/closer-work/ruvson-lyrics/karaoke/songs.js' mode='r' encoding='utf-8'>
+  encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+test_corpus_facts (__main__.TestHouse.test_corpus_facts) ... ok
+test_graph_builds_and_schedules (__main__.TestHouse.test_graph_builds_and_schedules) ... ok
+test_report_is_text_nerve (__main__.TestHouse.test_report_is_text_nerve) ... ok
+test_random_dags_five_semirings (__main__.TestKernelVsBruteForce.test_random_dags_five_semirings) ... ok
+test_universal_theorem_poly (__main__.TestKernelVsBruteForce.test_universal_theorem_poly)
+POLY: P(z) = гистограмма длин путей из перебора. ... ok
 
-ALL TESTS PASSED
+----------------------------------------------------------------------
+Ran 23 tests in 0.115s
+
+OK
 

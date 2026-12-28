@@ -1,12 +1,5 @@
-{
- "claim_id": 139,
- "source_ref": "README polymath-os",
- "qty": "tests",
- "value": 4,
- "quote": "| Последний релиз | **v3.25.0** (2026-11-06) · 8 артефактов · цепь аттестаций ×4 (cosign + SLSA) |",
- "spec_note": "«×4» — звенья цепи аттестаций релиза, не счёт тестов"
-}
-referent_class: год
-referent_hit: 2026
-location: README.md:70
-run_id: C20261209T110417Z
+# RECOMPUTE · C20261228T223503Z · claim 139 · repo domovoy-ritual
+check: api_repos
+claimed: 53
+fact: 94
+ts: 2026-12-28T22:36:42Z

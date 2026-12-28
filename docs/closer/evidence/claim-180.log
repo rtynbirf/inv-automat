@@ -1,12 +1,12 @@
 {
  "claim_id": 180,
- "source_ref": "описание hologram",
- "qty": "repositories",
- "value": 87,
- "quote": "осколок знает целое: Merkle-осколки + Рид-Соломон (Целое из любых k из n), 87 репо вселенной (сверка 30.11, было 64 — РАССИНХРОН-2 закрыт жу",
- "spec_note": ""
+ "source_ref": "README polymath-atlas",
+ "qty": "tools",
+ "value": 30,
+ "quote": "| `ToolInventory` | Инвентарь из **28** инструментов (не 30, как в неформальном тексте — расхождение задокументировано, не спрятано) | дефиц",
+ "spec_note": "парсер взял отрицаемое «не 30»; заявлено 28 (ToolInventory, PROVED в README)"
 }
-referent_class: версия
-referent_hit: 30.11
-location: README.md:54
-run_id: C20261228T114217Z
+referent_class: None
+referent_hit: None
+location: README.md:96
+run_id: C20261228T223503Z

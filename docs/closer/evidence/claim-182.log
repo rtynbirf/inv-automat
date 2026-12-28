@@ -1,12 +1,12 @@
 {
  "claim_id": 182,
- "source_ref": "README meta-layer-kit",
- "qty": "repositories",
- "value": 1,
- "quote": "> 1 смысл = 1 репо: здесь живёт единый ZIP комплекта мета-управления домом — и ничего больше.",
- "spec_note": "«1 смысл = 1 репо» — доктрина"
+ "source_ref": "README polimat-task174",
+ "qty": "tests",
+ "value": 135,
+ "quote": "selftest 135/135, лестница 16 веток ZERO-FLIP, батареи 6/6 REPRODUCED=0",
+ "spec_note": ""
 }
-referent_class: None
-referent_hit: None
-location: README.md:57
-run_id: C20261228T114217Z
+referent_class: версия
+referent_hit: python3
+location: README.md:185
+run_id: C20261228T223503Z

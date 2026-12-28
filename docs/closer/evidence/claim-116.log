@@ -1,6 +1,9 @@
-# RECOMPUTE-SPEC · C20261228T114217Z · claim 116 · repo neutral-browser
-check: count_source_glob (спека deep_checks id=134)
-claimed: 111
-fact: 123
-note: совпадений #\[test\] по 14 файлам = 123
-ts: 2026-12-28T11:42:56Z
+# УСТРОЙСТВО ЗАКРЫТИЯ · C20261228T223503Z · claim 116 · repo voice-atlas-llm
+# ts: 2026-12-28T22:35:41Z · claimed value: None
+$ python3 -m pip install --quiet --disable-pip-version-check -r requirements.txt
+rc=0
+
+$ python3 -m pytest -q tests/
+rc=1
+/opt/hostedtoolcache/Python/3.12.16/x64/bin/python3: No module named pytest
+

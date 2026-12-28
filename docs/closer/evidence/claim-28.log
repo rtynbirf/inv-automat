@@ -1,12 +1,12 @@
 {
  "claim_id": 28,
- "source_ref": "README singulyar",
- "qty": "tools",
- "value": 147,
- "quote": "мозг 30 · транспорт 9 · данные 384 · тесты/инструменты 147 · документы 14 ·",
- "spec_note": "147 = живой счёт ИНСТРУМЕНТЫ (закрытие STALE id 54)"
+ "source_ref": "README polymath-os",
+ "qty": "tests_ratio",
+ "value": null,
+ "quote": "**To reproduce**: clone this repo, run `make verify`. You will see the same 33/33 PASS result.",
+ "spec_note": ""
 }
 referent_class: None
 referent_hit: None
-location: README.md:275
-run_id: C20261228T114217Z
+location: README.md:180
+run_id: C20261228T223503Z

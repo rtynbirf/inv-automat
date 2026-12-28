@@ -1,12 +1,12 @@
 {
  "claim_id": 85,
- "source_ref": "README ekspozicii",
- "qty": "tools",
- "value": 55,
- "quote": "| [polymath-tools-atlas](https://github.com/rtynbirf/ekspozicii/tree/main/glavy/polymath-tools-atlas) | [оригинал](https://github.com/rtynbi",
- "spec_note": "смешанный знаменатель строки главы (число из другой колонки)"
+ "source_ref": "README .github",
+ "qty": "worlds",
+ "value": 2025,
+ "quote": "- `УСТАВ-ЭМЕРДЖЕНТНЫЙ.md` — эмерджентный слой: 8 сходящихся принципов П1–П8 + 7 уставов У-1–У-7 (синтез мировых практик 2025–2026).",
+ "spec_note": "2025–2026 — годы в названии слоя устава"
 }
-referent_class: None
-referent_hit: None
-location: README.md:66
-run_id: C20261228T114217Z
+referent_class: год
+referent_hit: 2025–2026
+location: README.md:76
+run_id: C20261228T223503Z

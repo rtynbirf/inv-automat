@@ -1,6 +1,6 @@
-# RECOMPUTE-SPEC · C20261228T114217Z · claim 104 · repo nous
-check: api_user (спека deep_checks id=42)
-claimed: 3
+# RECOMPUTE-SPEC · C20261228T223503Z · claim 104 · repo lean-canon
+check: count_dir (спека deep_checks id=148)
+claimed: 2
 fact: 2
-note: api /users.followers
-ts: 2026-12-28T11:42:55Z
+note: записей в glavy = 2
+ts: 2026-12-28T22:35:39Z

@@ -1,12 +1,12 @@
 {
  "claim_id": 80,
  "source_ref": "README ruvson-lyrics",
- "qty": "songs",
- "value": 9,
- "quote": "19 оживших в v5 (взяты из репозиториев дома): 9 треков из `singulyar minus/голос/`",
- "spec_note": "9 треков из singulyar minus/голос — знаменатель v5"
+ "qty": "tests",
+ "value": 60,
+ "quote": "(тест диапазона, разогрев 60 сек, транспонирование ±12 с сохранением",
+ "spec_note": "«разогрев 60 сек» — параметр теста, не счёт"
 }
 referent_class: None
 referent_hit: None
-location: README.md:171
-run_id: C20261228T114217Z
+location: README.md:97
+run_id: C20261228T223503Z

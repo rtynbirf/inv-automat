@@ -1,12 +1,12 @@
 {
  "claim_id": 61,
- "source_ref": "README domovoy-tweaker",
- "qty": "dependencies",
- "value": 102,
- "quote": "группы функций с зависимостями поверх профилей (№102); явная миграция журнала",
- "spec_note": "№102 — номер пункта changelog domovoy-tweaker, не счёт зависимостей"
+ "source_ref": "README singulyar",
+ "qty": "languages",
+ "value": 17,
+ "quote": "языки 17, фильтр моста 6, голос 6, сплит-регрессии 3), браузер **28/28** (Playwright: бандл грузится, чипы",
+ "spec_note": "«языки 17» — параметр модуля моста (·20), не счёт корпуса"
 }
-referent_class: раздел
-referent_hit: №102
-location: README.md:219
-run_id: C20261228T114217Z
+referent_class: None
+referent_hit: None
+location: README.md:242
+run_id: C20261228T223503Z

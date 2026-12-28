@@ -1,12 +1,12 @@
 {
  "claim_id": 22,
- "source_ref": "README singulyar",
+ "source_ref": "README polymath-os",
  "qty": "tests",
- "value": 63,
- "quote": "- Тесты: логика 63/63 (node, реальный код страницы; пересчёт 2026-12-09), браузер 29/29 (Playwright: полный цикл события + реле).",
- "spec_note": "логика s18: песочница 2026-12-09 — passed=63"
+ "value": 84,
+ "quote": "| 27  | ARCHIVARIUS v1.3.1 selftest 84/84 (v3.22.0)                                                                                   | `pyt",
+ "spec_note": ""
 }
-referent_class: год
-referent_hit: 2026
-location: README.md:208
-run_id: C20261228T114217Z
+referent_class: версия
+referent_hit: v3.22.0
+location: README.md:172
+run_id: C20261228T223503Z

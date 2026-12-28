@@ -1,12 +1,12 @@
 {
  "claim_id": 17,
- "source_ref": "README singulyar",
- "qty": "languages",
- "value": 197,
- "quote": "| Языки флагмана | **197** (цель 200) | versions.json → `счётчики.языков` (157 реальных srt+txt — `ДАННЫЕ/флагман_157_языков/` + 40 конвейер",
- "spec_note": ""
+ "source_ref": "README factum",
+ "qty": "repositories",
+ "value": 10,
+ "quote": "(GitHub API: всего репозиториев + ЖИР-репозитории size > 10 MiB).",
+ "spec_note": "счёт ЖИР-репозиториев — функция factum; нужен прогон с токеном"
 }
 referent_class: None
 referent_hit: None
-location: README.md:73
-run_id: C20261228T114217Z
+location: README.md:126
+run_id: C20261228T223503Z

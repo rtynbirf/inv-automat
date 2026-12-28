@@ -1,12 +1,12 @@
 {
  "claim_id": 136,
- "source_ref": "README uace-pml",
- "qty": "tests_ratio",
- "value": null,
- "quote": "python3 scripts/verify_v291.py           # 21/21 PASS",
- "spec_note": "verify_v291.py читает собранный артефакт по жёсткому пути ~/download; артефакта в репо нет, сборщик в этой среде не завершается"
+ "source_ref": "README karta",
+ "qty": "repositories",
+ "value": 91,
+ "quote": "| репо всего | **91** |",
+ "spec_note": ""
 }
-referent_class: версия
-referent_hit: python3
-location: README.md:89
-run_id: C20261228T114217Z
+referent_class: None
+referent_hit: None
+location: None
+run_id: C20261228T223503Z

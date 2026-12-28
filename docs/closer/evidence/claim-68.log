@@ -1,12 +1,12 @@
 {
  "claim_id": 68,
- "source_ref": "README uace-polymat",
- "qty": "tests",
- "value": 8,
- "quote": "4. **КРИПТО** — `crypto_smoke.mjs`: 8 тестов WebCrypto.",
- "spec_note": "WebCrypto-смоук завершён rc=0 (8 PASS-проб в выводе)"
+ "source_ref": "README singulyar",
+ "qty": "worlds",
+ "value": 2026,
+ "quote": "- **Мировые практики 2026**: View Transitions (`@view-transition`) в мосту —",
+ "spec_note": "«Мировые практики 2026» — год"
 }
-referent_class: None
-referent_hit: None
-location: README.md:83
-run_id: C20261228T114217Z
+referent_class: год
+referent_hit: 2026
+location: README.md:507
+run_id: C20261228T223503Z

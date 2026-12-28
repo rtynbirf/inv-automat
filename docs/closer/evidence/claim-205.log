@@ -1,12 +1,12 @@
 {
  "claim_id": 205,
- "source_ref": "README web-evolution-1991-2026",
- "qty": "pages",
- "value": 22,
- "quote": "- **Здоровье страницы** — контраст WCAG 2.2 ≥ 4.5:1 и APCA Lc ≥ 75 в обеих темах,",
- "spec_note": "«≥ 4.5:1» — порог контраста WCAG"
+ "source_ref": "README singulyar-a0-audit",
+ "qty": "tests",
+ "value": 7,
+ "quote": "STRUCTURE PASS 7 узлов + lex-naturae valid=true 8/8; границы в PROVENANCE.md)",
+ "spec_note": "«STRUCTURE PASS 7 узлов» — вердикт аудита на снимке; артефакт аудита в клоне не найден"
 }
-referent_class: порог
-referent_hit: 4.5:1
-location: README.md:72
-run_id: C20261228T114217Z
+referent_class: None
+referent_hit: None
+location: README.md:85
+run_id: C20261228T223503Z

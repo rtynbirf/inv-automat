@@ -1,6 +1,6 @@
-# RECOMPUTE-SPEC · C20261228T114217Z · claim 37 · repo singulyar
-check: contains (спека deep_checks id=189)
+# RECOMPUTE-SPEC · C20261228T223503Z · claim 37 · repo neutral-browser
+check: count_source_glob (спека deep_checks id=131)
 claimed: 128
-fact: 1
-note: ИНСТРУМЕНТЫ/test_s22_logic.js: «128»
-ts: 2026-12-28T11:43:56Z
+fact: 123
+note: совпадений #\[test\] по 14 файлам = 123
+ts: 2026-12-28T22:36:37Z

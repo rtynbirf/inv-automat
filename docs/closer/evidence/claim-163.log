@@ -1,12 +1,5 @@
-{
- "claim_id": 163,
- "source_ref": "README revo",
- "qty": "tests",
- "value": 21,
- "quote": "- ✅ реестр рендер-бэкендов (F-25: `backend_registry.py` + плагин `poster`, новый бэкенд = файл в backends/ без правки ядра) и image2layout (",
- "spec_note": "21/21 — смоук M5 на дату 2026-11-09; текущий selftest 24/24 проверяется отдельно (id 75)"
-}
-referent_class: год
-referent_hit: 2026
-location: README.md:141
-run_id: C20261209T110417Z
+# RECOMPUTE · C20261228T223503Z · claim 163 · repo repo-doctrine
+check: api_repos
+claimed: 91
+fact: 94
+ts: 2026-12-28T22:36:43Z

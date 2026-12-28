@@ -1,12 +1,12 @@
 {
  "claim_id": 78,
  "source_ref": "README ruvson-lyrics",
- "qty": "songs",
- "value": 107,
- "quote": "107 треков автора (звук + текст дословно): **103 играют** (68 полных",
- "spec_note": "аудио-тела в ruvson-lyrics отсутствуют: репо хранит тексты; «107 треков (звук+текст)» — счёт объединённой вселенной (звук в singulyar)"
+ "qty": "tests_ratio",
+ "value": null,
+ "quote": "Проверки: sha256-самоверификация MATCH, **108/108 цитат дословны**, 26/26 тестов PASS.",
+ "spec_note": "заявлено 26/26; живой прогон Ran 23 tests OK"
 }
-referent_class: None
-referent_hit: None
-location: None
-run_id: C20261228T114217Z
+referent_class: версия
+referent_hit: python3
+location: README.md:58
+run_id: C20261228T223503Z

@@ -1,6 +1,6 @@
-# УСТРОЙСТВО ЗАКРЫТИЯ · C20261228T114217Z · claim 168 · repo lex-naturae
-# ts: 2026-12-28T11:43:05Z · claimed value: 68
-$ python3 -m pytest -q .
-rc=1
-/opt/hostedtoolcache/Python/3.12.16/x64/bin/python3: No module named pytest
-
+# RECOMPUTE-SPEC · C20261228T223503Z · claim 168 · repo genesis-v05
+check: count_json (спека deep_checks id=218)
+claimed: 85
+fact: 85
+note: data/genesis-v04.json history.repos = 85
+ts: 2026-12-28T22:36:00Z

@@ -1,12 +1,12 @@
 {
  "claim_id": 123,
- "source_ref": "README release-vault",
+ "source_ref": "README domovoy",
  "qty": "repositories",
- "value": 8112026,
- "quote": "- `import/branches-2026-11-08/` — шифротексты релизных ассетов, вынесенных из приватных репо 08.11.2026, с их `__SHA256SUMS.txt`.",
- "spec_note": "8112026 ← дата 08.11.2026 из имени каталога"
+ "value": 6,
+ "quote": "> Собрана 2026-11-11 из 6 репозиториев аккаунта rtynbirf. Каждая глава — снимок `main` оригинала на дату сборки (см. `PROVENANCE.md` внутри ",
+ "spec_note": ""
 }
 referent_class: год
 referent_hit: 2026
-location: README.md:83
-run_id: C20261228T114217Z
+location: README.md:54
+run_id: C20261228T223503Z

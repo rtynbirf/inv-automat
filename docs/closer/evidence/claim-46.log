@@ -1,12 +1,12 @@
 {
  "claim_id": 46,
- "source_ref": "README karta",
- "qty": "tests",
- "value": 290,
- "quote": "| [polymath-os](polymath-os) | ПОЛИМАТ-УЛЕЙ | 507 | 9468 KB | Personal sovereign media-OS. 5-layer LFS-style self-bootstrapping repo. SINGUL",
- "spec_note": "290 в строке таблицы karta — деск polymath-os, другой знаменатель"
+ "source_ref": "README karaoke-dream",
+ "qty": "rooms",
+ "value": 3,
+ "quote": "Честные ограничения прототипа: минус-вокал методом центр-канала не справляется с широкими сведениями (ML-стемы — фаза 2); оценка точности пи",
+ "spec_note": "число из описания ограничений, не комнаты"
 }
 referent_class: None
 referent_hit: None
-location: README.md:44
-run_id: C20261228T114217Z
+location: README.md:142
+run_id: C20261228T223503Z

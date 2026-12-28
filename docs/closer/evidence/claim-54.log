@@ -1,6 +1,6 @@
-# RECOMPUTE-SPEC · C20261228T114217Z · claim 54 · repo singulyar
-check: count_files (спека deep_checks id=179)
-claimed: 54
-fact: 149
-note: файлов ИНСТРУМЕНТЫ = 149
-ts: 2026-12-28T11:43:57Z
+# RECOMPUTE-SPEC · C20261228T223503Z · claim 54 · repo singulyar
+check: count_json (спека deep_checks id=167)
+claimed: 197
+fact: 197
+note: data/versions.json счётчики.языков = 197
+ts: 2026-12-28T22:36:37Z

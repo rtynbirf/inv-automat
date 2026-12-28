@@ -1,12 +1,12 @@
 {
  "claim_id": 32,
- "source_ref": "README singulyar",
- "qty": "pages",
- "value": 26,
- "quote": "- **СИНГУЛЯР·КОРД** (`БИБЛИОТЕКИ/корд/корд.js`, вшит первым скриптом во все 26 страниц):",
+ "source_ref": "README edinyy-svod",
+ "qty": "cells",
+ "value": 120,
+ "quote": "автомат дисциплины мышления (10 состояний × 12 событий = 120 клеток), грамматика одна —",
  "spec_note": ""
 }
 referent_class: None
 referent_hit: None
-location: README.md:466
-run_id: C20261228T114217Z
+location: README.md:78
+run_id: C20261228T223503Z

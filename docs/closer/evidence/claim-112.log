@@ -1,6 +1,6 @@
-# RECOMPUTE-SPEC · C20261228T114217Z · claim 112 · repo neutral-browser
-check: count_source_glob (спека deep_checks id=130)
-claimed: 101
-fact: 123
-note: совпадений #\[test\] по 14 файлам = 123
-ts: 2026-12-28T11:42:56Z
+# УСТРОЙСТВО ЗАКРЫТИЯ · C20261228T223503Z · claim 112 · repo global-practice-atlas
+# ts: 2026-12-28T22:35:40Z · claimed value: 11
+$ python3 -m pytest -q tests/
+rc=1
+/opt/hostedtoolcache/Python/3.12.16/x64/bin/python3: No module named pytest
+

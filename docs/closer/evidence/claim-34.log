@@ -1,12 +1,12 @@
 {
  "claim_id": 34,
- "source_ref": "README singulyar",
+ "source_ref": "README edinyy-svod",
  "qty": "tests",
- "value": 111,
- "quote": "фраз, 16 страниц. Тест логики 111/111.",
- "spec_note": "тест «111/111» модуля канон-архива: файл не найден в текущем наборе ИНСТРУМЕНТЫ"
+ "value": 40,
+ "quote": "| Проверки | независимый прогон из чистого клона GitHub — **60/60 PASS** · pytest **40/40** · ДМ-автомат **67/67** · закон `dm/automaton_del",
+ "spec_note": ""
 }
-referent_class: None
-referent_hit: None
-location: None
-run_id: C20261228T114217Z
+referent_class: версия
+referent_hit: python3
+location: README.md:95
+run_id: C20261228T223503Z

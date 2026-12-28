@@ -1,12 +1,16 @@
-{
- "claim_id": 25,
- "source_ref": "README singulyar",
- "qty": "languages",
- "value": 17,
- "quote": "языки 17, фильтр моста 6, голос 6, сплит-регрессии 3), браузер **28/28** (Playwright: бандл грузится, чипы",
- "spec_note": "«языки 17» — параметр модуля моста (·20), не счёт корпуса"
-}
-referent_class: None
-referent_hit: None
-location: README.md:242
-run_id: C20261228T114217Z
+# УСТРОЙСТВО ЗАКРЫТИЯ · C20261228T223503Z · claim 25 · repo polymath-os
+# ts: 2026-12-28T22:35:14Z · claimed value: 13
+$ npm install --silent --no-audit --no-fund
+rc=0
+
+$ npm test --silent
+rc=1
+
+   • Packages in scope: polymath-os-garden
+   • Running test in 1 package
+   • Remote caching disabled
+
+  x Unable to find package manager binary: cannot find binary path
+  `-> cannot find binary path
+
+

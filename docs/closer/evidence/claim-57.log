@@ -1,12 +1,12 @@
 {
  "claim_id": 57,
- "source_ref": "README karta",
- "qty": "paintings",
- "value": 42,
- "quote": "| 42 полотна | — | не перепроверено этим прогоном | **UNVERIFIED_SUBMITTER_ASSERTION** | заявка 15.11 — счёт по репо-экспозициям |",
- "spec_note": "«42 полотна» — нет канона счёта полотен; нужна договорённость о знаменателе"
+ "source_ref": "README singulyar",
+ "qty": "tests",
+ "value": 16,
+ "quote": "ИНСТРУМЕНТЫ/                      Grabber + алгоритм + тесты ·16/·17/·18/·19/·20/·21 (Fusion, QR, зал, сервер,",
+ "spec_note": "«·16/·17/…·21» — номера модулей, не счёт тестов"
 }
-referent_class: версия
-referent_hit: 15.11
-location: None
-run_id: C20261228T114217Z
+referent_class: None
+referent_hit: None
+location: README.md:173
+run_id: C20261228T223503Z

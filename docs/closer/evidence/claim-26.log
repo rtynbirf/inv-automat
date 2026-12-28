@@ -1,12 +1,12 @@
 {
  "claim_id": 26,
- "source_ref": "README singulyar",
+ "source_ref": "README polymath-os",
  "qty": "tests",
- "value": 18,
- "quote": "0 ошибок консоли). Косяк среды: python `http.server` в песочнице виснет → тесты ·18/·20 переведены на",
- "spec_note": "«·18/·20 переведены» — история инфраструктуры тестов"
+ "value": 30,
+ "quote": "| 31  | POLIMAT-ARCHIVARIUS v2.1 selftest 30/30 (holon agent, genome v2)                                                              | `pyt",
+ "spec_note": ""
 }
 referent_class: None
 referent_hit: None
-location: README.md:244
-run_id: C20261228T114217Z
+location: README.md:176
+run_id: C20261228T223503Z

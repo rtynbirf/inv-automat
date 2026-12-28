@@ -1,6 +1,12 @@
-# УСТРОЙСТВО ЗАКРЫТИЯ · C20261228T114217Z · claim 160 · repo global-practice-atlas
-# ts: 2026-12-28T11:43:04Z · claimed value: 11
-$ python3 -m pytest -q tests/
-rc=1
-/opt/hostedtoolcache/Python/3.12.16/x64/bin/python3: No module named pytest
-
+{
+ "claim_id": 160,
+ "source_ref": "описание relomat",
+ "qty": "tests",
+ "value": 11,
+ "quote": "РЕЛОМАТ — канон типизированных отношений как конечный детерминированный автомат: SAME, IS-A, PART-OF, TOOL-OF, METHOD-OF, RELATED, COMPLEMEN",
+ "spec_note": "знаменатель «11 типов» — канон описания; ANN_ORDER несёт 9 порядковых, словарь описаний шире: счёт зависит от выбранного знаменателя"
+}
+referent_class: None
+referent_hit: None
+location: None
+run_id: C20261228T223503Z

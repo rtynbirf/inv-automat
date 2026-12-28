@@ -1,5 +1,6 @@
-# RECOMPUTE · C20261228T114217Z · claim 53 · repo karta
-check: api_repos
-claimed: 88
-fact: 94
-ts: 2026-12-28T11:43:56Z
+# RECOMPUTE-SPEC · C20261228T223503Z · claim 53 · repo singulyar
+check: count_json (спека deep_checks id=165)
+claimed: 6
+fact: 6
+note: data/versions.json счётчики.миров = 6
+ts: 2026-12-28T22:36:37Z

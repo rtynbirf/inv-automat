@@ -1,6 +1,12 @@
-# RECOMPUTE-SPEC · C20261221T104440Z · claim 74 · repo singulyar
-check: count_files_with (спека deep_checks id=184)
-claimed: 26
-fact: 0
-note: файлов с «корд.js» = 0
-ts: 2026-12-21T10:45:02Z
+{
+ "claim_id": 74,
+ "source_ref": "README singulyar",
+ "qty": "songs",
+ "value": 61,
+ "quote": "- **61 песня** канала RUVSON, **447 дорожек**, **24 620 строк** лирики",
+ "spec_note": "61 — знаменатель «канала RUVSON» (строка мозаики), корпус канона = 68 чистовиков + 3 ASR (ЗНАМЕНАТЕЛИ п.1)"
+}
+referent_class: None
+referent_hit: None
+location: README.md:741
+run_id: C20261228T223503Z

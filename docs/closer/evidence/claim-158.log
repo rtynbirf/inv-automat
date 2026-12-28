@@ -1,12 +1,12 @@
 {
  "claim_id": 158,
- "source_ref": "README code",
- "qty": "repositories",
- "value": 1,
- "quote": "> 1 смысл = 1 репо: это библиотека ПЕРЕИСПОЛЬЗУЕМОГО КОДА, не знаний и не адресов",
- "spec_note": "«1 смысл = 1 репо» — доктрина"
+ "source_ref": "README runtime-protocol",
+ "qty": "dependencies",
+ "value": 310,
+ "quote": "Зависимости: Python 3.10+ (stdlib only). Ничего скачивать не нужно.",
+ "spec_note": "310 ← «Python 3.10+»; заявка — stdlib only"
 }
-referent_class: None
-referent_hit: None
-location: README.md:66
-run_id: C20261228T114217Z
+referent_class: версия
+referent_hit: Python 3.10
+location: README.md:74
+run_id: C20261228T223503Z

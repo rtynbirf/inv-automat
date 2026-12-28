@@ -1,12 +1,12 @@
 {
  "claim_id": 51,
- "source_ref": "README karta",
- "qty": "tests",
- "value": 11,
- "quote": "| [relomat](relomat) | НЕРАЗДЕКОДИРОВАН | 144 | 2066 KB | РЕЛОМАТ — канон типизированных отношений как конечный детерминированный автомат: S",
- "spec_note": ""
+ "source_ref": "README singulyar",
+ "qty": "songs",
+ "value": 71,
+ "quote": "Офлайн-ядро караоке-вселенной RUVSON: **71 песня · флагман «Когда теряем» на 157 языках (конвейер: 197) · ОРКЕСТРАТОР ·15 · ОС из 17 модулей",
+ "spec_note": "знаменатель — канон-пломбы (71 = 68 чистовиков + 3 ASR)"
 }
-referent_class: год
-referent_hit: 2066 
-location: README.md:85
-run_id: C20261228T114217Z
+referent_class: None
+referent_hit: None
+location: README.md:54
+run_id: C20261228T223503Z
