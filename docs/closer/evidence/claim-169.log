@@ -1,6 +1,6 @@
-# RECOMPUTE-SPEC · C20261228T223503Z · claim 169 · repo genesis-v05
+# RECOMPUTE-SPEC · C20261229T071708Z · claim 169 · repo genesis-v05
 check: count_json (спека deep_checks id=219)
 claimed: 13960
 fact: 13960
 note: data/genesis-v04.json history.total_commits = 13960
-ts: 2026-12-28T22:36:00Z
+ts: 2026-12-29T07:17:49Z
