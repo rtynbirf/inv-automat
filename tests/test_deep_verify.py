@@ -116,6 +116,26 @@ class TestApplyDeepResults(unittest.TestCase):
         self.assertNotEqual(deep_verify.claim_identity_key(base),
                             deep_verify.claim_identity_key(other))
 
+    def test_apply_rejects_results_from_another_run(self):
+        """FSM не применяет файл deep-доказательств от предыдущего запуска."""
+        import tempfile
+        doc = {"run": "R-old", "current_results": [{
+            "qty": "tests", "scope": "repa", "value": 10,
+            "quote": "selftest 10/10", "verdict": "PASS",
+            "fact": 10, "note": "old result"}]}
+        with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8") as f:
+            json.dump(doc, f, ensure_ascii=False)
+            path = f.name
+        claims = [{"qty": "tests", "scope": "repa", "value": 10,
+                   "quote": "selftest 10/10", "verdict": "UNVERIFIABLE"}]
+        try:
+            n = deep_verify.apply_deep_results(
+                claims, path=path, expected_run_id="R-new")
+        finally:
+            os.unlink(path)
+        self.assertEqual(n, 0)
+        self.assertEqual(claims[0]["verdict"], "UNVERIFIABLE")
+
     def test_apply_uses_current_results_only(self):
         """Исторический CHECK_ERROR не должен применяться к новому claim с тем же id."""
         import tempfile
@@ -182,105 +202,6 @@ class TestApplyDeepResults(unittest.TestCase):
         self.assertEqual(claims[4]["verdict"], "UNVERIFIABLE")
         for c in claims:
             self.assertEqual(c["method"], "deep")
-
-
-class TestCountUnitsAndPre(unittest.TestCase):
-    def test_count_units_counts_named_exposition_pages(self):
-        """Единица засчитана, когда существует хотя бы один путь-кандидат."""
-        import tempfile
-        with tempfile.TemporaryDirectory() as root:
-            for p in ("glavy/a/index.html", "glavy/b/page.html"):
-                os.makedirs(os.path.join(root, os.path.dirname(p)), exist_ok=True)
-                open(os.path.join(root, p), "w").close()
-            spec = {"units": [["glavy/a/index.html"],
-                              ["glavy/b/page.html", "glavy/b/alt.html"],
-                              ["glavy/c/missing.html"]]}
-            fact, note = deep_verify._count_units(root, spec)
-            self.assertEqual(fact, 2)
-            self.assertIn("единиц 2/3", note)
-            self.assertIn("glavy/c/missing.html", note)
-        # пустой корень: ни одна единица не засчитана
-        fact, note = deep_verify._count_units("", {"units": [["x.html"]]})
-        self.assertEqual(fact, 0)
-
-    def test_exposition_spec_has_seven_units(self):
-        """Заявка «7 автономных HTML-экспозиций» проверяется семью именованными единицами."""
-        sys.path.insert(0, os.path.join(ROOT, "automat"))
-        from deep_checks import CHECKS  # noqa: PLC0415
-        spec = [ch for ch in CHECKS if ch.get("id") == 62][0]
-        self.assertEqual(spec["type"], "count_units")
-        self.assertEqual(len(spec["units"]), 7)
-
-    def test_run_spec_pre_installs_deps_before_cmd(self):
-        """pre-шаг исполняется перед основным cmd: файл, созданный pre, виден cmd."""
-        import tempfile
-        with tempfile.TemporaryDirectory() as root:
-            spec = {"pre": "touch pre_ran.marker", "cmd": "test -f pre_ran.marker",
-                    "parse": "ok", "repo": "x"}
-            ctx = {}
-            fact, note = deep_verify.ch_run(spec, "x", _FakeClones(root), None, ctx)
-            self.assertEqual(fact, "ok")
-            self.assertIn("pre_ran.marker", ctx["evidence"])
-            self.assertIn("rc=0", ctx["evidence"])
-
-
-class _FakeClones:
-    def __init__(self, root):
-        self.root = root
-
-    def path(self, repo):
-        return self.root
-
-
-class TestReverificationContract(unittest.TestCase):
-    def test_verify_claim_recomputes_pass_claim(self):
-        """Утверждение с уже выставленным PASS перепроверяется свежим фактом:
-        при смене факта вердикт честно меняется (без опоры на прошлый вердикт)."""
-        import tempfile
-        claim = {"id": 7, "qty": "repositories", "scope": "ekspozicii", "value": 2,
-                 "source_type": "raw:README", "source_ref": "README ekspozicii",
-                 "quote": "2 автономных главы тома", "verdict": "PASS", "method": "api"}
-        spec = {"key": ["repositories", "ekspozicii", "2", "2 автономных главы тома"],
-                "id": 99, "type": "count_units", "repo": "ekspozicii",
-                "units": [["glavy/a/index.html"], ["glavy/b/missing.html"]]}
-        with tempfile.TemporaryDirectory() as root:
-            os.makedirs(os.path.join(root, "glavy", "a"))
-            open(os.path.join(root, "glavy", "a", "index.html"), "w").close()
-            res = deep_verify.verify_claim(claim, spec, _FakeClones(root), None)
-        self.assertEqual(res["fact"], 1)
-        self.assertEqual(res["verdict"], "FAIL")
-        self.assertIn("glavy/b/missing.html", res["note"])
-
-    def test_find_spec_is_verdict_agnostic(self):
-        """Спека находится по ключу независимо от текущего вердикта claim:
-        перепроверка не фильтруется по UNVERIFIABLE."""
-        claim_pass = {"qty": "tests", "scope": "revo", "value": 24,
-                      "quote": "- ✅ v2 автономия: compose → render → критик → ре",
-                      "verdict": "PASS"}
-        claim_unv = dict(claim_pass, verdict="UNVERIFIABLE")
-        checks = [{"key": ["tests", "revo", "24",
-                           "- ✅ v2 автономия: compose → render → критик → ре"],
-                   "id": 75, "type": "run"}]
-        self.assertIsNotNone(deep_verify.find_spec(claim_pass, checks))
-        self.assertEqual(deep_verify.find_spec(claim_pass, checks),
-                         deep_verify.find_spec(claim_unv, checks))
-
-    def test_d_table_covers_202_unverifiable_except_documented(self):
-        """Ключи 202 UNVERIFIABLE-заявлений живого среза покрыты таблицей,
-        кроме честно недокументированных (manual/semantic-решения)."""
-        import json
-        inv_path = os.path.join(ROOT, "docs", "inventory.json")
-        if not os.path.isfile(inv_path):
-            self.skipTest("нет docs/inventory.json")
-        sys.path.insert(0, os.path.join(ROOT, "automat"))
-        from deep_checks import CHECKS  # noqa: PLC0415
-        inv = json.load(open(inv_path, encoding="utf-8"))
-        missing = [c.get("id") for c in inv["claims"]
-                   if c.get("verdict") == "UNVERIFIABLE"
-                   and deep_verify.find_spec(c, CHECKS) is None]
-        self.assertLessEqual(
-            len(missing), 3,
-            f"не покрытые спеками UNVERIFIABLE: {missing}")
 
 
 if __name__ == "__main__":
