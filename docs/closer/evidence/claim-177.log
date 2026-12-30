@@ -1,6 +1,6 @@
-# RECOMPUTE-SPEC · C20261230T064042Z · claim 177 · repo ruvson-lyrics
+# RECOMPUTE-SPEC · C20261230T170452Z · claim 177 · repo ruvson-lyrics
 check: count_files (спека deep_checks id=141)
 claimed: 65
 fact: 68
 note: файлов data/lyrics = 68
-ts: 2026-12-30T06:42:03Z
+ts: 2026-12-30T17:06:19Z
