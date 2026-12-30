@@ -1,6 +1,6 @@
-# RECOMPUTE-SPEC · C20261230T170452Z · claim 65 · repo singulyar
+# RECOMPUTE-SPEC · C20261230T234110Z · claim 65 · repo singulyar
 check: count_files (спека deep_checks id=71)
 claimed: 147
 fact: 149
 note: файлов ИНСТРУМЕНТЫ = 149
-ts: 2026-12-30T17:06:16Z
+ts: 2026-12-30T23:42:37Z
