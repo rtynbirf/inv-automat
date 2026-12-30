@@ -1,12 +1,12 @@
 {
  "claim_id": 21,
- "source_ref": "README karta",
- "qty": "repositories",
- "value": 87,
- "quote": "| [hologram](hologram) | РОЙ·ЯЧЕЙКИ | 284 | 3528 KB | осколок знает целое: Merkle-осколки + Рид-Соломон (Целое из любых k из n), 87 репо все",
- "spec_note": "строка karta цитирует описание hologram"
+ "source_ref": "README polymath-os",
+ "qty": "tests",
+ "value": 295,
+ "quote": "| 01  | SINGULYAR EIR passes all 295 tests (including real `os._exit` between effect and recording, +12 new for v0.6 phrase matching) | `cd ",
+ "spec_note": "снимок README: 295; живой прогон 291 passed / 0 failed"
 }
-referent_class: None
-referent_hit: None
-location: None
-run_id: C20261217T221118Z
+referent_class: версия
+referent_hit: python3
+location: README.md:146
+run_id: C20261230T064042Z

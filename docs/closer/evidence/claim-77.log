@@ -1,12 +1,12 @@
 {
  "claim_id": 77,
- "source_ref": "README singulyar",
+ "source_ref": "README neutral-browser",
  "qty": "pages",
- "value": 16,
- "quote": "фраз, 16 страниц. Тест логики 111/111.",
- "spec_note": "«16 страниц» модуля: машинных меток страниц нет"
+ "value": 6,
+ "quote": "| Каскад (author origin): победитель = max(important, inline, специфичность, порядок источника); инлайн-стиль бьёт обычные правила листа, `!",
+ "spec_note": "пункт спецификации CSS-каскада, не страницы"
 }
 referent_class: None
 referent_hit: None
-location: None
-run_id: C20261217T221118Z
+location: README.md:103
+run_id: C20261230T064042Z

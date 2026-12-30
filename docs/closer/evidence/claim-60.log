@@ -1,12 +1,12 @@
 {
  "claim_id": 60,
  "source_ref": "README singulyar",
- "qty": "pages",
- "value": 15,
- "quote": "СИНГУЛЯР_27_ФУНДАМЕНТ.html        ·27 «ФУНДАМЕНТ» — визуальный канон v3.0 «Ambient OS»: 15 страниц",
- "spec_note": "канон-страница «ФУНДАМЕНТ» не несёт машинных меток страниц; нужен рендер"
+ "qty": "tests",
+ "value": 58,
+ "quote": "- Тесты: логика **58/58** (`node ИНСТРУМЕНТЫ/test_s20_logic.js` — синтаксис, романизация 11, прогоны 2, чипы 5,",
+ "spec_note": "README-снимок 58/58; живой прогон — зелёные пробы"
 }
 referent_class: None
 referent_hit: None
-location: README.md:118
-run_id: C20261217T221118Z
+location: README.md:241
+run_id: C20261230T064042Z

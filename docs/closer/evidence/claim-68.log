@@ -1,12 +1,12 @@
 {
  "claim_id": 68,
  "source_ref": "README singulyar",
- "qty": "tests",
- "value": 18,
- "quote": "0 ошибок консоли). Косяк среды: python `http.server` в песочнице виснет → тесты ·18/·20 переведены на",
- "spec_note": "«·18/·20 переведены» — история инфраструктуры тестов"
+ "qty": "worlds",
+ "value": 2026,
+ "quote": "- **Мировые практики 2026**: View Transitions (`@view-transition`) в мосту —",
+ "spec_note": "«Мировые практики 2026» — год"
 }
-referent_class: None
-referent_hit: None
-location: README.md:244
-run_id: C20261217T221118Z
+referent_class: год
+referent_hit: 2026
+location: README.md:507
+run_id: C20261230T064042Z

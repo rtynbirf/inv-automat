@@ -1,12 +1,12 @@
 {
  "claim_id": 51,
- "source_ref": "README ruvson-lyrics",
- "qty": "repositories",
- "value": 9,
- "quote": "19 оживших в v5 (взяты из репозиториев дома): 9 треков из `singulyar minus/голос/`",
- "spec_note": "9 треков из singulyar minus/голос — знаменатель v5; qty ложно помечен repositories"
+ "source_ref": "README singulyar",
+ "qty": "songs",
+ "value": 71,
+ "quote": "Офлайн-ядро караоке-вселенной RUVSON: **71 песня · флагман «Когда теряем» на 157 языках (конвейер: 197) · ОРКЕСТРАТОР ·15 · ОС из 17 модулей",
+ "spec_note": "знаменатель — канон-пломбы (71 = 68 чистовиков + 3 ASR)"
 }
 referent_class: None
 referent_hit: None
-location: README.md:171
-run_id: C20261217T221118Z
+location: README.md:54
+run_id: C20261230T064042Z

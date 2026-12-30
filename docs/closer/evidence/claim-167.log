@@ -1,6 +1,6 @@
-# RECOMPUTE-SPEC · C20261217T221118Z · claim 167 · repo meta
-check: count_json (спека deep_checks id=84)
-claimed: 7
-fact: 7
-note: map.json languages = 7
-ts: 2026-12-17T22:11:48Z
+# УСТРОЙСТВО ЗАКРЫТИЯ · C20261230T064042Z · claim 167 · repo genesis-v05
+# ts: 2026-12-30T06:41:26Z · claimed value: 31
+$ python3 -m pytest -q .
+rc=1
+/opt/hostedtoolcache/Python/3.12.16/x64/bin/python3: No module named pytest
+

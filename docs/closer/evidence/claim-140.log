@@ -1,12 +1,12 @@
 {
  "claim_id": 140,
- "source_ref": "README polymath-os",
+ "source_ref": "README karta",
  "qty": "tests",
- "value": 295,
- "quote": "| 01  | SINGULYAR EIR passes all 295 tests (including real `os._exit` between effect and recording, +12 new for v0.6 phrase matching) | `cd ",
- "spec_note": "снимок README: 295; живой прогон 291 passed / 0 failed"
+ "value": 31,
+ "quote": "| [genesis-v05](genesis-v05) | НЕРАЗДЕКОДИРОВАН | 655 | 248972 KB | GENESIS v0.5: Operator Genesis + неподвижная точка x*=T(x*) — метаоперат",
+ "spec_note": ""
 }
 referent_class: версия
 referent_hit: python3
-location: README.md:146
-run_id: C20261217T221118Z
+location: README.md:38
+run_id: C20261230T064042Z

@@ -1,6 +1,6 @@
-# RECOMPUTE-SPEC · C20261217T221118Z · claim 183 · repo lean-canon
-check: count_dir (спека deep_checks id=148)
-claimed: 2
-fact: 2
-note: записей в glavy = 2
-ts: 2026-12-17T22:12:36Z
+# RECOMPUTE-SPEC · C20261230T064042Z · claim 183 · repo noosetka
+check: count_json (спека deep_checks id=80)
+claimed: 88
+fact: 88
+note: len(worlds) = 88
+ts: 2026-12-30T06:42:03Z

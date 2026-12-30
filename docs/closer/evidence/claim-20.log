@@ -1,6 +1,12 @@
-# RECOMPUTE-SPEC · C20261217T221118Z · claim 20 · repo karta
-check: count_json (спека deep_checks id=107)
-claimed: 197
-fact: 197
-note: data/versions.json счётчики.языков = 197
-ts: 2026-12-17T22:11:18Z
+{
+ "claim_id": 20,
+ "source_ref": "README polymath-os",
+ "qty": "tests",
+ "value": 4,
+ "quote": "| Последний релиз | **v3.25.0** (2026-11-06) · 8 артефактов · цепь аттестаций ×4 (cosign + SLSA) |",
+ "spec_note": "«×4» — звенья цепи аттестаций релиза, не счёт тестов"
+}
+referent_class: год
+referent_hit: 2026
+location: README.md:70
+run_id: C20261230T064042Z

@@ -1,6 +1,12 @@
-# RECOMPUTE-SPEC · C20261217T221118Z · claim 62 · repo singulyar
-check: count_files (спека deep_checks id=62)
-claimed: 68
-fact: 68
-note: файлов ДАННЫЕ/ЧИСТОВИКИ/lyrics = 68
-ts: 2026-12-17T22:11:36Z
+{
+ "claim_id": 62,
+ "source_ref": "README singulyar",
+ "qty": "tests",
+ "value": 18,
+ "quote": "0 ошибок консоли). Косяк среды: python `http.server` в песочнице виснет → тесты ·18/·20 переведены на",
+ "spec_note": "«·18/·20 переведены» — история инфраструктуры тестов"
+}
+referent_class: None
+referent_hit: None
+location: README.md:244
+run_id: C20261230T064042Z

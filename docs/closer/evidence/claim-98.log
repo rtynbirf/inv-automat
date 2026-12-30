@@ -1,12 +1,12 @@
 {
  "claim_id": 98,
- "source_ref": "README relomat",
+ "source_ref": "README uace-polymat",
  "qty": "tests",
- "value": 11,
- "quote": "**ВЕРСИЯ:** 1.0 · **ДАТА:** 2026-11-20 · **СТАТУС:** работает (unittest 11/11 · пары 43/43 · эмерджентные 11/11)",
- "spec_note": ""
+ "value": 8,
+ "quote": "4. **КРИПТО** — `crypto_smoke.mjs`: 8 тестов WebCrypto.",
+ "spec_note": "WebCrypto-смоук завершён rc=0 (8 PASS-проб в выводе)"
 }
-referent_class: год
-referent_hit: 2026
-location: README.md:57
-run_id: C20261217T221118Z
+referent_class: None
+referent_hit: None
+location: README.md:83
+run_id: C20261230T064042Z

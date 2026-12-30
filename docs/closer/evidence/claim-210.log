@@ -1,6 +1,6 @@
-# УСТРОЙСТВО ЗАКРЫТИЯ · C20261217T221118Z · claim 210 · repo genesis-v05
-# ts: 2026-12-17T22:11:52Z · claimed value: 31
-$ python3 -m pytest -q .
-rc=1
-/opt/hostedtoolcache/Python/3.12.16/x64/bin/python3: No module named pytest
-
+# RECOMPUTE-SPEC · C20261230T064042Z · claim 210 · repo disciplina-myshleniya
+check: contains (спека deep_checks id=213)
+claimed: None
+fact: None
+note: ни одна метка не найдена
+ts: 2026-12-30T06:41:35Z

@@ -1,12 +1,12 @@
 {
  "claim_id": 30,
- "source_ref": "README karta",
+ "source_ref": "README kb",
  "qty": "repositories",
- "value": 115,
- "quote": "- вынесено из монокультуры вендора: **70/91 репо**, полная история: 115 веток, 293 тегов",
- "spec_note": "115 — ветки (полная история), не репо"
+ "value": 1,
+ "quote": "> 1 смысл = 1 репо: это хранилище ЗНАНИЙ (тексты, досье, гайды), не кода и не адресов",
+ "spec_note": "«1 смысл = 1 репо» — доктрина"
 }
 referent_class: None
 referent_hit: None
-location: None
-run_id: C20261217T221118Z
+location: README.md:66
+run_id: C20261230T064042Z

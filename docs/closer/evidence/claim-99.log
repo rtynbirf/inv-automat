@@ -1,12 +1,5 @@
-{
- "claim_id": 99,
- "source_ref": "README relomat",
- "qty": "tools",
- "value": 4,
- "quote": "| Категориальные ловушки (категория×метод, свойство×инструмент, экземпляр×класс) | 4/4 |",
- "spec_note": "«4/4» — строка таблицы ловушек, не счёт инструментов"
-}
-referent_class: None
-referent_hit: None
-location: README.md:99
-run_id: C20261217T221118Z
+# RECOMPUTE · C20261230T064042Z · claim 99 · repo uace-polymat
+check: api_repos
+claimed: 91
+fact: 95
+ts: 2026-12-30T06:41:05Z

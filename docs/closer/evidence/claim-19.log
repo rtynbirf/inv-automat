@@ -1,12 +1,12 @@
 {
  "claim_id": 19,
- "source_ref": "README karta",
- "qty": "songs",
- "value": 68,
- "quote": "| [singulyar](singulyar) | SINGULYAR | 395 | 819311 KB | СИНГУЛЯР — офлайн-вселенная караоке RUVSON: 68 песен · 197 языков (цель 200) · ОРКЕ",
- "spec_note": ""
+ "source_ref": "описание polymath-os",
+ "qty": "tests",
+ "value": 290,
+ "quote": "Personal sovereign media-OS. 5-layer LFS-style self-bootstrapping repo. SINGULYAR Emergent Intent Runtime v0.6. 35 ADRs. make verify 33/33. ",
+ "spec_note": "в описании: make verify 33/33 — подтверждено; «290 tests green» — другой знаменатель"
 }
 referent_class: None
 referent_hit: None
 location: None
-run_id: C20261217T221118Z
+run_id: C20261230T064042Z

@@ -1,12 +1,12 @@
 {
  "claim_id": 156,
- "source_ref": "README github-runbook",
- "qty": "repositories",
- "value": 2,
- "quote": "3. **Выключи шум**: Wiki, Projects, Discussions — OFF, если работаешь через файлы в репо (`02`).",
- "spec_note": "«Wiki, Projects, Discussions — OFF» — доктрина настройки"
+ "source_ref": "README domovoy-ritual",
+ "qty": "languages",
+ "value": 20,
+ "quote": "- Вселено: `linguistic-code` — издание «Лингвистический код: 20 языков»; `domovoy-ritual` — настоящий Закон и Домовой.",
+ "spec_note": "«Лингвистический код: 20 языков» — название издания"
 }
 referent_class: None
 referent_hit: None
-location: README.md:91
-run_id: C20261217T221118Z
+location: README.md:176
+run_id: C20261230T064042Z

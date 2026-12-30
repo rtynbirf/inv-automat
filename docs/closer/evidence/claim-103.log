@@ -1,5 +1,6 @@
-# RECOMPUTE · C20261217T221118Z · claim 103 · repo nous
-check: git_commits
-claimed: 9493
-fact: 253
-ts: 2026-12-17T22:11:39Z
+# RECOMPUTE-SPEC · C20261230T064042Z · claim 103 · repo ekonomika
+check: count_dir (спека deep_checks id=88)
+claimed: 2
+fact: 2
+note: записей в glavy = 2
+ts: 2026-12-30T06:41:05Z

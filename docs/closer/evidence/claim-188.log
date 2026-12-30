@@ -1,12 +1,12 @@
 {
  "claim_id": 188,
- "source_ref": "README polymath-multiagent",
- "qty": "tests",
- "value": 90,
- "quote": "pytest -q      # 90 тестов: контракт навыков, параллельность, синтез, MCP, SSE,",
- "spec_note": ""
+ "source_ref": "README svobodny-dom",
+ "qty": "tests_ratio",
+ "value": null,
+ "quote": "rulesets активны, ПКМ жив, E2E-блок доказан (домен статики роняется, контроль проходит) — **7/7 + 2/2 PASS**.",
+ "spec_note": "E2E браузерного расширения — нужен браузер"
 }
-referent_class: версия
-referent_hit: python3
-location: None
-run_id: C20261217T221118Z
+referent_class: None
+referent_hit: None
+location: README.md:64
+run_id: C20261230T064042Z

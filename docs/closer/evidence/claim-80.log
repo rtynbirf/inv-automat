@@ -1,12 +1,12 @@
 {
  "claim_id": 80,
- "source_ref": "README singulyar",
+ "source_ref": "README ruvson-lyrics",
  "qty": "tests",
- "value": 153,
- "quote": "- Тесты: логика **153/153** (`node ИНСТРУМЕНТЫ/test_s22_logic.js` — ядро из отгруженного файла по маркерам; пересчёт 2026-12-09),",
- "spec_note": "s22: песочница 153/153"
+ "value": 60,
+ "quote": "(тест диапазона, разогрев 60 сек, транспонирование ±12 с сохранением",
+ "spec_note": "«разогрев 60 сек» — параметр теста, не счёт"
 }
-referent_class: год
-referent_hit: 2026
-location: README.md:644
-run_id: C20261217T221118Z
+referent_class: None
+referent_hit: None
+location: README.md:97
+run_id: C20261230T064042Z

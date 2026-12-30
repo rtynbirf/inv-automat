@@ -1,12 +1,12 @@
 {
  "claim_id": 46,
- "source_ref": "описание ruvson-lyrics",
- "qty": "songs",
- "value": 65,
- "quote": "RUVSON — тексты 65 треков: черновики, пайплайн, финальный ZIP",
- "spec_note": ""
+ "source_ref": "README karaoke-dream",
+ "qty": "rooms",
+ "value": 3,
+ "quote": "Честные ограничения прототипа: минус-вокал методом центр-канала не справляется с широкими сведениями (ML-стемы — фаза 2); оценка точности пи",
+ "spec_note": "число из описания ограничений, не комнаты"
 }
 referent_class: None
 referent_hit: None
-location: None
-run_id: C20261217T221118Z
+location: README.md:142
+run_id: C20261230T064042Z

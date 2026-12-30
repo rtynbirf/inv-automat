@@ -1,12 +1,12 @@
 {
  "claim_id": 95,
- "source_ref": "README karaoke-dream",
- "qty": "tests",
- "value": 18,
- "quote": "npm test        # unit-тесты чистой логики (Node ≥ 18, без зависимостей)",
+ "source_ref": "README polimat-hub",
+ "qty": "repositories",
+ "value": 91,
+ "quote": "**Создать одно работающее Семантическое ядро текста:** смысл = Дисциплина мышления = культура = человек. Аккаунт из 91 репозитория — единый ",
  "spec_note": ""
 }
-referent_class: версия
-referent_hit: v24.22.3
-location: README.md:176
-run_id: C20261217T221118Z
+referent_class: None
+referent_hit: None
+location: README.md:59
+run_id: C20261230T064042Z

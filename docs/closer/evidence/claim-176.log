@@ -1,12 +1,12 @@
 {
  "claim_id": 176,
- "source_ref": "README edinyy-svod",
- "qty": "cells",
- "value": 120,
- "quote": "автомат дисциплины мышления (10 состояний × 12 событий = 120 клеток), грамматика одна —",
+ "source_ref": "README uace-pml",
+ "qty": "tests",
+ "value": 8,
+ "quote": "python3 scripts/test_negative.py         # П54 ×6: негативный тест 8/8 — красный гейт доказан",
  "spec_note": ""
 }
-referent_class: None
-referent_hit: None
-location: README.md:78
-run_id: C20261217T221118Z
+referent_class: версия
+referent_hit: python3
+location: README.md:94
+run_id: C20261230T064042Z

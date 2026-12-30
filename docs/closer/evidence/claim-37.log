@@ -1,12 +1,6 @@
-{
- "claim_id": 37,
- "source_ref": "README domovoy-ritual",
- "qty": "languages",
- "value": 20,
- "quote": "- Вселено: `linguistic-code` — издание «Лингвистический код: 20 языков»; `domovoy-ritual` — настоящий Закон и Домовой.",
- "spec_note": "«Лингвистический код: 20 языков» — название издания"
-}
-referent_class: None
-referent_hit: None
-location: README.md:176
-run_id: C20261209T110417Z
+# RECOMPUTE-SPEC · C20261230T064042Z · claim 37 · repo neutral-browser
+check: count_source_glob (спека deep_checks id=131)
+claimed: 128
+fact: 123
+note: совпадений #\[test\] по 14 файлам = 123
+ts: 2026-12-30T06:41:56Z

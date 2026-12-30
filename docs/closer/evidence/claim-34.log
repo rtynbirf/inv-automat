@@ -1,12 +1,12 @@
 {
  "claim_id": 34,
- "source_ref": "README ruvson",
- "qty": "repositories",
- "value": 6,
- "quote": "> Собрана 2026-11-11 из 6 репозиториев аккаунта rtynbirf; снимки глав сведены с живыми HEAD оригиналов тактом «ФОНД 71 ЕДИНЫЙ» 2026-12-01. К",
+ "source_ref": "README edinyy-svod",
+ "qty": "tests",
+ "value": 40,
+ "quote": "| Проверки | независимый прогон из чистого клона GitHub — **60/60 PASS** · pytest **40/40** · ДМ-автомат **67/67** · закон `dm/automaton_del",
  "spec_note": ""
 }
-referent_class: год
-referent_hit: 2026
-location: README.md:46
-run_id: C20261217T221118Z
+referent_class: версия
+referent_hit: python3
+location: README.md:95
+run_id: C20261230T064042Z

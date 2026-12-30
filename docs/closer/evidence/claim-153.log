@@ -1,12 +1,12 @@
 {
  "claim_id": 153,
- "source_ref": "README polymath-gen",
- "qty": "tools",
- "value": 41,
- "quote": "| Инструменты из открытого source загружены? | ✅ Реестр **41 инструмента** `tools/open_source_tools.json` (ComfyUI, FLUX.1-schnell, SDXL, Wa",
- "spec_note": ""
+ "source_ref": "README nemoy-svidetel",
+ "qty": "tests",
+ "value": 83,
+ "quote": "gates:            83 PASS / 1 FAIL / 36 UNKNOWN",
+ "spec_note": "gates 83 PASS — результат witness-прогона на данных; нужен live-прогон"
 }
 referent_class: None
 referent_hit: None
-location: README.md:94
-run_id: C20261217T221118Z
+location: README.md:173
+run_id: C20261230T064042Z

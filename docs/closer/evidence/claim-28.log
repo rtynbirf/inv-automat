@@ -1,12 +1,12 @@
 {
  "claim_id": 28,
- "source_ref": "README karta",
- "qty": "commits",
- "value": 2308,
- "quote": "| 2308 коммитов за ноябрь 2026 | — | не перепроверено этим прогоном | **UNVERIFIED_SUBMITTER_ASSERTION** | заявка 15.11 — нужна выборка по д",
- "spec_note": "2308 коммитов за ноябрь — нужен помесячный срез по 91 репо (полный прогон)"
+ "source_ref": "README polymath-os",
+ "qty": "tests_ratio",
+ "value": null,
+ "quote": "**To reproduce**: clone this repo, run `make verify`. You will see the same 33/33 PASS result.",
+ "spec_note": ""
 }
-referent_class: год
-referent_hit: 2026
-location: None
-run_id: C20261217T221118Z
+referent_class: None
+referent_hit: None
+location: README.md:180
+run_id: C20261230T064042Z

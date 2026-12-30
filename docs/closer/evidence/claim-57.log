@@ -1,12 +1,12 @@
 {
  "claim_id": 57,
  "source_ref": "README singulyar",
- "qty": "languages",
- "value": 157,
- "quote": "Офлайн-ядро караоке-вселенной RUVSON: **71 песня · флагман «Когда теряем» на 157 языках (конвейер: 197) · ОРКЕСТРАТОР ·15 · ОС из 17 модулей",
- "spec_note": "флагман «Когда теряем»: языки = srt-тела в папке флагмана"
+ "qty": "tests",
+ "value": 16,
+ "quote": "ИНСТРУМЕНТЫ/                      Grabber + алгоритм + тесты ·16/·17/·18/·19/·20/·21 (Fusion, QR, зал, сервер,",
+ "spec_note": "«·16/·17/…·21» — номера модулей, не счёт тестов"
 }
 referent_class: None
 referent_hit: None
-location: README.md:54
-run_id: C20261217T221118Z
+location: README.md:173
+run_id: C20261230T064042Z

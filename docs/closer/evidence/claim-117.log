@@ -1,12 +1,12 @@
 {
  "claim_id": 117,
- "source_ref": "README runtime-protocol",
- "qty": "tests",
- "value": 7,
- "quote": "make verify    # 17 живых приёмок (unittest: 7 ядра + 10 контура)",
- "spec_note": "«7 ядра» — доля из 17 приёмок make verify; полный прогон проверяется в CI репозитория"
+ "source_ref": "README fond-host",
+ "qty": "pages",
+ "value": 1,
+ "quote": "- **Почему отдельное тело**: у выкладки singulyar свой бюджет Pages ≤ 1 ГБ при",
+ "spec_note": "«≤ 1 ГБ» — бюджет Pages, не счёт страниц"
 }
-referent_class: None
-referent_hit: None
-location: README.md:71
-run_id: C20261217T221118Z
+referent_class: лимит
+referent_hit: 1 ГБ
+location: README.md:73
+run_id: C20261230T064042Z

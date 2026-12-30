@@ -1,5 +1,16 @@
-# RECOMPUTE · C20261217T221118Z · claim 25 · repo karta
-check: api_repos
-claimed: 88
-fact: 91
-ts: 2026-12-17T22:11:33Z
+# УСТРОЙСТВО ЗАКРЫТИЯ · C20261230T064042Z · claim 25 · repo polymath-os
+# ts: 2026-12-30T06:40:46Z · claimed value: 13
+$ npm install --silent --no-audit --no-fund
+rc=0
+
+$ npm test --silent
+rc=1
+
+   • Packages in scope: polymath-os-garden
+   • Running test in 1 package
+   • Remote caching disabled
+
+  x Unable to find package manager binary: cannot find binary path
+  `-> cannot find binary path
+
+

@@ -1,12 +1,12 @@
 {
  "claim_id": 185,
- "source_ref": "README uace",
- "qty": "repositories",
- "value": 2,
- "quote": "> Собрана 2026-11-11 из 2 репозиториев аккаунта rtynbirf. Каждая глава — снимок `main` оригинала на дату сборки (см. `PROVENANCE.md` внутри ",
+ "source_ref": "README svobodny-dom",
+ "qty": "tests",
+ "value": 24,
+ "quote": "- юнит-свидетель логики: **46/46 PASS** (Node 24, `node tools/tests.mjs`), вкл. ограду лимитов и id-диапазонов;",
  "spec_note": ""
 }
-referent_class: год
-referent_hit: 2026
-location: README.md:46
-run_id: C20261217T221118Z
+referent_class: версия
+referent_hit: Node 24
+location: README.md:57
+run_id: C20261230T064042Z

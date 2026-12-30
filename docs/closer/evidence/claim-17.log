@@ -1,12 +1,12 @@
 {
  "claim_id": 17,
- "source_ref": "README combain-v2",
- "qty": "tests",
- "value": 22,
- "quote": "| **CI/CD** | Тесты на Node 22/24, CodeQL (`security-extended`), авто-публикация образа в GHCR (Node 22 LTS), Dependabot (npm+docker+actions",
- "spec_note": "22 ← «Node 22/24»: версия платформы, не счёт тестов"
+ "source_ref": "README factum",
+ "qty": "repositories",
+ "value": 10,
+ "quote": "(GitHub API: всего репозиториев + ЖИР-репозитории size > 10 MiB).",
+ "spec_note": "счёт ЖИР-репозиториев — функция factum; нужен прогон с токеном"
 }
-referent_class: версия
-referent_hit: Node 22
-location: README.md:77
-run_id: C20261217T221118Z
+referent_class: None
+referent_hit: None
+location: README.md:126
+run_id: C20261230T064042Z

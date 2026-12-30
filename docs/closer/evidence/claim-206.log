@@ -1,6 +1,12 @@
-# RECOMPUTE-SPEC · C20261217T221118Z · claim 206 · repo disciplina-myshleniya
-check: contains (спека deep_checks id=213)
-claimed: None
-fact: None
-note: ни одна метка не найдена
-ts: 2026-12-17T22:11:52Z
+{
+ "claim_id": 206,
+ "source_ref": "README singulyar-a0-audit",
+ "qty": "tests",
+ "value": 920,
+ "quote": "- jsonschema 4.26.0, rfc8785 0.1.4, rfc3339-validator 0.1.4, rfc3986-validator 0.1.1, pytest 9.2.0, reportlab 5.1.0",
+ "spec_note": "920 ← «pytest 9.2.0»: версия пакета, не счёт тестов"
+}
+referent_class: версия
+referent_hit: 4.26.0
+location: README.md:116
+run_id: C20261230T064042Z

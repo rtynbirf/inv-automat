@@ -1,6 +1,6 @@
-# RECOMPUTE-SPEC · C20261217T221118Z · claim 202 · repo polymath-atlas
-check: pdf_pages (спека deep_checks id=209)
-claimed: 1293
+# RECOMPUTE-SPEC · C20261230T064042Z · claim 202 · repo disciplina-myshleniya
+check: contains (спека deep_checks id=213)
+claimed: None
 fact: None
-note: нет pypdf/PyPDF2 в среде
-ts: 2026-12-17T22:11:51Z
+note: ни одна метка не найдена
+ts: 2026-12-30T06:41:34Z

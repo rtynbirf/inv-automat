@@ -2,11 +2,11 @@
  "claim_id": 71,
  "source_ref": "README singulyar",
  "qty": "tests",
- "value": 147,
- "quote": "мозг 30 · транспорт 9 · данные 384 · тесты/инструменты 147 · документы 14 ·",
- "spec_note": "147 = живой счёт ИНСТРУМЕНТЫ"
+ "value": 128,
+ "quote": "(доступен без устройств); железобетонный тест перебирает все 128 комбинаций возможностей × 9 каналов —",
+ "spec_note": ""
 }
 referent_class: None
 referent_hit: None
-location: README.md:275
-run_id: C20261217T221118Z
+location: README.md:631
+run_id: C20261230T064042Z

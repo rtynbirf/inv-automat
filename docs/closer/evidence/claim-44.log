@@ -1,12 +1,12 @@
 {
  "claim_id": 44,
- "source_ref": "README repo-doctrine",
- "qty": "repositories",
- "value": 15,
- "quote": "## БЫСТРЫЙ СТАРТ: НОВОЕ РЕПО ЗА 15 МИНУТ",
- "spec_note": "«за 15 минут» — темп доктрины, не счёт"
+ "source_ref": "README karaoke-dream",
+ "qty": "songs",
+ "value": 157,
+ "quote": "- **Песня «157 голосов»** — вторая встроенная композиция (эхо флагмана СИНГУЛЯР), минус и гид синтезируются в браузере;",
+ "spec_note": "«157 голосов» — название песни"
 }
-referent_class: лимит
-referent_hit: 15 МИНУТ
-location: README.md:130
-run_id: C20261217T221118Z
+referent_class: None
+referent_hit: None
+location: README.md:100
+run_id: C20261230T064042Z

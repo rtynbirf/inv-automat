@@ -1,5 +1,8 @@
-# УСТРОЙСТВО ЗАКРЫТИЯ · C20261209T101314Z · claim 189 · repo polymath-multiagent
-# ts: 2026-12-09T10:14:00Z · claimed value: 90
+# УСТРОЙСТВО ЗАКРЫТИЯ · C20261230T064042Z · claim 189 · repo nous
+# ts: 2026-12-30T06:41:27Z · claimed value: 7
+$ python3 -m pip install --quiet --disable-pip-version-check -r requirements-dev.txt
+rc=0
+
 $ python3 -m pytest -q tests/
 rc=1
 /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3: No module named pytest

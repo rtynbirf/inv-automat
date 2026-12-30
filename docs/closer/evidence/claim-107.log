@@ -1,12 +1,12 @@
 {
  "claim_id": 107,
- "source_ref": "README factum",
- "qty": "repositories",
- "value": 10,
- "quote": "(GitHub API: всего репозиториев + ЖИР-репозитории size > 10 MiB).",
- "spec_note": "счёт ЖИР-репозиториев — функция factum; нужен прогон с токеном"
+ "source_ref": "README ekspozicii",
+ "qty": "tools",
+ "value": 55,
+ "quote": "| [polymath-tools-atlas](https://github.com/rtynbirf/ekspozicii/tree/main/glavy/polymath-tools-atlas) | [оригинал](https://github.com/rtynbi",
+ "spec_note": "смешанный знаменатель строки главы (число из другой колонки)"
 }
 referent_class: None
 referent_hit: None
-location: README.md:126
-run_id: C20261217T221118Z
+location: README.md:66
+run_id: C20261230T064042Z

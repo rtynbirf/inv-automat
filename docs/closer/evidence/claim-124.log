@@ -1,16 +1,12 @@
-# УСТРОЙСТВО ЗАКРЫТИЯ · C20261217T221118Z · claim 124 · repo polymath-os
-# ts: 2026-12-17T22:11:42Z · claimed value: 295
-$ npm install --silent --no-audit --no-fund
-rc=0
-
-$ npm test --silent
-rc=1
-
-   • Packages in scope: polymath-os-garden
-   • Running test in 1 package
-   • Remote caching disabled
-
-  x Unable to find package manager binary: cannot find binary path
-  `-> cannot find binary path
-
-
+{
+ "claim_id": 124,
+ "source_ref": "README meta",
+ "qty": "repositories",
+ "value": 1,
+ "quote": "> 1 смысл = 1 репо: карта публичного слоя дома, которую считает машина и",
+ "spec_note": "«1 смысл = 1 репо» — доктрина"
+}
+referent_class: None
+referent_hit: None
+location: README.md:57
+run_id: C20261230T064042Z

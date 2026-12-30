@@ -1,12 +1,12 @@
 {
  "claim_id": 134,
- "source_ref": "README polimat-task174",
- "qty": "tests",
- "value": 135,
- "quote": "selftest 135/135, лестница 16 веток ZERO-FLIP, батареи 6/6 REPRODUCED=0",
+ "source_ref": "README ruvson",
+ "qty": "repositories",
+ "value": 6,
+ "quote": "> Собрана 2026-11-11 из 6 репозиториев аккаунта rtynbirf; снимки глав сведены с живыми HEAD оригиналов тактом «ФОНД 71 ЕДИНЫЙ» 2026-12-01. К",
  "spec_note": ""
 }
-referent_class: версия
-referent_hit: python3
-location: README.md:185
-run_id: C20261217T221118Z
+referent_class: год
+referent_hit: 2026
+location: README.md:46
+run_id: C20261230T064042Z
