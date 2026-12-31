@@ -202,7 +202,9 @@ class Automat:
             ]
             portfolio_inventory = M.portfolio_inventory(
                 self.c["http"], self.user, personal_repos=repos,
-                organization_logins=declared_orgs)
+                organization_logins=declared_orgs,
+                required_repositories=portfolio_scope.get(
+                    "required_repositories", []))
             self.c["portfolio_scope"] = portfolio_scope
         except Exception as e:
             portfolio_inventory_error = str(e)[:240]
