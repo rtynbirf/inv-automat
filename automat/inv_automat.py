@@ -84,20 +84,75 @@ class Automat:
 
     # ---------- персистентность
     def _load_state(self):
+        """Load persisted FSM state without turning integrity failures into IDLE."""
+        if not os.path.exists(self.state_path):
+            # A missing state is a first boot only when there is no prior ledger.
+            if os.path.exists(self.ledger_path) and os.path.getsize(self.ledger_path):
+                return {"state": "HALT", "history": [],
+                        "integrity_error": "state_missing_but_ledger_exists"}
+            return {"state": "IDLE", "history": []}
+
         try:
             with open(self.state_path, encoding="utf-8") as f:
                 st = json.load(f)
-            if st.get("state") in ("DONE", "HALT", None):
+            if not isinstance(st, dict):
+                raise ValueError("state root must be an object")
+            if st.get("state") not in STATES:
+                raise ValueError("unknown or missing FSM state")
+            if not isinstance(st.get("history", []), list):
+                raise ValueError("state history must be a list")
+
+            # The append-only transition ledger is authoritative for the last
+            # committed transition. A state file lagging behind a ledger append
+            # is a crash window, not permission to start a fresh run.
+            last_transition = None
+            if os.path.exists(self.ledger_path):
+                with open(self.ledger_path, encoding="utf-8") as ledger:
+                    for line_no, line in enumerate(ledger, 1):
+                        if not line.strip():
+                            continue
+                        try:
+                            rec = json.loads(line)
+                        except json.JSONDecodeError as exc:
+                            raise ValueError(
+                                f"invalid ledger JSON at line {line_no}") from exc
+                        if isinstance(rec, dict) and {"from", "to", "guard"} <= rec.keys():
+                            last_transition = rec
+
+            if last_transition is None:
+                if st.get("history"):
+                    raise ValueError("state history exists but ledger has no transition")
+            elif st.get("state") != last_transition.get("to"):
+                raise ValueError(
+                    "persisted state disagrees with last ledger transition")
+
+            # DONE is a completed run and may safely begin a new run. HALT is
+            # an integrity stop and must remain a stop until explicit recovery.
+            if st["state"] == "DONE":
                 st["state"] = "IDLE"
             return st
-        except Exception:
-            return {"state": "IDLE", "history": []}
+        except (OSError, ValueError, TypeError) as exc:
+            return {"state": "HALT", "history": [],
+                    "integrity_error": f"{type(exc).__name__}: {exc}"}
 
     def _save_state(self):
         self.state["run_id"] = self.run_id
         self.state["updated"] = now_iso()
-        with open(self.state_path, "w", encoding="utf-8") as f:
+        tmp_path = self.state_path + ".tmp"
+        with open(tmp_path, "w", encoding="utf-8") as f:
             json.dump(self.state, f, ensure_ascii=False, indent=1)
+            f.flush()
+            os.fsync(f.fileno())
+        os.replace(tmp_path, self.state_path)
+        # Persist the directory entry where supported.
+        try:
+            dir_fd = os.open(os.path.dirname(self.state_path), os.O_RDONLY)
+            try:
+                os.fsync(dir_fd)
+            finally:
+                os.close(dir_fd)
+        except OSError:
+            pass
 
     def transition(self, frm, guard, to, evidence):
         rec = {"ts": now_iso(), "run_id": self.run_id, "from": frm,
