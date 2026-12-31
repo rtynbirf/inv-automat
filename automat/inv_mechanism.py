@@ -393,6 +393,11 @@ def portfolio_inventory(http, user, personal_repos=None, max_pages=5):
             "default_branch": branch,
             "head_sha": head_sha,
             "head_status": head_status,
+            "size_kb": row.get("size"),
+            "description": (row.get("description") or "").strip(),
+            "pushed_at": row.get("pushed_at"),
+            "created_at": row.get("created_at"),
+            "updated_at": row.get("updated_at"),
             "html_url": row.get("html_url"),
         })
     return inventory
