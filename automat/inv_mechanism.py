@@ -321,7 +321,8 @@ def core_repos(http, user, max_pages=5):
     return out
 
 
-def portfolio_inventory(http, user, personal_repos=None, max_pages=5,\n                       organization_logins=None, required_repositories=None):
+def portfolio_inventory(http, user, personal_repos=None, max_pages=5,
+                       organization_logins=None, required_repositories=None):
     """Build the public portfolio inventory across the user and public orgs.
 
     The legacy claims engine remains account-user scoped. This independent
