@@ -102,6 +102,21 @@ class PortfolioInventoryTests(unittest.TestCase):
         self.assertIn("genesis-engine-project/genesis",
                       [row["repository"] for row in rows])
 
+    def test_missing_required_repository_fails_closed(self):
+        personal = [{
+            "id": 1, "name": "personal", "full_name": "rtynbirf/personal",
+            "owner": {"login": "rtynbirf"}, "default_branch": "main",
+        }]
+        urls = {
+            f"{M.API}/users/rtynbirf/orgs?per_page=100&page=1": [],
+            f"{M.API}/repos/rtynbirf/personal/commits/main":
+                {"sha": "f" * 40},
+        }
+        with self.assertRaisesRegex(RuntimeError, "required portfolio repositories missing"):
+            M.portfolio_inventory(
+                FakeHttp(urls), "rtynbirf", personal_repos=personal,
+                required_repositories=["genesis-engine-project/genesis"])
+
     def test_unavailable_org_inventory_raises_instead_of_claiming_complete(self):
         class BrokenHttp:
             def get(self, url, accept=None, timeout=45):
