@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "purpose": "Explicit public-organization scope for portfolio inventory. This is configuration, not a second repository inventory.",
+  "organizations": [
+    {
+      "login": "genesis-engine-project",
+      "visibility": "public",
+      "reason": "Known organization-owned canonical repository is part of the 96-repository accessible portfolio.",
+      "repository_scope": "public"
+    }
+  ],
+  "exclusions": [
+    "Private organization membership and private organization repositories are not established by this public scope."
+  ]
+}
