@@ -11,7 +11,8 @@ _ROOT = Path(__file__).resolve().parents[1]
 # Источник — снимок решений и текущий inventory: оба пути переносимы.
 _DV = os.environ.get("DEEP_DV") or str(_ROOT / "docs" / "deep-verification.json")
 _INV = os.environ.get("DEEP_INVENTORY") or str(_ROOT / "docs" / "inventory.json")
-_dv = json.load(open(_DV, encoding="utf-8"))
+with open(_DV, encoding="utf-8") as _dv_file:
+    _dv = json.load(_dv_file)
 UN = [{"id": r["claim_id"], "qty": r["qty"], "value": r["value"], "scope": r["scope"],
        "quote": r.get("quote") or ""} for r in _dv["results"]]
 by_id = {c["id"]: c for c in UN}
@@ -259,7 +260,8 @@ for e in EXTRA:
 # Для claims, отсутствующих в историческом decision-snapshot, добавляем MANUAL,
 # а не выдумываем автоматический факт. Это сохраняет честный verdict STILL_UNVERIFIABLE.
 if os.path.isfile(_INV):
-    _inventory = json.load(open(_INV, encoding="utf-8"))
+    with open(_INV, encoding="utf-8") as _inventory_file:
+        _inventory = json.load(_inventory_file)
     covered = {tuple(ch["key"]) for ch in checks}
     for claim in _inventory.get("claims", []):
         if claim.get("verdict") != "UNVERIFIABLE":
@@ -302,7 +304,8 @@ for ch in checks:
     body_lines.append("    " + repr(ch) + ",")
 footer = "\n]\n"
 
-open(os.environ.get("DEEP_CHECKS_OUT") or str(_ROOT / "automat" / "deep_checks.py"), "w", encoding="utf-8").write(
-    header + "\n".join(body_lines) + footer)
+_output_path = os.environ.get("DEEP_CHECKS_OUT") or str(_ROOT / "automat" / "deep_checks.py")
+with open(_output_path, "w", encoding="utf-8") as _output_file:
+    _output_file.write(header + "\n".join(body_lines) + footer)
 print("generated:", len(checks), "checks; uncovered UNVERIFIABLE ids:",
       sorted(set(by_id) - set(D)))
