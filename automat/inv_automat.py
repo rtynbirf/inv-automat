@@ -394,12 +394,13 @@ class Automat:
             "facts": self.c["facts"], "repos": repos_rows,
             "portfolio_inventory": self.c.get("portfolio_inventory", []),
             "portfolio_inventory_status": (
-                "COMPLETE" if self.c.get("portfolio_inventory") and
+                "DISCOVERED_SCOPE_COMPLETE" if self.c.get("portfolio_inventory") and
                 not self.c.get("portfolio_inventory_error") and
                 all(x.get("head_status") == "RESOLVED"
                     for x in self.c.get("portfolio_inventory", []))
                 else "INCOMPLETE"),
             "portfolio_inventory_error": self.c.get("portfolio_inventory_error"),
+            "portfolio_inventory_scope": "public user-owned repositories + public repositories of publicly listed organizations; private organization membership is not established",
             "git": {n: {k: v for k, v in g.items() if k != "files"}
                     for n, g in self.c["gitdata"].items()},
             "aggregates": self.c["agg"],
