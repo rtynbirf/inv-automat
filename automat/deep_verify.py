@@ -39,6 +39,16 @@ import re
 import subprocess
 import sys
 import urllib.request
+
+def _read_json(path):
+    with open(path, encoding="utf-8") as handle:
+        return json.load(handle)
+
+
+def _read_text(path, errors="strict"):
+    with open(path, encoding="utf-8", errors=errors) as handle:
+        return handle.read()
+
 import urllib.error
 from datetime import datetime, timezone
 
@@ -296,7 +306,7 @@ def _count_json(root, spec):
     if not os.path.isfile(p):
         return None, f"нет файла {spec['path']}"
     try:
-        data = json.load(open(p, encoding="utf-8"))
+        data = _read_json(p)
     except Exception as e:  # noqa: BLE001
         return None, f"JSON не разобран: {e}"
     for chain in spec.get("chains") or [[]]:
@@ -314,7 +324,7 @@ def _count_source(root, spec):
     p = os.path.join(root, spec["file"])
     if not os.path.isfile(p):
         return None, f"нет файла {spec['file']}"
-    text = open(p, encoding="utf-8", errors="replace").read()
+    text = _read_text(p, errors="replace")
     if spec.get("mode") == "block":
         # посчитать элементы списка после маркера «NAME = [» до «]»
         m = re.search(re.escape(spec["marker"]) + r"\s*=\s*\[", text)
@@ -342,7 +352,7 @@ def _count_source_glob(root, spec):
     pat = re.compile(spec.get("regex", r"#\[test\]"))
     for p in files:
         try:
-            n += len(pat.findall(open(p, encoding="utf-8", errors="replace").read()))
+            n += len(pat.findall(_read_text(p, errors="replace")))
         except OSError:
             pass
     return n, f"совпадений {spec.get('regex')} по {len(files)} файлам = {n}"
@@ -378,7 +388,7 @@ def _count_files_with(root, spec):
         for f in files:
             if exts is None or f.lower().endswith(exts):
                 try:
-                    t = open(os.path.join(dirpath, f), encoding="utf-8", errors="replace").read()
+                    t = _read_text(os.path.join(dirpath, f), errors="replace")
                     if needle in t:
                         n += 1
                 except OSError:
@@ -403,7 +413,7 @@ def _contains(root, spec):
         if not os.path.isfile(p):
             missing.append(f)
             continue
-        text = open(p, encoding="utf-8", errors="replace").read()
+        text = _read_text(p, errors="replace")
         for needle in spec.get("needles", []):
             if needle in text:
                 found.append(f"{f}: «{needle[:40]}»")
@@ -656,7 +666,7 @@ def main():
     sys.path.insert(0, HERE)
     from deep_checks import CHECKS  # noqa: PLC0415 — таблица предметных проверок
 
-    inv = json.load(open(args.inventory, encoding="utf-8"))
+    inv = _read_json(args.inventory)
     claims = inv.get("claims", [])
     clones = Clones(args.clones or None, args.cache, offline=args.offline)
     api = Api(args.token)
@@ -687,7 +697,7 @@ def main():
     carried = 0
     if os.path.isfile(out_json):
         try:
-            prev = json.load(open(out_json, encoding="utf-8"))
+            prev = _read_json(out_json)
             # v2 уже разделяет свежий срез и историю; v1 мигрируется целиком в историю.
             previous_current = prev.get("current_results")
             if previous_current is None:
@@ -735,7 +745,7 @@ def apply_deep_results(claims, path=None):
     if not os.path.isfile(path):
         return 0
     try:
-        doc = json.load(open(path, encoding="utf-8"))
+        doc = _read_json(path)
     except Exception:  # noqa: BLE001
         return 0
     # Только текущий запуск может менять claims. Для v1 fallback нужен
