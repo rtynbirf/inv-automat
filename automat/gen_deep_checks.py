@@ -4,11 +4,13 @@
 Ключ проверки: (qty, scope, str(value), quote[:48]) — устойчив между прогонами,
 пока не переписаны первоисточники (README/описания/витрина)."""
 import json
-
 import os
-# Источник — deep-verification.json: срез заявлений, на котором строились решения
-# (id/quote стабильны относительно исходного инвентаризационного прогона).
-_DV = os.environ.get("DEEP_DV") or "/home/z/my-project/work/inv-automat/docs/deep-verification.json"
+from pathlib import Path
+
+_ROOT = Path(__file__).resolve().parents[1]
+# Источник — снимок решений и текущий inventory: оба пути переносимы.
+_DV = os.environ.get("DEEP_DV") or str(_ROOT / "docs" / "deep-verification.json")
+_INV = os.environ.get("DEEP_INVENTORY") or str(_ROOT / "docs" / "inventory.json")
 _dv = json.load(open(_DV, encoding="utf-8"))
 UN = [{"id": r["claim_id"], "qty": r["qty"], "value": r["value"], "scope": r["scope"],
        "quote": r.get("quote") or ""} for r in _dv["results"]]
@@ -252,6 +254,35 @@ EXTRA = [{'key': ['songs', 'global', '71', '71 SONGS OFFLINE'], 'id': 221, 'type
 
 for e in EXTRA:
     checks.append(e)
+
+# --- текущий inventory: ни один UNVERIFIABLE claim не остаётся без явного решения ---
+# Для claims, отсутствующих в историческом decision-snapshot, добавляем MANUAL,
+# а не выдумываем автоматический факт. Это сохраняет честный verdict STILL_UNVERIFIABLE.
+if os.path.isfile(_INV):
+    _inventory = json.load(open(_INV, encoding="utf-8"))
+    covered = {tuple(ch["key"]) for ch in checks}
+    for claim in _inventory.get("claims", []):
+        if claim.get("verdict") != "UNVERIFIABLE":
+            continue
+        key = [
+            claim.get("qty"),
+            claim.get("scope") or "global",
+            str(claim.get("value")),
+            (claim.get("quote") or "").strip()[:48],
+        ]
+        if tuple(key) in covered:
+            continue
+        reason = claim.get("note") or "No executable check is established for this inventory snapshot."
+        checks.append({
+            "key": key,
+            "id": claim.get("id"),
+            "type": "manual",
+            "note": (
+                f"Inventory claim {claim.get('id')} remains UNVERIFIABLE; "
+                f"manual limitation: {reason}. This entry does not assert PASS."
+            ),
+        })
+        covered.add(tuple(key))
 
 header = '''# -*- coding: utf-8 -*-
 """deep_checks.py — ТАБЛИЦА ПРЕДМЕТНЫХ ПРОВЕРОК для deep_verify.py.
