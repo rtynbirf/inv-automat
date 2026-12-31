@@ -321,7 +321,7 @@ def core_repos(http, user, max_pages=5):
     return out
 
 
-def portfolio_inventory(http, user, personal_repos=None, max_pages=5):
+def portfolio_inventory(http, user, personal_repos=None, max_pages=5,\n                       organization_logins=None):
     """Build the public portfolio inventory across the user and public orgs.
 
     The legacy claims engine remains account-user scoped. This independent
@@ -332,14 +332,25 @@ def portfolio_inventory(http, user, personal_repos=None, max_pages=5):
     """
     personal = (personal_repos if personal_repos is not None
                 else core_repos(http, user))
-    orgs = []
+    # Public membership discovery is not the same as the declared portfolio
+    # organization scope: an account can have an organization-owned repository
+    # without appearing in /users/{user}/orgs. Merge both sources explicitly.
+    org_by_login = {}
     for page in range(1, max_pages + 1):
         rows = gh_json(http, f"{API}/users/{user}/orgs?per_page=100&page={page}")
         if rows is None:
             raise RuntimeError(f"organization listing unavailable for {user}")
-        orgs.extend(rows)
+        for row in rows:
+            login = row.get("login")
+            if login:
+                org_by_login[login.casefold()] = login
         if len(rows) < 100:
             break
+    for login in organization_logins or []:
+        if not isinstance(login, str) or not login.strip():
+            raise ValueError("organization_logins must contain non-empty logins")
+        org_by_login[login.strip().casefold()] = login.strip()
+    orgs = [{"login": login} for login in org_by_login.values()]
 
     by_full_name = {}
     for row in personal:
