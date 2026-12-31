@@ -75,6 +75,33 @@ class PortfolioInventoryTests(unittest.TestCase):
         rows = M.portfolio_inventory(FakeHttp(urls), "rtynbirf", personal_repos=personal)
         self.assertEqual(len(rows), 1)
 
+    def test_declared_public_org_is_included_without_public_membership(self):
+        personal = [{
+            "id": 1, "name": "personal", "full_name": "rtynbirf/personal",
+            "owner": {"login": "rtynbirf"}, "default_branch": "main",
+            "private": False,
+        }]
+        org_repo = {
+            "id": 2, "name": "genesis", "full_name": "genesis-engine-project/genesis",
+            "owner": {"login": "genesis-engine-project"},
+            "default_branch": "main", "private": False,
+        }
+        urls = {
+            f"{M.API}/users/rtynbirf/orgs?per_page=100&page=1": [],
+            f"{M.API}/orgs/genesis-engine-project/repos?type=public&per_page=100&page=1":
+                [org_repo],
+            f"{M.API}/repos/genesis-engine-project/genesis/commits/main":
+                {"sha": "d" * 40},
+            f"{M.API}/repos/rtynbirf/personal/commits/main":
+                {"sha": "e" * 40},
+        }
+        rows = M.portfolio_inventory(
+            FakeHttp(urls), "rtynbirf", personal_repos=personal,
+            organization_logins=["genesis-engine-project"])
+        self.assertEqual(len(rows), 2)
+        self.assertIn("genesis-engine-project/genesis",
+                      [row["repository"] for row in rows])
+
     def test_unavailable_org_inventory_raises_instead_of_claiming_complete(self):
         class BrokenHttp:
             def get(self, url, accept=None, timeout=45):
