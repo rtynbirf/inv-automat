@@ -189,6 +189,20 @@ class Automat:
                 for name, info in ex.map(work, names):
                     gitdata[name] = info
         repos = crepos if crepos is not None else srepos
+        portfolio_inventory = []
+        portfolio_inventory_error = None
+        try:
+            portfolio_inventory = M.portfolio_inventory(
+                self.c["http"], self.user, personal_repos=repos)
+        except Exception as e:
+            portfolio_inventory_error = str(e)[:240]
+            ev["portfolio_inventory_error"] = portfolio_inventory_error
+        self.c["portfolio_inventory"] = portfolio_inventory
+        self.c["portfolio_inventory_error"] = portfolio_inventory_error
+        ev["portfolio_inventory_repos"] = len(portfolio_inventory)
+        ev["portfolio_inventory_heads_resolved"] = sum(
+            1 for row in portfolio_inventory
+            if row.get("head_status") == "RESOLVED")
         ev["repos"] = len(repos)
         ev["search_total"] = stotal
         ev["core_repos"] = crepos is not None
@@ -378,6 +392,14 @@ class Automat:
                      "run_finished": now_iso()},
             "profile": self.c["user_core"] or {"login": self.user},
             "facts": self.c["facts"], "repos": repos_rows,
+            "portfolio_inventory": self.c.get("portfolio_inventory", []),
+            "portfolio_inventory_status": (
+                "COMPLETE" if self.c.get("portfolio_inventory") and
+                not self.c.get("portfolio_inventory_error") and
+                all(x.get("head_status") == "RESOLVED"
+                    for x in self.c.get("portfolio_inventory", []))
+                else "INCOMPLETE"),
+            "portfolio_inventory_error": self.c.get("portfolio_inventory_error"),
             "git": {n: {k: v for k, v in g.items() if k != "files"}
                     for n, g in self.c["gitdata"].items()},
             "aggregates": self.c["agg"],
