@@ -321,7 +321,7 @@ def core_repos(http, user, max_pages=5):
     return out
 
 
-def portfolio_inventory(http, user, personal_repos=None, max_pages=5,\n                       organization_logins=None):
+def portfolio_inventory(http, user, personal_repos=None, max_pages=5,\n                       organization_logins=None, required_repositories=None):
     """Build the public portfolio inventory across the user and public orgs.
 
     The legacy claims engine remains account-user scoped. This independent
@@ -411,6 +411,14 @@ def portfolio_inventory(http, user, personal_repos=None, max_pages=5,\n         
             "updated_at": row.get("updated_at"),
             "html_url": row.get("html_url"),
         })
+    discovered = {row["repository"].casefold() for row in inventory}
+    missing_required = sorted(
+        name for name in (required_repositories or [])
+        if name.casefold() not in discovered)
+    if missing_required:
+        raise RuntimeError(
+            "required portfolio repositories missing: " +
+            ", ".join(missing_required))
     return inventory
 
 def core_user(http, user):
