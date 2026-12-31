@@ -1,6 +1,6 @@
 {
  "schema": "inv-automat.deep-verification.v2",
- "run": "R20261231T181658Z",
+ "run": "R20261231T182154Z",
  "user": "rtynbirf",
  "claims_total": 213,
  "unverifiable_total": 127,
@@ -37,7 +37,7 @@
    "verdict": "FAIL",
    "note": "заявлено 91, факт 95; api /users/rtynbirf/repos",
    "quote": "RTYNBIRF LΛBS — 91 Worlds. One Organism.",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -53,7 +53,7 @@
    "verdict": "PASS",
    "note": "ДАННЫЕ/ЧИСТОВИКИ/RUVSON_ТЕКСТЫ_71_ПЛОМБЫ.json counts.songs = 71",
    "quote": "71 SONGS OFFLINE",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -69,7 +69,7 @@
    "verdict": "PASS",
    "note": "data/versions.json счётчики.языков = 197",
    "quote": "Offline karaoke universe RUVSON: 71 songs × 197 languages (goal 200). PWA — download it, open it, sing.",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -85,7 +85,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "ревизия канона OSA4 (ModelCheck.lean) в клоне отсутствует: lean-канон живёт в RequestProject/Atlas — заявка ссылается на ревизию, которой нет в main",
    "quote": "| `OSA4/ModelCheck.lean` | MODEL CHECK ядра: исчерпывающий перебор законов на конечных областях (алгебры `PT`, `EffectLevel`, `Belief`; 25 м",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -101,7 +101,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "OSA4/Audit/Torture20.lean в main отсутствует (см. id 14)",
    "quote": "| `OSA4/Audit/Torture20.lean` | тесты T01–T20 как утверждения: `torture_all_pass`, `torture_card = 20`, `torture_no_failures` |",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -117,7 +117,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "2025–2026 — годы в названии слоя устава",
    "quote": "- `УСТАВ-ЭМЕРДЖЕНТНЫЙ.md` — эмерджентный слой: 8 сходящихся принципов П1–П8 + 7 уставов У-1–У-7 (синтез мировых практик 2025–2026).",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -133,7 +133,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "3128 ← «Python 3.12.8»: номер версии, не счёт инструментов",
    "quote": "| X:\\Tools | Python 3.12.8 embeddable, wget.cmd (обёртка curl), 7-Zip (7zr), Notepad++ 8.9.8, Sysinternals (9 exe) |",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -149,7 +149,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«500 МБ» — лимит хранилища Actions, не репо",
    "quote": "Actions-storage квоты приватных репо (лимит 500 МБ был переполнен ×50).",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -165,7 +165,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "8112026 ← дата 08.11.2026 из имени каталога",
    "quote": "- `import/branches-2026-11-08/` — шифротексты релизных ассетов, вынесенных из приватных репо 08.11.2026, с их `__SHA256SUMS.txt`.",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -179,9 +179,9 @@
    "spec_note": "заявлено 26/26; живой прогон Ran 23 tests OK",
    "fact": 23,
    "verdict": "STILL_UNVERIFIABLE",
-   "note": "unittest: Ran 23 tests; $ python3 engine/tests.py → rc=0;  ... ok | test_universal_theorem_poly (__main__.TestKernelVsBruteForce.test_universal_theorem_poly) | POLY: P(z) = гистограмма длин путей из перебора. ... ok | ---------------------------------------------------------------------- | Ran 23 tests in 0.176s | OK",
+   "note": "unittest: Ran 23 tests; $ python3 engine/tests.py → rc=0;  ... ok | test_universal_theorem_poly (__main__.TestKernelVsBruteForce.test_universal_theorem_poly) | POLY: P(z) = гистограмма длин путей из перебора. ... ok | ---------------------------------------------------------------------- | Ran 23 tests in 0.051s | OK",
    "quote": "Проверки: sha256-самоверификация MATCH, **108/108 цитат дословны**, 26/26 тестов PASS.",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -197,7 +197,7 @@
    "verdict": "PASS",
    "note": "файлов ДАННЫЕ/ЧИСТОВИКИ/lyrics = 68",
    "quote": "Пять слоёв: контентный движок (68 песен ЧИСТОВИК — весь корпус с текстами,",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -213,7 +213,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«разогрев 60 сек» — параметр теста, не счёт",
    "quote": "(тест диапазона, разогрев 60 сек, транспонирование ±12 с сохранением",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -229,7 +229,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«~89 МБ» — вес файла, не репо",
    "quote": "Файл лежит **в самом репо** пятью частями (~89 МБ, лимит git — 100 МБ",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -245,7 +245,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«1 смысл = 1 репо» — доктрина",
    "quote": "> 1 смысл = 1 репо: здесь живёт единый ZIP комплекта мета-управления домом — и ничего больше.",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -261,7 +261,7 @@
    "verdict": "PASS",
    "note": "pytest: 33 passed — пройдено 33; $ make verify → rc=0; 5/135 (CODEQL HYGIENE)... \u001b[32m✓\u001b[0m | ══════════════════════════════════════════════════════════════ |   Result: 33 passed, 0 failed (of 33 claims) |   All claims verified. Repo is reproducible. | ══════════════════════════════════════════════════════════════",
    "quote": "Personal sovereign media-OS. 5-layer LFS-style self-bootstrapping repo. SINGULYAR Emergent Intent Runtime v0.6. 35 ADRs. make verify 33/33. ",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -277,7 +277,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«×4» — звенья цепи аттестаций релиза, не счёт тестов",
    "quote": "| Последний релиз | **v3.25.0** (2026-11-06) · 8 артефактов · цепь аттестаций ×4 (cosign + SLSA) |",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -293,7 +293,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "число пройденных тестов не распознано; $ bash -c 'cd runtime && python3 -m pytest -q 2>&1 | tail -3' → rc=0; /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3: No module named pytest",
    "quote": "| 01  | SINGULYAR EIR passes all 295 tests (including real `os._exit` between effect and recording, +12 new for v0.6 phrase matching) | `cd ",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -312,7 +312,7 @@
    "verdict": "PASS",
    "note": "вывод содержит 84/84 — ожидаемая пара найдена в выводе; $ make verify → rc=0; 5/135 (CODEQL HYGIENE)... \u001b[32m✓\u001b[0m | ══════════════════════════════════════════════════════════════ |   Result: 33 passed, 0 failed (of 33 claims) |   All claims verified. Repo is reproducible. | ══════════════════════════════════════════════════════════════",
    "quote": "| 27  | ARCHIVARIUS v1.3.1 selftest 84/84 (v3.22.0)                                                                                   | `pyt",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -331,7 +331,7 @@
    "verdict": "PASS",
    "note": "вывод содержит 130/130 — ожидаемая пара найдена в выводе; $ make verify → rc=0; 5/135 (CODEQL HYGIENE)... \u001b[32m✓\u001b[0m | ══════════════════════════════════════════════════════════════ |   Result: 33 passed, 0 failed (of 33 claims) |   All claims verified. Repo is reproducible. | ══════════════════════════════════════════════════════════════",
    "quote": "| 28  | Polymath-agent v3.8.0 selftest 130/130 (v3.22.0)                                                                              | `pyt",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -350,7 +350,7 @@
    "verdict": "PASS",
    "note": "вывод содержит 60/60 — ожидаемая пара найдена в выводе; $ make verify → rc=0; 5/135 (CODEQL HYGIENE)... \u001b[32m✓\u001b[0m | ══════════════════════════════════════════════════════════════ |   Result: 33 passed, 0 failed (of 33 claims) |   All claims verified. Repo is reproducible. | ══════════════════════════════════════════════════════════════",
    "quote": "| 29  | HOLOS agent v2.0 selftest 60/60 (stdlib-only)                                                                                 | `pyt",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -369,7 +369,7 @@
    "verdict": "PASS",
    "note": "вывод содержит 13/13 — ожидаемая пара найдена в выводе; $ make verify → rc=0; 5/135 (CODEQL HYGIENE)... \u001b[32m✓\u001b[0m | ══════════════════════════════════════════════════════════════ |   Result: 33 passed, 0 failed (of 33 claims) |   All claims verified. Repo is reproducible. | ══════════════════════════════════════════════════════════════",
    "quote": "| 30  | POLIMAT_PIPELINE v1.2 selftest 13/13 (v3.24.1)                                                                                | `pyt",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -388,7 +388,7 @@
    "verdict": "PASS",
    "note": "вывод содержит 30/30 — ожидаемая пара найдена в выводе; $ make verify → rc=0; 5/135 (CODEQL HYGIENE)... \u001b[32m✓\u001b[0m | ══════════════════════════════════════════════════════════════ |   Result: 33 passed, 0 failed (of 33 claims) |   All claims verified. Repo is reproducible. | ══════════════════════════════════════════════════════════════",
    "quote": "| 31  | POLIMAT-ARCHIVARIUS v2.1 selftest 30/30 (holon agent, genome v2)                                                              | `pyt",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -407,7 +407,7 @@
    "verdict": "PASS",
    "note": "вывод содержит 135/135 — ожидаемая пара найдена в выводе; $ make verify → rc=0; 5/135 (CODEQL HYGIENE)... \u001b[32m✓\u001b[0m | ══════════════════════════════════════════════════════════════ |   Result: 33 passed, 0 failed (of 33 claims) |   All claims verified. Repo is reproducible. | ══════════════════════════════════════════════════════════════",
    "quote": "| 32  | Polymath-agent v3.10.0 selftest 135/135 (C5 GATE ANTI-VACUUM, линия СуперЗ)                                                   | `pyt",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -423,7 +423,7 @@
    "verdict": "PASS",
    "note": "pytest: 33 passed — пройдено 33; $ make verify → rc=0; 5/135 (CODEQL HYGIENE)... \u001b[32m✓\u001b[0m | ══════════════════════════════════════════════════════════════ |   Result: 33 passed, 0 failed (of 33 claims) |   All claims verified. Repo is reproducible. | ══════════════════════════════════════════════════════════════",
    "quote": "**To reproduce**: clone this repo, run `make verify`. You will see the same 33/33 PASS result.",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -439,7 +439,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "310 ← «Python 3.10+»; настоящая заявка — zero dependencies (runtime stdlib-only)",
    "quote": "- **`runtime/` alone** — SINGULYAR EIR v0.6 is self-contained, MIT-licensed, zero dependencies (Python 3.10+, standard library only). Drop i",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -455,7 +455,7 @@
    "verdict": "PASS",
    "note": "записей в glavy = 2",
    "quote": "> Собрана 2026-11-11 из 2 репозиториев аккаунта rtynbirf. Каждая глава — снимок `main` оригинала на дату сборки (см. `PROVENANCE.md` внутри ",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -471,7 +471,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«План на 7 дней» — название страницы расширения",
    "quote": "- **Страница «План на 7 дней»** (`guide.html`, она же options page): чек-лист, настройки Brave/Firefox/NextDNS, таблица отказа от обучения, ",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -487,7 +487,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "204 ← «дверь 204»: номер двери, не счёт тестов",
    "quote": "make test     # дверь 204 · дверь 403 Void · удаление ломает boot",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -503,7 +503,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "PDF-отчёт: имя артефакта в клоне не идентифицировано",
    "quote": "- **Формат:** CSV (UTF-8 BOM, 17 колонок), JSON, XLSX (4 листа), PDF-отчёт (10+ страниц)",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -519,7 +519,7 @@
    "verdict": "FAIL",
    "note": "заявлено 91, факт 95; api /users/rtynbirf/repos",
    "quote": "**Создать одно работающее Семантическое ядро текста:** смысл = Дисциплина мышления = культура = человек. Аккаунт из 91 репозитория — единый ",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -535,7 +535,7 @@
    "verdict": "PASS",
    "note": "rc=0 — прогон завершился rc=0; $ node cookie-vault/scripts/crypto_smoke.mjs → rc=0; b3b0823782...] | PASS  different PIN -> different fingerprint | PASS  wrong PIN -> failure | PASS  tampered ciphertext -> failure | PASS  PBKDF2_ITERATIONS >= 600000  [600000] | PASS  record fields complete | crypto smoke: passed=8 failed=0 | CRYPTO SMOKE PASS",
    "quote": "4. **КРИПТО** — `crypto_smoke.mjs`: 8 тестов WebCrypto.",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -551,7 +551,7 @@
    "verdict": "FAIL",
    "note": "заявлено 91, факт 95; api /users/rtynbirf/repos",
    "quote": "[MIT](LICENSE) · © 2026 Полимат-Универсум (rtynbirf) · Канон флота: MIT (91 репо дома; пересчёт 2026-12-09).",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -567,7 +567,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "TerminalGate 6/7 — самооценка системы (заявлено самой цитатой)",
    "quote": "4. **TerminalGate 6/7 PASS (85.7%)** — метрика, определённая самой системой. Самооценка, не внешний суд.",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -583,7 +583,7 @@
    "verdict": "PASS",
    "note": "записей в glavy = 2",
    "quote": "> Собрана 2026-11-11 из 2 репозиториев аккаунта rtynbirf. Каждая глава — снимок `main` оригинала на дату сборки (см. `PROVENANCE.md` внутри ",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -599,7 +599,7 @@
    "verdict": "PASS",
    "note": "записей в glavy = 2",
    "quote": "> Собрана 2026-11-11 из 2 репозиториев аккаунта rtynbirf. Каждая глава — снимок `main` оригинала на дату сборки (см. `PROVENANCE.md` внутри ",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -615,7 +615,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "каталог 2444×34: файл каталога в клоне не обнаружен (guard ссылается на внешний контур)",
    "quote": "санитайзеры ASan+UBSan; каталог инструментов 2444 позиции × 34 категории;",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -631,7 +631,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "№102 — номер пункта changelog domovoy-tweaker, не счёт зависимостей",
    "quote": "группы функций с зависимостями поверх профилей (№102); явная миграция журнала",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -647,7 +647,7 @@
    "verdict": "PASS",
    "note": "ДАННЫЕ/ЧИСТОВИКИ/registry.json counts.tracks = 68",
    "quote": "- `ruvson-lyrics` (приватный дом) — корпус 68 треков RUVSON как граф задач (пересчёт 2026-12-09):",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -663,7 +663,7 @@
    "verdict": "PASS",
    "note": "записей в glavy = 6",
    "quote": "> Собрана 2026-11-11 из 6 репозиториев аккаунта rtynbirf. Каждая глава — снимок `main` оригинала на дату сборки (см. `PROVENANCE.md` внутри ",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -679,7 +679,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "смешанный знаменатель строки главы (число из другой колонки)",
    "quote": "| [polymath-tools-atlas](https://github.com/rtynbirf/ekspozicii/tree/main/glavy/polymath-tools-atlas) | [оригинал](https://github.com/rtynbi",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -695,7 +695,7 @@
    "verdict": "PASS",
    "note": "единиц 7/7",
    "quote": "Книга: 7 автономных HTML-экспозиций одним томом — Эволюция Веба, Хроника Windows, Язык сквозь эпохи (2 редакции), философия языка, TOOLS-ATL",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -711,7 +711,7 @@
    "verdict": "PASS",
    "note": "записей в glavy = 2",
    "quote": "> Собрана 2026-11-11 из 2 репозиториев аккаунта rtynbirf. Каждая глава — снимок `main` оригинала на дату сборки (см. `PROVENANCE.md` внутри ",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -727,7 +727,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«1 смысл = 1 репо» — доктрина",
    "quote": "> 1 смысл = 1 репо: это хранилище ЗНАНИЙ (тексты, досье, гайды), не кода и не адресов",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -743,7 +743,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "число пройденных тестов не распознано; $ python3 -m pytest -q tests/ 2>&1 | tail -3 → rc=0; /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3: No module named pytest",
    "quote": "проверенный Voice Fidelity Engine 0.5.0 (41/41 тестов воспроизведены независимо).",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -759,7 +759,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "нет файлов: АВТОМАТ_ДИСЦИПЛИНЫ_МЫШЛЕНИЯ.md",
    "quote": "канона. Дом — конечный автомат: автомат статуса (8 состояний × 12 событий = 96 клеток) и",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -775,7 +775,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "нет файлов: АВТОМАТ_ДИСЦИПЛИНЫ_МЫШЛЕНИЯ.md",
    "quote": "автомат дисциплины мышления (10 состояний × 12 событий = 120 клеток), грамматика одна —",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -791,7 +791,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "60/60 — «независимый прогон из чистого клона»: скрипт этого прогона в клоне не идентифицирован; pytest-набор 40/40 подтверждён отдельно (id 124)",
    "quote": "| Проверки | независимый прогон из чистого клона GitHub — **60/60 PASS** · pytest **40/40** · ДМ-автомат **67/67** · закон `dm/automaton_del",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -807,7 +807,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "число пройденных тестов не распознано; $ bash -c 'cd singulyar_host && python3 -m pytest -q 2>&1 | tail -3' → rc=0; /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3: No module named pytest",
    "quote": "| Проверки | независимый прогон из чистого клона GitHub — **60/60 PASS** · pytest **40/40** · ДМ-автомат **67/67** · закон `dm/automaton_del",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -823,7 +823,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "E2E-стенд на живом сервере — среда без такого стенда",
    "quote": "| Fetch-цепочка целиком через брокер | VERIFIED | `E2E_TEST=PASS` — 36 случаев (T1–T29, 271 проверка) на живом локальном сервере |",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -839,7 +839,7 @@
    "verdict": "PASS",
    "note": "совпадений #\\[test\\] по 14 файлам = 123; выросло 101→123 (заявка ≥)",
    "quote": "| HTML-токенизатор (подмножество WHATWG §13.5): данные, теги, семейство атрибутов, комментарии (включая `--!>`), фиктивный комментарий, DOCT",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -855,7 +855,7 @@
    "verdict": "STALE",
    "note": "снимок: заявлено 128, живой факт 123",
    "quote": "| Числовые символьные ссылки с нормативной таблицей windows-1252 (0x80–0x9F) и правилами U+FFFD | VERIFIED | юнит-тесты: `&#128;`→€, `&#xD80",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -871,7 +871,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "пункт спецификации CSS-каскада, не страницы",
    "quote": "| Каскад (author origin): победитель = max(important, inline, специфичность, порядок источника); инлайн-стиль бьёт обычные правила листа, `!",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -887,7 +887,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "11 — юнит-тесты подсекции href (RFC 3986 §5); сумма #[test] по всем модулям — 123: знаменатели разные",
    "quote": "| Разрешение href ссылок (подмножество RFC 3986 §5): абсолютный/scheme-relative/абсолютный путь/относительный со снятием dot-сегментов, quer",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -903,7 +903,7 @@
    "verdict": "PASS",
    "note": "совпадений #\\[test\\] по 14 файлам = 123; выросло 111→123 (заявка ≥)",
    "quote": "фолда регистра); юнит-тесты 111→123.",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -919,7 +919,7 @@
    "verdict": "PASS",
    "note": "len(tools) = 42; выросло 41→42 (заявка ≥)",
    "quote": "| Инструменты из открытого source загружены? | ✅ Реестр **41 инструмента** `tools/open_source_tools.json` (ComfyUI, FLUX.1-schnell, SDXL, Wa",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -935,7 +935,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«# 1» — нумерация примера в документе",
    "quote": "# 1. картинка с самокритикой (требуется z-ai CLI или --llm ollama)",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -951,7 +951,7 @@
    "verdict": "PASS",
    "note": "unittest: Ran 11 tests; $ python3 test_relomat.py → rc=0; TestCanon.test_roles_are_sets_from_dual_codes) ... ok | test_same_requires_role_intersection (__main__.TestCanon.test_same_requires_role_intersection) ... ok | ---------------------------------------------------------------------- | Ran 11 tests in 0.001s | OK",
    "quote": "Исполнение канона — автомат **relomat** (см. соседний репозиторий): unittest 11/11, верификация строк",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -967,7 +967,7 @@
    "verdict": "PASS",
    "note": "unittest: Ran 11 tests; $ python3 test_relomat.py → rc=0; TestCanon.test_roles_are_sets_from_dual_codes) ... ok | test_same_requires_role_intersection (__main__.TestCanon.test_same_requires_role_intersection) ... ok | ---------------------------------------------------------------------- | Ran 11 tests in 0.001s | OK",
    "quote": "Исполнение канона — автомат **relomat** (см. соседний репозиторий): unittest 11/11, верификация строк",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -983,7 +983,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "2026 — год трендов в названии досье",
    "quote": "| `dossier/trends-2026-emergent.md` | Мировые тренды практик 2026 → эмерджентные кандидаты 1146–1151 (РЕЛОМАТ 7/7) |",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -999,7 +999,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«≤ 1 ГБ» — бюджет Pages, не счёт страниц",
    "quote": "- **Почему отдельное тело**: у выкладки singulyar свой бюджет Pages ≤ 1 ГБ при",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1015,7 +1015,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "7170 — seed FORK 3, не счёт тестов",
    "quote": "МАНИФЕСТ ИНВАРИАНТА · FORK 3 · v0.2.3 · CONDITIONAL PASS · seed 7170 · stdlib-only · порождение должно мочь быть опровергнутым",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1031,7 +1031,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "7170 — seed релиза, не счёт тестов",
    "quote": "**Вердикт FORK 3 = PARTIAL/CONTESTED (опровергнут слепым клон-судом W3) · Статус релиза v0.2.3 = CONDITIONAL PASS · seed = 7170 · stdlib-onl",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1047,7 +1047,7 @@
    "verdict": "PASS",
    "note": "rc=0 — прогон завершился rc=0; $ python3 run_all.py → rc=0; .json | МАНИФЕСТ ИНВАРИАНТА · FORK 3 · v0.2.3 · seed=7170 · stdlib-only | ==================================================================== | ==================================================================== | ТАКТ ЗАКРЫТ · ЛЕНТЫ ПОДПИСАНЫ · ИСТОРИЯ ЦЕЛА",
    "quote": "Слепой клон-суд R4–R6 (2026-11-18): 10 дефектных клеток, BREAK-претензия C10-T2b. Механика: 8/8 PASS. ПОЛНЫЙ PASS — только через внешнего су",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1063,7 +1063,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«7170 живых языков» — референт канон-вселенной манифеста, не языки репо",
    "quote": "2. **C02 T2a fixed.** Референт числа 7170 восстановлен: «7170 живых языков» (было «7170 адресаций» — референт смещён). C02: DRIFT → SOFT.",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1079,7 +1079,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«# 1. Зависимости» — номер раздела",
    "quote": "# 1. Зависимости",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1098,7 +1098,7 @@
    "verdict": "PASS",
    "note": "вывод содержит 24/24 — ожидаемая пара найдена в выводе; $ pip3 install -q -r requirements.txt → rc=0; $ python3 revo.py selftest → rc=0; 3 скелетов, n_frames=3, SHA256 1:1 | --- selftest 24/24 | /tmp/inv-deep-cache/revo/revo.py:341: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead. |   px = list(region.getdata())",
    "quote": "- ✅ v2 автономия: compose → render → критик → рефайн → autolog; selftest **24/24** (ядро + сервер + проекты + M5 + M6);",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1114,7 +1114,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "21/21 — смоук M5 на дату 2026-11-09; текущий selftest 24/24 проверяется отдельно (id 75)",
    "quote": "- ✅ реестр рендер-бэкендов (F-25: `backend_registry.py` + плагин `poster`, новый бэкенд = файл в backends/ без правки ядра) и image2layout (",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1130,7 +1130,7 @@
    "verdict": "PASS",
    "note": "записей в glavy = 6",
    "quote": "> Собрана 2026-11-11 из 6 репозиториев аккаунта rtynbirf. Каждая глава — снимок `main` оригинала на дату сборки (см. `PROVENANCE.md` внутри ",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1146,7 +1146,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«1 смысл = 1 репо» — доктрина",
    "quote": "> 1 смысл = 1 репо: это библиотека ПЕРЕИСПОЛЬЗУЕМОГО КОДА, не знаний и не адресов",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1162,7 +1162,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«157 голосов» — название песни",
    "quote": "- **Песня «157 голосов»** — вторая встроенная композиция (эхо флагмана СИНГУЛЯР), минус и гид синтезируются в браузере;",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1178,7 +1178,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "«2 демо» — фичи приложения; нужен запуск в браузере",
    "quote": "демо: синтез офлайн        свой трек: decode + (L−R)/√2",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1194,7 +1194,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "число из описания ограничений, не комнаты",
    "quote": "Честные ограничения прототипа: минус-вокал методом центр-канала не справляется с широкими сведениями (ML-стемы — фаза 2); оценка точности пи",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1210,7 +1210,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«фазы 0–5» — дорожная карта, не зависимости",
    "quote": "| [`docs/04-roadmap.md`](docs/04-roadmap.md) | фазы 0–5, зависимости, KPI |",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1226,7 +1226,7 @@
    "verdict": "PASS",
    "note": "совпадений \"num\" в ruvson-catalog.js = 63",
    "quote": "ruvson-catalog.js     # каталог RUVSON целиком: 63 трека с текстами (генерируется из ruvson-lyrics)",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1240,9 +1240,9 @@
    "spec_note": "",
    "fact": null,
    "verdict": "STILL_UNVERIFIABLE",
-   "note": "число пройденных тестов не распознано; $ node --test tests/ → rc=1;   requireStack: [] | } | Node.js v24.24.0 | ✖ tests (27.356059ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 34.958718 | ✖ failing tests: | test at tests:1:1 | ✖ tests (27.356059ms) |   'test failed'",
+   "note": "число пройденных тестов не распознано; $ node --test tests/ → rc=1;   requireStack: [] | } | Node.js v24.24.0 | ✖ tests (36.179412ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 66.065938 | ✖ failing tests: | test at tests:1:1 | ✖ tests (36.179412ms) |   'test failed'",
    "quote": "npm test        # unit-тесты чистой логики (Node ≥ 18, без зависимостей)",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1258,7 +1258,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«1 смысл = 1 репо» — доктрина",
    "quote": "> 1 смысл = 1 репо: карта публичного слоя дома, которую считает машина и",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1274,7 +1274,7 @@
    "verdict": "PASS",
    "note": "map.json languages = 7",
    "quote": "| Артефакт | `MAP.md` + `map.json` — сборка 2026-11-25T20:27:04+00:00: 91 публичных репо, 7 языков, 83 пуша за 30 дней |",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1290,7 +1290,7 @@
    "verdict": "PASS",
    "note": "записей в glavy = 6",
    "quote": "> Собрана 2026-11-11 из 6 репозиториев аккаунта rtynbirf; снимки глав сведены с живыми HEAD оригиналов тактом «ФОНД 71 ЕДИНЫЙ» 2026-12-01. К",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1306,7 +1306,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "71 = 68 чистовиков + 3 ASR-транскрипции (составная метрика); компонент 68 подтверждён реестром (id 12/106/166)",
    "quote": "Книга: песенная вселенная RUVSON/СИНГУЛЯР одним томом — тексты 71 трека (68 чистовиков + 3 честные ASR-транскрипции), станок RSE-2, караоке-",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1322,7 +1322,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«## 8. Тесты» — номер раздела README",
    "quote": "## 8. Тесты",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1336,9 +1336,9 @@
    "spec_note": "",
    "fact": 31,
    "verdict": "PASS",
-   "note": "unittest: Ran 31 tests; $ python3 test_v05.py → rc=0; tness.test_24_fixed_point_trajectory_verified) ... ok | test_25_tampered_trajectory_refuted (__main__.TestWitness.test_25_tampered_trajectory_refuted) ... ok | ---------------------------------------------------------------------- | Ran 31 tests in 0.023s | OK",
+   "note": "unittest: Ran 31 tests; $ python3 test_v05.py → rc=0; tness.test_24_fixed_point_trajectory_verified) ... ok | test_25_tampered_trajectory_refuted (__main__.TestWitness.test_25_tampered_trajectory_refuted) ... ok | ---------------------------------------------------------------------- | Ran 31 tests in 0.020s | OK",
    "quote": "| [genesis-v05](genesis-v05) | НЕРАЗДЕКОДИРОВАН | 1651 | 339887 KB | GENESIS v0.5: Operator Genesis + неподвижная точка x*=T(x*) — метаопера",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1354,7 +1354,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "seed 7170 — не счёт тестов",
    "quote": "| [invariant-manifest](invariant-manifest) | НЕРАЗДЕКОДИРОВАН | 601 | 4461 KB | МАНИФЕСТ ИНВАРИАНТА · FORK 3 · v0.2.3 · CONDITIONAL PASS · s",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1370,7 +1370,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "исторический аудит зеркала v1 (68 записей при 69 репо)",
    "quote": "- дыра первой зеркалировки (`.github`, 68 записей манифеста при 69 репо; dot-слепой глоб `*.git` генератора v1) лечится `gen_manifest.py` (o",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1386,7 +1386,7 @@
    "verdict": "FAIL",
    "note": "заявлено 91, факт 95; api /users/rtynbirf/repos",
    "quote": "Канон правил агентов: `.github/AGENTS.md` (наследуется всеми 91 репо; пересчёт 2026-12-09).",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1402,7 +1402,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "gates 83 PASS — результат witness-прогона на данных; нужен live-прогон",
    "quote": "gates:            83 PASS / 1 FAIL / 36 UNKNOWN",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1418,7 +1418,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "all-pass 5/24 — состояние гейтов на снимок данных",
    "quote": "all-pass:         5/24",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1434,7 +1434,7 @@
    "verdict": "FAIL",
    "note": "заявлено 91, факт 95; api /users/rtynbirf/repos",
    "quote": "- Аккаунт: rtynbirf «Полимат-Универсум», 91 публичный репозиторий (пересчёт 2026-12-09), создан 2022-12-01.",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1450,7 +1450,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«Лингвистический код: 20 языков» — название издания",
    "quote": "- Вселено: `linguistic-code` — издание «Лингвистический код: 20 языков»; `domovoy-ritual` — настоящий Закон и Домовой.",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1466,7 +1466,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«7 ядра» — доля из 17 приёмок make verify; полный прогон проверяется в CI репозитория",
    "quote": "make verify    # 17 живых приёмок (unittest: 7 ядра + 10 контура)",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1482,7 +1482,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "310 ← «Python 3.10+»; заявка — stdlib only",
    "quote": "Зависимости: Python 3.10+ (stdlib only). Ничего скачивать не нужно.",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1498,7 +1498,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "знаменатель «11 типов» — канон описания; ANN_ORDER несёт 9 порядковых, словарь описаний шире: счёт зависит от выбранного знаменателя",
    "quote": "РЕЛОМАТ — канон типизированных отношений как конечный детерминированный автомат: SAME, IS-A, PART-OF, TOOL-OF, METHOD-OF, RELATED, COMPLEMEN",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1514,7 +1514,7 @@
    "verdict": "PASS",
    "note": "unittest: Ran 11 tests; $ python3 test_relomat.py → rc=0; TestCanon.test_roles_are_sets_from_dual_codes) ... ok | test_same_requires_role_intersection (__main__.TestCanon.test_same_requires_role_intersection) ... ok | ---------------------------------------------------------------------- | Ran 11 tests in 0.001s | OK",
    "quote": "**ВЕРСИЯ:** 1.0 · **ДАТА:** 2026-11-20 · **СТАТУС:** работает (unittest 11/11 · пары 43/43 · эмерджентные 11/11)",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1530,7 +1530,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«4/4» — строка таблицы ловушек, не счёт инструментов",
    "quote": "| Категориальные ловушки (категория×метод, свойство×инструмент, экземпляр×класс) | 4/4 |",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1546,7 +1546,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "22 ← «Node 22/24»: версия платформы, не счёт тестов",
    "quote": "| **CI/CD** | Тесты на Node 22/24, CodeQL (`security-extended`), авто-публикация образа в GHCR (Node 22 LTS), Dependabot (npm+docker+actions",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1562,7 +1562,7 @@
    "verdict": "PASS",
    "note": "совпадений \\btest\\s*\\( в backend/test/smoke.js = 2",
    "quote": "test/smoke.js         2 интеграционных smoke-блока · 107 проверок (REST+WS+security, изолированная БД)",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1578,7 +1578,7 @@
    "verdict": "FAIL",
    "note": "заявлено 91, факт 95; api /users/rtynbirf/repos",
    "quote": "Настроено API по всем 91 репо (пересчёт 2026-12-09; архивы — read-only):",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1594,7 +1594,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«за 15 минут» — темп доктрины, не счёт",
    "quote": "## БЫСТРЫЙ СТАРТ: НОВОЕ РЕПО ЗА 15 МИНУТ",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1610,7 +1610,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "512711 ← «правило 51, 27.11.2026»: номер правила и дата",
    "quote": "### Соц-превью · правило страниц (правило 51, 27.11.2026)",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1624,9 +1624,9 @@
    "spec_note": "",
    "fact": 31,
    "verdict": "PASS",
-   "note": "unittest: Ran 31 tests; $ python3 test_v05.py → rc=0; tness.test_24_fixed_point_trajectory_verified) ... ok | test_25_tampered_trajectory_refuted (__main__.TestWitness.test_25_tampered_trajectory_refuted) ... ok | ---------------------------------------------------------------------- | Ran 31 tests in 0.023s | OK",
+   "note": "unittest: Ran 31 tests; $ python3 test_v05.py → rc=0; tness.test_24_fixed_point_trajectory_verified) ... ok | test_25_tampered_trajectory_refuted (__main__.TestWitness.test_25_tampered_trajectory_refuted) ... ok | ---------------------------------------------------------------------- | Ran 31 tests in 0.019s | OK",
    "quote": "GENESIS v0.5: Operator Genesis + неподвижная точка x*=T(x*) — метаоператор M, Ψ-эмерджентность, Reconcile, свидетель W; 31 тест; CI eженедел",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1640,9 +1640,9 @@
    "spec_note": "",
    "fact": 31,
    "verdict": "PASS",
-   "note": "unittest: Ran 31 tests; $ python3 test_v05.py → rc=0; tness.test_24_fixed_point_trajectory_verified) ... ok | test_25_tampered_trajectory_refuted (__main__.TestWitness.test_25_tampered_trajectory_refuted) ... ok | ---------------------------------------------------------------------- | Ran 31 tests in 0.023s | OK",
+   "note": "unittest: Ran 31 tests; $ python3 test_v05.py → rc=0; tness.test_24_fixed_point_trajectory_verified) ... ok | test_25_tampered_trajectory_refuted (__main__.TestWitness.test_25_tampered_trajectory_refuted) ... ok | ---------------------------------------------------------------------- | Ran 31 tests in 0.019s | OK",
    "quote": "python3 test_v05.py            # 31 тест",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1658,7 +1658,7 @@
    "verdict": "PASS",
    "note": "data/genesis-v04.json history.repos = 85",
    "quote": "- `data/genesis-v04.json` — реальные находки флота rtynbirf: 85 репо, 13960 коммитов,",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1674,7 +1674,7 @@
    "verdict": "PASS",
    "note": "data/genesis-v04.json history.total_commits = 13960",
    "quote": "- `data/genesis-v04.json` — реальные находки флота rtynbirf: 85 репо, 13960 коммитов,",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1690,7 +1690,7 @@
    "verdict": "PASS",
    "note": "ДАННЫЕ/ЧИСТОВИКИ/RUVSON_ТЕКСТЫ_71_ПЛОМБЫ.json counts.songs = 71",
    "quote": "Офлайн-ядро караоке-вселенной RUVSON: **71 песня · флагман «Когда теряем» на 157 языках (конвейер: 197) · ОРКЕСТРАТОР ·15 · ОС из 17 модулей",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1706,7 +1706,7 @@
    "verdict": "PASS",
    "note": "файлов ДАННЫЕ/флагман_157_языков/srt = 157",
    "quote": "Офлайн-ядро караоке-вселенной RUVSON: **71 песня · флагман «Когда теряем» на 157 языках (конвейер: 197) · ОРКЕСТРАТОР ·15 · ОС из 17 модулей",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1722,7 +1722,7 @@
    "verdict": "PASS",
    "note": "data/versions.json счётчики.миров = 6",
    "quote": "| Миры | **6 миров** (4 живых ветки: rumu, minus-fond, данные-дислокация, склад-полимата · могильник main в теге MAIN-2026-11-11 · слепок ×5",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1738,7 +1738,7 @@
    "verdict": "PASS",
    "note": "data/versions.json счётчики.языков = 197",
    "quote": "| Языки флагмана | **197** (цель 200) | versions.json → `счётчики.языков` (157 реальных srt+txt — `ДАННЫЕ/флагман_157_языков/` + 40 конвейер",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1754,7 +1754,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "канон-страница «ФУНДАМЕНТ» не несёт машинных меток страниц; нужен рендер",
    "quote": "СИНГУЛЯР_27_ФУНДАМЕНТ.html        ·27 «ФУНДАМЕНТ» — визуальный канон v3.0 «Ambient OS»: 15 страниц",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1770,7 +1770,7 @@
    "verdict": "PASS",
    "note": "файлов ДАННЫЕ/ЧИСТОВИКИ/lyrics = 68",
    "quote": "ДАННЫЕ/                           Тексты 68 песен (srt/lrc/txt; пересчёт 2026-12-09),",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1786,7 +1786,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«·16/·17/…·21» — номера модулей, не счёт тестов",
    "quote": "ИНСТРУМЕНТЫ/                      Grabber + алгоритм + тесты ·16/·17/·18/·19/·20/·21 (Fusion, QR, зал, сервер,",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1802,7 +1802,7 @@
    "verdict": "PASS",
    "note": "зелёных проб в выводе: 63; $ node ИНСТРУМЕНТЫ/test_s18_logic.js → rc=0; гнор |   ✓ COUNTDOWN у обоих |   ✓ startAt в будущем |   ✓ повторный отсчёт запрещён |   ✓ SINGING у обоих |   ✓ один DN не завершает |   ✓ все finished → FINISH |   ✓ манифест собран |   ✓ гость взял руль |   ✓ участник-хост удалён | ИТОГО: passed=63 failed=0",
    "quote": "- Тесты: логика 63/63 (node, реальный код страницы; пересчёт 2026-12-09), браузер 29/29 (Playwright: полный цикл события + реле).",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1818,7 +1818,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«·19» — номер модуля; серверная проба «12/12» подтверждена живым прогоном (12 зелёных)",
    "quote": "- Тесты: ·19+сервер 12/12 (node --test, живой сервер на случайном порту), ·18 логика 55/55 (после патча),",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1834,7 +1834,7 @@
    "verdict": "PASS",
    "note": "зелёных проб в выводе: 58; $ node ИНСТРУМЕНТЫ/test_s20_logic.js → rc=0; адает: OK | bridge.uptime не падает: OK | voice.exact: OK | voice.prefix: OK | voice.underscore в данных: OK | voice.miss → null: OK | voice.пусто → null: OK | voice.без языка → null: OK | split.Ttae: OK | split.AnNyeong: OK | split.DongJing: OK | ALL LOGIC OK",
    "quote": "- Тесты: логика **58/58** (`node ИНСТРУМЕНТЫ/test_s20_logic.js` — синтаксис, романизация 11, прогоны 2, чипы 5,",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1850,7 +1850,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«языки 17» — параметр модуля моста (·20), не счёт корпуса",
    "quote": "языки 17, фильтр моста 6, голос 6, сплит-регрессии 3), браузер **28/28** (Playwright: бандл грузится, чипы",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1866,7 +1866,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«·18/·20 переведены» — история инфраструктуры тестов",
    "quote": "0 ошибок консоли). Косяк среды: python `http.server` в песочнице виснет → тесты ·18/·20 переведены на",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1880,9 +1880,9 @@
    "spec_note": "мосты s55: живой прогон решает",
    "fact": 11,
    "verdict": "PASS",
-   "note": "зелёных проб в выводе: 11; $ node ИНСТРУМЕНТЫ/test_nit_s55_mosty.mjs → rc=0; а в SG65 (СИНГУЛЯР_26_ЛИНИЯ.html) (0.496813ms) | ✔ обратная нить: ·55 помнит все девять дверей (сг47-помеченные мосты с их стороны) (0.319504ms) | ℹ tests 11 | ℹ suites 0 | ℹ pass 11 | ℹ fail 0 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 12.881474",
+   "note": "зелёных проб в выводе: 11; $ node ИНСТРУМЕНТЫ/test_nit_s55_mosty.mjs → rc=0; ка в SG65 (СИНГУЛЯР_26_ЛИНИЯ.html) (0.38967ms) | ✔ обратная нить: ·55 помнит все девять дверей (сг47-помеченные мосты с их стороны) (0.223013ms) | ℹ tests 11 | ℹ suites 0 | ℹ pass 11 | ℹ fail 0 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 10.195916",
    "quote": "- Тесты: мосты 11/11 (пересчёт 2026-12-09: node ИНСТРУМЕНТЫ/test_nit_s55_mosty.mjs — 11 pass / 0 fail), ·21 логика расширена (след), новый",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1898,7 +1898,7 @@
    "verdict": "STALE",
    "note": "снимок: заявлено 147, живой факт 149",
    "quote": "мозг 30 · транспорт 9 · данные 384 · тесты/инструменты 147 · документы 14 ·",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1914,7 +1914,7 @@
    "verdict": "STALE",
    "note": "снимок: заявлено 147, живой факт 149",
    "quote": "мозг 30 · транспорт 9 · данные 384 · тесты/инструменты 147 · документы 14 ·",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1928,9 +1928,9 @@
    "spec_note": "мосты crystal: песочница 30/30",
    "fact": 30,
    "verdict": "PASS",
-   "note": "зелёных проб в выводе: 30; $ node ИНСТРУМЕНТЫ/test_crystal_bridges.mjs → rc=0; l: без подписи — честный текст; причина попадает в событие (0.038584ms) | ✔ call.signal: публикация через мост и schema-легальность (0.161157ms) | ℹ tests 30 | ℹ suites 0 | ℹ pass 30 | ℹ fail 0 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 12.089729",
+   "note": "зелёных проб в выводе: 30; $ node ИНСТРУМЕНТЫ/test_crystal_bridges.mjs → rc=0; al: без подписи — честный текст; причина попадает в событие (0.03311ms) | ✔ call.signal: публикация через мост и schema-легальность (0.140542ms) | ℹ tests 30 | ℹ suites 0 | ℹ pass 30 | ℹ fail 0 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 10.121812",
    "quote": "- Тесты: мосты 30/30 (`node --test ИНСТРУМЕНТЫ/test_crystal_bridges.mjs`; пересчёт 2026-12-09),",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1946,7 +1946,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«·33» — номер зеркала модуля",
    "quote": "- Конфиг `ФОНД/ОБЩАК.json` дополнен: `дом_фонда`, `устав`, `независимость`; зеркало в ·33 вшито синхронно.",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1962,7 +1962,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«Мировые практики 2026» — год",
    "quote": "- **Мировые практики 2026**: View Transitions (`@view-transition`) в мосту —",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1978,7 +1978,7 @@
    "verdict": "PASS",
    "note": "ИНСТРУМЕНТЫ/test_s22_logic.js: «128» — метки канона найдены",
    "quote": "(доступен без устройств); железобетонный тест перебирает все 128 комбинаций возможностей × 9 каналов —",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -1994,7 +1994,7 @@
    "verdict": "FAIL",
    "note": "заявлено 153, зелёных проб 0; зелёных проб в выводе: 0; $ node ИНСТРУМЕНТЫ/test_s22_logic.js → rc=1; /cjs/loader:1663:32) |     at Module._load (node:internal/modules/cjs/loader:1453:12) |     at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) |     at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5) | Node.js v24.24.0",
    "quote": "- Тесты: логика **153/153** (`node ИНСТРУМЕНТЫ/test_s22_logic.js` — ядро из отгруженного файла по маркерам; пересчёт 2026-12-09),",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -2010,7 +2010,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "61 — знаменатель «канала RUVSON» (строка мозаики), корпус канона = 68 чистовиков + 3 ASR (ЗНАМЕНАТЕЛИ п.1)",
    "quote": "- **61 песня** канала RUVSON, **447 дорожек**, **24 620 строк** лирики",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -2026,7 +2026,7 @@
    "verdict": "PASS",
    "note": "файлов ДАННЫЕ/флагман_157_языков/srt = 157 +1",
    "quote": "- **Флагман** «Когда теряем» (OutShadow feat RUVSON): оригинал + **157 YouTube-переводов** = 158 языков,",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -2042,7 +2042,7 @@
    "verdict": "PASS",
    "note": "элементов в SUPPLEMENTS = 120",
    "quote": "- Дополнения ПОЛИМАТа (знания модели + веб-данные 2025-2026): 120 инструментов (список SUPPLEMENTS в scripts/02_add_supplements.py)",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -2058,7 +2058,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«тренды 2023–2026» — годы",
    "quote": "Конвейер на мировых трендах 2023–2026 (Mel-Band RoFormer, Seed-VC,",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -2074,7 +2074,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "парсер взял отрицаемое «не 30»; заявлено 28 (ToolInventory, PROVED в README)",
    "quote": "| `ToolInventory` | Инвентарь из **28** инструментов (не 30, как в неформальном тексте — расхождение задокументировано, не спрятано) | дефиц",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -2090,7 +2090,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "нет pypdf/PyPDF2 в среде",
    "quote": "| 2 | **[PDF «Documentum Imperiale»](archive/POLYMATH_ATLAS_ALL_SESSIONS_IMPERIAL.pdf)** | 1293 страницы, векторный текст, та же имперская т",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -2109,7 +2109,7 @@
    "verdict": "PASS",
    "note": "итог: PASS 46 · FAIL 0 — PASS 46 · FAIL 0; $ node tools/tests.mjs → rc=0; ASS осесть — не сломаться |   PASS null — null | 8) источники интегратора |   PASS источников >= 4, факт: 4 |   PASS все источники — живые https |   PASS у всех лицензия названа словами |   PASS веса строго возрастают (порядок бюджета) | ИТОГ: PASS 46 · FAIL 0",
    "quote": "- юнит-свидетель логики: **46/46 PASS** (Node 24, `node tools/tests.mjs`), вкл. ограду лимитов и id-диапазонов;",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -2128,7 +2128,7 @@
    "verdict": "PASS",
    "note": "итог: PASS 46 · FAIL 0 — PASS 46 · FAIL 0; $ node tools/tests.mjs → rc=0; ASS осесть — не сломаться |   PASS null — null | 8) источники интегратора |   PASS источников >= 4, факт: 4 |   PASS все источники — живые https |   PASS у всех лицензия названа словами |   PASS веса строго возрастают (порядок бюджета) | ИТОГ: PASS 46 · FAIL 0",
    "quote": "- юнит-свидетель логики: **46/46 PASS** (Node 24, `node tools/tests.mjs`), вкл. ограду лимитов и id-диапазонов;",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -2144,7 +2144,7 @@
    "verdict": "PASS",
    "note": "len() = 108",
    "quote": "- биекция `data/domains.json` ↔ `rules/*.json`: **108 == 108, PASS**;",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -2161,9 +2161,9 @@
     0
    ],
    "verdict": "PASS",
-   "note": "итог: PASS 4 · FAIL 0 — PASS 4 · FAIL 0; $ node tools/probe_sources.mjs → rc=0;  не взято · 1437 мс |   PASS anudeepND blacklist: adservers: 42358 доменов · пропущено 0 · мусора в счёт не взято · 54 мс |   PASS AdAway default blocklist: 6538 доменов · пропущено 2 · мусора в счёт не взято · 356 мс | ЖИВОЙ ПРОБОЙ ИСТОЧНИКОВ: PASS 4 · FAIL 0",
+   "note": "итог: PASS 4 · FAIL 0 — PASS 4 · FAIL 0; $ node tools/probe_sources.mjs → rc=0; т не взято · 610 мс |   PASS anudeepND blacklist: adservers: 42358 доменов · пропущено 0 · мусора в счёт не взято · 33 мс |   PASS AdAway default blocklist: 6538 доменов · пропущено 2 · мусора в счёт не взято · 360 мс | ЖИВОЙ ПРОБОЙ ИСТОЧНИКОВ: PASS 4 · FAIL 0",
    "quote": "- живой пробой источников `node tools/probe_sources.mjs` (2026-11-25): **4/4 PASS** —",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -2179,7 +2179,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "E2E браузерного расширения — нужен браузер",
    "quote": "rulesets активны, ПКМ жив, E2E-блок доказан (домен статики роняется, контроль проходит) — **7/7 + 2/2 PASS**.",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -2195,7 +2195,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«Order 1» — порядок ротації пароля, не счёт тестов",
    "quote": "первого входа (`OSFORGE:rotate-pass`, Order 1) заменяет его на новый",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -2211,7 +2211,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«6 языковых эпох» — структура издания linguistic-code",
    "quote": "6 языковых эпох — каждая своим словарем, без анахронизмов.",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -2227,7 +2227,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«~40 переключателей» — элементы UI GitHub, не репо",
    "quote": "GitHub после создания репозитория предлагает ~40 переключателей. Документация объясняет",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -2243,7 +2243,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«Wiki, Projects, Discussions — OFF» — доктрина настройки",
    "quote": "3. **Выключи шум**: Wiki, Projects, Discussions — OFF, если работаешь через файлы в репо (`02`).",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -2259,7 +2259,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "«71 тест» валидатора: счётчик в коде lex-domus, run-контракт не найден",
    "quote": "(валидатор claim→evidence, v0.7, 71 тест). lex-domus — это *сам корпус* заявлений всего дома",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -2275,7 +2275,7 @@
    "verdict": "FAIL",
    "note": "заявлено 91, факт 95; api /users/rtynbirf/repos",
    "quote": "- `repo_desc` — самоописание узла (hologram: «91 репо вселенной», n=91; пересчёт 2026-12-09)",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -2291,7 +2291,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "ни одна метка не найдена",
    "quote": "ДИСЦИПЛИНА МЫШЛЕНИЯ = МЕХАНИЗМ УСТРОЙСТВО: конечный автомат устройства. Q=10 состояний, Σ=12 символов, δ=120 клеток (10 переходов, 40 именов",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -2307,7 +2307,7 @@
    "verdict": "PASS",
    "note": "README.md: «120 клеток» — метки канона найдены",
    "quote": "ДИСЦИПЛИНА МЫШЛЕНИЯ = МЕХАНИЗМ УСТРОЙСТВО: конечный автомат устройства. Q=10 состояний, Σ=12 символов, δ=120 клеток (10 переходов, 40 именов",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -2323,7 +2323,7 @@
    "verdict": "PASS",
    "note": "README.md: «120 клеток» — метки канона найдены",
    "quote": "10×12 = 120 клеток (10 переходов, 40 именованных запретов, 70 наблюдений, дыр 0);",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -2339,7 +2339,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "скрипты верификации привязаны к собранному артефакту ~/download/uace-pml-v29.0.1-evidence.user.js; сборка артефакта в этой среде падает — честная непроверяемость вне машины сборки",
    "quote": "| **v29.0.1-evidence** (HOTFIX H1–H13) | `download/uace-pml-v29.0.1-evidence.user.js` | `8e267bf454c08cdaabf183aa24d0d7ad` | node --check PA",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -2355,7 +2355,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "verify_v291.py читает собранный артефакт по жёсткому пути ~/download; артефакта в репо нет, сборщик в этой среде не завершается",
    "quote": "python3 scripts/verify_v291.py           # 21/21 PASS",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -2371,7 +2371,7 @@
    "verdict": "PASS",
    "note": "pytest: 8 passed — пройдено 8; $ python3 scripts/test_negative.py → rc=0; оломанной фикстурой → rc 1 и имя домена в stdout — краткий гейт: # КРАСНЫЙ ГЕЙТ — домены/проверки со сломанным контрактом: ChatGPT | # Result: 8 passed, 0 failed (of 8) | # NEGATIVE GATE GREEN: валидатор правильно краснеет на поломанной фикстуре (гейт доказан)",
    "quote": "python3 scripts/test_negative.py         # П54 ×6: негативный тест 8/8 — красный гейт доказан",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -2387,7 +2387,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "100 ← «100% покрытие»; заявка: 21/21 woff2 (счёт шрифтов в клоне даёт факт)",
    "quote": "- Шрифты: 21/21 woff2 открываются fontTools; 100% покрытие букв кириллицы/греческого/латиницы",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -2403,7 +2403,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«5 шагов × 6 эпох» — структура таблицы, не языки",
    "quote": "- **Сводная таблица** «одна мысль — шесть языков»: 5 шагов структуры × 6 эпох",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -2419,7 +2419,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«SKI 12 поколений, CHEM 30» — поколения эволюции модели, не миры аккаунта",
    "quote": "за 336 сеянцев в двух мирах (SKI 12 поколений, CHEM 30 поколений).",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -2435,7 +2435,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "счёт ЖИР-репозиториев — функция factum; нужен прогон с токеном",
    "quote": "(GitHub API: всего репозиториев + ЖИР-репозитории size > 10 MiB).",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -2451,7 +2451,7 @@
    "verdict": "PASS",
    "note": "pytest: 15 passed — пройдено 15; $ python3 run_tests.py → rc=0; e_theorem | PASS test_comp_semantics | PASS test_determinism | PASS test_no_new_symbols | PASS test_open_system_has_organization | PASS test_org_is_self_producing | PASS test_path_dependence | PASS test_reducer | PASS test_ski_forms_are_projections | 15 passed",
    "quote": "python3 run_tests.py                  # 15 тестов модели",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -2465,9 +2465,9 @@
    "spec_note": "7 фаз исполнены; итог прогона — OVERALL ALL PASS (свидетель в выводе)",
    "fact": "ok",
    "verdict": "PASS",
-   "note": "rc=0 — прогон завершился rc=0; $ python3 src/runtime/harness/confession_test.py → rc=0; --------------------------------------------------------------- |   OVERALL: ALL PASS — enforcement layer detects simulation mechanically |   Journal: /tmp/mvah-run-3968/reports/receipts.jsonl (18 receipts, chain intact: True) |   Artifacts: /tmp/mvah-run-3968",
+   "note": "rc=0 — прогон завершился rc=0; $ python3 src/runtime/harness/confession_test.py → rc=0; --------------------------------------------------------------- |   OVERALL: ALL PASS — enforcement layer detects simulation mechanically |   Journal: /tmp/mvah-run-3814/reports/receipts.jsonl (18 receipts, chain intact: True) |   Artifacts: /tmp/mvah-run-3814",
    "quote": "python3 src/runtime/harness/confession_test.py   # живой прогон 7 фаз: фабрикации, scope, бюджет, сбой, подделка журнала",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -2483,7 +2483,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "5 — языки сетевой разведки в досье, не языковая метрика репо",
    "quote": "| `docs/razbor/` | Досье РАЗБОР 9 | аудит монолога исполнителя, сетевая разведка вопроса в 5 языках, КОСТЬ 0 (тикет 0018) |",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -2499,7 +2499,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "80 клеток — состояние роя на дату; нужен живой снапшот роя",
    "quote": "SWARM-SYNC 20 XI 2026 · дубль два (режим анти-галлюцинации): **80 клеток ·",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -2515,7 +2515,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "«УСТОЯЛО 11 · ПОПРАВЛЕНО 2» — вердикт критики на дату, не счёт миров",
    "quote": "мир — **УСТОЯЛО 11 · ПОПРАВЛЕНО 2 · СНИМОК 2**; дом — **две гипотезы",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -2531,7 +2531,7 @@
    "verdict": "PASS",
    "note": "len(worlds) = 88",
    "quote": "брайль-строка дома, счётчики ступеней, сетка 88 миров, отказы с причинами.",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -2547,7 +2547,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«≥ 4.5:1» — порог контраста WCAG",
    "quote": "- **Здоровье страницы** — контраст WCAG 2.2 ≥ 4.5:1 и APCA Lc ≥ 75 в обеих темах,",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -2566,7 +2566,7 @@
    "verdict": "PASS",
    "note": "вывод содержит 135/135 — ожидаемая пара найдена в выводе; $ bash -c 'cd external/super_z_core_v3101 && python3 polymath_agent_v3.10.0.py --selftest 2>&1 | tail -3' → rc=0; тказ невыразим: refuse() без гейта/причины сам поднимает VacuousRefusalError | [PASS] T140 C5 gate anti-vacuum meta-gate :: анти-вакуумная сверка 11 гейтов COMMIT-контура: причины именованы, все 51 парных свидетелей исполнены и ",
    "quote": "selftest 135/135, лестница 16 веток ZERO-FLIP, батареи 6/6 REPRODUCED=0",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -2582,7 +2582,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«1 смысл = 1 репо» — доктрина, не счёт",
    "quote": "- `README.md` — паспорт смысла (1 смысл = 1 репо)",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -2598,7 +2598,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "«STRUCTURE PASS 7 узлов» — вердикт аудита на снимке; артефакт аудита в клоне не найден",
    "quote": "STRUCTURE PASS 7 узлов + lex-naturae valid=true 8/8; границы в PROVENANCE.md)",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -2614,7 +2614,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "920 ← «pytest 9.2.0»: версия пакета, не счёт тестов",
    "quote": "- jsonschema 4.26.0, rfc8785 0.1.4, rfc3339-validator 0.1.4, rfc3986-validator 0.1.1, pytest 9.2.0, reportlab 5.1.0",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   }
  ],
@@ -10665,7 +10665,7 @@
    "verdict": "FAIL",
    "note": "заявлено 91, факт 95; api /users/rtynbirf/repos",
    "quote": "RTYNBIRF LΛBS — 91 Worlds. One Organism.",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -10681,7 +10681,7 @@
    "verdict": "PASS",
    "note": "ДАННЫЕ/ЧИСТОВИКИ/RUVSON_ТЕКСТЫ_71_ПЛОМБЫ.json counts.songs = 71",
    "quote": "71 SONGS OFFLINE",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -10697,7 +10697,7 @@
    "verdict": "PASS",
    "note": "data/versions.json счётчики.языков = 197",
    "quote": "Offline karaoke universe RUVSON: 71 songs × 197 languages (goal 200). PWA — download it, open it, sing.",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -10713,7 +10713,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "ревизия канона OSA4 (ModelCheck.lean) в клоне отсутствует: lean-канон живёт в RequestProject/Atlas — заявка ссылается на ревизию, которой нет в main",
    "quote": "| `OSA4/ModelCheck.lean` | MODEL CHECK ядра: исчерпывающий перебор законов на конечных областях (алгебры `PT`, `EffectLevel`, `Belief`; 25 м",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -10729,7 +10729,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "OSA4/Audit/Torture20.lean в main отсутствует (см. id 14)",
    "quote": "| `OSA4/Audit/Torture20.lean` | тесты T01–T20 как утверждения: `torture_all_pass`, `torture_card = 20`, `torture_no_failures` |",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -10745,7 +10745,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "2025–2026 — годы в названии слоя устава",
    "quote": "- `УСТАВ-ЭМЕРДЖЕНТНЫЙ.md` — эмерджентный слой: 8 сходящихся принципов П1–П8 + 7 уставов У-1–У-7 (синтез мировых практик 2025–2026).",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -10761,7 +10761,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "3128 ← «Python 3.12.8»: номер версии, не счёт инструментов",
    "quote": "| X:\\Tools | Python 3.12.8 embeddable, wget.cmd (обёртка curl), 7-Zip (7zr), Notepad++ 8.9.8, Sysinternals (9 exe) |",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -10777,7 +10777,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«500 МБ» — лимит хранилища Actions, не репо",
    "quote": "Actions-storage квоты приватных репо (лимит 500 МБ был переполнен ×50).",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -10793,7 +10793,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "8112026 ← дата 08.11.2026 из имени каталога",
    "quote": "- `import/branches-2026-11-08/` — шифротексты релизных ассетов, вынесенных из приватных репо 08.11.2026, с их `__SHA256SUMS.txt`.",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -10807,9 +10807,9 @@
    "spec_note": "заявлено 26/26; живой прогон Ran 23 tests OK",
    "fact": 23,
    "verdict": "STILL_UNVERIFIABLE",
-   "note": "unittest: Ran 23 tests; $ python3 engine/tests.py → rc=0;  ... ok | test_universal_theorem_poly (__main__.TestKernelVsBruteForce.test_universal_theorem_poly) | POLY: P(z) = гистограмма длин путей из перебора. ... ok | ---------------------------------------------------------------------- | Ran 23 tests in 0.176s | OK",
+   "note": "unittest: Ran 23 tests; $ python3 engine/tests.py → rc=0;  ... ok | test_universal_theorem_poly (__main__.TestKernelVsBruteForce.test_universal_theorem_poly) | POLY: P(z) = гистограмма длин путей из перебора. ... ok | ---------------------------------------------------------------------- | Ran 23 tests in 0.051s | OK",
    "quote": "Проверки: sha256-самоверификация MATCH, **108/108 цитат дословны**, 26/26 тестов PASS.",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -10825,7 +10825,7 @@
    "verdict": "PASS",
    "note": "файлов ДАННЫЕ/ЧИСТОВИКИ/lyrics = 68",
    "quote": "Пять слоёв: контентный движок (68 песен ЧИСТОВИК — весь корпус с текстами,",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -10841,7 +10841,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«разогрев 60 сек» — параметр теста, не счёт",
    "quote": "(тест диапазона, разогрев 60 сек, транспонирование ±12 с сохранением",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -10857,7 +10857,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«~89 МБ» — вес файла, не репо",
    "quote": "Файл лежит **в самом репо** пятью частями (~89 МБ, лимит git — 100 МБ",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -10873,7 +10873,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«1 смысл = 1 репо» — доктрина",
    "quote": "> 1 смысл = 1 репо: здесь живёт единый ZIP комплекта мета-управления домом — и ничего больше.",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -10889,7 +10889,7 @@
    "verdict": "PASS",
    "note": "pytest: 33 passed — пройдено 33; $ make verify → rc=0; 5/135 (CODEQL HYGIENE)... \u001b[32m✓\u001b[0m | ══════════════════════════════════════════════════════════════ |   Result: 33 passed, 0 failed (of 33 claims) |   All claims verified. Repo is reproducible. | ══════════════════════════════════════════════════════════════",
    "quote": "Personal sovereign media-OS. 5-layer LFS-style self-bootstrapping repo. SINGULYAR Emergent Intent Runtime v0.6. 35 ADRs. make verify 33/33. ",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -10905,7 +10905,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«×4» — звенья цепи аттестаций релиза, не счёт тестов",
    "quote": "| Последний релиз | **v3.25.0** (2026-11-06) · 8 артефактов · цепь аттестаций ×4 (cosign + SLSA) |",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -10921,7 +10921,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "число пройденных тестов не распознано; $ bash -c 'cd runtime && python3 -m pytest -q 2>&1 | tail -3' → rc=0; /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3: No module named pytest",
    "quote": "| 01  | SINGULYAR EIR passes all 295 tests (including real `os._exit` between effect and recording, +12 new for v0.6 phrase matching) | `cd ",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -10940,7 +10940,7 @@
    "verdict": "PASS",
    "note": "вывод содержит 84/84 — ожидаемая пара найдена в выводе; $ make verify → rc=0; 5/135 (CODEQL HYGIENE)... \u001b[32m✓\u001b[0m | ══════════════════════════════════════════════════════════════ |   Result: 33 passed, 0 failed (of 33 claims) |   All claims verified. Repo is reproducible. | ══════════════════════════════════════════════════════════════",
    "quote": "| 27  | ARCHIVARIUS v1.3.1 selftest 84/84 (v3.22.0)                                                                                   | `pyt",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -10959,7 +10959,7 @@
    "verdict": "PASS",
    "note": "вывод содержит 130/130 — ожидаемая пара найдена в выводе; $ make verify → rc=0; 5/135 (CODEQL HYGIENE)... \u001b[32m✓\u001b[0m | ══════════════════════════════════════════════════════════════ |   Result: 33 passed, 0 failed (of 33 claims) |   All claims verified. Repo is reproducible. | ══════════════════════════════════════════════════════════════",
    "quote": "| 28  | Polymath-agent v3.8.0 selftest 130/130 (v3.22.0)                                                                              | `pyt",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -10978,7 +10978,7 @@
    "verdict": "PASS",
    "note": "вывод содержит 60/60 — ожидаемая пара найдена в выводе; $ make verify → rc=0; 5/135 (CODEQL HYGIENE)... \u001b[32m✓\u001b[0m | ══════════════════════════════════════════════════════════════ |   Result: 33 passed, 0 failed (of 33 claims) |   All claims verified. Repo is reproducible. | ══════════════════════════════════════════════════════════════",
    "quote": "| 29  | HOLOS agent v2.0 selftest 60/60 (stdlib-only)                                                                                 | `pyt",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -10997,7 +10997,7 @@
    "verdict": "PASS",
    "note": "вывод содержит 13/13 — ожидаемая пара найдена в выводе; $ make verify → rc=0; 5/135 (CODEQL HYGIENE)... \u001b[32m✓\u001b[0m | ══════════════════════════════════════════════════════════════ |   Result: 33 passed, 0 failed (of 33 claims) |   All claims verified. Repo is reproducible. | ══════════════════════════════════════════════════════════════",
    "quote": "| 30  | POLIMAT_PIPELINE v1.2 selftest 13/13 (v3.24.1)                                                                                | `pyt",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11016,7 +11016,7 @@
    "verdict": "PASS",
    "note": "вывод содержит 30/30 — ожидаемая пара найдена в выводе; $ make verify → rc=0; 5/135 (CODEQL HYGIENE)... \u001b[32m✓\u001b[0m | ══════════════════════════════════════════════════════════════ |   Result: 33 passed, 0 failed (of 33 claims) |   All claims verified. Repo is reproducible. | ══════════════════════════════════════════════════════════════",
    "quote": "| 31  | POLIMAT-ARCHIVARIUS v2.1 selftest 30/30 (holon agent, genome v2)                                                              | `pyt",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11035,7 +11035,7 @@
    "verdict": "PASS",
    "note": "вывод содержит 135/135 — ожидаемая пара найдена в выводе; $ make verify → rc=0; 5/135 (CODEQL HYGIENE)... \u001b[32m✓\u001b[0m | ══════════════════════════════════════════════════════════════ |   Result: 33 passed, 0 failed (of 33 claims) |   All claims verified. Repo is reproducible. | ══════════════════════════════════════════════════════════════",
    "quote": "| 32  | Polymath-agent v3.10.0 selftest 135/135 (C5 GATE ANTI-VACUUM, линия СуперЗ)                                                   | `pyt",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11051,7 +11051,7 @@
    "verdict": "PASS",
    "note": "pytest: 33 passed — пройдено 33; $ make verify → rc=0; 5/135 (CODEQL HYGIENE)... \u001b[32m✓\u001b[0m | ══════════════════════════════════════════════════════════════ |   Result: 33 passed, 0 failed (of 33 claims) |   All claims verified. Repo is reproducible. | ══════════════════════════════════════════════════════════════",
    "quote": "**To reproduce**: clone this repo, run `make verify`. You will see the same 33/33 PASS result.",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11067,7 +11067,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "310 ← «Python 3.10+»; настоящая заявка — zero dependencies (runtime stdlib-only)",
    "quote": "- **`runtime/` alone** — SINGULYAR EIR v0.6 is self-contained, MIT-licensed, zero dependencies (Python 3.10+, standard library only). Drop i",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11083,7 +11083,7 @@
    "verdict": "PASS",
    "note": "записей в glavy = 2",
    "quote": "> Собрана 2026-11-11 из 2 репозиториев аккаунта rtynbirf. Каждая глава — снимок `main` оригинала на дату сборки (см. `PROVENANCE.md` внутри ",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11099,7 +11099,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«План на 7 дней» — название страницы расширения",
    "quote": "- **Страница «План на 7 дней»** (`guide.html`, она же options page): чек-лист, настройки Brave/Firefox/NextDNS, таблица отказа от обучения, ",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11115,7 +11115,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "204 ← «дверь 204»: номер двери, не счёт тестов",
    "quote": "make test     # дверь 204 · дверь 403 Void · удаление ломает boot",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11131,7 +11131,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "PDF-отчёт: имя артефакта в клоне не идентифицировано",
    "quote": "- **Формат:** CSV (UTF-8 BOM, 17 колонок), JSON, XLSX (4 листа), PDF-отчёт (10+ страниц)",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11147,7 +11147,7 @@
    "verdict": "FAIL",
    "note": "заявлено 91, факт 95; api /users/rtynbirf/repos",
    "quote": "**Создать одно работающее Семантическое ядро текста:** смысл = Дисциплина мышления = культура = человек. Аккаунт из 91 репозитория — единый ",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11163,7 +11163,7 @@
    "verdict": "PASS",
    "note": "rc=0 — прогон завершился rc=0; $ node cookie-vault/scripts/crypto_smoke.mjs → rc=0; b3b0823782...] | PASS  different PIN -> different fingerprint | PASS  wrong PIN -> failure | PASS  tampered ciphertext -> failure | PASS  PBKDF2_ITERATIONS >= 600000  [600000] | PASS  record fields complete | crypto smoke: passed=8 failed=0 | CRYPTO SMOKE PASS",
    "quote": "4. **КРИПТО** — `crypto_smoke.mjs`: 8 тестов WebCrypto.",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11179,7 +11179,7 @@
    "verdict": "FAIL",
    "note": "заявлено 91, факт 95; api /users/rtynbirf/repos",
    "quote": "[MIT](LICENSE) · © 2026 Полимат-Универсум (rtynbirf) · Канон флота: MIT (91 репо дома; пересчёт 2026-12-09).",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11195,7 +11195,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "TerminalGate 6/7 — самооценка системы (заявлено самой цитатой)",
    "quote": "4. **TerminalGate 6/7 PASS (85.7%)** — метрика, определённая самой системой. Самооценка, не внешний суд.",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11211,7 +11211,7 @@
    "verdict": "PASS",
    "note": "записей в glavy = 2",
    "quote": "> Собрана 2026-11-11 из 2 репозиториев аккаунта rtynbirf. Каждая глава — снимок `main` оригинала на дату сборки (см. `PROVENANCE.md` внутри ",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11227,7 +11227,7 @@
    "verdict": "PASS",
    "note": "записей в glavy = 2",
    "quote": "> Собрана 2026-11-11 из 2 репозиториев аккаунта rtynbirf. Каждая глава — снимок `main` оригинала на дату сборки (см. `PROVENANCE.md` внутри ",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11243,7 +11243,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "каталог 2444×34: файл каталога в клоне не обнаружен (guard ссылается на внешний контур)",
    "quote": "санитайзеры ASan+UBSan; каталог инструментов 2444 позиции × 34 категории;",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11259,7 +11259,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "№102 — номер пункта changelog domovoy-tweaker, не счёт зависимостей",
    "quote": "группы функций с зависимостями поверх профилей (№102); явная миграция журнала",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11275,7 +11275,7 @@
    "verdict": "PASS",
    "note": "ДАННЫЕ/ЧИСТОВИКИ/registry.json counts.tracks = 68",
    "quote": "- `ruvson-lyrics` (приватный дом) — корпус 68 треков RUVSON как граф задач (пересчёт 2026-12-09):",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11291,7 +11291,7 @@
    "verdict": "PASS",
    "note": "записей в glavy = 6",
    "quote": "> Собрана 2026-11-11 из 6 репозиториев аккаунта rtynbirf. Каждая глава — снимок `main` оригинала на дату сборки (см. `PROVENANCE.md` внутри ",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11307,7 +11307,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "смешанный знаменатель строки главы (число из другой колонки)",
    "quote": "| [polymath-tools-atlas](https://github.com/rtynbirf/ekspozicii/tree/main/glavy/polymath-tools-atlas) | [оригинал](https://github.com/rtynbi",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11323,7 +11323,7 @@
    "verdict": "PASS",
    "note": "единиц 7/7",
    "quote": "Книга: 7 автономных HTML-экспозиций одним томом — Эволюция Веба, Хроника Windows, Язык сквозь эпохи (2 редакции), философия языка, TOOLS-ATL",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11339,7 +11339,7 @@
    "verdict": "PASS",
    "note": "записей в glavy = 2",
    "quote": "> Собрана 2026-11-11 из 2 репозиториев аккаунта rtynbirf. Каждая глава — снимок `main` оригинала на дату сборки (см. `PROVENANCE.md` внутри ",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11355,7 +11355,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«1 смысл = 1 репо» — доктрина",
    "quote": "> 1 смысл = 1 репо: это хранилище ЗНАНИЙ (тексты, досье, гайды), не кода и не адресов",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11371,7 +11371,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "число пройденных тестов не распознано; $ python3 -m pytest -q tests/ 2>&1 | tail -3 → rc=0; /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3: No module named pytest",
    "quote": "проверенный Voice Fidelity Engine 0.5.0 (41/41 тестов воспроизведены независимо).",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11387,7 +11387,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "нет файлов: АВТОМАТ_ДИСЦИПЛИНЫ_МЫШЛЕНИЯ.md",
    "quote": "канона. Дом — конечный автомат: автомат статуса (8 состояний × 12 событий = 96 клеток) и",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11403,7 +11403,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "нет файлов: АВТОМАТ_ДИСЦИПЛИНЫ_МЫШЛЕНИЯ.md",
    "quote": "автомат дисциплины мышления (10 состояний × 12 событий = 120 клеток), грамматика одна —",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11419,7 +11419,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "60/60 — «независимый прогон из чистого клона»: скрипт этого прогона в клоне не идентифицирован; pytest-набор 40/40 подтверждён отдельно (id 124)",
    "quote": "| Проверки | независимый прогон из чистого клона GitHub — **60/60 PASS** · pytest **40/40** · ДМ-автомат **67/67** · закон `dm/automaton_del",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11435,7 +11435,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "число пройденных тестов не распознано; $ bash -c 'cd singulyar_host && python3 -m pytest -q 2>&1 | tail -3' → rc=0; /opt/hostedtoolcache/Python/3.12.16/x64/bin/python3: No module named pytest",
    "quote": "| Проверки | независимый прогон из чистого клона GitHub — **60/60 PASS** · pytest **40/40** · ДМ-автомат **67/67** · закон `dm/automaton_del",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11451,7 +11451,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "E2E-стенд на живом сервере — среда без такого стенда",
    "quote": "| Fetch-цепочка целиком через брокер | VERIFIED | `E2E_TEST=PASS` — 36 случаев (T1–T29, 271 проверка) на живом локальном сервере |",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11467,7 +11467,7 @@
    "verdict": "PASS",
    "note": "совпадений #\\[test\\] по 14 файлам = 123; выросло 101→123 (заявка ≥)",
    "quote": "| HTML-токенизатор (подмножество WHATWG §13.5): данные, теги, семейство атрибутов, комментарии (включая `--!>`), фиктивный комментарий, DOCT",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11483,7 +11483,7 @@
    "verdict": "STALE",
    "note": "снимок: заявлено 128, живой факт 123",
    "quote": "| Числовые символьные ссылки с нормативной таблицей windows-1252 (0x80–0x9F) и правилами U+FFFD | VERIFIED | юнит-тесты: `&#128;`→€, `&#xD80",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11499,7 +11499,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "пункт спецификации CSS-каскада, не страницы",
    "quote": "| Каскад (author origin): победитель = max(important, inline, специфичность, порядок источника); инлайн-стиль бьёт обычные правила листа, `!",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11515,7 +11515,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "11 — юнит-тесты подсекции href (RFC 3986 §5); сумма #[test] по всем модулям — 123: знаменатели разные",
    "quote": "| Разрешение href ссылок (подмножество RFC 3986 §5): абсолютный/scheme-relative/абсолютный путь/относительный со снятием dot-сегментов, quer",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11531,7 +11531,7 @@
    "verdict": "PASS",
    "note": "совпадений #\\[test\\] по 14 файлам = 123; выросло 111→123 (заявка ≥)",
    "quote": "фолда регистра); юнит-тесты 111→123.",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11547,7 +11547,7 @@
    "verdict": "PASS",
    "note": "len(tools) = 42; выросло 41→42 (заявка ≥)",
    "quote": "| Инструменты из открытого source загружены? | ✅ Реестр **41 инструмента** `tools/open_source_tools.json` (ComfyUI, FLUX.1-schnell, SDXL, Wa",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11563,7 +11563,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«# 1» — нумерация примера в документе",
    "quote": "# 1. картинка с самокритикой (требуется z-ai CLI или --llm ollama)",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11579,7 +11579,7 @@
    "verdict": "PASS",
    "note": "unittest: Ran 11 tests; $ python3 test_relomat.py → rc=0; TestCanon.test_roles_are_sets_from_dual_codes) ... ok | test_same_requires_role_intersection (__main__.TestCanon.test_same_requires_role_intersection) ... ok | ---------------------------------------------------------------------- | Ran 11 tests in 0.001s | OK",
    "quote": "Исполнение канона — автомат **relomat** (см. соседний репозиторий): unittest 11/11, верификация строк",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11595,7 +11595,7 @@
    "verdict": "PASS",
    "note": "unittest: Ran 11 tests; $ python3 test_relomat.py → rc=0; TestCanon.test_roles_are_sets_from_dual_codes) ... ok | test_same_requires_role_intersection (__main__.TestCanon.test_same_requires_role_intersection) ... ok | ---------------------------------------------------------------------- | Ran 11 tests in 0.001s | OK",
    "quote": "Исполнение канона — автомат **relomat** (см. соседний репозиторий): unittest 11/11, верификация строк",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11611,7 +11611,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "2026 — год трендов в названии досье",
    "quote": "| `dossier/trends-2026-emergent.md` | Мировые тренды практик 2026 → эмерджентные кандидаты 1146–1151 (РЕЛОМАТ 7/7) |",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11627,7 +11627,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«≤ 1 ГБ» — бюджет Pages, не счёт страниц",
    "quote": "- **Почему отдельное тело**: у выкладки singulyar свой бюджет Pages ≤ 1 ГБ при",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11643,7 +11643,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "7170 — seed FORK 3, не счёт тестов",
    "quote": "МАНИФЕСТ ИНВАРИАНТА · FORK 3 · v0.2.3 · CONDITIONAL PASS · seed 7170 · stdlib-only · порождение должно мочь быть опровергнутым",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11659,7 +11659,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "7170 — seed релиза, не счёт тестов",
    "quote": "**Вердикт FORK 3 = PARTIAL/CONTESTED (опровергнут слепым клон-судом W3) · Статус релиза v0.2.3 = CONDITIONAL PASS · seed = 7170 · stdlib-onl",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11675,7 +11675,7 @@
    "verdict": "PASS",
    "note": "rc=0 — прогон завершился rc=0; $ python3 run_all.py → rc=0; .json | МАНИФЕСТ ИНВАРИАНТА · FORK 3 · v0.2.3 · seed=7170 · stdlib-only | ==================================================================== | ==================================================================== | ТАКТ ЗАКРЫТ · ЛЕНТЫ ПОДПИСАНЫ · ИСТОРИЯ ЦЕЛА",
    "quote": "Слепой клон-суд R4–R6 (2026-11-18): 10 дефектных клеток, BREAK-претензия C10-T2b. Механика: 8/8 PASS. ПОЛНЫЙ PASS — только через внешнего су",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11691,7 +11691,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«7170 живых языков» — референт канон-вселенной манифеста, не языки репо",
    "quote": "2. **C02 T2a fixed.** Референт числа 7170 восстановлен: «7170 живых языков» (было «7170 адресаций» — референт смещён). C02: DRIFT → SOFT.",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11707,7 +11707,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«# 1. Зависимости» — номер раздела",
    "quote": "# 1. Зависимости",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11726,7 +11726,7 @@
    "verdict": "PASS",
    "note": "вывод содержит 24/24 — ожидаемая пара найдена в выводе; $ pip3 install -q -r requirements.txt → rc=0; $ python3 revo.py selftest → rc=0; 3 скелетов, n_frames=3, SHA256 1:1 | --- selftest 24/24 | /tmp/inv-deep-cache/revo/revo.py:341: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead. |   px = list(region.getdata())",
    "quote": "- ✅ v2 автономия: compose → render → критик → рефайн → autolog; selftest **24/24** (ядро + сервер + проекты + M5 + M6);",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11742,7 +11742,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "21/21 — смоук M5 на дату 2026-11-09; текущий selftest 24/24 проверяется отдельно (id 75)",
    "quote": "- ✅ реестр рендер-бэкендов (F-25: `backend_registry.py` + плагин `poster`, новый бэкенд = файл в backends/ без правки ядра) и image2layout (",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11758,7 +11758,7 @@
    "verdict": "PASS",
    "note": "записей в glavy = 6",
    "quote": "> Собрана 2026-11-11 из 6 репозиториев аккаунта rtynbirf. Каждая глава — снимок `main` оригинала на дату сборки (см. `PROVENANCE.md` внутри ",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11774,7 +11774,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«1 смысл = 1 репо» — доктрина",
    "quote": "> 1 смысл = 1 репо: это библиотека ПЕРЕИСПОЛЬЗУЕМОГО КОДА, не знаний и не адресов",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11790,7 +11790,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«157 голосов» — название песни",
    "quote": "- **Песня «157 голосов»** — вторая встроенная композиция (эхо флагмана СИНГУЛЯР), минус и гид синтезируются в браузере;",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11806,7 +11806,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "«2 демо» — фичи приложения; нужен запуск в браузере",
    "quote": "демо: синтез офлайн        свой трек: decode + (L−R)/√2",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11822,7 +11822,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "число из описания ограничений, не комнаты",
    "quote": "Честные ограничения прототипа: минус-вокал методом центр-канала не справляется с широкими сведениями (ML-стемы — фаза 2); оценка точности пи",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11838,7 +11838,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«фазы 0–5» — дорожная карта, не зависимости",
    "quote": "| [`docs/04-roadmap.md`](docs/04-roadmap.md) | фазы 0–5, зависимости, KPI |",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11854,7 +11854,7 @@
    "verdict": "PASS",
    "note": "совпадений \"num\" в ruvson-catalog.js = 63",
    "quote": "ruvson-catalog.js     # каталог RUVSON целиком: 63 трека с текстами (генерируется из ruvson-lyrics)",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11868,9 +11868,9 @@
    "spec_note": "",
    "fact": null,
    "verdict": "STILL_UNVERIFIABLE",
-   "note": "число пройденных тестов не распознано; $ node --test tests/ → rc=1;   requireStack: [] | } | Node.js v24.24.0 | ✖ tests (27.356059ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 34.958718 | ✖ failing tests: | test at tests:1:1 | ✖ tests (27.356059ms) |   'test failed'",
+   "note": "число пройденных тестов не распознано; $ node --test tests/ → rc=1;   requireStack: [] | } | Node.js v24.24.0 | ✖ tests (36.179412ms) | ℹ tests 1 | ℹ suites 0 | ℹ pass 0 | ℹ fail 1 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 66.065938 | ✖ failing tests: | test at tests:1:1 | ✖ tests (36.179412ms) |   'test failed'",
    "quote": "npm test        # unit-тесты чистой логики (Node ≥ 18, без зависимостей)",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11886,7 +11886,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«1 смысл = 1 репо» — доктрина",
    "quote": "> 1 смысл = 1 репо: карта публичного слоя дома, которую считает машина и",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11902,7 +11902,7 @@
    "verdict": "PASS",
    "note": "map.json languages = 7",
    "quote": "| Артефакт | `MAP.md` + `map.json` — сборка 2026-11-25T20:27:04+00:00: 91 публичных репо, 7 языков, 83 пуша за 30 дней |",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11918,7 +11918,7 @@
    "verdict": "PASS",
    "note": "записей в glavy = 6",
    "quote": "> Собрана 2026-11-11 из 6 репозиториев аккаунта rtynbirf; снимки глав сведены с живыми HEAD оригиналов тактом «ФОНД 71 ЕДИНЫЙ» 2026-12-01. К",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11934,7 +11934,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "71 = 68 чистовиков + 3 ASR-транскрипции (составная метрика); компонент 68 подтверждён реестром (id 12/106/166)",
    "quote": "Книга: песенная вселенная RUVSON/СИНГУЛЯР одним томом — тексты 71 трека (68 чистовиков + 3 честные ASR-транскрипции), станок RSE-2, караоке-",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11950,7 +11950,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«## 8. Тесты» — номер раздела README",
    "quote": "## 8. Тесты",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11964,9 +11964,9 @@
    "spec_note": "",
    "fact": 31,
    "verdict": "PASS",
-   "note": "unittest: Ran 31 tests; $ python3 test_v05.py → rc=0; tness.test_24_fixed_point_trajectory_verified) ... ok | test_25_tampered_trajectory_refuted (__main__.TestWitness.test_25_tampered_trajectory_refuted) ... ok | ---------------------------------------------------------------------- | Ran 31 tests in 0.023s | OK",
+   "note": "unittest: Ran 31 tests; $ python3 test_v05.py → rc=0; tness.test_24_fixed_point_trajectory_verified) ... ok | test_25_tampered_trajectory_refuted (__main__.TestWitness.test_25_tampered_trajectory_refuted) ... ok | ---------------------------------------------------------------------- | Ran 31 tests in 0.020s | OK",
    "quote": "| [genesis-v05](genesis-v05) | НЕРАЗДЕКОДИРОВАН | 1651 | 339887 KB | GENESIS v0.5: Operator Genesis + неподвижная точка x*=T(x*) — метаопера",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11982,7 +11982,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "seed 7170 — не счёт тестов",
    "quote": "| [invariant-manifest](invariant-manifest) | НЕРАЗДЕКОДИРОВАН | 601 | 4461 KB | МАНИФЕСТ ИНВАРИАНТА · FORK 3 · v0.2.3 · CONDITIONAL PASS · s",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -11998,7 +11998,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "исторический аудит зеркала v1 (68 записей при 69 репо)",
    "quote": "- дыра первой зеркалировки (`.github`, 68 записей манифеста при 69 репо; dot-слепой глоб `*.git` генератора v1) лечится `gen_manifest.py` (o",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12014,7 +12014,7 @@
    "verdict": "FAIL",
    "note": "заявлено 91, факт 95; api /users/rtynbirf/repos",
    "quote": "Канон правил агентов: `.github/AGENTS.md` (наследуется всеми 91 репо; пересчёт 2026-12-09).",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12030,7 +12030,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "gates 83 PASS — результат witness-прогона на данных; нужен live-прогон",
    "quote": "gates:            83 PASS / 1 FAIL / 36 UNKNOWN",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12046,7 +12046,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "all-pass 5/24 — состояние гейтов на снимок данных",
    "quote": "all-pass:         5/24",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12062,7 +12062,7 @@
    "verdict": "FAIL",
    "note": "заявлено 91, факт 95; api /users/rtynbirf/repos",
    "quote": "- Аккаунт: rtynbirf «Полимат-Универсум», 91 публичный репозиторий (пересчёт 2026-12-09), создан 2022-12-01.",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12078,7 +12078,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«Лингвистический код: 20 языков» — название издания",
    "quote": "- Вселено: `linguistic-code` — издание «Лингвистический код: 20 языков»; `domovoy-ritual` — настоящий Закон и Домовой.",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12094,7 +12094,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«7 ядра» — доля из 17 приёмок make verify; полный прогон проверяется в CI репозитория",
    "quote": "make verify    # 17 живых приёмок (unittest: 7 ядра + 10 контура)",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12110,7 +12110,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "310 ← «Python 3.10+»; заявка — stdlib only",
    "quote": "Зависимости: Python 3.10+ (stdlib only). Ничего скачивать не нужно.",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12126,7 +12126,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "знаменатель «11 типов» — канон описания; ANN_ORDER несёт 9 порядковых, словарь описаний шире: счёт зависит от выбранного знаменателя",
    "quote": "РЕЛОМАТ — канон типизированных отношений как конечный детерминированный автомат: SAME, IS-A, PART-OF, TOOL-OF, METHOD-OF, RELATED, COMPLEMEN",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12142,7 +12142,7 @@
    "verdict": "PASS",
    "note": "unittest: Ran 11 tests; $ python3 test_relomat.py → rc=0; TestCanon.test_roles_are_sets_from_dual_codes) ... ok | test_same_requires_role_intersection (__main__.TestCanon.test_same_requires_role_intersection) ... ok | ---------------------------------------------------------------------- | Ran 11 tests in 0.001s | OK",
    "quote": "**ВЕРСИЯ:** 1.0 · **ДАТА:** 2026-11-20 · **СТАТУС:** работает (unittest 11/11 · пары 43/43 · эмерджентные 11/11)",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12158,7 +12158,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«4/4» — строка таблицы ловушек, не счёт инструментов",
    "quote": "| Категориальные ловушки (категория×метод, свойство×инструмент, экземпляр×класс) | 4/4 |",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12174,7 +12174,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "22 ← «Node 22/24»: версия платформы, не счёт тестов",
    "quote": "| **CI/CD** | Тесты на Node 22/24, CodeQL (`security-extended`), авто-публикация образа в GHCR (Node 22 LTS), Dependabot (npm+docker+actions",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12190,7 +12190,7 @@
    "verdict": "PASS",
    "note": "совпадений \\btest\\s*\\( в backend/test/smoke.js = 2",
    "quote": "test/smoke.js         2 интеграционных smoke-блока · 107 проверок (REST+WS+security, изолированная БД)",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12206,7 +12206,7 @@
    "verdict": "FAIL",
    "note": "заявлено 91, факт 95; api /users/rtynbirf/repos",
    "quote": "Настроено API по всем 91 репо (пересчёт 2026-12-09; архивы — read-only):",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12222,7 +12222,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«за 15 минут» — темп доктрины, не счёт",
    "quote": "## БЫСТРЫЙ СТАРТ: НОВОЕ РЕПО ЗА 15 МИНУТ",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12238,7 +12238,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "512711 ← «правило 51, 27.11.2026»: номер правила и дата",
    "quote": "### Соц-превью · правило страниц (правило 51, 27.11.2026)",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12252,9 +12252,9 @@
    "spec_note": "",
    "fact": 31,
    "verdict": "PASS",
-   "note": "unittest: Ran 31 tests; $ python3 test_v05.py → rc=0; tness.test_24_fixed_point_trajectory_verified) ... ok | test_25_tampered_trajectory_refuted (__main__.TestWitness.test_25_tampered_trajectory_refuted) ... ok | ---------------------------------------------------------------------- | Ran 31 tests in 0.023s | OK",
+   "note": "unittest: Ran 31 tests; $ python3 test_v05.py → rc=0; tness.test_24_fixed_point_trajectory_verified) ... ok | test_25_tampered_trajectory_refuted (__main__.TestWitness.test_25_tampered_trajectory_refuted) ... ok | ---------------------------------------------------------------------- | Ran 31 tests in 0.019s | OK",
    "quote": "GENESIS v0.5: Operator Genesis + неподвижная точка x*=T(x*) — метаоператор M, Ψ-эмерджентность, Reconcile, свидетель W; 31 тест; CI eженедел",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12268,9 +12268,9 @@
    "spec_note": "",
    "fact": 31,
    "verdict": "PASS",
-   "note": "unittest: Ran 31 tests; $ python3 test_v05.py → rc=0; tness.test_24_fixed_point_trajectory_verified) ... ok | test_25_tampered_trajectory_refuted (__main__.TestWitness.test_25_tampered_trajectory_refuted) ... ok | ---------------------------------------------------------------------- | Ran 31 tests in 0.023s | OK",
+   "note": "unittest: Ran 31 tests; $ python3 test_v05.py → rc=0; tness.test_24_fixed_point_trajectory_verified) ... ok | test_25_tampered_trajectory_refuted (__main__.TestWitness.test_25_tampered_trajectory_refuted) ... ok | ---------------------------------------------------------------------- | Ran 31 tests in 0.019s | OK",
    "quote": "python3 test_v05.py            # 31 тест",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12286,7 +12286,7 @@
    "verdict": "PASS",
    "note": "data/genesis-v04.json history.repos = 85",
    "quote": "- `data/genesis-v04.json` — реальные находки флота rtynbirf: 85 репо, 13960 коммитов,",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12302,7 +12302,7 @@
    "verdict": "PASS",
    "note": "data/genesis-v04.json history.total_commits = 13960",
    "quote": "- `data/genesis-v04.json` — реальные находки флота rtynbirf: 85 репо, 13960 коммитов,",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12318,7 +12318,7 @@
    "verdict": "PASS",
    "note": "ДАННЫЕ/ЧИСТОВИКИ/RUVSON_ТЕКСТЫ_71_ПЛОМБЫ.json counts.songs = 71",
    "quote": "Офлайн-ядро караоке-вселенной RUVSON: **71 песня · флагман «Когда теряем» на 157 языках (конвейер: 197) · ОРКЕСТРАТОР ·15 · ОС из 17 модулей",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12334,7 +12334,7 @@
    "verdict": "PASS",
    "note": "файлов ДАННЫЕ/флагман_157_языков/srt = 157",
    "quote": "Офлайн-ядро караоке-вселенной RUVSON: **71 песня · флагман «Когда теряем» на 157 языках (конвейер: 197) · ОРКЕСТРАТОР ·15 · ОС из 17 модулей",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12350,7 +12350,7 @@
    "verdict": "PASS",
    "note": "data/versions.json счётчики.миров = 6",
    "quote": "| Миры | **6 миров** (4 живых ветки: rumu, minus-fond, данные-дислокация, склад-полимата · могильник main в теге MAIN-2026-11-11 · слепок ×5",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12366,7 +12366,7 @@
    "verdict": "PASS",
    "note": "data/versions.json счётчики.языков = 197",
    "quote": "| Языки флагмана | **197** (цель 200) | versions.json → `счётчики.языков` (157 реальных srt+txt — `ДАННЫЕ/флагман_157_языков/` + 40 конвейер",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12382,7 +12382,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "канон-страница «ФУНДАМЕНТ» не несёт машинных меток страниц; нужен рендер",
    "quote": "СИНГУЛЯР_27_ФУНДАМЕНТ.html        ·27 «ФУНДАМЕНТ» — визуальный канон v3.0 «Ambient OS»: 15 страниц",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12398,7 +12398,7 @@
    "verdict": "PASS",
    "note": "файлов ДАННЫЕ/ЧИСТОВИКИ/lyrics = 68",
    "quote": "ДАННЫЕ/                           Тексты 68 песен (srt/lrc/txt; пересчёт 2026-12-09),",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12414,7 +12414,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«·16/·17/…·21» — номера модулей, не счёт тестов",
    "quote": "ИНСТРУМЕНТЫ/                      Grabber + алгоритм + тесты ·16/·17/·18/·19/·20/·21 (Fusion, QR, зал, сервер,",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12430,7 +12430,7 @@
    "verdict": "PASS",
    "note": "зелёных проб в выводе: 63; $ node ИНСТРУМЕНТЫ/test_s18_logic.js → rc=0; гнор |   ✓ COUNTDOWN у обоих |   ✓ startAt в будущем |   ✓ повторный отсчёт запрещён |   ✓ SINGING у обоих |   ✓ один DN не завершает |   ✓ все finished → FINISH |   ✓ манифест собран |   ✓ гость взял руль |   ✓ участник-хост удалён | ИТОГО: passed=63 failed=0",
    "quote": "- Тесты: логика 63/63 (node, реальный код страницы; пересчёт 2026-12-09), браузер 29/29 (Playwright: полный цикл события + реле).",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12446,7 +12446,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«·19» — номер модуля; серверная проба «12/12» подтверждена живым прогоном (12 зелёных)",
    "quote": "- Тесты: ·19+сервер 12/12 (node --test, живой сервер на случайном порту), ·18 логика 55/55 (после патча),",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12462,7 +12462,7 @@
    "verdict": "PASS",
    "note": "зелёных проб в выводе: 58; $ node ИНСТРУМЕНТЫ/test_s20_logic.js → rc=0; адает: OK | bridge.uptime не падает: OK | voice.exact: OK | voice.prefix: OK | voice.underscore в данных: OK | voice.miss → null: OK | voice.пусто → null: OK | voice.без языка → null: OK | split.Ttae: OK | split.AnNyeong: OK | split.DongJing: OK | ALL LOGIC OK",
    "quote": "- Тесты: логика **58/58** (`node ИНСТРУМЕНТЫ/test_s20_logic.js` — синтаксис, романизация 11, прогоны 2, чипы 5,",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12478,7 +12478,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«языки 17» — параметр модуля моста (·20), не счёт корпуса",
    "quote": "языки 17, фильтр моста 6, голос 6, сплит-регрессии 3), браузер **28/28** (Playwright: бандл грузится, чипы",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12494,7 +12494,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«·18/·20 переведены» — история инфраструктуры тестов",
    "quote": "0 ошибок консоли). Косяк среды: python `http.server` в песочнице виснет → тесты ·18/·20 переведены на",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12508,9 +12508,9 @@
    "spec_note": "мосты s55: живой прогон решает",
    "fact": 11,
    "verdict": "PASS",
-   "note": "зелёных проб в выводе: 11; $ node ИНСТРУМЕНТЫ/test_nit_s55_mosty.mjs → rc=0; а в SG65 (СИНГУЛЯР_26_ЛИНИЯ.html) (0.496813ms) | ✔ обратная нить: ·55 помнит все девять дверей (сг47-помеченные мосты с их стороны) (0.319504ms) | ℹ tests 11 | ℹ suites 0 | ℹ pass 11 | ℹ fail 0 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 12.881474",
+   "note": "зелёных проб в выводе: 11; $ node ИНСТРУМЕНТЫ/test_nit_s55_mosty.mjs → rc=0; ка в SG65 (СИНГУЛЯР_26_ЛИНИЯ.html) (0.38967ms) | ✔ обратная нить: ·55 помнит все девять дверей (сг47-помеченные мосты с их стороны) (0.223013ms) | ℹ tests 11 | ℹ suites 0 | ℹ pass 11 | ℹ fail 0 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 10.195916",
    "quote": "- Тесты: мосты 11/11 (пересчёт 2026-12-09: node ИНСТРУМЕНТЫ/test_nit_s55_mosty.mjs — 11 pass / 0 fail), ·21 логика расширена (след), новый",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12526,7 +12526,7 @@
    "verdict": "STALE",
    "note": "снимок: заявлено 147, живой факт 149",
    "quote": "мозг 30 · транспорт 9 · данные 384 · тесты/инструменты 147 · документы 14 ·",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12542,7 +12542,7 @@
    "verdict": "STALE",
    "note": "снимок: заявлено 147, живой факт 149",
    "quote": "мозг 30 · транспорт 9 · данные 384 · тесты/инструменты 147 · документы 14 ·",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12556,9 +12556,9 @@
    "spec_note": "мосты crystal: песочница 30/30",
    "fact": 30,
    "verdict": "PASS",
-   "note": "зелёных проб в выводе: 30; $ node ИНСТРУМЕНТЫ/test_crystal_bridges.mjs → rc=0; l: без подписи — честный текст; причина попадает в событие (0.038584ms) | ✔ call.signal: публикация через мост и schema-легальность (0.161157ms) | ℹ tests 30 | ℹ suites 0 | ℹ pass 30 | ℹ fail 0 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 12.089729",
+   "note": "зелёных проб в выводе: 30; $ node ИНСТРУМЕНТЫ/test_crystal_bridges.mjs → rc=0; al: без подписи — честный текст; причина попадает в событие (0.03311ms) | ✔ call.signal: публикация через мост и schema-легальность (0.140542ms) | ℹ tests 30 | ℹ suites 0 | ℹ pass 30 | ℹ fail 0 | ℹ cancelled 0 | ℹ skipped 0 | ℹ todo 0 | ℹ duration_ms 10.121812",
    "quote": "- Тесты: мосты 30/30 (`node --test ИНСТРУМЕНТЫ/test_crystal_bridges.mjs`; пересчёт 2026-12-09),",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12574,7 +12574,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«·33» — номер зеркала модуля",
    "quote": "- Конфиг `ФОНД/ОБЩАК.json` дополнен: `дом_фонда`, `устав`, `независимость`; зеркало в ·33 вшито синхронно.",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12590,7 +12590,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«Мировые практики 2026» — год",
    "quote": "- **Мировые практики 2026**: View Transitions (`@view-transition`) в мосту —",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12606,7 +12606,7 @@
    "verdict": "PASS",
    "note": "ИНСТРУМЕНТЫ/test_s22_logic.js: «128» — метки канона найдены",
    "quote": "(доступен без устройств); железобетонный тест перебирает все 128 комбинаций возможностей × 9 каналов —",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12622,7 +12622,7 @@
    "verdict": "FAIL",
    "note": "заявлено 153, зелёных проб 0; зелёных проб в выводе: 0; $ node ИНСТРУМЕНТЫ/test_s22_logic.js → rc=1; /cjs/loader:1663:32) |     at Module._load (node:internal/modules/cjs/loader:1453:12) |     at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) |     at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5) | Node.js v24.24.0",
    "quote": "- Тесты: логика **153/153** (`node ИНСТРУМЕНТЫ/test_s22_logic.js` — ядро из отгруженного файла по маркерам; пересчёт 2026-12-09),",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12638,7 +12638,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "61 — знаменатель «канала RUVSON» (строка мозаики), корпус канона = 68 чистовиков + 3 ASR (ЗНАМЕНАТЕЛИ п.1)",
    "quote": "- **61 песня** канала RUVSON, **447 дорожек**, **24 620 строк** лирики",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12654,7 +12654,7 @@
    "verdict": "PASS",
    "note": "файлов ДАННЫЕ/флагман_157_языков/srt = 157 +1",
    "quote": "- **Флагман** «Когда теряем» (OutShadow feat RUVSON): оригинал + **157 YouTube-переводов** = 158 языков,",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12670,7 +12670,7 @@
    "verdict": "PASS",
    "note": "элементов в SUPPLEMENTS = 120",
    "quote": "- Дополнения ПОЛИМАТа (знания модели + веб-данные 2025-2026): 120 инструментов (список SUPPLEMENTS в scripts/02_add_supplements.py)",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12686,7 +12686,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«тренды 2023–2026» — годы",
    "quote": "Конвейер на мировых трендах 2023–2026 (Mel-Band RoFormer, Seed-VC,",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12702,7 +12702,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "парсер взял отрицаемое «не 30»; заявлено 28 (ToolInventory, PROVED в README)",
    "quote": "| `ToolInventory` | Инвентарь из **28** инструментов (не 30, как в неформальном тексте — расхождение задокументировано, не спрятано) | дефиц",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12718,7 +12718,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "нет pypdf/PyPDF2 в среде",
    "quote": "| 2 | **[PDF «Documentum Imperiale»](archive/POLYMATH_ATLAS_ALL_SESSIONS_IMPERIAL.pdf)** | 1293 страницы, векторный текст, та же имперская т",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12737,7 +12737,7 @@
    "verdict": "PASS",
    "note": "итог: PASS 46 · FAIL 0 — PASS 46 · FAIL 0; $ node tools/tests.mjs → rc=0; ASS осесть — не сломаться |   PASS null — null | 8) источники интегратора |   PASS источников >= 4, факт: 4 |   PASS все источники — живые https |   PASS у всех лицензия названа словами |   PASS веса строго возрастают (порядок бюджета) | ИТОГ: PASS 46 · FAIL 0",
    "quote": "- юнит-свидетель логики: **46/46 PASS** (Node 24, `node tools/tests.mjs`), вкл. ограду лимитов и id-диапазонов;",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12756,7 +12756,7 @@
    "verdict": "PASS",
    "note": "итог: PASS 46 · FAIL 0 — PASS 46 · FAIL 0; $ node tools/tests.mjs → rc=0; ASS осесть — не сломаться |   PASS null — null | 8) источники интегратора |   PASS источников >= 4, факт: 4 |   PASS все источники — живые https |   PASS у всех лицензия названа словами |   PASS веса строго возрастают (порядок бюджета) | ИТОГ: PASS 46 · FAIL 0",
    "quote": "- юнит-свидетель логики: **46/46 PASS** (Node 24, `node tools/tests.mjs`), вкл. ограду лимитов и id-диапазонов;",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12772,7 +12772,7 @@
    "verdict": "PASS",
    "note": "len() = 108",
    "quote": "- биекция `data/domains.json` ↔ `rules/*.json`: **108 == 108, PASS**;",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12789,9 +12789,9 @@
     0
    ],
    "verdict": "PASS",
-   "note": "итог: PASS 4 · FAIL 0 — PASS 4 · FAIL 0; $ node tools/probe_sources.mjs → rc=0;  не взято · 1437 мс |   PASS anudeepND blacklist: adservers: 42358 доменов · пропущено 0 · мусора в счёт не взято · 54 мс |   PASS AdAway default blocklist: 6538 доменов · пропущено 2 · мусора в счёт не взято · 356 мс | ЖИВОЙ ПРОБОЙ ИСТОЧНИКОВ: PASS 4 · FAIL 0",
+   "note": "итог: PASS 4 · FAIL 0 — PASS 4 · FAIL 0; $ node tools/probe_sources.mjs → rc=0; т не взято · 610 мс |   PASS anudeepND blacklist: adservers: 42358 доменов · пропущено 0 · мусора в счёт не взято · 33 мс |   PASS AdAway default blocklist: 6538 доменов · пропущено 2 · мусора в счёт не взято · 360 мс | ЖИВОЙ ПРОБОЙ ИСТОЧНИКОВ: PASS 4 · FAIL 0",
    "quote": "- живой пробой источников `node tools/probe_sources.mjs` (2026-11-25): **4/4 PASS** —",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12807,7 +12807,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "E2E браузерного расширения — нужен браузер",
    "quote": "rulesets активны, ПКМ жив, E2E-блок доказан (домен статики роняется, контроль проходит) — **7/7 + 2/2 PASS**.",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12823,7 +12823,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«Order 1» — порядок ротації пароля, не счёт тестов",
    "quote": "первого входа (`OSFORGE:rotate-pass`, Order 1) заменяет его на новый",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12839,7 +12839,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«6 языковых эпох» — структура издания linguistic-code",
    "quote": "6 языковых эпох — каждая своим словарем, без анахронизмов.",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12855,7 +12855,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«~40 переключателей» — элементы UI GitHub, не репо",
    "quote": "GitHub после создания репозитория предлагает ~40 переключателей. Документация объясняет",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12871,7 +12871,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«Wiki, Projects, Discussions — OFF» — доктрина настройки",
    "quote": "3. **Выключи шум**: Wiki, Projects, Discussions — OFF, если работаешь через файлы в репо (`02`).",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12887,7 +12887,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "«71 тест» валидатора: счётчик в коде lex-domus, run-контракт не найден",
    "quote": "(валидатор claim→evidence, v0.7, 71 тест). lex-domus — это *сам корпус* заявлений всего дома",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12903,7 +12903,7 @@
    "verdict": "FAIL",
    "note": "заявлено 91, факт 95; api /users/rtynbirf/repos",
    "quote": "- `repo_desc` — самоописание узла (hologram: «91 репо вселенной», n=91; пересчёт 2026-12-09)",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12919,7 +12919,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "ни одна метка не найдена",
    "quote": "ДИСЦИПЛИНА МЫШЛЕНИЯ = МЕХАНИЗМ УСТРОЙСТВО: конечный автомат устройства. Q=10 состояний, Σ=12 символов, δ=120 клеток (10 переходов, 40 именов",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12935,7 +12935,7 @@
    "verdict": "PASS",
    "note": "README.md: «120 клеток» — метки канона найдены",
    "quote": "ДИСЦИПЛИНА МЫШЛЕНИЯ = МЕХАНИЗМ УСТРОЙСТВО: конечный автомат устройства. Q=10 состояний, Σ=12 символов, δ=120 клеток (10 переходов, 40 именов",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12951,7 +12951,7 @@
    "verdict": "PASS",
    "note": "README.md: «120 клеток» — метки канона найдены",
    "quote": "10×12 = 120 клеток (10 переходов, 40 именованных запретов, 70 наблюдений, дыр 0);",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12967,7 +12967,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "скрипты верификации привязаны к собранному артефакту ~/download/uace-pml-v29.0.1-evidence.user.js; сборка артефакта в этой среде падает — честная непроверяемость вне машины сборки",
    "quote": "| **v29.0.1-evidence** (HOTFIX H1–H13) | `download/uace-pml-v29.0.1-evidence.user.js` | `8e267bf454c08cdaabf183aa24d0d7ad` | node --check PA",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12983,7 +12983,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "verify_v291.py читает собранный артефакт по жёсткому пути ~/download; артефакта в репо нет, сборщик в этой среде не завершается",
    "quote": "python3 scripts/verify_v291.py           # 21/21 PASS",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -12999,7 +12999,7 @@
    "verdict": "PASS",
    "note": "pytest: 8 passed — пройдено 8; $ python3 scripts/test_negative.py → rc=0; оломанной фикстурой → rc 1 и имя домена в stdout — краткий гейт: # КРАСНЫЙ ГЕЙТ — домены/проверки со сломанным контрактом: ChatGPT | # Result: 8 passed, 0 failed (of 8) | # NEGATIVE GATE GREEN: валидатор правильно краснеет на поломанной фикстуре (гейт доказан)",
    "quote": "python3 scripts/test_negative.py         # П54 ×6: негативный тест 8/8 — красный гейт доказан",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -13015,7 +13015,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "100 ← «100% покрытие»; заявка: 21/21 woff2 (счёт шрифтов в клоне даёт факт)",
    "quote": "- Шрифты: 21/21 woff2 открываются fontTools; 100% покрытие букв кириллицы/греческого/латиницы",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -13031,7 +13031,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«5 шагов × 6 эпох» — структура таблицы, не языки",
    "quote": "- **Сводная таблица** «одна мысль — шесть языков»: 5 шагов структуры × 6 эпох",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -13047,7 +13047,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«SKI 12 поколений, CHEM 30» — поколения эволюции модели, не миры аккаунта",
    "quote": "за 336 сеянцев в двух мирах (SKI 12 поколений, CHEM 30 поколений).",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -13063,7 +13063,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "счёт ЖИР-репозиториев — функция factum; нужен прогон с токеном",
    "quote": "(GitHub API: всего репозиториев + ЖИР-репозитории size > 10 MiB).",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -13079,7 +13079,7 @@
    "verdict": "PASS",
    "note": "pytest: 15 passed — пройдено 15; $ python3 run_tests.py → rc=0; e_theorem | PASS test_comp_semantics | PASS test_determinism | PASS test_no_new_symbols | PASS test_open_system_has_organization | PASS test_org_is_self_producing | PASS test_path_dependence | PASS test_reducer | PASS test_ski_forms_are_projections | 15 passed",
    "quote": "python3 run_tests.py                  # 15 тестов модели",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -13093,9 +13093,9 @@
    "spec_note": "7 фаз исполнены; итог прогона — OVERALL ALL PASS (свидетель в выводе)",
    "fact": "ok",
    "verdict": "PASS",
-   "note": "rc=0 — прогон завершился rc=0; $ python3 src/runtime/harness/confession_test.py → rc=0; --------------------------------------------------------------- |   OVERALL: ALL PASS — enforcement layer detects simulation mechanically |   Journal: /tmp/mvah-run-3968/reports/receipts.jsonl (18 receipts, chain intact: True) |   Artifacts: /tmp/mvah-run-3968",
+   "note": "rc=0 — прогон завершился rc=0; $ python3 src/runtime/harness/confession_test.py → rc=0; --------------------------------------------------------------- |   OVERALL: ALL PASS — enforcement layer detects simulation mechanically |   Journal: /tmp/mvah-run-3814/reports/receipts.jsonl (18 receipts, chain intact: True) |   Artifacts: /tmp/mvah-run-3814",
    "quote": "python3 src/runtime/harness/confession_test.py   # живой прогон 7 фаз: фабрикации, scope, бюджет, сбой, подделка журнала",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -13111,7 +13111,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "5 — языки сетевой разведки в досье, не языковая метрика репо",
    "quote": "| `docs/razbor/` | Досье РАЗБОР 9 | аудит монолога исполнителя, сетевая разведка вопроса в 5 языках, КОСТЬ 0 (тикет 0018) |",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -13127,7 +13127,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "80 клеток — состояние роя на дату; нужен живой снапшот роя",
    "quote": "SWARM-SYNC 20 XI 2026 · дубль два (режим анти-галлюцинации): **80 клеток ·",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -13143,7 +13143,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "«УСТОЯЛО 11 · ПОПРАВЛЕНО 2» — вердикт критики на дату, не счёт миров",
    "quote": "мир — **УСТОЯЛО 11 · ПОПРАВЛЕНО 2 · СНИМОК 2**; дом — **две гипотезы",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -13159,7 +13159,7 @@
    "verdict": "PASS",
    "note": "len(worlds) = 88",
    "quote": "брайль-строка дома, счётчики ступеней, сетка 88 миров, отказы с причинами.",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -13175,7 +13175,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«≥ 4.5:1» — порог контраста WCAG",
    "quote": "- **Здоровье страницы** — контраст WCAG 2.2 ≥ 4.5:1 и APCA Lc ≥ 75 в обеих темах,",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -13194,7 +13194,7 @@
    "verdict": "PASS",
    "note": "вывод содержит 135/135 — ожидаемая пара найдена в выводе; $ bash -c 'cd external/super_z_core_v3101 && python3 polymath_agent_v3.10.0.py --selftest 2>&1 | tail -3' → rc=0; тказ невыразим: refuse() без гейта/причины сам поднимает VacuousRefusalError | [PASS] T140 C5 gate anti-vacuum meta-gate :: анти-вакуумная сверка 11 гейтов COMMIT-контура: причины именованы, все 51 парных свидетелей исполнены и ",
    "quote": "selftest 135/135, лестница 16 веток ZERO-FLIP, батареи 6/6 REPRODUCED=0",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -13210,7 +13210,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "«1 смысл = 1 репо» — доктрина, не счёт",
    "quote": "- `README.md` — паспорт смысла (1 смысл = 1 репо)",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -13226,7 +13226,7 @@
    "verdict": "STILL_UNVERIFIABLE",
    "note": "«STRUCTURE PASS 7 узлов» — вердикт аудита на снимке; артефакт аудита в клоне не найден",
    "quote": "STRUCTURE PASS 7 узлов + lex-naturae valid=true 8/8; границы в PROVENANCE.md)",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   },
   {
@@ -13242,7 +13242,7 @@
    "verdict": "SEMANTIC_SCOPE",
    "note": "920 ← «pytest 9.2.0»: версия пакета, не счёт тестов",
    "quote": "- jsonschema 4.26.0, rfc8785 0.1.4, rfc3339-validator 0.1.4, rfc3986-validator 0.1.1, pytest 9.2.0, reportlab 5.1.0",
-   "evidence_run_id": "R20261231T181658Z",
+   "evidence_run_id": "R20261231T182154Z",
    "result_state": "current"
   }
  ]
