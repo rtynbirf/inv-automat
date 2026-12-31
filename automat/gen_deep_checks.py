@@ -302,7 +302,7 @@ for ch in checks:
     body_lines.append("    " + repr(ch) + ",")
 footer = "\n]\n"
 
-open("/home/z/my-project/work/inv-automat/automat/deep_checks.py", "w", encoding="utf-8").write(
+open(os.environ.get("DEEP_CHECKS_OUT") or str(_ROOT / "automat" / "deep_checks.py"), "w", encoding="utf-8").write(
     header + "\n".join(body_lines) + footer)
 print("generated:", len(checks), "checks; uncovered UNVERIFIABLE ids:",
       sorted(set(by_id) - set(D)))
