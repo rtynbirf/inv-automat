@@ -192,8 +192,18 @@ class Automat:
         portfolio_inventory = []
         portfolio_inventory_error = None
         try:
+            scope_path = os.path.join(self.repo_dir, "docs/portfolio-scope.json")
+            with open(scope_path, encoding="utf-8") as scope_file:
+                portfolio_scope = json.load(scope_file)
+            declared_orgs = [
+                row["login"] for row in portfolio_scope.get("organizations", [])
+                if row.get("visibility") == "public" and
+                row.get("repository_scope") == "public"
+            ]
             portfolio_inventory = M.portfolio_inventory(
-                self.c["http"], self.user, personal_repos=repos)
+                self.c["http"], self.user, personal_repos=repos,
+                organization_logins=declared_orgs)
+            self.c["portfolio_scope"] = portfolio_scope
         except Exception as e:
             portfolio_inventory_error = str(e)[:240]
             ev["portfolio_inventory_error"] = portfolio_inventory_error
