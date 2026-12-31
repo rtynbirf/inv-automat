@@ -265,6 +265,20 @@ class TestReverificationContract(unittest.TestCase):
         self.assertEqual(deep_verify.find_spec(claim_pass, checks),
                          deep_verify.find_spec(claim_unv, checks))
 
+    def test_manual_spec_never_promotes_to_pass(self):
+        """A documented manual limitation stays UNVERIFIABLE; it is not evidence."""
+        claim = {
+            "id": 999,
+            "qty": "rooms",
+            "scope": "domovenok",
+            "value": 58,
+            "quote": "demo rooms snapshot",
+        }
+        spec = {"type": "manual", "note": "The demo seed is not present in this checkout."}
+        fact, note = deep_verify.CHECKERS["manual"](spec, "domovenok", None, None, {})
+        verdict, _ = deep_verify.compare(claim, fact, spec, note)
+        self.assertEqual(verdict, "STILL_UNVERIFIABLE")
+
     def test_d_table_covers_202_unverifiable_except_documented(self):
         """Ключи 202 UNVERIFIABLE-заявлений живого среза покрыты таблицей,
         кроме честно недокументированных (manual/semantic-решения)."""
