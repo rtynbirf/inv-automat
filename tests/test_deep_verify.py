@@ -174,7 +174,8 @@ class TestApplyDeepResults(unittest.TestCase):
             {"id": 5, "qty": "cells", "scope": "repa", "value": 80, "quote": "80 клеток", "verdict": "UNVERIFIABLE"},
         ]
         doc["results"][0]["fact"] = [55, 55]  # составной факт из парсера «N/N»
-        with open(tmp.name, "w", encoding="utf-8") as handle:\n            json.dump(doc, handle, ensure_ascii=False)
+        with open(tmp.name, "w", encoding="utf-8") as handle:
+            json.dump(doc, handle, ensure_ascii=False)
         n = deep_verify.apply_deep_results(claims, path=tmp.name)
         os.unlink(tmp.name)
         self.assertEqual(n, 5)
