@@ -321,6 +321,107 @@ def core_repos(http, user, max_pages=5):
     return out
 
 
+def portfolio_inventory(http, user, personal_repos=None, max_pages=5,
+                       organization_logins=None, required_repositories=None):
+    """Build the public portfolio inventory across the user and public orgs.
+
+    The legacy claims engine remains account-user scoped. This independent
+    projection records stable full_name identities and the exact default-branch
+    commit SHA for every discovered repository, including organization-owned
+    repositories. Any API failure is raised; callers must not publish a
+    successful coverage claim from a partial response.
+    """
+    personal = (personal_repos if personal_repos is not None
+                else core_repos(http, user))
+    # Public membership discovery is not the same as the declared portfolio
+    # organization scope: an account can have an organization-owned repository
+    # without appearing in /users/{user}/orgs. Merge both sources explicitly.
+    org_by_login = {}
+    for page in range(1, max_pages + 1):
+        rows = gh_json(http, f"{API}/users/{user}/orgs?per_page=100&page={page}")
+        if rows is None:
+            raise RuntimeError(f"organization listing unavailable for {user}")
+        for row in rows:
+            login = row.get("login")
+            if login:
+                org_by_login[login.casefold()] = login
+        if len(rows) < 100:
+            break
+    for login in organization_logins or []:
+        if not isinstance(login, str) or not login.strip():
+            raise ValueError("organization_logins must contain non-empty logins")
+        org_by_login[login.strip().casefold()] = login.strip()
+    orgs = [{"login": login} for login in org_by_login.values()]
+
+    by_full_name = {}
+    for row in personal:
+        full_name = row.get("full_name")
+        if full_name:
+            by_full_name[full_name.casefold()] = dict(row)
+
+    for org in orgs:
+        login = org.get("login")
+        if not login:
+            continue
+        for page in range(1, max_pages + 1):
+            rows = gh_json(
+                http, f"{API}/orgs/{urllib.parse.quote(login, safe='')}/repos"
+                      f"?type=public&per_page=100&page={page}")
+            if rows is None:
+                raise RuntimeError(f"public repository listing unavailable for org {login}")
+            for row in rows:
+                full_name = row.get("full_name")
+                if full_name:
+                    by_full_name.setdefault(full_name.casefold(), dict(row))
+            if len(rows) < 100:
+                break
+
+    inventory = []
+    for key in sorted(by_full_name):
+        row = by_full_name[key]
+        full_name = row["full_name"]
+        branch = row.get("default_branch")
+        head_sha = None
+        head_status = "NO_DEFAULT_BRANCH"
+        if branch:
+            encoded_branch = urllib.parse.quote(branch, safe="")
+            commit = gh_json(
+                http, f"{API}/repos/{full_name}/commits/{encoded_branch}")
+            if commit and commit.get("sha"):
+                head_sha = commit["sha"]
+                head_status = "RESOLVED"
+            else:
+                head_status = "EMPTY_OR_UNRESOLVED"
+        inventory.append({
+            "id": row.get("id"),
+            "repository": full_name,
+            "owner": (row.get("owner") or {}).get("login"),
+            "name": row.get("name"),
+            "visibility": row.get("visibility") or
+                          ("private" if row.get("private") else "public"),
+            "private": bool(row.get("private", False)),
+            "archived": bool(row.get("archived", False)),
+            "fork": bool(row.get("fork", False)),
+            "default_branch": branch,
+            "head_sha": head_sha,
+            "head_status": head_status,
+            "size_kb": row.get("size"),
+            "description": (row.get("description") or "").strip(),
+            "pushed_at": row.get("pushed_at"),
+            "created_at": row.get("created_at"),
+            "updated_at": row.get("updated_at"),
+            "html_url": row.get("html_url"),
+        })
+    discovered = {row["repository"].casefold() for row in inventory}
+    missing_required = sorted(
+        name for name in (required_repositories or [])
+        if name.casefold() not in discovered)
+    if missing_required:
+        raise RuntimeError(
+            "required portfolio repositories missing: " +
+            ", ".join(missing_required))
+    return inventory
+
 def core_user(http, user):
     return gh_json(http, f"{API}/users/{user}")
 
