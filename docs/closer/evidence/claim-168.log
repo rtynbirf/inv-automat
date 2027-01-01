@@ -1,6 +1,6 @@
-# RECOMPUTE-SPEC · C20270101T070438Z · claim 168 · repo genesis-v05
+# RECOMPUTE-SPEC · C20270101T173132Z · claim 168 · repo genesis-v05
 check: count_json (спека deep_checks id=218)
 claimed: 85
 fact: 85
 note: data/genesis-v04.json history.repos = 85
-ts: 2027-01-01T07:05:35Z
+ts: 2027-01-01T17:32:16Z
