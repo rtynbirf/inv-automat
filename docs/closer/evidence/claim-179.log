@@ -1,6 +1,6 @@
-# RECOMPUTE-SPEC · C20270101T173132Z · claim 179 · repo polymath-tools-atlas
+# RECOMPUTE-SPEC · C20270101T234711Z · claim 179 · repo polymath-tools-atlas
 check: count_source (спека deep_checks id=34)
 claimed: 120
 fact: 120
 note: элементов в SUPPLEMENTS = 120
-ts: 2027-01-01T17:32:49Z
+ts: 2027-01-01T23:48:47Z
