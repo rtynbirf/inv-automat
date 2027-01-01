@@ -1,6 +1,6 @@
-# RECOMPUTE-SPEC · C20261231T234031Z · claim 183 · repo noosetka
+# RECOMPUTE-SPEC · C20270101T070438Z · claim 183 · repo noosetka
 check: count_json (спека deep_checks id=80)
 claimed: 88
 fact: 88
 note: len(worlds) = 88
-ts: 2026-12-31T23:42:36Z
+ts: 2027-01-01T07:06:29Z
