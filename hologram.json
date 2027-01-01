@@ -2,7 +2,7 @@
  "hologram": 1,
  "root": "05393409d291731dbd910eddfe4e16fec33ece40a1f7596a123db6d32aaa96de",
  "n": 95,
- "storage": 89,
+ "storage": 61,
  "r": 3,
  "self": {
   "name": "inv-automat",
@@ -393,6 +393,18 @@
   }
  ],
  "flesh": [
+  {
+   "name": "domovoy-ritual",
+   "desc": "Ритуал дома как конечный автомат: поработал → сделал → убрал за собой. S0-покой гарантирован. FSM: устав + исполняемый автомат (stdlib-only).",
+   "lang": "Python",
+   "cluster": "SWARM"
+  },
+  {
+   "name": "protochelovek",
+   "desc": "Проточеловек — корпус, синтез, аудит",
+   "lang": "Python",
+   "cluster": ""
+  },
   {
    "name": "revo",
    "desc": "REVO — автономный прототип метода Reve: layout → render",
