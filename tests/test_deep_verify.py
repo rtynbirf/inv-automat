@@ -5,6 +5,11 @@ import os
 import sys
 import unittest
 
+def read_json(path):
+    with open(path, encoding="utf-8") as handle:
+        return json.load(handle)
+
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, os.path.join(ROOT, "automat"))
@@ -20,7 +25,7 @@ class TestDeepVerifyContract(unittest.TestCase):
     def test_result_schema(self):
         """Каждый результат несёт схемные поля и допустимый вердикт."""
         self.assertTrue(self.has_artifact, "docs/deep-verification.json должен существовать")
-        doc = json.load(open(self.path, encoding="utf-8"))
+        doc = read_json(self.path)
         self.assertEqual(doc["schema"], "inv-automat.deep-verification.v2")
         allowed = {"PASS", "FAIL", "STALE", "SEMANTIC_SCOPE", "STILL_UNVERIFIABLE"}
         for r in doc["current_results"]:
@@ -38,7 +43,7 @@ class TestDeepVerifyContract(unittest.TestCase):
         deep-verification.json (тот же срез, против которого строилась таблица)."""
         sys.path.insert(0, os.path.join(ROOT, "automat"))
         from deep_checks import CHECKS  # noqa: PLC0415
-        dv = json.load(open(os.path.join(ROOT, "docs", "deep-verification.json"), encoding="utf-8"))
+        dv = read_json(os.path.join(ROOT, "docs", "deep-verification.json"))
         keys = {tuple(ch["key"]) for ch in CHECKS}
         missing = []
         for r in dv["current_results"]:
@@ -52,7 +57,7 @@ class TestDeepVerifyContract(unittest.TestCase):
         """PASS/FAIL обязаны нести фактический счёт или вывод прогона."""
         if not self.has_artifact:
             self.skipTest("нет артефакта")
-        doc = json.load(open(self.path, encoding="utf-8"))
+        doc = read_json(self.path)
         for r in doc.get("current_results", doc["results"]):
             if r["verdict"] in ("PASS", "FAIL"):
                 self.assertTrue(
@@ -66,8 +71,8 @@ class TestDeepVerifyContract(unittest.TestCase):
         with tempfile.TemporaryDirectory() as root:
             sub = os.path.join(root, "assets")
             os.makedirs(sub)
-            open(os.path.join(sub, "a.mp3"), "w").close()
-            open(os.path.join(sub, "b.txt"), "w").close()
+            with open(os.path.join(sub, "a.mp3"), "w"): pass
+            with open(os.path.join(sub, "b.txt"), "w"): pass
             fact, note = deep_verify._count_files(root, {"sub": "assets", "exts": [".mp3"]})
             self.assertEqual(fact, 1)
             self.assertIn("файлов assets = 1", note)
@@ -169,7 +174,8 @@ class TestApplyDeepResults(unittest.TestCase):
             {"id": 5, "qty": "cells", "scope": "repa", "value": 80, "quote": "80 клеток", "verdict": "UNVERIFIABLE"},
         ]
         doc["results"][0]["fact"] = [55, 55]  # составной факт из парсера «N/N»
-        json.dump(doc, open(tmp.name, "w", encoding="utf-8"), ensure_ascii=False)
+        with open(tmp.name, "w", encoding="utf-8") as handle:
+            json.dump(doc, handle, ensure_ascii=False)
         n = deep_verify.apply_deep_results(claims, path=tmp.name)
         os.unlink(tmp.name)
         self.assertEqual(n, 5)
@@ -191,7 +197,7 @@ class TestCountUnitsAndPre(unittest.TestCase):
         with tempfile.TemporaryDirectory() as root:
             for p in ("glavy/a/index.html", "glavy/b/page.html"):
                 os.makedirs(os.path.join(root, os.path.dirname(p)), exist_ok=True)
-                open(os.path.join(root, p), "w").close()
+                with open(os.path.join(root, p), "w"): pass
             spec = {"units": [["glavy/a/index.html"],
                               ["glavy/b/page.html", "glavy/b/alt.html"],
                               ["glavy/c/missing.html"]]}
@@ -245,7 +251,7 @@ class TestReverificationContract(unittest.TestCase):
                 "units": [["glavy/a/index.html"], ["glavy/b/missing.html"]]}
         with tempfile.TemporaryDirectory() as root:
             os.makedirs(os.path.join(root, "glavy", "a"))
-            open(os.path.join(root, "glavy", "a", "index.html"), "w").close()
+            with open(os.path.join(root, "glavy", "a", "index.html"), "w"): pass
             res = deep_verify.verify_claim(claim, spec, _FakeClones(root), None)
         self.assertEqual(res["fact"], 1)
         self.assertEqual(res["verdict"], "FAIL")
@@ -265,6 +271,20 @@ class TestReverificationContract(unittest.TestCase):
         self.assertEqual(deep_verify.find_spec(claim_pass, checks),
                          deep_verify.find_spec(claim_unv, checks))
 
+    def test_manual_spec_never_promotes_to_pass(self):
+        """A documented manual limitation stays UNVERIFIABLE; it is not evidence."""
+        claim = {
+            "id": 999,
+            "qty": "rooms",
+            "scope": "domovenok",
+            "value": 58,
+            "quote": "demo rooms snapshot",
+        }
+        spec = {"type": "manual", "note": "The demo seed is not present in this checkout."}
+        fact, note = deep_verify.CHECKERS["manual"](spec, "domovenok", None, None, {})
+        verdict, _ = deep_verify.compare(claim, fact, spec, note)
+        self.assertEqual(verdict, "STILL_UNVERIFIABLE")
+
     def test_d_table_covers_202_unverifiable_except_documented(self):
         """Ключи 202 UNVERIFIABLE-заявлений живого среза покрыты таблицей,
         кроме честно недокументированных (manual/semantic-решения)."""
@@ -274,7 +294,7 @@ class TestReverificationContract(unittest.TestCase):
             self.skipTest("нет docs/inventory.json")
         sys.path.insert(0, os.path.join(ROOT, "automat"))
         from deep_checks import CHECKS  # noqa: PLC0415
-        inv = json.load(open(inv_path, encoding="utf-8"))
+        inv = read_json(inv_path)
         missing = [c.get("id") for c in inv["claims"]
                    if c.get("verdict") == "UNVERIFIABLE"
                    and deep_verify.find_spec(c, CHECKS) is None]

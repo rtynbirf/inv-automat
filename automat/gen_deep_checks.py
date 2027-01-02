@@ -4,12 +4,15 @@
 Ключ проверки: (qty, scope, str(value), quote[:48]) — устойчив между прогонами,
 пока не переписаны первоисточники (README/описания/витрина)."""
 import json
-
 import os
-# Источник — deep-verification.json: срез заявлений, на котором строились решения
-# (id/quote стабильны относительно исходного инвентаризационного прогона).
-_DV = os.environ.get("DEEP_DV") or "/home/z/my-project/work/inv-automat/docs/deep-verification.json"
-_dv = json.load(open(_DV, encoding="utf-8"))
+from pathlib import Path
+
+_ROOT = Path(__file__).resolve().parents[1]
+# Источник — снимок решений и текущий inventory: оба пути переносимы.
+_DV = os.environ.get("DEEP_DV") or str(_ROOT / "docs" / "deep-verification.json")
+_INV = os.environ.get("DEEP_INVENTORY") or str(_ROOT / "docs" / "inventory.json")
+with open(_DV, encoding="utf-8") as _dv_file:
+    _dv = json.load(_dv_file)
 UN = [{"id": r["claim_id"], "qty": r["qty"], "value": r["value"], "scope": r["scope"],
        "quote": r.get("quote") or ""} for r in _dv["results"]]
 by_id = {c["id"]: c for c in UN}
@@ -253,6 +256,36 @@ EXTRA = [{'key': ['songs', 'global', '71', '71 SONGS OFFLINE'], 'id': 221, 'type
 for e in EXTRA:
     checks.append(e)
 
+# --- текущий inventory: ни один UNVERIFIABLE claim не остаётся без явного решения ---
+# Для claims, отсутствующих в историческом decision-snapshot, добавляем MANUAL,
+# а не выдумываем автоматический факт. Это сохраняет честный verdict STILL_UNVERIFIABLE.
+if os.path.isfile(_INV):
+    with open(_INV, encoding="utf-8") as _inventory_file:
+        _inventory = json.load(_inventory_file)
+    covered = {tuple(ch["key"]) for ch in checks}
+    for claim in _inventory.get("claims", []):
+        if claim.get("verdict") != "UNVERIFIABLE":
+            continue
+        key = [
+            claim.get("qty"),
+            claim.get("scope") or "global",
+            str(claim.get("value")),
+            (claim.get("quote") or "").strip()[:48],
+        ]
+        if tuple(key) in covered:
+            continue
+        reason = claim.get("note") or "No executable check is established for this inventory snapshot."
+        checks.append({
+            "key": key,
+            "id": claim.get("id"),
+            "type": "manual",
+            "note": (
+                f"Inventory claim {claim.get('id')} remains UNVERIFIABLE; "
+                f"manual limitation: {reason}. This entry does not assert PASS."
+            ),
+        })
+        covered.add(tuple(key))
+
 header = '''# -*- coding: utf-8 -*-
 """deep_checks.py — ТАБЛИЦА ПРЕДМЕТНЫХ ПРОВЕРОК для deep_verify.py.
 
@@ -271,7 +304,8 @@ for ch in checks:
     body_lines.append("    " + repr(ch) + ",")
 footer = "\n]\n"
 
-open("/home/z/my-project/work/inv-automat/automat/deep_checks.py", "w", encoding="utf-8").write(
-    header + "\n".join(body_lines) + footer)
+_output_path = os.environ.get("DEEP_CHECKS_OUT") or str(_ROOT / "automat" / "deep_checks.py")
+with open(_output_path, "w", encoding="utf-8") as _output_file:
+    _output_file.write(header + "\n".join(body_lines) + footer)
 print("generated:", len(checks), "checks; uncovered UNVERIFIABLE ids:",
       sorted(set(by_id) - set(D)))
