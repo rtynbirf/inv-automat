@@ -1,10 +1,9 @@
-# УСТРОЙСТВО ЗАКРЫТИЯ · C20270102T063545Z · claim 66 · repo singulyar
-# ts: 2027-01-02T06:37:40Z · claimed value: 30
-$ python3 БИБЛИОТЕКИ/рантайм-намерений/tests/test_agent_message_bridge.py
-rc=0
-...............
-----------------------------------------------------------------------
-Ran 15 tests in 0.003s
-
-OK
+# УСТРОЙСТВО ЗАКРЫТИЯ · C20270102T162136Z · claim 66 · repo singulyar
+# ts: 2027-01-02T16:22:52Z · claimed value: 30
+$ python3 ИНСТРУМЕНТЫ/test_adapter_os_wire.py
+rc=1
+Traceback (most recent call last):
+  File "/tmp/closer-work/singulyar/ИНСТРУМЕНТЫ/test_adapter_os_wire.py", line 14, in <module>
+    from playwright.sync_api import sync_playwright
+ModuleNotFoundError: No module named 'playwright'
 
