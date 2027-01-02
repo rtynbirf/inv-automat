@@ -19,7 +19,7 @@ class InventoryWorkflowContract(unittest.TestCase):
         self.assertIn("  push:\n    branches:\n      - fix/dom-avtomat-workflow-2026-12-08", trigger_block)
 
     def test_generated_json_html_and_ledger_are_uploaded(self):
-        self.assertIn("actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02", self.text)
+        self.assertIn("actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9", self.text)
         for path in (
             "docs/inventory.json",
             "docs/index.html",
